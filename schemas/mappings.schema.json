@@ -1,0 +1,1715 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "typeName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 250,
+      "pattern": "^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|Справочник\\.[^.]+|Документ\\.[^.]+|ПланВидовХарактеристик\\.[^.]+|ПланСчетов\\.[^.]+|Перечисление\\.[^.]+)$"
+    },
+    "typeDescription": {
+      "type": "object",
+      "properties": {
+        "types": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/typeName"
+          }
+        },
+        "number": {
+          "type": "object",
+          "properties": {
+            "digits": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 38
+            },
+            "scale": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 38
+            },
+            "sign": {
+              "type": "string",
+              "enum": [
+                "any",
+                "nonnegative"
+              ]
+            }
+          },
+          "required": [
+            "digits",
+            "scale",
+            "sign"
+          ],
+          "additionalProperties": false
+        },
+        "string": {
+          "type": "object",
+          "properties": {
+            "length": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2147483647
+            },
+            "lengthKind": {
+              "type": "string",
+              "enum": [
+                "variable",
+                "fixed"
+              ]
+            }
+          },
+          "required": [
+            "length",
+            "lengthKind"
+          ],
+          "additionalProperties": false
+        },
+        "date": {
+          "type": "object",
+          "properties": {
+            "part": {
+              "type": "string",
+              "enum": [
+                "dateTime",
+                "date",
+                "time"
+              ]
+            }
+          },
+          "required": [
+            "part"
+          ],
+          "additionalProperties": false
+        },
+        "binary": {
+          "type": "object",
+          "properties": {
+            "length": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2147483647
+            },
+            "lengthKind": {
+              "type": "string",
+              "enum": [
+                "variable",
+                "fixed"
+              ]
+            }
+          },
+          "required": [
+            "length",
+            "lengthKind"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "types",
+        "number",
+        "string",
+        "date",
+        "binary"
+      ],
+      "additionalProperties": false
+    },
+    "referenceIdentity": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            },
+            "uuid": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            "predefinedName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            }
+          },
+          "required": [
+            "type",
+            "uuid"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            },
+            "ruleId": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            "typedKey": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/value"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "type",
+            "ruleId",
+            "typedKey"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "value": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "Undefined"
+            }
+          },
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "Null"
+            }
+          },
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "String"
+            },
+            "value": {
+              "type": "string",
+              "maxLength": 1000000
+            }
+          },
+          "required": [
+            "kind",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "Boolean"
+            },
+            "value": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "kind",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "Number"
+            },
+            "value": {
+              "type": "string",
+              "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$",
+              "maxLength": 1000000
+            }
+          },
+          "required": [
+            "kind",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "Date"
+            },
+            "value": {
+              "type": "string",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}$"
+            }
+          },
+          "required": [
+            "kind",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "UUID"
+            },
+            "value": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            }
+          },
+          "required": [
+            "kind",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "EmptyRef"
+            },
+            "type": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            }
+          },
+          "required": [
+            "kind",
+            "type"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "Ref"
+            },
+            "type": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            },
+            "uuid": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            "predefinedName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            }
+          },
+          "required": [
+            "kind",
+            "type",
+            "uuid"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "Ref"
+            },
+            "type": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            },
+            "ruleId": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            "typedKey": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/value"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "kind",
+            "type",
+            "ruleId",
+            "typedKey"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "Enum"
+            },
+            "type": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            }
+          },
+          "required": [
+            "kind",
+            "type",
+            "name"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "Type"
+            },
+            "name": {
+              "$ref": "#/$defs/typeName"
+            }
+          },
+          "required": [
+            "kind",
+            "name"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "TypeDescription"
+            },
+            "description": {
+              "$ref": "#/$defs/typeDescription"
+            }
+          },
+          "required": [
+            "kind",
+            "description"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "Binary"
+            },
+            "value": {
+              "type": "string",
+              "pattern": "^([A-Za-z0-9+/]{4})*([A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$",
+              "maxLength": 1400000
+            }
+          },
+          "required": [
+            "kind",
+            "value"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "profile": {
+      "type": "object",
+      "properties": {
+        "formatVersion": {
+          "const": 1
+        },
+        "participantId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150
+        }
+      },
+      "required": [
+        "formatVersion",
+        "participantId",
+        "name"
+      ],
+      "additionalProperties": false
+    },
+    "fieldRule": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "export": {
+          "type": "boolean"
+        },
+        "search": {
+          "type": "boolean"
+        },
+        "write": {
+          "type": "boolean"
+        },
+        "emptyPolicy": {
+          "type": "string",
+          "enum": [
+            "keep",
+            "clear"
+          ]
+        },
+        "codeNumberPolicy": {
+          "type": "string",
+          "enum": [
+            "preserve",
+            "generate"
+          ]
+        }
+      },
+      "required": [
+        "source",
+        "target",
+        "export",
+        "write"
+      ],
+      "additionalProperties": false
+    },
+    "binding": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "commonName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            }
+          },
+          "required": [
+            "commonName"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "literal": {
+              "$ref": "#/$defs/value"
+            }
+          },
+          "required": [
+            "literal"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "filter": {
+      "type": "object",
+      "properties": {
+        "field": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "operator": {
+          "type": "string",
+          "enum": [
+            "equal",
+            "notEqual",
+            "in",
+            "greater",
+            "less",
+            "greaterOrEqual",
+            "lessOrEqual"
+          ]
+        },
+        "values": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/value"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "field",
+        "operator",
+        "values"
+      ],
+      "additionalProperties": false
+    },
+    "dataset": {
+      "type": "object",
+      "properties": {
+        "role": {
+          "type": "string",
+          "enum": [
+            "header",
+            "tablePart",
+            "registerSet",
+            "independentRegister",
+            "constant"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "provider": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "query"
+          ]
+        },
+        "queryText": {
+          "type": "string",
+          "maxLength": 1000000
+        },
+        "parameterBindings": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/binding"
+          }
+        },
+        "resultIndex": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647
+        },
+        "columnMappings": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250
+          }
+        },
+        "identityColumns": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250
+          }
+        },
+        "ownerKeyColumns": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250
+          }
+        },
+        "orderColumn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "completeness": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "absent",
+            "requiresConfirmation"
+          ]
+        },
+        "filters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/filter"
+          }
+        }
+      },
+      "required": [
+        "role",
+        "name",
+        "provider",
+        "completeness"
+      ],
+      "additionalProperties": false
+    },
+    "objectRule": {
+      "type": "object",
+      "properties": {
+        "ruleId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "sourceType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "targetType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "identity": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "const": "sourceReference"
+                }
+              },
+              "required": [
+                "kind"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "const": "virtual"
+                },
+                "columns": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 250
+                  },
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "kind",
+                "columns"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "selection": {
+          "type": "string",
+          "enum": [
+            "explicit",
+            "matchOnly",
+            "fullDependency",
+            "savedMapping"
+          ]
+        },
+        "writeMode": {
+          "type": "string",
+          "enum": [
+            "createOrUpdate",
+            "createOnly",
+            "updateOnly",
+            "matchOnly",
+            "fillEmpty",
+            "skip"
+          ]
+        },
+        "uuidMatch": {
+          "type": "boolean"
+        },
+        "preserveSourceUuid": {
+          "type": "boolean"
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fieldRule"
+          }
+        },
+        "matchKeys": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            },
+            "minItems": 1
+          }
+        },
+        "datasets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/dataset"
+          },
+          "minItems": 1
+        },
+        "tablePartMode": {
+          "type": "string",
+          "enum": [
+            "keep",
+            "replace"
+          ]
+        },
+        "allowPartialReplacement": {
+          "type": "boolean"
+        },
+        "documentMode": {
+          "type": "string",
+          "enum": [
+            "writeOnly",
+            "post",
+            "readyRecords"
+          ]
+        },
+        "allowExchangeLoading": {
+          "type": "boolean"
+        },
+        "allowDeletionMarkChange": {
+          "type": "boolean"
+        },
+        "allowAccountStructureChange": {
+          "type": "boolean"
+        },
+        "codeNumberPolicy": {
+          "type": "string",
+          "enum": [
+            "preserve",
+            "generate"
+          ]
+        },
+        "filters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/filter"
+          }
+        }
+      },
+      "required": [
+        "ruleId",
+        "targetType",
+        "identity",
+        "selection",
+        "writeMode",
+        "uuidMatch",
+        "preserveSourceUuid",
+        "fields",
+        "matchKeys",
+        "datasets"
+      ],
+      "additionalProperties": false
+    },
+    "commonParameter": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "type": {
+          "$ref": "#/$defs/typeDescription"
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "fixed",
+            "prompt"
+          ]
+        },
+        "value": {
+          "$ref": "#/$defs/value"
+        },
+        "values": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/value"
+          }
+        }
+      },
+      "required": [
+        "name",
+        "type",
+        "mode"
+      ],
+      "additionalProperties": false
+    },
+    "rules": {
+      "type": "object",
+      "properties": {
+        "formatVersion": {
+          "const": 1
+        },
+        "rulesId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "sourceParticipantId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "targetParticipantId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "commonParameters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/commonParameter"
+          }
+        },
+        "objects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/objectRule"
+          }
+        },
+        "metadataMappings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
+              },
+              "target": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
+              }
+            },
+            "required": [
+              "source",
+              "target"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "enumMappings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "sourceType": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
+              },
+              "sourceValue": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
+              },
+              "targetType": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
+              },
+              "targetValue": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
+              }
+            },
+            "required": [
+              "sourceType",
+              "sourceValue",
+              "targetType",
+              "targetValue"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "parameterSnapshot": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/value"
+          }
+        }
+      },
+      "required": [
+        "formatVersion",
+        "rulesId",
+        "revision",
+        "sourceParticipantId",
+        "targetParticipantId",
+        "commonParameters",
+        "objects"
+      ],
+      "additionalProperties": false
+    },
+    "mappingEntry": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/referenceIdentity"
+        },
+        "target": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            },
+            "uuid": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            }
+          },
+          "required": [
+            "type",
+            "uuid"
+          ],
+          "additionalProperties": false
+        },
+        "method": {
+          "type": "string",
+          "enum": [
+            "manual",
+            "savedMapping",
+            "predefined",
+            "uuid",
+            "businessKey",
+            "created"
+          ]
+        },
+        "lastPackageId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        }
+      },
+      "required": [
+        "source",
+        "target",
+        "method",
+        "lastPackageId"
+      ],
+      "additionalProperties": false
+    },
+    "mappings": {
+      "type": "object",
+      "properties": {
+        "formatVersion": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "sourceParticipantId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "targetParticipantId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mappingEntry"
+          }
+        }
+      },
+      "required": [
+        "formatVersion",
+        "revision",
+        "sourceParticipantId",
+        "targetParticipantId",
+        "entries"
+      ],
+      "additionalProperties": false
+    },
+    "fieldDescription": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "type": {
+          "$ref": "#/$defs/typeDescription"
+        },
+        "standard": {
+          "type": "boolean"
+        },
+        "readOnly": {
+          "type": "boolean"
+        },
+        "required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "name",
+        "type",
+        "standard",
+        "readOnly",
+        "required"
+      ],
+      "additionalProperties": false
+    },
+    "metadataObject": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "Catalog",
+            "Document",
+            "Constant",
+            "Enum",
+            "CharacteristicPlan",
+            "AccountPlan",
+            "InformationRegister",
+            "AccumulationRegister",
+            "AccountingRegister"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fieldDescription"
+          }
+        },
+        "tableParts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
+              },
+              "fields": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/fieldDescription"
+                }
+              }
+            },
+            "required": [
+              "name",
+              "fields"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "ownerTypes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250
+          }
+        },
+        "hierarchy": {
+          "type": "string",
+          "enum": [
+            "none",
+            "items",
+            "groups"
+          ]
+        },
+        "predefined": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250
+          }
+        },
+        "enumValues": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250
+          }
+        },
+        "recorders": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250
+          }
+        },
+        "periodicity": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "keyFields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250
+          }
+        },
+        "specialProperties": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/value"
+          }
+        },
+        "contractOrigin": {
+          "type": "string",
+          "enum": [
+            "actualSource",
+            "importedTarget",
+            "manualTarget"
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "name",
+        "fields",
+        "tableParts",
+        "ownerTypes",
+        "hierarchy",
+        "predefined",
+        "recorders",
+        "keyFields",
+        "specialProperties",
+        "contractOrigin"
+      ],
+      "additionalProperties": false
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "formatVersion": {
+          "const": 1
+        },
+        "participantId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "configuration": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "maxLength": 1000000
+            },
+            "version": {
+              "type": "string",
+              "maxLength": 1000000
+            },
+            "platform": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            }
+          },
+          "required": [
+            "name",
+            "version",
+            "platform"
+          ],
+          "additionalProperties": false
+        },
+        "objects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/metadataObject"
+          }
+        }
+      },
+      "required": [
+        "formatVersion",
+        "participantId",
+        "configuration",
+        "objects"
+      ],
+      "additionalProperties": false
+    },
+    "references": {
+      "type": "object",
+      "properties": {
+        "formatVersion": {
+          "const": 1
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "identity": {
+                "$ref": "#/$defs/referenceIdentity"
+              },
+              "presentation": {
+                "type": "string",
+                "maxLength": 1000000
+              },
+              "searchFields": {
+                "type": "object",
+                "additionalProperties": {
+                  "$ref": "#/$defs/value"
+                }
+              },
+              "predefinedName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
+              }
+            },
+            "required": [
+              "identity",
+              "presentation",
+              "searchFields"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "formatVersion",
+        "entries"
+      ],
+      "additionalProperties": false
+    },
+    "tablePart": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "complete": {
+          "type": "boolean"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/$defs/value"
+            }
+          }
+        }
+      },
+      "required": [
+        "name",
+        "complete",
+        "rows"
+      ],
+      "additionalProperties": false
+    },
+    "typedFields": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/value"
+      }
+    },
+    "subcontoPair": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "$ref": "#/$defs/value"
+        },
+        "value": {
+          "$ref": "#/$defs/value"
+        }
+      },
+      "required": [
+        "kind",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "accountingAnalytics": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "mode": {
+              "const": "correspondent"
+            },
+            "debit": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/subcontoPair"
+              }
+            },
+            "credit": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/subcontoPair"
+              }
+            }
+          },
+          "required": [
+            "mode",
+            "debit",
+            "credit"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "mode": {
+              "const": "single"
+            },
+            "single": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/subcontoPair"
+              }
+            }
+          },
+          "required": [
+            "mode",
+            "single"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "registerRow": {
+      "type": "object",
+      "properties": {
+        "fields": {
+          "$ref": "#/$defs/typedFields"
+        },
+        "analytics": {
+          "$ref": "#/$defs/accountingAnalytics"
+        }
+      },
+      "required": [
+        "fields"
+      ],
+      "additionalProperties": false
+    },
+    "dataObject": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "id": {
+          "$ref": "#/$defs/referenceIdentity"
+        },
+        "ruleId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "fields": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/value"
+          }
+        },
+        "tableParts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/tablePart"
+          }
+        },
+        "specialProperties": {
+          "$ref": "#/$defs/typedFields"
+        },
+        "subcontoKinds": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "$ref": "#/$defs/value"
+              },
+              "properties": {
+                "$ref": "#/$defs/typedFields"
+              }
+            },
+            "required": [
+              "kind",
+              "properties"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "registerSetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250
+          }
+        }
+      },
+      "required": [
+        "type",
+        "id",
+        "ruleId",
+        "fields",
+        "tableParts",
+        "registerSetIds"
+      ],
+      "additionalProperties": false
+    },
+    "registerSet": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "owner": {
+          "$ref": "#/$defs/referenceIdentity"
+        },
+        "complete": {
+          "type": "boolean"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registerRow"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "owner",
+        "complete",
+        "rows"
+      ],
+      "additionalProperties": false
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "formatVersion": {
+          "const": 1
+        },
+        "objects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/dataObject"
+          }
+        },
+        "registerSets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registerSet"
+          }
+        },
+        "independentRecords": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
+              },
+              "key": {
+                "type": "object",
+                "additionalProperties": {
+                  "$ref": "#/$defs/value"
+                }
+              },
+              "fields": {
+                "type": "object",
+                "additionalProperties": {
+                  "$ref": "#/$defs/value"
+                }
+              }
+            },
+            "required": [
+              "type",
+              "key",
+              "fields"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "constants": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
+              },
+              "value": {
+                "$ref": "#/$defs/value"
+              }
+            },
+            "required": [
+              "type",
+              "value"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "formatVersion",
+        "objects",
+        "registerSets",
+        "independentRecords",
+        "constants"
+      ],
+      "additionalProperties": false
+    },
+    "manifest": {
+      "type": "object",
+      "properties": {
+        "formatVersion": {
+          "const": 1
+        },
+        "packageId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "sourceParticipantId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "targetParticipantId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "createdAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "configuration": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "maxLength": 1000000
+            },
+            "version": {
+              "type": "string",
+              "maxLength": 1000000
+            },
+            "platform": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            }
+          },
+          "required": [
+            "name",
+            "version",
+            "platform"
+          ],
+          "additionalProperties": false
+        },
+        "rulesId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "rulesRevision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
+              },
+              "size": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 2147483647
+              },
+              "records": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 2147483647
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "required": [
+              "name",
+              "size",
+              "records",
+              "sha256"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 4
+        }
+      },
+      "required": [
+        "formatVersion",
+        "packageId",
+        "sourceParticipantId",
+        "targetParticipantId",
+        "createdAt",
+        "configuration",
+        "rulesId",
+        "rulesRevision",
+        "files"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$ref": "#/$defs/mappings"
+}

@@ -1,0 +1,206 @@
+{
+  "valid.exchange.zip": {
+    "result": "accept",
+    "sha256": "26aa44cab878f1e183acbe6a574c15a65ce24a88f02ef21adf2035f7161cc193"
+  },
+  "valid-stored.exchange.zip": {
+    "result": "accept",
+    "sha256": "283a2ccf13af2b6df4558e7cc43966429a53188cbd10cff01164d21525f60701"
+  },
+  "sample.rules.json": {
+    "result": "rules",
+    "sha256": "af8e776a60ca05973da971aa6fe1129964b5829ce8fce9f12746c2b2e3cab614"
+  },
+  "sample.metadata.json": {
+    "result": "metadata",
+    "sha256": "e5771f7eb6d9407d2ec0f4b5cde10083e42fb1de3e049741277da8a2b34ff7ef"
+  },
+  "source.profile.json": {
+    "result": "profile",
+    "sha256": "8082fa824ae4f1a7cc67fdc8ff804dca7c285011acd122a3409bf90d91b7cc63"
+  },
+  "target.profile.json": {
+    "result": "profile",
+    "sha256": "63be9b0cefe1b767e5a56182d0afa708a0a40cba18d9d1e5e83567e0cfe67dc9"
+  },
+  "wrong-hash.exchange.zip": {
+    "result": "reject",
+    "sha256": "8225cb61d9bfd50000b6fdee7bb1ca4117690510eaaec65bd531bb13ef2cd16a"
+  },
+  "dtd.exchange.zip": {
+    "result": "reject",
+    "sha256": "6403f9c6c0c5e136d5f10a43fab9cb12c9cf8768c9a41d50887307919a7f18e3"
+  },
+  "wrong-version.exchange.zip": {
+    "result": "reject",
+    "sha256": "0b2e93e0219d1aaea720e1754576cf24a8cfe0900271a33117fe0daa7cbc9f86"
+  },
+  "path.exchange.zip": {
+    "result": "reject",
+    "sha256": "02debef32b4fc021280201c4bf941df6271c8c4a276b548e89174de8412b0a98"
+  },
+  "symlink.exchange.zip": {
+    "result": "reject",
+    "sha256": "6b1b819e85e28a38d2c08aaf144d64dc542e03baec8911acd6ce532a0463e17d"
+  },
+  "header-name.exchange.zip": {
+    "result": "reject",
+    "sha256": "07ee718cfb0286428d090022e07a776384bfd2e43a3b96079da7793f2fcae381"
+  },
+  "false-inflated-size.exchange.zip": {
+    "result": "reject",
+    "sha256": "c85de3f4a1d5ca346993955bd5cbf0c89d572c9677ebdbf611d03d00b9eabd2a"
+  },
+  "corrupt.exchange.zip": {
+    "result": "reject",
+    "sha256": "f0238e127c2a959023ee9d9e6bf3c1c7b32e38ca6a1a5b2b6ea32f360eee9bf0"
+  },
+  "foreign-pair.exchange.zip": {
+    "result": "reject",
+    "sha256": "43f7797ab9b775150bacb32dc6549c1a1fd8faa2b868fc5bdfe448a9c1a49c44"
+  },
+  "wrong-count.exchange.zip": {
+    "result": "reject",
+    "sha256": "f2e6cb7c3a7b3005f03bd5ff0deea29aa6f2be64669fd79f02ea3043a7c7a8e0"
+  },
+  "duplicate-metadata.exchange.zip": {
+    "result": "reject",
+    "sha256": "81e689773e00c8fd15fbedfada22d22ed62612771cb8eb0fc12057eeba375b3c"
+  },
+  "invalid-utf8.exchange.zip": {
+    "result": "reject",
+    "sha256": "6bc8410071bb8b0bbeeb8765cd7bcc528b36a52ba8c211ae21b351901ae0e1b1"
+  },
+  "duplicate-name.exchange.zip": {
+    "result": "reject",
+    "sha256": "16b8a32e51721889b54421c1e054ddf852709cd5ee139f48ba89941045a5196c"
+  },
+  "unknown-flags.exchange.zip": {
+    "result": "reject",
+    "sha256": "df8b60f0f324656eaa9262259bed17ced64603a204b9e07c164b60e5a58d5ffb"
+  },
+  "oversize.exchange.zip": {
+    "result": "reject",
+    "sha256": "dd30ef2d2a00f4c083f847109e26f6b723b7a47638a7f84632bac7fc41dee585"
+  },
+  "invalid-deflate.exchange.zip": {
+    "result": "reject",
+    "sha256": "40f03ec899070cc9e9714a78c2f866f6f082a078bd3cec4910aa66900ca7b149"
+  },
+  "sample.mappings.json": {
+    "result": "mappings",
+    "sha256": "0947cc6b8e7d1acdb69aec21103ca606e207d768901468ff9f60adec23572dd6"
+  },
+  "accounting-correspondent.exchange.zip": {
+    "result": "accept",
+    "sha256": "0cbeab22d058372dd09296e4474622ffbd8cf03a451564cf3953aa76449216c3"
+  },
+  "accounting-single.exchange.zip": {
+    "result": "accept",
+    "sha256": "da195afdc620a9347e7fcdba48472b18668f9733d06d8d62d5e1a10a05aa6d97"
+  },
+  "sample.account.data.xml": {
+    "result": "data-xml",
+    "sha256": "aedea5958145056c282405ae9d78fd170093b7839488376bd7ce1d6ce81d378f"
+  },
+  "deflate-00.zip": {
+    "result": "preflight-accept",
+    "sha256": "bb06c1a535cf9a36db9a73184b22bc7ed5fd480fd1f07777d2c1ff6a42411a24"
+  },
+  "deflate-01.zip": {
+    "result": "preflight-accept",
+    "sha256": "15e0c900eaf05aeb167142e58cd4327094b5cc3e79afa937284c7f017479401f"
+  },
+  "deflate-02.zip": {
+    "result": "preflight-accept",
+    "sha256": "af26a3c9d6e34aeadf9ff274915e8cd66140b906ca3943f5ab0fda3d0abffaef"
+  },
+  "deflate-03.zip": {
+    "result": "preflight-accept",
+    "sha256": "31c30faceb4fecad178f0d5be5a273446ec87621a1c984f51351ef99a7dece5d"
+  },
+  "deflate-04.zip": {
+    "result": "preflight-accept",
+    "sha256": "fd4276e40817769d5fc4521443f84c28b53f0e0daf886074ea68419cfe38bc86"
+  },
+  "deflate-05.zip": {
+    "result": "preflight-accept",
+    "sha256": "aac0edf5d3ef374f48cdfe8020e2f5d9467264c4f81a3b03770f4de2bfdfcdae"
+  },
+  "deflate-06.zip": {
+    "result": "preflight-accept",
+    "sha256": "86f1260d939871fa00fe0045c5812a10990590e72b1a44c77ddd541ec7acc84e"
+  },
+  "deflate-07.zip": {
+    "result": "preflight-accept",
+    "sha256": "7fcd0f723096e06c8328b5d3047747e501075b5b7d6a68d8de5931026eeefdb3"
+  },
+  "deflate-08.zip": {
+    "result": "preflight-accept",
+    "sha256": "07c4d5f92986ec3e319f63b81ea368b49d23df46294e4bc71de19d605cb96a72"
+  },
+  "deflate-09.zip": {
+    "result": "preflight-accept",
+    "sha256": "3def67baabfd766dec339a6c9a8699ae487bee5f474b40d628f751a480cbdee6"
+  },
+  "deflate-10.zip": {
+    "result": "preflight-accept",
+    "sha256": "decb2b643a15c957915907490f73cfaee450e7fed4601e15b3c319c3e7afdc94"
+  },
+  "deflate-11.zip": {
+    "result": "preflight-accept",
+    "sha256": "126d417239b4a8dd21c09a38f0519325dd55d6cbec2bf225178be81424a027ce"
+  },
+  "deflate-12.zip": {
+    "result": "preflight-accept",
+    "sha256": "8cf6ef1615fb8ef575e13bed5e10157a80c3113c6bd4bf665afa20e5e9822d70"
+  },
+  "deflate-13.zip": {
+    "result": "preflight-accept",
+    "sha256": "56917f20b0e864e7513cad2d2c32f0693901cae289a7b3ca55d94de9d621bf10"
+  },
+  "deflate-14.zip": {
+    "result": "preflight-accept",
+    "sha256": "53779192b74074be6e9d814d8f2ca599fb85a2cd120bd6971751c5be75486f59"
+  },
+  "deflate-15.zip": {
+    "result": "preflight-accept",
+    "sha256": "1bd7e6fb68700eba410400c2a2844b0d286b3698ebde50d8467be150b874d872"
+  },
+  "deflate-16.zip": {
+    "result": "preflight-accept",
+    "sha256": "524c4c87b18a62a6a339f49280c8ffda88e6e9c5ee510e920e740c9af37b20b2"
+  },
+  "deflate-17.zip": {
+    "result": "preflight-accept",
+    "sha256": "48fc2b9cdb22b0688b782fc0853b9f3c200e790f4c8ce40dd013d2a689eb46f0"
+  },
+  "deflate-18.zip": {
+    "result": "preflight-accept",
+    "sha256": "98b43210e3bd6e5cc48231c5c34700ded075d969828038d947b06524203056ee"
+  },
+  "deflate-19.zip": {
+    "result": "preflight-accept",
+    "sha256": "28eb97e453495fe108c0171f96894ffbfadd0a2835f363f9ecd7b45784728e49"
+  },
+  "deflate-20.zip": {
+    "result": "preflight-accept",
+    "sha256": "759613895d7d5af2b6067e5ea1ab51668869d437a0e49d75417eb2c7d75b2071"
+  },
+  "deflate-21.zip": {
+    "result": "preflight-accept",
+    "sha256": "0e704b99e469b314906db7859385fb8959d8dcb57e65627de14c5680bf53d8af"
+  },
+  "deflate-22.zip": {
+    "result": "preflight-accept",
+    "sha256": "fff7435560cd6853ece886829679c6f709a67d9be342b2b8ae5c393d9f6b8d4c"
+  },
+  "deflate-23.zip": {
+    "result": "preflight-accept",
+    "sha256": "58e06b220732dab44003aa52f1a36d66731ae3aea93ff2941fd5997061c0a99f"
+  },
+  "deflate-repeat.zip": {
+    "result": "preflight-accept",
+    "sha256": "2ed3a6019041f83c3dd1b81ce3ba7cc5bace5fa3db880235cf97168f88abe724"
+  }
+}

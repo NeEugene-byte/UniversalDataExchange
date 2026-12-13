@@ -1,0 +1,16 @@
+{
+  "version": "0.6.0",
+  "artifact": "UDE.epf",
+  "sha256": "4f5f5f93a16d5be86d61133abb3dc85e53b1e195e27e01360f21ac395f73c85f",
+  "platform": "8.3.27.2490",
+  "scope": "Catalog load core with explicit plan, transactions, cycles and journal recovery",
+  "checks": [
+    "WRITE PASS 4",
+    "RESTART PASS 4",
+    "export/matching/codec regressions passed",
+    "managed form plan/confirmation checked",
+    "Designer roundtrip passed"
+  ],
+  "fullRoadmapStage4Complete": false,
+  "details": "docs/STAGE4-REPORT.md; detailed local protocols are excluded from Git"
+}

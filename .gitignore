@@ -1,0 +1,14 @@
+# Reference materials have no confirmed redistribution license.
+/reference/
+/build/
+# Local runtime protocols include generated packets and deeply nested journals.
+/evidence/
+/experiments/lab/
+/experiments/lab-*/
+*.1CD
+*.dt
+*.cf
+*.cfe
+*.log
+__pycache__/
+*.pyc

@@ -1,0 +1,8 @@
+# Preserve exact bytes: hashes, 1C XML, BOMs and agreed documents must not change
+# during checkout because of a user's global core.autocrlf setting.
+* -text
+*.epf binary
+*.erf binary
+*.zip binary
+*.png binary
+*.jpg binary

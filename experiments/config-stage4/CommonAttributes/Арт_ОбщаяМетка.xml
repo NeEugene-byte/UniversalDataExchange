@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="2.18">
+<CommonAttribute uuid="c6dbb0a3-7bba-5796-b049-31e8b927ea9a"><Properties><Name>Арт_ОбщаяМетка</Name><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>50</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+<Content><xr:Item><xr:Metadata>Catalog.Арт_Этап2Элементы</xr:Metadata><xr:Use>Use</xr:Use><xr:ConditionalSeparation/></xr:Item></Content><AutoUse>DontUse</AutoUse><DataSeparation>DontUse</DataSeparation></Properties></CommonAttribute></MetaDataObject>
