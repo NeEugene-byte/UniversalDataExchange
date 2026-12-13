@@ -73,7 +73,7 @@
   },
   "duplicate-name.exchange.zip": {
     "result": "reject",
-    "sha256": "16b8a32e51721889b54421c1e054ddf852709cd5ee139f48ba89941045a5196c"
+    "sha256": "ae2be30203d826513b39a54bcc43d271b3ac1756a870f7a57504e5cc13948516"
   },
   "unknown-flags.exchange.zip": {
     "result": "reject",

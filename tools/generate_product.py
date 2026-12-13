@@ -149,6 +149,7 @@ for testing in [False,True]:
         objectmodule+='\n'+(ROOT/'tests/stage3/ПроверкаСопоставления.bsl').read_text(encoding='utf-8-sig')
         objectmodule+='\n'+(ROOT/'tests/stage3/ПроверкаПакета.bsl').read_text(encoding='utf-8-sig')
         objectmodule+='\n'+(ROOT/'tests/stage4/ПроверкаЗаписи.bsl').read_text(encoding='utf-8-sig')
+        objectmodule+='\n'+(ROOT/'tests/stage4/ПроверкаКонстант.bsl').read_text(encoding='utf-8-sig')
     else:
         content+='<Events><Event name="OnCreateAtServer">ПриСозданииНаСервере</Event></Events><ChildItems><Pages name="Разделы" id="2"><ChildItems>'+pages+'</ChildItems></Pages></ChildItems><Attributes>'+mainattr+''.join(attributes)+'</Attributes><Commands>'+''.join(commands)+'</Commands></Form>'
         form=(ROOT/'src/forms/МодульФормы.bsl').read_text(encoding='utf-8-sig')

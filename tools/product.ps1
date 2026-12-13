@@ -1,5 +1,5 @@
 param(
-    [Parameter(Mandatory)][ValidateSet('Build','Test','ExportTest','Stage2Test','Stage3Test','Stage4Test','MatchTest','Open','Roundtrip')][string]$Action,
+    [Parameter(Mandatory)][ValidateSet('Build','Test','ExportTest','Stage2Test','Stage3Test','Stage4Test','ConstantsTest','MatchTest','Open','Roundtrip')][string]$Action,
     [string]$Platform='C:\Program Files (x86)\1cv8t\8.3.27.2490\bin\1cv8t.exe',
     [string]$Python='C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe'
 )
@@ -91,6 +91,24 @@ switch ($Action) {
         $restart=Get-Content -LiteralPath (Join-Path $created[0].FullName 'restart-results.txt') -Raw
         Write-Output $restart
         if ($restart -notmatch '^RESTART\|PASS\|4') {throw 'Повтор загрузки в новом процессе не прошёл'}
+    }
+    ConstantsTest {
+        $constantsLab=Join-Path $root 'experiments\lab-stage4'
+        $before=@(Get-ChildItem -LiteralPath "$root\evidence" -Directory -Filter 'stage4-constants-*' | Select-Object -ExpandProperty Name)
+        & $invoke -Platform $Platform -Label 'product-constants-test' -PlatformArguments @('ENTERPRISE','/F',$constantsLab,'/Execute',"$buildRoot\${name}Тесты.epf",'/C','constants')
+        $created=@(Get-ChildItem -LiteralPath "$root\evidence" -Directory -Filter 'stage4-constants-*' | Where-Object {$_.Name -notin $before})
+        if ($created.Count -ne 1) {throw 'Нет единственного протокола констант'}
+        $result=Get-Content -LiteralPath (Join-Path $created[0].FullName 'results.txt') -Raw
+        Write-Output $created[0].FullName
+        Write-Output $result
+        $reference=Get-Content -LiteralPath (Join-Path $created[0].FullName 'reference\results.txt') -Raw
+        Write-Output $reference
+        if ($result -notmatch '^CONSTANTS\|PASS\|' -or $reference -notmatch '^REFERENCE\|PASS\|') {throw 'Проверка констант не пройдена'}
+        $caseId=$created[0].Name.Substring(17)
+        & $invoke -Platform $Platform -Label 'product-constants-restart' -PlatformArguments @('ENTERPRISE','/F',$constantsLab,'/Execute',"$buildRoot\${name}Тесты.epf",'/C',"constants-reload|$caseId")
+        $restart=Get-Content -LiteralPath (Join-Path $created[0].FullName 'restart-results.txt') -Raw
+        Write-Output $restart
+        if ($restart -notmatch '^CONSTANTS-RESTART\|PASS\|2') {throw 'Повтор констант в новом сеансе не прошёл'}
     }
     MatchTest {
         $before=@(Get-ChildItem -LiteralPath "$root\evidence" -Directory -Filter 'stage3-match-*' | Select-Object -ExpandProperty Name)

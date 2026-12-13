@@ -1,0 +1,34 @@
+{
+  "version": "0.7.0",
+  "date": "2026-12-13",
+  "artifact": "UDE.epf",
+  "sha256": "5199b3ec09a0a8250c60cf13b88d478f9e05a5c24fb89ea9011cbfdbeceebea5",
+  "testEpfSha256": "96168045019a82021ce662ae503b27099dee55ed29629d9fd5c41129eeca1f15",
+  "platform": "8.3.27.2490",
+  "scope": "Catalog load core plus explicit constant export, preview and transactional update",
+  "checks": [
+    "CONSTANTS|PASS|scalar,preview,plan,confirm,rollback,write,repeat,no-uuid,stale,fillEmpty,write-off,keep,clear,ambiguous",
+    "REFERENCE|PASS|new-catalog-dependency,existing-ref-export,lookup-match,repeat,no-constant-map",
+    "CONSTANTS-RESTART|PASS|2",
+    "WRITE|PASS|4",
+    "RESTART|PASS|4",
+    "PACKAGE-MATCH|PASS|8",
+    "DEPENDENCIES|PASS|\nSTAGE2|PASS|14",
+    "S01|PASS|\nS02|PASS|\nS03|PASS|\nS04|PASS|\nS05|PASS|\nS06|PASS|\nZIP-deflate-23.zip|PASS|\nZIP-deflate-19.zip|PASS|\nZIP-deflate-16.zip|PASS|\nZIP-deflate-13.zip|PASS|\nZIP-deflate-10.zip|PASS|\nZIP-deflate-09.zip|PASS|\nZIP-deflate-08.zip|PASS|\nZIP-deflate-07.zip|PASS|\nZIP-deflate-06.zip|PASS|\nZIP-deflate-repeat.zip|PASS|\nZIP-deflate-03.zip|PASS|\nZIP-deflate-01.zip|PASS|\nZIP-deflate-22.zip|PASS|\nZIP-deflate-21.zip|PASS|\nZIP-deflate-04.zip|PASS|\nZIP-deflate-12.zip|PASS|\nZIP-deflate-00.zip|PASS|\nZIP-deflate-20.zip|PASS|\nZIP-deflate-18.zip|PASS|\nZIP-deflate-11.zip|PASS|\nZIP-deflate-17.zip|PASS|\nZIP-deflate-14.zip|PASS|\nZIP-deflate-05.zip|PASS|\nZIP-deflate-15.zip|PASS|\nZIP-deflate-02.zip|PASS|\nS07|PASS|\nPKG-accounting-correspondent.exchange.zip|PASS|\nPKG-invalid-deflate.exchange.zip|PASS|\nPKG-unknown-flags.exchange.zip|PASS|\nPKG-duplicate-name.exchange.zip|PASS|\nPKG-invalid-utf8.exchange.zip|PASS|\nPKG-symlink.exchange.zip|PASS|\nPKG-valid.exchange.zip|PASS|\nPKG-dtd.exchange.zip|PASS|\nPKG-wrong-count.exchange.zip|PASS|\nPKG-false-inflated-size.exchange.zip|PASS|\nPKG-header-name.exchange.zip|PASS|\nPKG-path.exchange.zip|PASS|\nPKG-valid-stored.exchange.zip|PASS|\nPKG-accounting-single.exchange.zip|PASS|\nPKG-wrong-version.exchange.zip|PASS|\nPKG-oversize.exchange.zip|PASS|\nPKG-wrong-hash.exchange.zip|PASS|\nPKG-foreign-pair.exchange.zip|PASS|\nPKG-duplicate-metadata.exchange.zip|PASS|\nPKG-corrupt.exchange.zip|PASS|\nS08|PASS|\nS10|PASS|\nS11|PASS|\nEND|PASS|",
+    "13 static checks PASS",
+    "Designer roundtrip PASS",
+    "Managed form opened and 3 constant rows observed"
+  ],
+  "journalChecksumsIndependentlyVerified": {
+    "done": 6,
+    "intent": 8,
+    "plan": 10,
+    "prepared": 7,
+    "rollback": 2
+  },
+  "allRuntimeDriversUsedCurrentCore": true,
+  "fullRoadmapStage4Complete": false,
+  "targetBusinessAcceptance": "pending",
+  "demoZupModified": false,
+  "details": "docs/CONSTANTS-REPORT.md; detailed local protocols are excluded from Git"
+}

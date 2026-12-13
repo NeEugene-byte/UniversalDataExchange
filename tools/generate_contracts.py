@@ -1,4 +1,4 @@
-"""Own version-1 physical contracts; no reference code is copied."""
+﻿"""Own version-1 physical contracts; no reference code is copied."""
 import json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
@@ -50,7 +50,7 @@ d['dataset'] = obj({'role':enum('header','tablePart','registerSet','independentR
     'completeness':enum('complete','absent','requiresConfirmation'),'filters':array(ref('filter'))},
     ['role','name','provider','completeness'])
 d['objectRule'] = obj({'ruleId':uuid,'sourceType':name,'targetType':name,
-    'identity':{'oneOf':[obj({'kind':{'const':'sourceReference'}}),obj({'kind':{'const':'virtual'},'columns':array(name,minItems=1)})]},
+    'identity':{'oneOf':[obj({'kind':{'const':'constant'}}),obj({'kind':{'const':'sourceReference'}}),obj({'kind':{'const':'virtual'},'columns':array(name,minItems=1)})]},
     'selection':enum('explicit','matchOnly','fullDependency','savedMapping'),
     'writeMode':enum('createOrUpdate','createOnly','updateOnly','matchOnly','fillEmpty','skip'),
     'uuidMatch':boolean,'preserveSourceUuid':boolean,
