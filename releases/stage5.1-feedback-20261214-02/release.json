@@ -1,0 +1,30 @@
+{
+  "kind": "review",
+  "stage": "5.1-feedback",
+  "requirements": "001-010",
+  "date": "2026-12-14",
+  "baseline": "155080f675d1baeb0447e58b11d2234206f036a6",
+  "rulesVersion": 2,
+  "packageVersion": 2,
+  "userAcceptance": "pending",
+  "stage6Started": false,
+  "workingCopyCommitted": false,
+  "epf": {
+    "file": "UDE-Next.epf",
+    "sha256": "602d9744e3ce067da73d8dba4c35318810d743d163ffef3750c25d0ab11064e1"
+  },
+  "sources": {
+    "file": "UDE-Next-source.zip",
+    "sha256": "00525fe3a110177aee119ecf72ceb0881c3cb00b1c80c2d71311a9a377f47fa3",
+    "files": 343
+  },
+  "testEpfSha256": "03be41832eae58500e01015b0601ba4d172c8607e67faff361122b37bb971332",
+  "evidence": {
+    "runtime": "evidence\\feedback-run-241016c4-f021-4e61-8cfc-331b30d83245",
+    "roundtrip": "build\\next\\roundtrip-e980366684314d5aa6b480dedef52a62",
+    "schemaStress": "evidence\\next-schema-stress-3fab79cd-3294-40da-9d75-60d580dfca67",
+    "concurrency": "evidence\\next-lock-585593a1-20cf-4308-a73d-40de92e39983"
+  },
+  "instructions": "docs/STAGE5-1-USER-CHECK.md",
+  "report": "docs/STAGE5-1-FEEDBACK-REPORT.md"
+}

@@ -1,10 +1,11 @@
-"""Independent EPF generator. Reads the frozen 0.8.0 fragments, never writes them."""
+﻿"""Independent Next EPF: adapted contracts, reachable export core, authored forms."""
 import hashlib
 import json
 import re
 from pathlib import Path
 from uuid import NAMESPACE_URL, uuid5
 from xml.sax.saxutils import escape
+from generate_next_contracts import generate as generate_contracts
 
 ROOT = Path(__file__).resolve().parents[1]
 MD = 'http://v8.1c.ru/8.3/MDClasses'
@@ -80,28 +81,60 @@ class Form:
 
 
 def assemble_core():
-    schema = json.loads((ROOT / 'schemas/contracts.schema.json').read_text(encoding='utf-8-sig'))
+    schema = generate_contracts()
     encoded = json.dumps(schema, ensure_ascii=False, separators=(',', ':')).replace('"', '""')
     embedded = 'Перем КэшСхемыКонтрактов;\nФункция ВстроеннаяСхемаКонтрактов()\nЕсли КэшСхемыКонтрактов = Неопределено Тогда\nКэшСхемыКонтрактов = ЗначениеИзJSON("' + encoded + '");\nКонецЕсли;\nВозврат КэшСхемыКонтрактов;\nКонецФункции\n'
-    modules = sorted((ROOT / 'src/modules').glob('*.bsl'))
+    overrides = {p.name: p for p in (ROOT / 'src_next/core').glob('*.bsl')}
+    modules = [overrides.get(p.name, p) for p in sorted((ROOT / 'src/modules').glob('*.bsl'))]
     additions = sorted((ROOT / 'src_next/modules').glob('*.bsl'))
     records = []
     for path in modules + additions:
-        records.append(dict(path=path.relative_to(ROOT).as_posix(), status='reused' if path in modules else 'new', sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
-    core = embedded + '\n'.join(path.read_text(encoding='utf-8-sig') for path in modules + additions)
+        records.append(dict(path=path.relative_to(ROOT).as_posix(), status='adapted' if path.parent.name == 'core' else 'reused' if path in modules else 'new', sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
+    # Keep only functions reachable from Next services/forms. Historical loading
+    # executors and virtual-key history are not shipped to close old dependencies.
+    sources = {path: path.read_text(encoding='utf-8-sig') for path in modules + additions}
+    pattern = r'(?ms)^(?:Функция|Процедура)\s+(\w+)\s*\([^\n]*\n.*?^Конец(?:Функции|Процедуры)'
+    blocks = {}
+    for path, source in sources.items():
+        for match in re.finditer(pattern, source):
+            key = match[1].casefold()
+            if key in blocks:
+                raise ValueError('Duplicate definition: ' + key)
+            blocks[key] = (path, match[0])
+    def calls(source):
+        source = re.sub(r'"(?:[^"]|"")*"|//[^\n]*', '', source)
+        return {name.casefold() for name in re.findall(r'(\w+)\s*\(', source)} & blocks.keys()
+    roots = {key for key, (path, _) in blocks.items() if path in additions}
+    for path in list((ROOT / 'src_next/forms').glob('*.bsl')) + list((ROOT / 'tests/feedback').glob('*.bsl')):
+        roots |= calls(path.read_text(encoding='utf-8-sig'))
+    included = set()
+    queue = list(roots)
+    while queue:
+        key = queue.pop()
+        if key in included:
+            continue
+        included.add(key)
+        queue.extend(calls(blocks[key][1]) - included)
+    selected_paths = {blocks[key][0] for key in included}
+    records = [record for record in records if ROOT / record['path'] in selected_paths]
+    for record in records:
+        record['functions'] = [key for key, (path, _) in blocks.items() if key in included and path == ROOT / record['path']]
+    core = embedded + '\n'.join(block for key, (_, block) in blocks.items() if key in included)
+    dependency_report = dict(roots=sorted(roots), included=sorted(included), excluded=sorted(blocks.keys() - included), edges={key: sorted(calls(blocks[key][1]) - {key}) for key in sorted(included)})
+    write(ROOT / 'src_next/dependency-manifest.json', json.dumps(dependency_report, ensure_ascii=False, indent=2))
     definitions = re.findall(r'^(?:Функция|Процедура)\s+(\w+)\s*\(', core, re.M | re.I)
     if len(set(s.casefold() for s in definitions)) != len(definitions):
         raise ValueError('Duplicate BSL procedure/function')
-    manifest = dict(formatVersion=1, baseline='9c644ff58122f11cece887818f8b9c3599fb3519', order='lexicographic, same as generate_product.py', modules=records, adapted=[], excludedForms=[p.name for p in (ROOT / 'src/forms').glob('*.bsl')], note='Import core retained for closure and regression tests; not exposed by new UI. Core version remains 0.8.0; new product version is independent.')
+    manifest = dict(formatVersion=2, baseline='155080f675d1baeb0447e58b11d2234206f036a6', order='lexicographic, reachable functions only', modules=records, adapted=[r['path'] for r in records if r['status']=='adapted'], excludedForms=[p.name for p in (ROOT / 'src/forms').glob('*.bsl')], note='Independent Next export product; source-level call graph in dependency-manifest.json; no legacy loader compatibility gate.')
     write(ROOT / 'src_next/core-manifest.json', json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
     return core
 
 
 def generate():
     core = assemble_core()
-    for testing in (False, True, "close"):
-        name = NAME + ('Закрытие' if testing == 'close' else 'Тесты' if testing else '')
-        destination = ROOT / ('build/next-close-src' if testing == 'close' else 'build/next-tests-src' if testing else 'src_next/epf')
+    for testing in (False, True):
+        name = NAME + ('Тесты' if testing else '')
+        destination = ROOT / ('build/next-tests-src' if testing else 'src_next/epf')
         forms = ['Арт_Форма', 'Арт_Значение', 'Арт_ВыборОбъекта', 'Арт_МастерПравила', 'Арт_СписокЗначений', 'Арт_Набор', 'Арт_Параметр', 'Арт_ОбщиеПараметры']
         if testing:
             forms = ['Арт_Тесты'] + forms
@@ -110,18 +143,16 @@ def generate():
         write(destination / (name + '.xml'), document(f'''<ExternalDataProcessor uuid="{uid(name)}"><InternalInfo><xr:ContainedObject><xr:ClassId>c3831ec8-d8d5-4f93-8a22-f9bfae07327f</xr:ClassId><xr:ObjectId>{uid(name+'contained')}</xr:ObjectId></xr:ContainedObject><xr:GeneratedType name="ExternalDataProcessorObject.{name}" category="Object"><xr:TypeId>{uid(name+'type')}</xr:TypeId><xr:ValueId>{uid(name+'value')}</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>{name}</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Проект обмена данными — этап 5.1</v8:content></v8:item></Synonym><DefaultForm>ExternalDataProcessor.{name}.Form.{default_form}</DefaultForm></Properties><ChildObjects>{children}</ChildObjects></ExternalDataProcessor>'''))
         module = core
         if testing:
-            module += '\n' + '\n'.join(p.read_text(encoding='utf-8-sig') for p in sorted((ROOT / 'tests/stage5_1').glob('Проверки*.bsl')))
-            legacy_tests = ['stage1/Проверки.bsl','stage2/ПроверкаВыгрузки.bsl','stage2/ПроверкаЭтапа2.bsl','stage2/ЗависимостиЭтапа2.bsl','stage2/ПроверкаЗУПЭтап2.bsl','stage3/ПроверкаСопоставления.bsl','stage3/ПроверкаПакета.bsl','stage4/ПроверкаЗаписи.bsl','stage4/ПроверкаКонстант.bsl','stage5/ПроверкаЗапросов.bsl']
-            module += '\n' + '\n'.join((ROOT / 'tests' / path).read_text(encoding='utf-8-sig') for path in legacy_tests)
+            module += '\n' + '\n'.join(p.read_text(encoding='utf-8-sig') for p in sorted((ROOT / 'tests/feedback').glob('Проверки*.bsl')))
         write(destination / name / 'Ext/ObjectModule.bsl', module)
         for form_name in forms:
             write(destination / name / f'Forms/{form_name}.xml', document(f'<Form uuid="{uid(name+form_name)}"><Properties><Name>{form_name}</Name><FormType>Managed</FormType></Properties></Form>'))
             form = Form()
             if testing and form_name == 'Арт_Тесты':
                 content = form.xml(name, '', 'OnOpen', 'ПриОткрытии')
-                source = ROOT / 'tests/stage5_1/ФормаПроверок.bsl'
+                source = ROOT / 'tests/feedback/ТестоваяФорма.bsl'
             elif form_name == 'Арт_Форма':
-                for stored in ['ТекущийПриемник', 'БазаПравилJSON', 'РабочиеПравилаJSON', 'ЗагруженныйНабор', 'АдресЗадания', 'ФазаПодготовки', 'ВводПараметровJSON', 'ВыбраннаяКарта']:
+                for stored in ['ТекущийПриемник', 'БазаПравилJSON', 'РабочиеПравилаJSON', 'ЗагруженныйНабор', 'АдресЗадания', 'ФазаПодготовки',  'ВыбраннаяКарта']:
                     form.field(stored, stored)
                 form.field('ЗакрытиеРазрешено','ЗакрытиеРазрешено',kind='boolean')
                 form.field('ЗавершениеПоЗапросу','ЗавершениеПоЗапросу',kind='boolean')
@@ -131,14 +162,13 @@ def generate():
                 project += form.horizontal('КомандыПроекта',form.button('СоздатьПроект', 'Создать проект в пустой папке') + form.button('ОткрытьПроект', 'Открыть проект'))
                 project += form.field('Источник', 'Источник', readonly=True) + form.field('ИмяПрофиля', 'Имя нового участника')
                 project += form.horizontal('КомандыПрофилей',form.button('СоздатьИсточник', 'Создать источник') + form.button('СоздатьПриемник', 'Создать приёмника'))
-                project += form.horizontal('ИмпортПрофилей',form.button('ИмпортИсточник','Импортировать прежний профиль источника') + form.button('ИмпортПриемник','Импортировать прежний профиль приёмника'))
                 project += form.table('Приемники', [('Имя','Приёмник'),('UUID','Идентификатор')]) + form.button('ВыбратьПриемник', 'Выбрать приёмника')
                 project += form.field('Приемник', 'Выбранный приёмник', readonly=True)
                 project += form.field('ТекущаяБазаПодтверждена', 'Подтверждаю принадлежность текущей базы выбранному профилю', kind='boolean')
                 project += form.button('ВыгрузитьСхему', 'В базе приёмника: выгрузить схему') + form.field('СтатусСхемы', 'Схема приёмника', readonly=True)
-                rules = form.field('ИмяНабора', 'Имя набора правил') + form.table('Наборы', [('Имя','Набор'),('Редакция','Редакция')])
+                rules = form.field('ИмяНабора', 'Имя набора правил') + form.editable_table('Наборы', [('Рабочий','Рабочий набор','boolean',False),('Имя','Набор','string',False),('Редакция','Редакция','string',False)])
                 rules += form.horizontal('КомандыНабора',form.button('НовыйНабор', 'Создать пустой набор') + form.button('ОткрытьНабор', 'Открыть выбранный набор') + form.button('СохранитьНабор', 'Сохранить новую редакцию'))
-                rules += form.button('ИмпортНабор','Импортировать прежний файл правил')
+                rules += form.button('ИмпортНабор','Импортировать набор')
                 rules += form.button('ОбщиеПараметры','Настроить общие параметры набора')
                 rules += form.field('РасширенныйРежим','Показать расширенный редактор JSON',kind='boolean')
                 rules += form.field('РасширенныеПравилаJSON', 'Дополнительно: документ правил JSON', multiline=True) + form.button('ПрименитьРасширенныеПравила', 'Применить расширенные изменения')
@@ -147,9 +177,7 @@ def generate():
                 objects += form.field('ТолькоПроблемные','Только правила с ошибками и предупреждениями',kind='boolean')
                 objects += form.table('ОбъектыОбмена', [('Идентификатор','Идентификатор правила'),('Имя','Объект / правило'),('Источник','Источник'),('Приемник','Приёмник'),('Политика','Участие'),('Провайдер','Получение'),('Состояние','Состояние')], tree=True)
                 export = form.field('ИмяПакета','Имя нового пакета') + form.field('РазмерПорции','Записей в порции (1–1000)') + form.field('РазмерЧасти','Предел части, КиБ (1–16384)')
-                export += form.button('СеансовыеПараметры','Ввести общие параметры текущей подготовки') + form.button('ОбновитьКарты','Получить карты направленной пары')
-                export += form.table('Карты',[('Имя','Карта'),('Редакция','Редакция')]) + form.button('ВыбратьКарту','Использовать выбранную карту') + form.button('СнятьКарту','Без входной карты')
-                export += form.field('КартаПодготовки','Выбранная карта',readonly=True) + form.button('ПроверитьПравила','Проверить без исполнения запросов')
+                export += form.button('ПроверитьПравила','Проверить без исполнения запросов')
                 export += form.table('Диагностика',[('Правило','Идентификатор правила'),('Объект','Объект / правило'),('Поле','Поле / набор'),('Уровень','Уровень'),('Описание','Диагностика')])
                 export += form.button('ОткрытьДиагностикуПравила','Открыть правило текущей диагностики')
                 export += form.button('Подготовить','Подготовить состав') + form.button('Остановить','Остановить подготовку')
@@ -167,8 +195,7 @@ def generate():
                 content = form.xml(name, items)
                 source = ROOT / 'src_next/forms/Значение.bsl'
             elif form_name == 'Арт_ВыборОбъекта':
-                items = form.field('Поиск', 'Поиск по имени') + form.button('Обновить', 'Найти')
-                items += form.table('Варианты', [('Вид','Вид объекта'),('Представление','Наименование'),('Имя','Полное имя'),('Возможности','Доступные возможности')])
+                items = form.table('Варианты', [('Вид','Вид объекта'),('Представление','Наименование'),('Имя','Полное имя'),('Возможности','Доступные возможности')])
                 items += form.button('Применить','Выбрать') + form.button('Отменить','Отмена')
                 content = form.xml(name, items)
                 source = ROOT / 'src_next/forms/ВыборОбъекта.bsl'
@@ -185,42 +212,43 @@ def generate():
                     form.field(stored, stored)
                 types = form.field('ИсточникТип','Объект источника',readonly=True) + form.button('ВыбратьИсточник','Выбрать объект источника')
                 types += form.field('ПриемникТип','Объект приёмника',readonly=True) + form.button('ВыбратьЦель','Выбрать объект из схемы приёмника')
-                types += form.field('КолонкиКлюча','Колонки виртуальной идентичности через запятую') + form.button('СоздатьЧерновик','Начать настройку объекта')
+                types += form.button('СоздатьЧерновик','Начать настройку объекта')
                 fields = form.field('Политика','Участие в обмене') + form.field('РежимЗаписи','Режим записи приёмника')
-                fields += form.field('ПолитикаКода','Код / номер при создании') + form.field('ПоискUUID','Разрешить поиск по UUID',kind='boolean') + form.field('СохранятьUUID','Сохранять UUID источника при создании',kind='boolean')
-                fields += form.field('РазрешитьРежимЗагрузки','Разрешить ОбменДанными.Загрузка у приёмника',kind='boolean') + form.field('РазрешитьПометку','Разрешить изменение пометки удаления',kind='boolean')
+                fields += form.field('ПолитикаКода','Код / номер при создании') + form.field('СохранятьUUID','Сохранять UUID источника при создании',kind='boolean')
+                fields += form.field('РазрешитьРежимЗагрузки','Использовать режим ОбменДанными.Загрузка',kind='boolean')
                 fields += form.editable_table('Поля',[(c,l,k,e) for c,l,k,e in [
                     ('Имя','Поле источника','string',False),('ТипИсточника','Тип источника','string',False),('ЦелевоеПоле','Поле приёмника','string',True),('ТипПриемника','Тип приёмника','string',False),
-                    ('ПустоеЗначение','Пустое значение','string',True),('ПолитикаКодаПоля','Код / номер поля','string',True),('Выгружать','Выгружать','boolean',True),('Искать','В ключах поиска','boolean',False),('Записывать','Записывать','boolean',True),('Стандартное','Стандартное','boolean',False),('Диагностика','Диагностика','string',False)]])
-                fields += form.editable_table('Ключи',[('Номер','Приоритет альтернативы','string',True),('Поле','Поле ключа','string',True)],rows=True)
+                    ('ПустоеЗначение','Пустое значение','string',True),('Выгружать','Выгружать','boolean',True),('Искать','В ключах поиска','boolean',False),('Записывать','Записывать','boolean',True),('Стандартное','Стандартное','boolean',False),('Диагностика','Диагностика','string',False)]])
+                fields += form.field('ПояснениеКлючей','Ключи поиска объектов в приёмнике',readonly=True,multiline=True)
+                fields += form.editable_table('Ключи',[('Номер','Номер ключа','string',True),('Поле','Поле источника','string',True)],rows=True)
                 fields += form.button('ПрименитьПоля','Проверить и применить поля и ключи к черновику')
-                filters = form.editable_table('Отборы',[('Поле','Поле источника','string',True),('Оператор','Оператор','string',True),('Представление','Значения','string',False),('Данные','Служебное значение','string',False)],rows=True)
+                fields += form.button('ИсключитьПоле','Исключить выбранное нестандартное поле')
+                filters = form.editable_table('Отборы',[('Поле','Поле источника','string',True),('Оператор','Оператор','string',True),('ИсточникЗначения','Источник значения','string',True),('ОбщийПараметр','Общий параметр','string',True),('Представление','Значения','string',False),('Данные','Служебное значение','string',False)],rows=True)
                 filters += form.button('РедактироватьОтбор','Задать типизированные значения текущего условия') + form.button('ПрименитьОтборы','Применить отборы')
                 datasets = form.table('НаборыПравила',[('Имя','Набор'),('Роль','Назначение'),('Провайдер','Получение'),('Полнота','Полнота')])
                 datasets += form.button('ИзменитьНабор','Настроить выбранный набор') + form.button('ДобавитьНабор','Добавить независимый набор')
-                dependencies = form.table('Зависимости',[('Поле','Поле'),('Тип','Тип зависимости'),('Правило','Существующее правило'),('Диагностика','Пояснение')])
-                dependencies += form.button('ПроверитьЗависимости','Найти потенциальные зависимости') + form.button('ДобавитьЗависимость','Настроить выбранную зависимость как черновик')
+                dependencies = form.table('Зависимости',[('Поле','Поле'),('Тип','Тип зависимости'),('Правило','Идентификатор правила'),('ИмяПравила','Правило обмена'),('Состояние','Состояние'),('Диагностика','Пояснение')])
+                dependencies += form.button('ПроверитьЗависимости','Найти потенциальные зависимости') + form.button('ДобавитьЗависимость','Добавить правило зависимости')
                 pages = form.page('Типы','1. Объект',types) + form.page('ПоляИКлючи','2. Поля и ключи',fields) + form.page('Условия','3. Отборы',filters) + form.page('Наборы','4. Запросы и наборы',datasets) + form.page('ЗависимостиПравила','5. Зависимости',dependencies)
                 items = form.field('Статус','Диагностика',readonly=True,multiline=True) + form.pages('Шаги',pages)
                 items += form.horizontal('КомандыМастера',form.button('Назад','Назад') + form.button('Далее','Далее') + form.button('Применить','Завершить мастер') + form.button('Отменить','Отмена'))
                 content = form.xml(name,items)
                 source = ROOT / 'src_next/forms/МастерПравила.bsl'
             elif form_name == 'Арт_Набор':
-                for stored in ['ИсходныеПравилаJSON','ЧерновикJSON','ИдентификаторПравила','ИсходныйНаборJSON','СхемаJSON','ОписаниеКолонокJSON','ПодписьПредпросмотра','ВводJSON','БазоваяПодписьЗапроса']:
+                for stored in ['ИсходныеПравилаJSON','ЧерновикJSON','ИдентификаторПравила','ИсходныйНаборJSON','СхемаJSON','ОписаниеКолонокJSON','ПодписьПредпросмотра','БазоваяПодписьЗапроса']:
                     form.field(stored,stored)
                 query = form.field('ИмяНабора','Имя набора') + form.field('Роль','Назначение набора') + form.field('Провайдер','Способ получения')
                 query += form.field('ТекстЗапроса','Текст запроса',multiline=True) + form.button('Конструктор','Конструктор запроса') + form.field('ИндексРезультата','Индекс табличного результата с нуля')
                 query += form.field('Полнота','Полнота набора') + form.field('ПолнотаПодтверждена','Подтверждаю полноту результата',kind='boolean')
                 params = form.editable_table('ПараметрыЗапроса',[('Имя','Параметр запроса','string',False),('Режим','Способ задания','string',True),('Общий','Общий параметр','string',True),('Представление','Значение','string',False),('Данные','Служебное значение','string',False)],rows=True)
                 params += form.button('НайтиПараметры','Найти параметры платформенным механизмом') + form.button('ЗначениеПараметра','Задать собственное значение / список')
-                params += form.button('СеансовыеПараметры','Значения общих параметров для предпросмотра')
                 columns = form.button('Предпросмотр','Выполнить предпросмотр запроса') + form.button('Автопривязка','Предложить совпадающие совместимые поля')
                 columns += form.editable_table('Колонки',[(c,l,k,e) for c,l,k,e in [
                     ('Колонка','Колонка результата','string',False),('Тип','Тип и квалификаторы','string',False),('ПолеИсточника','Поле контракта','string',True),('ПолеПриемника','Поле приёмника','string',True),
-                    ('Выгружать','Выгружать','boolean',True),('Искать','В ключ поиска','boolean',True),('Записывать','Записывать','boolean',True)]])
+                    ('Выгружать','Выгружать','boolean',True),('Искать','В ключах поиска','boolean',False),('Записывать','Записывать','boolean',True)]])
                 columns += form.field('Просмотр','Первые 20 строк; ограничение не сокращает исполнение запроса',readonly=True,multiline=True)
                 columns += form.field('ЗаменаПривязокПодтверждена','Разрешаю исключить прежние привязки, отсутствующие в новом результате',kind='boolean')
-                identity = form.field('КолонкиИдентичности','Колонки идентичности через запятую') + form.field('КолонкиВладельца','Колонки ключа владельца через запятую')
+                identity = form.field('КолонкиИдентичности','Естественный ключ независимого регистра (колонки)') + form.field('КолонкиВладельца','Колонка UUID владельца')
                 identity += form.field('КолонкаПорядка','Колонка порядка') + form.field('ТипНабора','Тип регистра из схемы приёмника')
                 identity += form.editable_table('ВиртуальныеСвязи',[('Поле','Поле набора','string',True),('Правило','Виртуальное правило','string',True),('Колонки','Упорядоченные колонки ключа через запятую','string',True)],rows=True)
                 pages = form.page('Запрос','1. Набор и запрос',query) + form.page('Параметры','2. Параметры',params) + form.page('КолонкиРезультата','3. Предпросмотр и поля',columns) + form.page('Идентичность','4. Ключи и связи',identity)
@@ -229,7 +257,7 @@ def generate():
             elif form_name == 'Арт_Параметр':
                 for stored in ['ИсходныйJSON','ЗначенияJSON','Контекст','СохраненныйТипJSON']:
                     form.field(stored,stored)
-                definition = form.field('ИмяПараметра','Имя параметра') + form.field('Режим','Режим значения') + form.field('Конфиденциальный','Конфиденциальное сеансовое значение',kind='boolean')
+                definition = form.field('ИмяПараметра','Имя параметра')
                 definition += form.editable_table('Типы',[('Имя','Допустимый тип','string',True)],rows=True)
                 definition += form.field('Разрядность','Разрядность числа (0 — без ограничения)') + form.field('Точность','Знаков после запятой') + form.field('Неотрицательное','Только неотрицательное число',kind='boolean')
                 definition += form.field('ДлинаСтроки','Предельная длина строки (0 — без ограничения)') + form.field('ЧастьДаты','Состав даты')
@@ -238,29 +266,16 @@ def generate():
                 items += form.button('Применить','Применить параметр') + form.button('Отменить','Отмена')
                 content = form.xml(name,items); source = ROOT / 'src_next/forms/Параметр.bsl'
             elif form_name == 'Арт_ОбщиеПараметры':
-                for stored in ['ПравилаJSON','ЧерновикJSON','ВводJSON','Контекст']:
+                for stored in ['ПравилаJSON','ЧерновикJSON','Контекст']:
                     form.field(stored,stored)
-                items = form.table('ПараметрыОбмена',[('Имя','Имя'),('Режим','Режим'),('Тип','Тип'),('Представление','Значение')])
+                items = form.table('ПараметрыОбмена',[('Имя','Имя'),('Тип','Тип'),('Представление','Значение')])
                 items += form.button('Добавить','Добавить общий параметр') + form.button('Изменить','Изменить / ввести значение')
                 items += form.button('Применить','Применить') + form.button('Отменить','Отмена')
                 content = form.xml(name,items); source = ROOT / 'src_next/forms/ОбщиеПараметры.bsl'
             write(destination / name / f'Forms/{form_name}/Ext/Form.xml', content)
             source_text = source.read_text(encoding='utf-8-sig')
             if testing is True and form_name == 'Арт_Форма':
-                source_text += '\n' + (ROOT / 'tests/stage5_1/СценарийСозданияНабора.bsl').read_text(encoding='utf-8-sig')
-                hook = '    Элементы.Режим.УстановитьДействие("ПриИзменении", "РежимПриИзменении");'
-                source_text = source_text.replace(hook, hook + '\n' + '''    Если Параметры.Свойство("ПроверкаПроекции5_1") Тогда
-        Контекст = Параметры.ПроверкаПроекции5_1;
-        РабочийКаталог = Контекст.root; ТекущийПриемник = Контекст.target;
-        РабочиеПравилаJSON = Контекст.rules; БазаПравилJSON = Контекст.base; ЗагруженныйНабор = Контекст.set;
-        ИмяНабора = ЗагруженныйНабор; ОбновитьПроектНаСервере();
-    КонецЕсли;''', 1)
-            if testing == 'close' and form_name == 'Арт_Форма':
-                hook = '    Элементы.Режим.УстановитьДействие("ПриИзменении", "РежимПриИзменении");'
-                source_text = source_text.replace(hook, hook + '\n' + '''    Контекст = РеквизитФормыВЗначение("Объект").ПодготовитьКонтекстЗакрытия5_1().Закрытие5_1;
-    РабочийКаталог = Контекст.root; ТекущийПриемник = Контекст.target;
-    РабочиеПравилаJSON = Контекст.rules; БазаПравилJSON = Контекст.base; ЗагруженныйНабор = Контекст.set;
-    ИмяНабора = ЗагруженныйНабор; ОбновитьПроектНаСервере();''', 1)
+                source_text += '\n' + (ROOT / 'tests/feedback/ФормаПроекта.bsl').read_text(encoding='utf-8-sig')
             if testing:
                 source_text = source_text.replace('ВнешняяОбработка.' + NAME + '.', 'ВнешняяОбработка.' + name + '.')
             write(destination / name / f'Forms/{form_name}/Ext/Form/Module.bsl', source_text)

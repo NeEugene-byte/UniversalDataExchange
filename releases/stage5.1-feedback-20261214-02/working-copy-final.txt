@@ -1,0 +1,64 @@
+ M AGENTS.md
+ M HANDOFF.md
+ M README.md
+ M docs/ARCHITECTURE.md
+ M docs/EXCHANGE_FORMAT.md
+ M docs/ROADMAP.md
+ M docs/SPECIFICATION.md
+ M docs/STAGE5-1-NEW-EPF-PLAN.md
+ M docs/STAGE5-1-REPORT.md
+ M docs/STAGE5-1-USER-CHECK.md
+ M docs/STAGE5-1-USER-RESULT.md
+ M docs/STAGE5-1-WORK-STATUS.md
+ M docs/TEST_PLAN.md
+ M src_next/core-manifest.json
+ M src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_ВыборОбъекта/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_ВыборОбъекта/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Набор/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Набор/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_ОбщиеПараметры/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_ОбщиеПараметры/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Параметр/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Параметр/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl
+ M src_next/forms/ВыборОбъекта.bsl
+ M src_next/forms/МастерПравила.bsl
+ M src_next/forms/Набор.bsl
+ M src_next/forms/ОбщиеПараметры.bsl
+ M src_next/forms/Параметр.bsl
+ M src_next/forms/Проект.bsl
+ M src_next/modules/ИмпортНастроекПроекта.bsl
+ M src_next/modules/МастерПравила.bsl
+ M src_next/modules/НаборыРедактора.bsl
+ M src_next/modules/ОтборыИЗависимостиПроекта.bsl
+ M src_next/modules/ПараметрыРедактора.bsl
+ M src_next/modules/ПодготовкаПроекта.bsl
+ M src_next/modules/ПроекцияПравил.bsl
+ M src_next/modules/РедакцииПроекта.bsl
+ M src_next/modules/ФайлыПроекта.bsl
+ M tools/generate_next.py
+ M tools/next.ps1
+?? docs/NEXT-FORMAT-V2.md
+?? docs/RECORD-SET-WRITE-RULES.md
+?? docs/STAGE5-1-FEEDBACK-REPORT.md
+?? docs/STAGE5-1-USER-FEEDBACK-IMPLEMENTATION-PLAN.md
+?? docs/history/
+?? experiments/uuid-next/
+?? releases/stage5.1-feedback-20261214-01/
+?? releases/stage5.1-feedback-20261214-02/
+?? src_next/core/
+?? src_next/dependency-manifest.json
+?? src_next/modules/ИдентичностьОбъектов.bsl
+?? src_next/schemas/
+?? tests/feedback/
+?? tools/generate_next_contracts.py
+?? tools/generate_uuid_probe.py
+?? tools/package_feedback_review.py
+?? tools/test_next_feedback.ps1
+?? tools/verify_feedback_evidence.py
+?? tools/verify_feedback_static.py
+?? tools/write_feedback_report.py

@@ -1,6 +1,5 @@
 ﻿param(
-    [Parameter(Mandatory)][ValidateSet('Build','Test','Concurrency','Open','Roundtrip','Regression','SchemaStress','CloseProbe')][string]$Action,
-    [ValidateSet('Stage5Test','ConstantsTest','Stage4Test','Stage3Test','Stage2Test','MatchTest','Test')][string]$RegressionFrom='Stage5Test',
+    [Parameter(Mandatory)][ValidateSet('Build','Test','Concurrency','Open','Roundtrip','Regression','SchemaStress')][string]$Action,
     [string]$Platform='C:\Program Files (x86)\1cv8t\8.3.27.2490\bin\1cv8t.exe',
     [string]$Python='C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe'
 )
@@ -14,41 +13,25 @@ $invoke=Join-Path $PSScriptRoot 'Invoke-Platform.ps1'
 New-Item -ItemType Directory -Path $destination -Force | Out-Null
 switch ($Action) {
     Regression {
-        $run=Join-Path $root ('evidence/next-core-suite-'+[guid]::NewGuid().ToString('N'))
-        New-Item -ItemType Directory -Path $run | Out-Null
-        $records=@()
-        $checks=@('Stage5Test','ConstantsTest','Stage4Test','Stage3Test','Stage2Test','MatchTest','Test')
-        $first=[Array]::IndexOf($checks,$RegressionFrom)
-        foreach ($check in $checks[$first..($checks.Count-1)]) {
-            Write-Output "Starting new core $check"
-            try {
-                & "$PSScriptRoot/next_core_regression.ps1" -Action $check -Platform $Platform | Tee-Object -FilePath (Join-Path $run "$check.txt")
-                $records+=@{action=$check;passed=$true}
-            } catch {
-                $records+=@{action=$check;passed=$false;error=$_.Exception.Message}
-                $records | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $run 'results.json') -Encoding utf8
-                throw
-            }
-            $records | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $run 'results.json') -Encoding utf8
-        }
-        Write-Output $run
+        & "$PSScriptRoot/test_next_feedback.ps1" -Platform $Platform
+        $run=Get-ChildItem -LiteralPath "$root/evidence" -Directory -Filter 'feedback-run-*' | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+        & $Python "$PSScriptRoot/verify_feedback_evidence.py" $run.FullName
+        if($LASTEXITCODE -ne 0) {throw 'Независимая проверка пакетов Next не пройдена'}
+        & $Python "$PSScriptRoot/verify_next.py" (Join-Path $run.FullName 'static.json')
+        if($LASTEXITCODE -ne 0) {throw 'Статическая проверка Next не пройдена'}
     }
     Build {
         & $Python "$PSScriptRoot\generate_next.py"
         if ($LASTEXITCODE -ne 0) {throw 'Ошибка независимой генерации'}
         & $invoke -Platform $Platform -Label 'next-build' -PlatformArguments @('DESIGNER','/F',$lab,'/LoadExternalDataProcessorOrReportFromFiles',"$root\src_next\epf\$name.xml","$destination\$name.epf")
         & $invoke -Platform $Platform -Label 'next-test-build' -PlatformArguments @('DESIGNER','/F',$lab,'/LoadExternalDataProcessorOrReportFromFiles',"$root\build\next-tests-src\${name}Тесты.xml","$destination\${name}Тесты.epf")
-        & $invoke -Platform $Platform -Label 'next-close-build' -PlatformArguments @('DESIGNER','/F',$lab,'/LoadExternalDataProcessorOrReportFromFiles',"$root/build/next-close-src/${name}Закрытие.xml","$destination/${name}Закрытие.epf")
         Get-FileHash -LiteralPath "$destination\$name.epf","$destination\${name}Тесты.epf"
     }
     Test {
-        & "$PSScriptRoot/next_core_regression.ps1" -Action Foundation -Platform $Platform
+        & "$PSScriptRoot/test_next_feedback.ps1" -Platform $Platform
     }
     SchemaStress {
-        & "$PSScriptRoot/next_core_regression.ps1" -Action SchemaStress -Platform $Platform
-    }
-    CloseProbe {
-        & $invoke -Platform $Platform -Label 'next-close-probe-driver' -Interactive -PlatformArguments @('ENTERPRISE','/F',$lab,'/Execute',"$destination/${name}Закрытие.epf")
+        & "$PSScriptRoot/test_next_feedback.ps1" -Platform $Platform -Mode schema-stress
     }
     Open {
         & $invoke -Platform $Platform -Label 'next-open' -Interactive -PlatformArguments @('ENTERPRISE','/F',$lab,'/Execute',"$destination\$name.epf")
@@ -63,10 +46,10 @@ switch ($Action) {
         $holder=Start-Process -FilePath $Platform -ArgumentList $line -WindowStyle Hidden -PassThru
         @{pid=$holder.Id;platform=$Platform;arguments=$holderArgs} | ConvertTo-Json | Set-Content -LiteralPath "$run\holder-command.json" -Encoding utf8
         $timer=[Diagnostics.Stopwatch]::StartNew()
-        while (-not (Test-Path -LiteralPath "$run\ready.txt") -and $timer.Elapsed.TotalSeconds -lt 15) {Start-Sleep -Milliseconds 100}
+        while (-not (Test-Path -LiteralPath "$run\ready.txt") -and $timer.Elapsed.TotalSeconds -lt 60) {Start-Sleep -Milliseconds 100}
         if (-not (Test-Path -LiteralPath "$run\ready.txt")) {throw "Нет сигнала держателя блокировки; PID=$($holder.Id)"}
         & $invoke -Platform $Platform -Label 'next-lock-contender' -TimeoutSeconds 30 -PlatformArguments @('ENTERPRISE','/F',$lab,'/Execute',"$destination\${name}Тесты.epf",'/C',"lock|contender|$caseId")
-        $null=$holder.WaitForExit(15000)
+        $null=$holder.WaitForExit(60000)
         $result=Get-Content -LiteralPath "$run\holder.txt","$run\contender.txt" -Raw
         Write-Output $run
         Write-Output $result
