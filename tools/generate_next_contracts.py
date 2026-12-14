@@ -46,6 +46,17 @@ def generate():
     header['properties'].pop('identityColumns')
     other_dataset = copy.deepcopy(definitions['dataset'])
     other_dataset['properties']['role']['enum'].remove('header')
+    # Additive v2 editor metadata; no preview rows or native source values.
+    for dataset_schema in (header, other_dataset):
+        dataset_schema['properties']['sourceName'] = {'type':'string','minLength':1,'maxLength':250}
+        dataset_schema['properties']['fields'] = {'type':'array','items':{'$ref':'#/$defs/fieldRule'},'maxItems':10000}
+        dataset_schema['properties']['resultDescription'] = {
+            'type':'object', 'properties': {
+                'signature':{'type':'string','pattern':'^[a-f0-9]{64}$'},
+                'columns':{'type':'array','maxItems':10000,'items':{
+                    'type':'object','properties':{'name':{'type':'string','minLength':1,'maxLength':250},'type':{'$ref':'#/$defs/typeDescription'}},
+                    'required':['name','type'],'additionalProperties':False}}},
+            'required':['signature','columns'],'additionalProperties':False}
     definitions['dataset'] = {'oneOf': [header, other_dataset]}
     definitions['manifest']['properties']['formatVersion']['const'] = 2
     schema['$id'] = 'urn:ude-next:contracts:v2'

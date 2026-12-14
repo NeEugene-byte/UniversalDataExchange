@@ -1,0 +1,39 @@
+{
+  "kind": "review",
+  "stage": "5.2-feedback",
+  "requirements": "011-017",
+  "date": "2026-12-14",
+  "baseline": "f3c56b9c1c645baa59b8516b8cebaa2b97b64eda",
+  "rulesVersion": 2,
+  "packageVersion": 2,
+  "platform": "8.3.27.2490",
+  "configurationCompatibility": "Version8_3_27",
+  "runtimeCompatibilityReported": "НеИспользовать",
+  "userAcceptance": "pending",
+  "loader54Started": false,
+  "stage6Started": false,
+  "workingCopyCommitted": false,
+  "epf": {
+    "file": "UDE-Next.epf",
+    "sha256": "07f810e3087e1f3f06570fbab4073234815e7fced33f7ff37555dc4e96f1077b",
+    "bytes": 149907
+  },
+  "sources": {
+    "file": "UDE-Next-source.zip",
+    "sha256": "6c73a2f0fa5628acc41ba15ac7844ec351748783e2b0f094696dcdb89376636f",
+    "files": 473
+  },
+  "testEpfSha256": "23fe8d7d4ee70576c8843fee8c7cb6a3a6669dd16ed02a86661643c67b78791a",
+  "evidence": {
+    "runtime": "evidence/feedback-run-8e2acc92-ba0d-44e7-a671-9a1a9e25934a",
+    "product": "evidence/product52-run-fe2ac5d9-ee14-4a26-a202-cbc0de9bee82",
+    "roundtrip": "build/next/roundtrip-278d0371224a4f6e9785c92b7459cf86",
+    "stress": "evidence/next-schema-stress-d52d3e24-26f1-4bdb-a9ef-4dda61fe0a32",
+    "concurrency": "evidence/next-lock-ecb3a983-be53-45f6-8d7b-0956322e4e32",
+    "isolated": "evidence/stage52-run-4e7149a6-11c0-4c0a-b7f2-80b54c00abd1"
+  },
+  "instructions": "docs/STAGE5-2-USER-CHECK.md",
+  "report": "docs/STAGE5-2-FEEDBACK-REPORT.md",
+  "acceptance": "docs/STAGE5-2-USER-RESULT.md",
+  "limitations": "See report and R01-R32 coverage; automatic checks are not complete GUI acceptance."
+}

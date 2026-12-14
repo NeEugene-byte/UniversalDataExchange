@@ -645,6 +645,54 @@
                 ],
                 "additionalProperties": false
               }
+            },
+            "sourceName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            },
+            "fields": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/fieldRule"
+              },
+              "maxItems": 10000
+            },
+            "resultDescription": {
+              "type": "object",
+              "properties": {
+                "signature": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "columns": {
+                  "type": "array",
+                  "maxItems": 10000,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 250
+                      },
+                      "type": {
+                        "$ref": "#/$defs/typeDescription"
+                      }
+                    },
+                    "required": [
+                      "name",
+                      "type"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "signature",
+                "columns"
+              ],
+              "additionalProperties": false
             }
           },
           "required": [
@@ -766,6 +814,54 @@
                 ],
                 "additionalProperties": false
               }
+            },
+            "sourceName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            },
+            "fields": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/fieldRule"
+              },
+              "maxItems": 10000
+            },
+            "resultDescription": {
+              "type": "object",
+              "properties": {
+                "signature": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "columns": {
+                  "type": "array",
+                  "maxItems": 10000,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 250
+                      },
+                      "type": {
+                        "$ref": "#/$defs/typeDescription"
+                      }
+                    },
+                    "required": [
+                      "name",
+                      "type"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "signature",
+                "columns"
+              ],
+              "additionalProperties": false
             }
           },
           "required": [

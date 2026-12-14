@@ -25,7 +25,7 @@
 
 Функция ПравилоКонстантыОбмена(Имя)
     ОписаниеКонстантыОбмена(Имя);
-    Поля = Новый Массив; Поля.Добавить(Новый Структура("source,target,export,search,write", "Значение", "Значение", Истина, Ложь, Ложь));
+    Поля = Новый Массив; Поля.Добавить(Новый Структура("source,target,export,search,write,emptyPolicy", "Значение", "Значение", Истина, Ложь, Истина, "clear"));
     Наборы = Новый Массив; Наборы.Добавить(Новый Структура("role,name,provider,completeness", "constant", "constant", "auto", "complete"));
     Возврат Новый Структура("ruleId,sourceType,targetType,identity,selection,writeMode,preserveSourceUuid,fields,matchKeys,datasets",
         НРег(Строка(Новый УникальныйИдентификатор)), Имя, Имя, Новый Структура("kind", "constant"), "explicit", "updateOnly", Ложь, Поля, Новый Массив, Наборы);
@@ -65,4 +65,5 @@
     Если Задание.bufferBytes + Байтов + 512 > Задание.partLimit Тогда СохранитьЧастьАвтовыгрузки(Задание); КонецЕсли;
     Задание.constantBuffer.Добавить(Фрагмент); Задание.constantNames.Добавить(Имя);
     Задание.bufferBytes = Задание.bufferBytes + Байтов; Задание.bufferRecords = Задание.bufferRecords + 1;
+    Состав = СтрокаСоставаПравила(Задание, Правило); Состав.constants = Состав.constants + 1; Состав.bytes = Состав.bytes + Байтов;
 КонецПроцедуры

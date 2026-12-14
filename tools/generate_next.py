@@ -1,4 +1,4 @@
-﻿"""Independent Next EPF: adapted contracts, reachable export core, authored forms."""
+"""Independent Next EPF: adapted contracts, reachable export core, authored forms."""
 import hashlib
 import json
 import re
@@ -140,7 +140,7 @@ def generate():
             forms = ['Арт_Тесты'] + forms
         children = ''.join(f'<Form>{form}</Form>' for form in forms)
         default_form = 'Арт_Тесты' if testing is True else 'Арт_Форма'
-        write(destination / (name + '.xml'), document(f'''<ExternalDataProcessor uuid="{uid(name)}"><InternalInfo><xr:ContainedObject><xr:ClassId>c3831ec8-d8d5-4f93-8a22-f9bfae07327f</xr:ClassId><xr:ObjectId>{uid(name+'contained')}</xr:ObjectId></xr:ContainedObject><xr:GeneratedType name="ExternalDataProcessorObject.{name}" category="Object"><xr:TypeId>{uid(name+'type')}</xr:TypeId><xr:ValueId>{uid(name+'value')}</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>{name}</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Проект обмена данными — этап 5.1</v8:content></v8:item></Synonym><DefaultForm>ExternalDataProcessor.{name}.Form.{default_form}</DefaultForm></Properties><ChildObjects>{children}</ChildObjects></ExternalDataProcessor>'''))
+        write(destination / (name + '.xml'), document(f'''<ExternalDataProcessor uuid="{uid(name)}"><InternalInfo><xr:ContainedObject><xr:ClassId>c3831ec8-d8d5-4f93-8a22-f9bfae07327f</xr:ClassId><xr:ObjectId>{uid(name+'contained')}</xr:ObjectId></xr:ContainedObject><xr:GeneratedType name="ExternalDataProcessorObject.{name}" category="Object"><xr:TypeId>{uid(name+'type')}</xr:TypeId><xr:ValueId>{uid(name+'value')}</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>{name}</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Проект обмена данными — этап 5.2</v8:content></v8:item></Synonym><DefaultForm>ExternalDataProcessor.{name}.Form.{default_form}</DefaultForm></Properties><ChildObjects>{children}</ChildObjects></ExternalDataProcessor>'''))
         module = core
         if testing:
             module += '\n' + '\n'.join(p.read_text(encoding='utf-8-sig') for p in sorted((ROOT / 'tests/feedback').glob('Проверки*.bsl')))
@@ -152,7 +152,7 @@ def generate():
                 content = form.xml(name, '', 'OnOpen', 'ПриОткрытии')
                 source = ROOT / 'tests/feedback/ТестоваяФорма.bsl'
             elif form_name == 'Арт_Форма':
-                for stored in ['ТекущийПриемник', 'БазаПравилJSON', 'РабочиеПравилаJSON', 'ЗагруженныйНабор', 'АдресЗадания', 'ФазаПодготовки',  'ВыбраннаяКарта']:
+                for stored in ['ТекущийПриемник', 'БазаПравилJSON', 'РабочиеПравилаJSON', 'ЗагруженныйНабор', 'АдресЗадания', 'ФазаПодготовки',  'ВыбраннаяКарта','КлючДиагностики','ПравилаДиагностикиJSON','СнимокДиагностикиJSON','ФактическаяДиагностикаJSON']:
                     form.field(stored, stored)
                 form.field('ЗакрытиеРазрешено','ЗакрытиеРазрешено',kind='boolean')
                 form.field('ЗавершениеПоЗапросу','ЗавершениеПоЗапросу',kind='boolean')
@@ -172,17 +172,22 @@ def generate():
                 rules += form.button('ОбщиеПараметры','Настроить общие параметры набора')
                 rules += form.field('РасширенныйРежим','Показать расширенный редактор JSON',kind='boolean')
                 rules += form.field('РасширенныеПравилаJSON', 'Дополнительно: документ правил JSON', multiline=True) + form.button('ПрименитьРасширенныеПравила', 'Применить расширенные изменения')
-                objects = form.horizontal('ДобавлениеПравил',form.button('ДобавитьОбъект', 'Добавить обычный объект') + form.button('ДобавитьЗапрос', 'Добавить реальный объект запросом') + form.button('ДобавитьВиртуальный', 'Добавить виртуальный объект запросом'))
+                objects = form.horizontal('ДобавлениеПравил',form.button('ДобавитьОбъект', 'Добавить обычный объект') + form.button('ДобавитьЗапрос', 'Добавить объект запросом'))
                 objects += form.horizontal('ИзменениеПравил',form.button('ИзменитьОбъект', 'Изменить правило') + form.button('ЗадатьИмяПравила', 'Задать понятное имя') + form.button('УдалитьОбъект', 'Исключить правило') + form.button('ОбновитьОбъекты', 'Обновить'))
                 objects += form.field('ТолькоПроблемные','Только правила с ошибками и предупреждениями',kind='boolean')
                 objects += form.table('ОбъектыОбмена', [('Идентификатор','Идентификатор правила'),('Имя','Объект / правило'),('Источник','Источник'),('Приемник','Приёмник'),('Политика','Участие'),('Провайдер','Получение'),('Состояние','Состояние')], tree=True)
-                export = form.field('ИмяПакета','Имя нового пакета') + form.field('РазмерПорции','Записей в порции (1–1000)') + form.field('РазмерЧасти','Предел части, КиБ (1–16384)')
-                export += form.button('ПроверитьПравила','Проверить без исполнения запросов')
-                export += form.table('Диагностика',[('Правило','Идентификатор правила'),('Объект','Объект / правило'),('Поле','Поле / набор'),('Уровень','Уровень'),('Описание','Диагностика')])
+                export = form.field('ИмяПакета','Имя нового пакета')
+                extra = form.field('РазмерПорции','Записей в порции (1–1000)') + form.field('РазмерЧасти','Предел части, КиБ (1–16384)')
+                export += f'<UsualGroup name="ДополнительныеНастройки" id="{form.id()}">{title("Дополнительные настройки")}<ChildItems>{extra}</ChildItems></UsualGroup>'
+                export += form.button('ПроверитьПравила','Проверить настройки обмена')
+                export += form.table('Диагностика',[('Правило','Идентификатор правила'),('Объект','Объект / правило'),('Поле','Поле / набор'),('Фаза','Фаза'),('Уровень','Уровень'),('Количество','Случаев'),('Описание','Диагностика')])
                 export += form.button('ОткрытьДиагностикуПравила','Открыть правило текущей диагностики')
                 export += form.button('Подготовить','Подготовить состав') + form.button('Остановить','Остановить подготовку')
-                export += form.field('СтатусПодготовки','Ход подготовки',readonly=True,multiline=True) + form.field('Состав','Подготовленный состав',readonly=True,multiline=True)
-                export += form.button('Опубликовать','Подтверждаю состав — сформировать новый пакет') + form.field('ПутьПакета','Итоговый пакет',readonly=True)
+                form.field('Состав','Технический состав')
+                export += form.field('СтатусПодготовки','Ход подготовки',readonly=True) + form.field('ВремяПодготовки','Прошло секунд',readonly=True)
+                export += form.editable_table('ТаблицаСостава',[('Объект','Объект / правило','string',False)] + [(n,l,'decimal',False) for n,l in [('Самостоятельно','Самостоятельно'),('ПоЗависимостям','По зависимостям'),('ВсегоОбъектов','Всего объектов'),('СсылокПоиска','Ссылок поиска'),('СтрокТЧ','Строк ТЧ'),('ЗаписейРегистров','Записей регистров'),('Констант','Констант'),('БайтДанных','Байт XML данных без оболочек')]])
+                export += form.button('Опубликовать','Сформировать пакет') + form.field('ПутьПакета','Итоговый пакет',readonly=True)
+                export += form.field('РазмерПакета','Размер ZIP, байт',readonly=True) + form.button('ОткрытьПапкуПакета','Открыть папку пакета')
                 export += form.field('ГраницаРеализации', 'Поддерживаемая среда', readonly=True)
                 items = form.field('Состояние', 'Проект и состояние', readonly=True)
                 pages = form.page('Проект','Проект обмена',project) + form.page('Правила','Правила обмена',rules) + form.page('Объекты','Объекты обмена',objects) + form.page('Выгрузка','Выгрузка',export)
@@ -213,11 +218,16 @@ def generate():
                 types = form.field('ИсточникТип','Объект источника',readonly=True) + form.button('ВыбратьИсточник','Выбрать объект источника')
                 types += form.field('ПриемникТип','Объект приёмника',readonly=True) + form.button('ВыбратьЦель','Выбрать объект из схемы приёмника')
                 types += form.button('СоздатьЧерновик','Начать настройку объекта')
-                fields = form.field('Политика','Участие в обмене') + form.field('РежимЗаписи','Режим записи приёмника')
+                types += form.button('БезОбъектаИсточника','Без объекта источника (виртуальный запрос)')
+                types += form.button('ПрименитьПереносКонстанты','Применить фиксированный перенос значения константы')
+                types += form.button('ИсключитьПрежниеОтборы','Исключить прежние обычные отборы query-шапки')
+                form.field('ПредыдущийНаборПолей','ПредыдущийНаборПолей')
+                fields = form.field('ВыбранныйНаборПолей','Набор данных') + form.field('СлужебныеКолонки','Служебные колонки',readonly=True)
+                fields += form.field('Политика','Участие в обмене') + form.field('РежимЗаписи','Режим записи приёмника')
                 fields += form.field('ПолитикаКода','Код / номер при создании') + form.field('СохранятьUUID','Сохранять UUID источника при создании',kind='boolean')
                 fields += form.field('РазрешитьРежимЗагрузки','Использовать режим ОбменДанными.Загрузка',kind='boolean')
                 fields += form.editable_table('Поля',[(c,l,k,e) for c,l,k,e in [
-                    ('Имя','Поле источника','string',False),('ТипИсточника','Тип источника','string',False),('ЦелевоеПоле','Поле приёмника','string',True),('ТипПриемника','Тип приёмника','string',False),
+                    ('Имя','Поле / колонка источника','string',False),('ПолеКонтракта','Служебное имя поля','string',False),('ТипИсточника','Тип источника','string',False),('ЦелевоеПоле','Поле приёмника','string',True),('ТипПриемника','Тип приёмника','string',False),
                     ('ПустоеЗначение','Пустое значение','string',True),('Выгружать','Выгружать','boolean',True),('Искать','В ключах поиска','boolean',False),('Записывать','Записывать','boolean',True),('Стандартное','Стандартное','boolean',False),('Диагностика','Диагностика','string',False)]])
                 fields += form.field('ПояснениеКлючей','Ключи поиска объектов в приёмнике',readonly=True,multiline=True)
                 fields += form.editable_table('Ключи',[('Номер','Номер ключа','string',True),('Поле','Поле источника','string',True)],rows=True)
@@ -227,9 +237,13 @@ def generate():
                 filters += form.button('РедактироватьОтбор','Задать типизированные значения текущего условия') + form.button('ПрименитьОтборы','Применить отборы')
                 datasets = form.table('НаборыПравила',[('Имя','Набор'),('Роль','Назначение'),('Провайдер','Получение'),('Полнота','Полнота')])
                 datasets += form.button('ИзменитьНабор','Настроить выбранный набор') + form.button('ДобавитьНабор','Добавить независимый набор')
+                datasets += form.button('ПоляНабора','Настроить поля выбранного набора')
                 dependencies = form.table('Зависимости',[('Поле','Поле'),('Тип','Тип зависимости'),('Правило','Идентификатор правила'),('ИмяПравила','Правило обмена'),('Состояние','Состояние'),('Диагностика','Пояснение')])
                 dependencies += form.button('ПроверитьЗависимости','Найти потенциальные зависимости') + form.button('ДобавитьЗависимость','Добавить правило зависимости')
-                pages = form.page('Типы','1. Объект',types) + form.page('ПоляИКлючи','2. Поля и ключи',fields) + form.page('Условия','3. Отборы',filters) + form.page('Наборы','4. Запросы и наборы',datasets) + form.page('ЗависимостиПравила','5. Зависимости',dependencies)
+                form.field('МаршрутМастера','МаршрутМастера')
+                form.field('ТекущийШагМастера','ТекущийШагМастера')
+                enum_values = form.editable_table('СоответствияЗначений',[('Источник','Значение источника','string',False),('Приемник','Значение приёмника','string',True)])
+                pages = form.page('Типы','Объект',types) + form.page('ПоляИКлючи','Поля и ключи',fields) + form.page('Условия','Отборы',filters) + form.page('Наборы','Запросы и наборы',datasets) + form.page('ЗависимостиПравила','Зависимости',dependencies) + form.page('ЗначенияПеречисления','Соответствия значений',enum_values)
                 items = form.field('Статус','Диагностика',readonly=True,multiline=True) + form.pages('Шаги',pages)
                 items += form.horizontal('КомандыМастера',form.button('Назад','Назад') + form.button('Далее','Далее') + form.button('Применить','Завершить мастер') + form.button('Отменить','Отмена'))
                 content = form.xml(name,items)
@@ -238,20 +252,21 @@ def generate():
                 for stored in ['ИсходныеПравилаJSON','ЧерновикJSON','ИдентификаторПравила','ИсходныйНаборJSON','СхемаJSON','ОписаниеКолонокJSON','ПодписьПредпросмотра','БазоваяПодписьЗапроса']:
                     form.field(stored,stored)
                 query = form.field('ИмяНабора','Имя набора') + form.field('Роль','Назначение набора') + form.field('Провайдер','Способ получения')
+                query += form.field('ИсточникТЧ','Исходная ТЧ для auto (пусто — одноимённая); имя набора выше — целевая ТЧ')
                 query += form.field('ТекстЗапроса','Текст запроса',multiline=True) + form.button('Конструктор','Конструктор запроса') + form.field('ИндексРезультата','Индекс табличного результата с нуля')
                 query += form.field('Полнота','Полнота набора') + form.field('ПолнотаПодтверждена','Подтверждаю полноту результата',kind='boolean')
                 params = form.editable_table('ПараметрыЗапроса',[('Имя','Параметр запроса','string',False),('Режим','Способ задания','string',True),('Общий','Общий параметр','string',True),('Представление','Значение','string',False),('Данные','Служебное значение','string',False)],rows=True)
                 params += form.button('НайтиПараметры','Найти параметры платформенным механизмом') + form.button('ЗначениеПараметра','Задать собственное значение / список')
-                columns = form.button('Предпросмотр','Выполнить предпросмотр запроса') + form.button('Автопривязка','Предложить совпадающие совместимые поля')
+                columns = form.button('Предпросмотр','Выполнить предпросмотр запроса')
                 columns += form.editable_table('Колонки',[(c,l,k,e) for c,l,k,e in [
-                    ('Колонка','Колонка результата','string',False),('Тип','Тип и квалификаторы','string',False),('ПолеИсточника','Поле контракта','string',True),('ПолеПриемника','Поле приёмника','string',True),
-                    ('Выгружать','Выгружать','boolean',True),('Искать','В ключах поиска','boolean',False),('Записывать','Записывать','boolean',True)]])
+                    ('Колонка','Колонка результата','string',False),('Тип','Тип и квалификаторы','string',False),('ПолеИсточника','Поле контракта','string',False),('ПолеПриемника','Поле приёмника','string',False),
+                    ('Выгружать','Выгружать','boolean',False),('Искать','В ключах поиска','boolean',False),('Записывать','Записывать','boolean',False)]])
                 columns += form.field('Просмотр','Первые 20 строк; ограничение не сокращает исполнение запроса',readonly=True,multiline=True)
                 columns += form.field('ЗаменаПривязокПодтверждена','Разрешаю исключить прежние привязки, отсутствующие в новом результате',kind='boolean')
                 identity = form.field('КолонкиИдентичности','Естественный ключ независимого регистра (колонки)') + form.field('КолонкиВладельца','Колонка UUID владельца')
                 identity += form.field('КолонкаПорядка','Колонка порядка') + form.field('ТипНабора','Тип регистра из схемы приёмника')
                 identity += form.editable_table('ВиртуальныеСвязи',[('Поле','Поле набора','string',True),('Правило','Виртуальное правило','string',True),('Колонки','Упорядоченные колонки ключа через запятую','string',True)],rows=True)
-                pages = form.page('Запрос','1. Набор и запрос',query) + form.page('Параметры','2. Параметры',params) + form.page('КолонкиРезультата','3. Предпросмотр и поля',columns) + form.page('Идентичность','4. Ключи и связи',identity)
+                pages = form.page('Запрос','1. Набор и запрос',query) + form.page('Параметры','2. Параметры',params) + form.page('КолонкиРезультата','3. Описание результата',columns) + form.page('Идентичность','4. Ключи и связи',identity)
                 items = form.field('Статус','Диагностика',readonly=True,multiline=True) + form.pages('Шаги',pages) + form.button('Применить','Применить набор к черновику правила') + form.button('Отменить','Отмена')
                 content = form.xml(name,items); source = ROOT / 'src_next/forms/Набор.bsl'
             elif form_name == 'Арт_Параметр':
