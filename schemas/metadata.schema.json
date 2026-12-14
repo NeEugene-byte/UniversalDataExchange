@@ -5,7 +5,7 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 250,
-      "pattern": "^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|Справочник\\.[^.]+|Документ\\.[^.]+|ПланВидовХарактеристик\\.[^.]+|ПланСчетов\\.[^.]+|Перечисление\\.[^.]+)$"
+      "pattern": "^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|SystemEnum\\.ВидДвиженияНакопления|Справочник\\.[^.]+|Документ\\.[^.]+|ПланВидовХарактеристик\\.[^.]+|ПланСчетов\\.[^.]+|Перечисление\\.[^.]+)$"
     },
     "typeDescription": {
       "type": "object",
@@ -285,6 +285,30 @@
           "type": "object",
           "properties": {
             "kind": {
+              "const": "SystemEnum"
+            },
+            "type": {
+              "const": "SystemEnum.ВидДвиженияНакопления"
+            },
+            "name": {
+              "type": "string",
+              "enum": [
+                "receipt",
+                "expense"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "type",
+            "name"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
               "const": "EmptyRef"
             },
             "type": {
@@ -529,6 +553,21 @@
             "literal"
           ],
           "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "literals": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/value"
+              }
+            }
+          },
+          "required": [
+            "literals"
+          ],
+          "additionalProperties": false
         }
       ]
     },
@@ -648,6 +687,40 @@
           "type": "array",
           "items": {
             "$ref": "#/$defs/filter"
+          }
+        },
+        "objectType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "confirmedComplete": {
+          "type": "boolean"
+        },
+        "referenceMappings": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "ruleId": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "columns": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 250
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "ruleId",
+              "columns"
+            ],
+            "additionalProperties": false
           }
         }
       },
@@ -858,6 +931,9 @@
           "items": {
             "$ref": "#/$defs/value"
           }
+        },
+        "confidential": {
+          "type": "boolean"
         }
       },
       "required": [
@@ -963,8 +1039,21 @@
         "parameterSnapshot": {
           "type": "object",
           "additionalProperties": {
-            "$ref": "#/$defs/value"
+            "oneOf": [
+              {
+                "$ref": "#/$defs/value"
+              },
+              {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/value"
+                }
+              }
+            ]
           }
+        },
+        "targetSchema": {
+          "$ref": "#/$defs/metadata"
         }
       },
       "required": [

@@ -245,6 +245,6 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
-		<Catalog>Арт_Узлы</Catalog><Document>Арт_Регистратор</Document><ChartOfCharacteristicTypes>Арт_Свойства</ChartOfCharacteristicTypes><ChartOfAccounts>Арт_Счета</ChartOfAccounts><InformationRegister>Арт_Значения</InformationRegister><AccumulationRegister>Арт_Движения</AccumulationRegister><Enum>Арт_ТестовыеЗначения</Enum><Catalog>Арт_Этап2Группы</Catalog><Catalog>Арт_Этап2Элементы</Catalog><CommonAttribute>Арт_ОбщаяМетка</CommonAttribute><Catalog>Арт_ЛицаЭтап4</Catalog><Catalog>Арт_ОрганизацииЭтап4</Catalog><Catalog>Арт_СотрудникиЭтап4</Catalog><Constant>Арт_ФлагЭтап4</Constant><Constant>Арт_ТекстЭтап4</Constant><Constant>Арт_ЛицоЭтап4</Constant></ChildObjects>
+		<Catalog>Арт_Узлы</Catalog><Document>Арт_Регистратор</Document><ChartOfCharacteristicTypes>Арт_Свойства</ChartOfCharacteristicTypes><ChartOfAccounts>Арт_Счета</ChartOfAccounts><InformationRegister>Арт_Значения</InformationRegister><AccumulationRegister>Арт_Движения</AccumulationRegister><Enum>Арт_ТестовыеЗначения</Enum><Catalog>Арт_Этап2Группы</Catalog><Catalog>Арт_Этап2Элементы</Catalog><CommonAttribute>Арт_ОбщаяМетка</CommonAttribute><Catalog>Арт_ЛицаЭтап4</Catalog><Catalog>Арт_ОрганизацииЭтап4</Catalog><Catalog>Арт_СотрудникиЭтап4</Catalog><Constant>Арт_ФлагЭтап4</Constant><Constant>Арт_ТекстЭтап4</Constant><Constant>Арт_ЛицоЭтап4</Constant><Catalog>Арт_ОбъектыЭтап5</Catalog></ChildObjects>
 	</Configuration>
 </MetaDataObject>

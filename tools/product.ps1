@@ -1,5 +1,5 @@
 param(
-    [Parameter(Mandatory)][ValidateSet('Build','Test','ExportTest','Stage2Test','Stage3Test','Stage4Test','ConstantsTest','MatchTest','Open','Roundtrip')][string]$Action,
+    [Parameter(Mandatory)][ValidateSet('Build','Test','ExportTest','Stage2Test','Stage3Test','Stage4Test','Stage5Test','ConstantsTest','MatchTest','Open','Roundtrip')][string]$Action,
     [string]$Platform='C:\Program Files (x86)\1cv8t\8.3.27.2490\bin\1cv8t.exe',
     [string]$Python='C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe'
 )
@@ -91,6 +91,24 @@ switch ($Action) {
         $restart=Get-Content -LiteralPath (Join-Path $created[0].FullName 'restart-results.txt') -Raw
         Write-Output $restart
         if ($restart -notmatch '^RESTART\|PASS\|4') {throw 'Повтор загрузки в новом процессе не прошёл'}
+    }
+    Stage5Test {
+        $stage5Lab=Join-Path $root 'experiments\lab-stage4'
+        $before=@(Get-ChildItem -LiteralPath "$root\evidence" -Directory -Filter 'stage5-query-*' | Select-Object -ExpandProperty Name)
+        & $invoke -Platform $Platform -Label 'product-stage5-test' -PlatformArguments @('ENTERPRISE','/F',$stage5Lab,'/Execute',"$buildRoot\${name}Тесты.epf",'/C','stage5')
+        $created=@(Get-ChildItem -LiteralPath "$root\evidence" -Directory -Filter 'stage5-query-*' | Where-Object {$_.Name -notin $before})
+        if ($created.Count -ne 1) {throw 'Нет единственного протокола запросов'}
+        Write-Output $created[0].FullName
+        foreach($check in @(@('results.txt','QUERY'),@('virtual\results.txt','VIRTUAL'),@('datasets\results.txt','DATASETS'),@('real\results.txt','REAL'),@('dependencies\results.txt','DEPENDENCIES'))) {
+            $result=Get-Content -LiteralPath (Join-Path $created[0].FullName $check[0]) -Raw
+            Write-Output $result
+            if ($result -notmatch ('^'+$check[1]+'\|PASS\|') -or $result -match 'FAIL') {throw 'Проверка запросов не пройдена'}
+        }
+        $caseId=$created[0].Name.Substring(13)
+        & $invoke -Platform $Platform -Label 'product-stage5-restart' -PlatformArguments @('ENTERPRISE','/F',$stage5Lab,'/Execute',"$buildRoot\${name}Тесты.epf",'/C',"stage5-reload|$caseId")
+        $restart=Get-Content -LiteralPath (Join-Path $created[0].FullName 'virtual\restart-results.txt') -Raw
+        Write-Output $restart
+        if ($restart -notmatch '^QUERY-RESTART\|PASS\|2') {throw 'Повтор виртуальной загрузки в новом сеансе не прошёл'}
     }
     ConstantsTest {
         $constantsLab=Join-Path $root 'experiments\lab-stage4'

@@ -99,9 +99,9 @@ roundtrip = read(roundtrips[-1])
 checks['roundtrip-canonical-and-authored-modules'] = roundtrip['canonicalDumpEqual'] and all(roundtrip['authoredModulesPreserved'].values())
 details['roundtrip'] = str(roundtrips[-1].relative_to(ROOT))
 details['epfHashes'] = {path.name:sha(path) for path in (ROOT/'build/product').glob('*.epf')}
-details['sourceHashes'] = {str(path.relative_to(ROOT)):sha(path) for directory in ['src/modules','src/forms','tests/stage1','tests/stage2','tests/stage3','tests/stage4']
+details['sourceHashes'] = {str(path.relative_to(ROOT)):sha(path) for directory in ['src/modules','src/forms','tests/stage1','tests/stage2','tests/stage3','tests/stage4','tests/stage5']
                          for path in (ROOT/directory).rglob('*.bsl')}
-result = {'date':'2026-12-13','passed':all(checks.values()),'checks':checks,'details':details,
+result = {'date':'2026-12-14','passed':all(checks.values()),'checks':checks,'details':details,
           'runtimeGate':'Functional and UI results are recorded separately in the stage reports; this report is static only',
           'scope':'Static delivery consistency, package fixture integrity, Designer roundtrip. Not complete JSON Schema conformance or runtime acceptance.'}
 output = Path(sys.argv[1]) if len(sys.argv)>1 else ROOT/'evidence/stage2-complete-static-2026-12-13.json'

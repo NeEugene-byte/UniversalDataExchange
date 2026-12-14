@@ -1,4 +1,4 @@
-﻿"""Own version-1 physical contracts; no reference code is copied."""
+"""Own version-1 physical contracts; no reference code is copied."""
 import json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,7 +16,7 @@ boolean = {'type':'boolean'}
 def enum(*values): return {'type':'string','enum':list(values)}
 def tagged(kind, properties=None): return obj({'kind':{'const':kind}, **(properties or {})})
 d = {}
-d['typeName'] = {'type':'string','minLength':1,'maxLength':250,'pattern':r'^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|Справочник\.[^.]+|Документ\.[^.]+|ПланВидовХарактеристик\.[^.]+|ПланСчетов\.[^.]+|Перечисление\.[^.]+)$'}
+d['typeName'] = {'type':'string','minLength':1,'maxLength':250,'pattern':r'^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|SystemEnum\.ВидДвиженияНакопления|Справочник\.[^.]+|Документ\.[^.]+|ПланВидовХарактеристик\.[^.]+|ПланСчетов\.[^.]+|Перечисление\.[^.]+)$'}
 d['typeDescription'] = obj({
     'types':array(ref('typeName')),
     'number':obj({'digits':{'type':'integer','minimum':0,'maximum':38},'scale':{'type':'integer','minimum':0,'maximum':38},'sign':enum('any','nonnegative')}),
@@ -30,7 +30,7 @@ d['value'] = {'oneOf':[
     tagged('Undefined'),tagged('Null'),tagged('String',{'value':string}),tagged('Boolean',{'value':boolean}),
     tagged('Number',{'value':{'type':'string','pattern':r'^-?(0|[1-9][0-9]*)(\.[0-9]+)?$','maxLength':1000000}}),
     tagged('Date',{'value':{'type':'string','pattern':r'^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}$'}}),
-    tagged('UUID',{'value':uuid}),tagged('EmptyRef',{'type':name}),
+    tagged('UUID',{'value':uuid}),tagged('SystemEnum',{'type':{'const':'SystemEnum.ВидДвиженияНакопления'},'name':enum('receipt','expense')}),tagged('EmptyRef',{'type':name}),
     obj({'kind':{'const':'Ref'},'type':name,'uuid':uuid,'predefinedName':name},['kind','type','uuid']),
     tagged('Ref',{'type':name,'ruleId':uuid,'typedKey':array(ref('value'),minItems=1)}),
     tagged('Enum',{'type':name,'name':name}),tagged('Type',{'name':ref('typeName')}),
@@ -39,7 +39,7 @@ d['value'] = {'oneOf':[
 d['profile'] = obj({'formatVersion':{'const':1},'participantId':uuid,'name':{'type':'string','minLength':1,'maxLength':150}})
 d['fieldRule'] = obj({'source':name,'target':name,'export':boolean,'search':boolean,'write':boolean,
     'emptyPolicy':enum('keep','clear'),'codeNumberPolicy':enum('preserve','generate')},['source','target','export','write'])
-d['binding'] = {'oneOf':[obj({'commonName':name}),obj({'literal':ref('value')})]}
+d['binding'] = {'oneOf':[obj({'commonName':name}),obj({'literal':ref('value')}),obj({'literals':array(ref('value'))})]}
 d['filter'] = obj({'field':name,'operator':enum('equal','notEqual','in','greater','less','greaterOrEqual','lessOrEqual'),
                    'values':array(ref('value'),minItems=1)})
 d['dataset'] = obj({'role':enum('header','tablePart','registerSet','independentRegister','constant'),
@@ -47,7 +47,8 @@ d['dataset'] = obj({'role':enum('header','tablePart','registerSet','independentR
     'parameterBindings':{'type':'object','additionalProperties':ref('binding')},
     'resultIndex':integer,'columnMappings':{'type':'object','additionalProperties':name},
     'identityColumns':array(name),'ownerKeyColumns':array(name),'orderColumn':name,
-    'completeness':enum('complete','absent','requiresConfirmation'),'filters':array(ref('filter'))},
+    'completeness':enum('complete','absent','requiresConfirmation'),'filters':array(ref('filter')),
+    'objectType':name,'confirmedComplete':boolean,'referenceMappings':{'type':'object','additionalProperties':obj({'ruleId':uuid,'columns':array(name,minItems=1)})}},
     ['role','name','provider','completeness'])
 d['objectRule'] = obj({'ruleId':uuid,'sourceType':name,'targetType':name,
     'identity':{'oneOf':[obj({'kind':{'const':'constant'}}),obj({'kind':{'const':'sourceReference'}}),obj({'kind':{'const':'virtual'},'columns':array(name,minItems=1)})]},
@@ -62,13 +63,13 @@ d['objectRule'] = obj({'ruleId':uuid,'sourceType':name,'targetType':name,
     'codeNumberPolicy':enum('preserve','generate'),'filters':array(ref('filter'))},
     ['ruleId','targetType','identity','selection','writeMode','uuidMatch','preserveSourceUuid','fields','matchKeys','datasets'])
 d['commonParameter'] = obj({'name':name,'type':ref('typeDescription'),'mode':enum('fixed','prompt'),
-                          'value':ref('value'),'values':array(ref('value'))},['name','type','mode'])
+                          'value':ref('value'),'values':array(ref('value')),'confidential':boolean},['name','type','mode'])
 d['rules'] = obj({'formatVersion':{'const':1},'rulesId':uuid,'revision':{'type':'integer','minimum':1,'maximum':2147483647},
     'sourceParticipantId':uuid,'targetParticipantId':uuid,'commonParameters':array(ref('commonParameter')),
     'objects':array(ref('objectRule')),
     'metadataMappings':array(obj({'source':name,'target':name})),
     'enumMappings':array(obj({'sourceType':name,'sourceValue':name,'targetType':name,'targetValue':name})),
-    'parameterSnapshot':{'type':'object','additionalProperties':ref('value')}},
+    'parameterSnapshot':{'type':'object','additionalProperties':{'oneOf':[ref('value'),array(ref('value'))]}},'targetSchema':ref('metadata')},
     ['formatVersion','rulesId','revision','sourceParticipantId','targetParticipantId','commonParameters','objects'])
 d['mappingEntry'] = obj({'source':ref('referenceIdentity'),'target':obj({'type':name,'uuid':uuid}),
     'method':enum('manual','savedMapping','predefined','uuid','businessKey','created'),'lastPackageId':uuid})
