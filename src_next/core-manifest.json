@@ -1,0 +1,235 @@
+﻿{
+  "formatVersion": 1,
+  "baseline": "9c644ff58122f11cece887818f8b9c3599fb3519",
+  "order": "lexicographic, same as generate_product.py",
+  "modules": [
+    {
+      "path": "src/modules/АвтоматическаяВыгрузка.bsl",
+      "status": "reused",
+      "sha256": "33f8ac57f9a0d3cbb6402b98e702ba6942d7906a3935e7cdb109a365865c3766"
+    },
+    {
+      "path": "src/modules/ВыгрузкаЗапросами.bsl",
+      "status": "reused",
+      "sha256": "d62794c2b9fd9732318cc15aa154287ba74190e5a0a64334f6a6abb320b8a0f9"
+    },
+    {
+      "path": "src/modules/ВыгрузкаСправочника.bsl",
+      "status": "reused",
+      "sha256": "d95f7707c2fda952bc04efdd41d67417d7d8c67d0919c4710b18a1bf44ee0ab5"
+    },
+    {
+      "path": "src/modules/Дефлейт.bsl",
+      "status": "reused",
+      "sha256": "09e90fd78e3b789b95a471c6d4c1e4d0022423fa3fb3f46e8b23d4d2076f2950"
+    },
+    {
+      "path": "src/modules/ЖурналЗагрузки.bsl",
+      "status": "reused",
+      "sha256": "b20c4443ed98475dbe0d9150550b8d848c01d005acb150417a9c501f83074433"
+    },
+    {
+      "path": "src/modules/ЗависимостиЗапросов.bsl",
+      "status": "reused",
+      "sha256": "b910a2e8d46a3f4a35f95d1b42bcf9c46452bba2eb30ea326577d204811fd286"
+    },
+    {
+      "path": "src/modules/ИсполнениеЗагрузки.bsl",
+      "status": "reused",
+      "sha256": "34cdadf8216c5c7716fcdf943918c6b73d12990a2d9c4599cd39fde4a530febd"
+    },
+    {
+      "path": "src/modules/ИсторияВиртуальныхКлючей.bsl",
+      "status": "reused",
+      "sha256": "b3d154aee6ea1f9d079bf0b8e2c3a33978710179772c69372696b1ef42681b32"
+    },
+    {
+      "path": "src/modules/КартаМетаданныхПакета.bsl",
+      "status": "reused",
+      "sha256": "9223e5c50483e1fd5fbbe978b4f2b89afcc55446bfb71dd324f289cf147036b4"
+    },
+    {
+      "path": "src/modules/Кодек.bsl",
+      "status": "reused",
+      "sha256": "95a91aa6d828f790b886025c46beed4b5eb7e2e7b116fb065e8b1ce2288b13c6"
+    },
+    {
+      "path": "src/modules/КонстантыОбмена.bsl",
+      "status": "reused",
+      "sha256": "5297fe78092fc6412cc9f06f4217e250394d48d418c938631f7dfa8a150ab1fc"
+    },
+    {
+      "path": "src/modules/Контейнер.bsl",
+      "status": "reused",
+      "sha256": "430277385e429822289a94f8c35af625d35a4a143744a42596826b419f43e449"
+    },
+    {
+      "path": "src/modules/КонтрактПровайдеров.bsl",
+      "status": "reused",
+      "sha256": "9560abaaf755c6d2e2db5605a91b40127d458dcc83e683386bd908bc715ed482"
+    },
+    {
+      "path": "src/modules/Контракты.bsl",
+      "status": "reused",
+      "sha256": "83954de4a83e71cf7e41ec2957e5d859247d76ae0e241bf9637c2c2732b3e195"
+    },
+    {
+      "path": "src/modules/МетаданныеВыгрузки.bsl",
+      "status": "reused",
+      "sha256": "7baddfd72358ea5497a46a7138dcef1b34f42969faaf08eba98b6b5b019f9d2f"
+    },
+    {
+      "path": "src/modules/НаборыПровайдеров.bsl",
+      "status": "reused",
+      "sha256": "ec057cdd84a3a5e60acffe88eb6c573e544ed67bca1cfba80282818481c25580"
+    },
+    {
+      "path": "src/modules/Основа.bsl",
+      "status": "reused",
+      "sha256": "e58ed543e30185dedb55c909e34edb4bfdaf533937c894022bdd5cd282c3bbe4"
+    },
+    {
+      "path": "src/modules/Пакет.bsl",
+      "status": "reused",
+      "sha256": "d5562bd12582314fc3d15e00df9617620890780a2630cc234a0dd8adb944486c"
+    },
+    {
+      "path": "src/modules/ПакетноеСопоставление.bsl",
+      "status": "reused",
+      "sha256": "131fe58b003878d948fb5c33025228214be3e7cd690f38cddb2e80b4ed79f707"
+    },
+    {
+      "path": "src/modules/ПараметрыЗапросов.bsl",
+      "status": "reused",
+      "sha256": "923ebace782cb1a02e97ffa831019889cc99cc43118db742a7e825fb89450a88"
+    },
+    {
+      "path": "src/modules/ПланЗаписиСправочников.bsl",
+      "status": "reused",
+      "sha256": "35bf5482f912910596f423077096f0803de778bae98fee8ce919f53710cf9a8d"
+    },
+    {
+      "path": "src/modules/ПодтверждениеСоответствий.bsl",
+      "status": "reused",
+      "sha256": "d915fc375aa2e907afa8460df4eef1f96103dc77f72f6f942cff257934e81171"
+    },
+    {
+      "path": "src/modules/ПорцииАвтовыгрузки.bsl",
+      "status": "reused",
+      "sha256": "dd1f4943a6ad9fc941f13440bbe1307e00e2311770e5bc8ef0c3a43bfaf0d72a"
+    },
+    {
+      "path": "src/modules/ПредпросмотрПакета.bsl",
+      "status": "reused",
+      "sha256": "d0d9720f3133f53c84d42db098fdf8fed59bc9be4c643c2e90a53f212fdea463"
+    },
+    {
+      "path": "src/modules/ПредпросмотрСправочника.bsl",
+      "status": "reused",
+      "sha256": "55aa14b2b9e50b0ca400d2bc8bec7f073cce0678afe24e522e29f902725016be"
+    },
+    {
+      "path": "src/modules/РедакторЗапросов.bsl",
+      "status": "reused",
+      "sha256": "7a05aecf49b67a7bb53e4a838d54c820dedb517a5db5537e837a77bf0b126724"
+    },
+    {
+      "path": "src/modules/Семантика.bsl",
+      "status": "reused",
+      "sha256": "6e60007bf594c3b5c91e3d3810176cee3a62183267e7ed542817cb7617efeee7"
+    },
+    {
+      "path": "src/modules/СопоставлениеСправочника.bsl",
+      "status": "reused",
+      "sha256": "fd9a86ede32696b3a32ef718c4479bf9efc75a6ccec670fa02478d8659fa3fe9"
+    },
+    {
+      "path": "src/modules/СхемаАвтовыгрузки.bsl",
+      "status": "reused",
+      "sha256": "63d7d7cd3d46192ffa740157841a9bbebf73a225ef66a6fe1bb5703221079ba4"
+    },
+    {
+      "path": "src/modules/СхемаЦелиЗапросов.bsl",
+      "status": "reused",
+      "sha256": "8fc366c0daeda8e91a962fb5199c5b7d9c68cac548c9f93a161a1c2e1ab51afb"
+    },
+    {
+      "path": "src_next/modules/ЗначенияРедактора.bsl",
+      "status": "new",
+      "sha256": "4769797440f88e0d470775010d548f80a97c200e6aa81b8be43773640245713e"
+    },
+    {
+      "path": "src_next/modules/ИменаПравилПроекта.bsl",
+      "status": "new",
+      "sha256": "f9d03c63a4eb97a9260cdbc2f9bc106f4593b98e8108bb2af70b767818dbd0e0"
+    },
+    {
+      "path": "src_next/modules/ИмпортНастроекПроекта.bsl",
+      "status": "new",
+      "sha256": "2257d9c4d0c9df36fc8fbafc088341439500089b2121073aa5cf0adaf4871ad5"
+    },
+    {
+      "path": "src_next/modules/ИсследованиеСхемы.bsl",
+      "status": "new",
+      "sha256": "c180b15fe9e1c0de687eb1a36c7c6ae7247f30a46acbd3bd646ecc80256009ee"
+    },
+    {
+      "path": "src_next/modules/МастерПравила.bsl",
+      "status": "new",
+      "sha256": "0892b5195420e25d55ccddce73f7ab2efad52346d8f696cb056812e272df95cc"
+    },
+    {
+      "path": "src_next/modules/НаборыРедактора.bsl",
+      "status": "new",
+      "sha256": "6cafa8c764bb1da83f9ecfc7698e62a813b743c80cc21f55593ad01b6a38c942"
+    },
+    {
+      "path": "src_next/modules/ОтборыИЗависимостиПроекта.bsl",
+      "status": "new",
+      "sha256": "3e0080fa5812ef0fdbb3731837012d82515e6f5f4c8abce7dfe9ee1b7207c499"
+    },
+    {
+      "path": "src_next/modules/ПараметрыРедактора.bsl",
+      "status": "new",
+      "sha256": "27b4b0571b67ae43ce4176f9ea83efe5cb2b6b5eb2a6195c670134e8959f073d"
+    },
+    {
+      "path": "src_next/modules/ПодготовкаПроекта.bsl",
+      "status": "new",
+      "sha256": "41b2a4ca1159362e67ed4bc0a5377466c3be537e0ddb0a444e0659e140303b89"
+    },
+    {
+      "path": "src_next/modules/ПроекцияПравил.bsl",
+      "status": "new",
+      "sha256": "14620f7c20e177391113bf67b17be6b60f18f828f34cc50b0b37e2c693729acc"
+    },
+    {
+      "path": "src_next/modules/РедакцииПроекта.bsl",
+      "status": "new",
+      "sha256": "60ba3c85cc01b2e6fa8b5960a124f0783cb5f2f3f3d6fe4a895b7e6b89d86ef0"
+    },
+    {
+      "path": "src_next/modules/СостояниеПравил.bsl",
+      "status": "new",
+      "sha256": "af8965d7b18e1c347a0b06a39d1c2f99e370303f9703af36c0ef241d9d8a2d49"
+    },
+    {
+      "path": "src_next/modules/СхемыПроекта.bsl",
+      "status": "new",
+      "sha256": "eb7846893f34898e4dc5f6eeabe7f6ca2ab8c7ddb71151d7a18d7200bf2fb0e8"
+    },
+    {
+      "path": "src_next/modules/ФайлыПроекта.bsl",
+      "status": "new",
+      "sha256": "770aa14c558b9910f24285e01de5401ba67bff484a5da199d01531969411379b"
+    }
+  ],
+  "adapted": [],
+  "excludedForms": [
+    "АвтовыгрузкаФормы.bsl",
+    "ЗаписьФормы.bsl",
+    "ЗапросыФормы.bsl",
+    "МодульФормы.bsl"
+  ],
+  "note": "Import core retained for closure and regression tests; not exposed by new UI. Core version remains 0.8.0; new product version is independent."
+}

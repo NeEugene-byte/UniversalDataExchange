@@ -1,0 +1,48 @@
+{
+  "stage": "5.1",
+  "kind": "review",
+  "date": "2026-12-14",
+  "sharedCoreVersion": "0.8.0",
+  "packageContractVersion": 1,
+  "internalName": "Арт_ПроектОбменаДанными",
+  "userAcceptance": "pending",
+  "windowTests": "assigned-to-user",
+  "stageComplete": false,
+  "stage6Started": false,
+  "automatedChecksPassed": true,
+  "epf": {
+    "file": "UDE-Next.epf",
+    "sha256": "af5ce4270c758528d2f66d92e50832725df77b3975a544e838dd32084407aef9"
+  },
+  "sources": {
+    "file": "UDE-Next-source.zip",
+    "sha256": "0be705b195f6c3552e4694feca1591910c69aacb718ddc706a5663dce303fbde",
+    "files": 276
+  },
+  "testEpfSHA256": "d797e09c5cadb65fff033f83944299465236b852480f15fe57041284e3a5db5f",
+  "checks": {
+    "foundation": "evidence\\next-foundation-9240e4d6-1448-4756-87fe-04554f04d5ae",
+    "regressions": "evidence\\next-core-suite-c4a59e46f2384373a3258bd6b02b4fe3",
+    "roundtrip": "build\\next\\roundtrip-aa6a24758bca4692aaf76b778ce51a73",
+    "independentPackages": {
+      "scenario/Packages/fd89f822-d11a-45d0-a57d-e0c66bf37a41/Второй.exchange.zip": "8205fa5bc818392de71061301e8a2c8f63dfefbe8f793cd8b7bd62b1a0dee166",
+      "scenario/Packages/fd89f822-d11a-45d0-a57d-e0c66bf37a41/Первый.exchange.zip": "b49c9939d5dca56e500e2a9bd5e9b7e1ef4635fa15e228285e70293203e3da74"
+    },
+    "protectedBaselineFiles": 144
+  },
+  "reuse": {
+    "reused": 30,
+    "new": 14,
+    "adapted": []
+  },
+  "instructions": "docs/STAGE5-1-USER-CHECK.md",
+  "report": "docs/STAGE5-1-REPORT.md",
+  "limitations": [
+    "Full window acceptance pending",
+    "File databases and local Windows paths verified",
+    "Unsupported metadata diagnosed",
+    "4 MiB per local schema fragment; no 32 MiB sum cap",
+    "No stage 6 adapters",
+    "Binary rebuild bytes may differ; canonical Designer roundtrip checked"
+  ]
+}
