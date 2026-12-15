@@ -8,7 +8,7 @@ import zipfile
 from pathlib import Path
 
 
-def prepare(case):
+def prepare(case, table_case=None):
     destination = case / 'negative'
     destination.mkdir(exist_ok=False)
     packets = list(case.glob('product-27*/Packages/*/*.exchange.zip'))
@@ -73,7 +73,7 @@ def prepare(case):
         data.find('RegisterSets/RegisterSet').set('type', 'РегистрСведений.Арт_Значения')
     generate('incompatible-register', wrong_register)
     if not tables:
-        core = case.parent / 'stage6-7-registrar-20261215-core-final02'
+        core = Path(table_case).resolve() if table_case else case.parent / 'stage6-7-registrar-20261215-core-final02'
         tables = list(core.glob('product-2-*/Packages/*/*.exchange.zip'))
     table_packet = next(p for p in tables if contains(p, 'Objects/Object/TableParts/TablePart'))
     generate('missing-tablepart', lambda d, r: d.find('Objects/Object/TableParts').clear(), table_packet)
@@ -82,4 +82,4 @@ def prepare(case):
 
 
 if __name__ == '__main__':
-    prepare(Path(sys.argv[1]).resolve())
+    prepare(Path(sys.argv[1]).resolve(), sys.argv[2] if len(sys.argv) > 2 else None)

@@ -80,7 +80,7 @@ class Form:
         return f'''<?xml version="1.0" encoding="UTF-8"?><Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:v8="{V8}" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="2.18"><AutoCommandBar name="КоманднаяПанель" id="-1"/><Events><Event name="{event}">{handler}</Event></Events><ChildItems>{items}</ChildItems><Attributes><Attribute name="Объект" id="1"><Type><v8:Type>cfg:ExternalDataProcessorObject.{name}</v8:Type></Type><MainAttribute>true</MainAttribute></Attribute>{''.join(self.attributes)}</Attributes><Commands>{''.join(self.commands)}</Commands></Form>'''
 
 
-def assemble_core():
+def assemble_core(testing=False):
     schema = generate_contracts()
     encoded = json.dumps(schema, ensure_ascii=False, separators=(',', ':')).replace('"', '""')
     embedded = 'Перем КэшСхемыКонтрактов;\nФункция ВстроеннаяСхемаКонтрактов()\nЕсли КэшСхемыКонтрактов = Неопределено Тогда\nКэшСхемыКонтрактов = ЗначениеИзJSON("' + encoded + '");\nКонецЕсли;\nВозврат КэшСхемыКонтрактов;\nКонецФункции\n'
@@ -105,7 +105,15 @@ def assemble_core():
         source = re.sub(r'"(?:[^"]|"")*"|//[^\n]*', '', source)
         return {name.casefold() for name in re.findall(r'(\w+)\s*\(', source)} & blocks.keys()
     roots = {key for key, (path, _) in blocks.items() if path in additions}
-    for path in list((ROOT / 'src_next/forms').glob('*.bsl')) + list((ROOT / 'tests/feedback').glob('*.bsl')):
+    # Public recovery API remains a product entry even without a UI call.
+    public_roots = {'прочитатьпланзагрузки'}
+    if not public_roots <= blocks.keys():
+        raise ValueError('Missing public recovery entry')
+    roots |= public_roots
+    entry_paths = list((ROOT / 'src_next/forms').glob('*.bsl'))
+    if testing:
+        entry_paths += list((ROOT / 'tests/feedback').glob('*.bsl'))
+    for path in entry_paths:
         roots |= calls(path.read_text(encoding='utf-8-sig'))
     included = set()
     queue = list(roots)
@@ -120,18 +128,21 @@ def assemble_core():
     for record in records:
         record['functions'] = [key for key, (path, _) in blocks.items() if key in included and path == ROOT / record['path']]
     core = embedded + '\n'.join(block for key, (_, block) in blocks.items() if key in included)
-    dependency_report = dict(roots=sorted(roots), included=sorted(included), excluded=sorted(blocks.keys() - included), edges={key: sorted(calls(blocks[key][1]) - {key}) for key in sorted(included)})
-    write(ROOT / 'src_next/dependency-manifest.json', json.dumps(dependency_report, ensure_ascii=False, indent=2))
+    dependency_report = dict(rootPolicy='public API, services and authored forms; feedback roots only in test assembly', publicRoots=sorted(public_roots), roots=sorted(roots), included=sorted(included), excluded=sorted(blocks.keys() - included), edges={key: sorted(calls(blocks[key][1]) - {key}) for key in sorted(included)})
+    if not testing:
+        write(ROOT / 'src_next/dependency-manifest.json', json.dumps(dependency_report, ensure_ascii=False, indent=2))
     definitions = re.findall(r'^(?:Функция|Процедура)\s+(\w+)\s*\(', core, re.M | re.I)
     if len(set(s.casefold() for s in definitions)) != len(definitions):
         raise ValueError('Duplicate BSL procedure/function')
     manifest = dict(formatVersion=2, baseline='155080f675d1baeb0447e58b11d2234206f036a6', order='lexicographic, reachable functions only', modules=records, adapted=[r['path'] for r in records if r['status']=='adapted'], excludedForms=[p.name for p in (ROOT / 'src/forms').glob('*.bsl')], note='Next export and adapted loading; source-level call graph in dependency-manifest.json; historical sources retained.')
-    write(ROOT / 'src_next/core-manifest.json', json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
+    if not testing:
+        write(ROOT / 'src_next/core-manifest.json', json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
     return core
 
 
 def generate():
     core = assemble_core()
+    test_core = assemble_core(testing=True)
     for testing in (False, True):
         name = NAME + ('Тесты' if testing else '')
         destination = ROOT / ('build/next-tests-src' if testing else 'src_next/epf')
@@ -141,7 +152,7 @@ def generate():
         children = ''.join(f'<Form>{form}</Form>' for form in forms)
         default_form = 'Арт_Тесты' if testing is True else 'Арт_Форма'
         write(destination / (name + '.xml'), document(f'''<ExternalDataProcessor uuid="{uid(name)}"><InternalInfo><xr:ContainedObject><xr:ClassId>c3831ec8-d8d5-4f93-8a22-f9bfae07327f</xr:ClassId><xr:ObjectId>{uid(name+'contained')}</xr:ObjectId></xr:ContainedObject><xr:GeneratedType name="ExternalDataProcessorObject.{name}" category="Object"><xr:TypeId>{uid(name+'type')}</xr:TypeId><xr:ValueId>{uid(name+'value')}</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>{name}</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>UDE-Next — промежуточная 5.3</v8:content></v8:item></Synonym><DefaultForm>ExternalDataProcessor.{name}.Form.{default_form}</DefaultForm></Properties><ChildObjects>{children}</ChildObjects></ExternalDataProcessor>'''))
-        module = core
+        module = test_core if testing else core
         if testing:
             module += '\n' + '\n'.join(p.read_text(encoding='utf-8-sig') for p in sorted((ROOT / 'tests/feedback').glob('Проверки*.bsl')))
         write(destination / name / 'Ext/ObjectModule.bsl', module)

@@ -6,9 +6,9 @@ from pathlib import Path
 from generate_next import ROOT
 
 
-def verify(output):
+def verify(output, driver=None):
     paths = [ROOT/'build/next-tests-src/Арт_ПроектОбменаДаннымиТесты/Ext/ObjectModule.bsl',
-             ROOT/'build/registrar-config-20261215-core-final02/CommonModules/Арт_ПрограммныеПроверки/Ext/Module.bsl']
+             Path(driver).resolve() if driver else ROOT/'build/registrar-config-20261215-core-final02/CommonModules/Арт_ПрограммныеПроверки/Ext/Module.bsl']
     pattern = r'(?ms)^(?:Функция|Процедура)\s+(\w+)\s*\([^\n]*\n.*?^Конец(?:Функции|Процедуры)'
     blocks = {}
     for path in paths:
@@ -41,4 +41,4 @@ def verify(output):
 
 
 if __name__ == '__main__':
-    verify(Path(sys.argv[1]).resolve())
+    verify(Path(sys.argv[1]).resolve(), sys.argv[2] if len(sys.argv) > 2 else None)

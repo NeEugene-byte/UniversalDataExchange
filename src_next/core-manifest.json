@@ -60,7 +60,7 @@
     {
       "path": "src_next/core/ЖурналЗагрузки.bsl",
       "status": "adapted",
-      "sha256": "9de8b00c0eeebe9326a5b21c5d899c02eabd2d3bea7276a5de7d7619909bf040",
+      "sha256": "17c3d66bf52e22d5aa608e815bf426446df84fa537ce266f06a3e037b4ee1e03",
       "functions": [
         "хешзначениязагрузки",
         "каталогпарызагрузки",
@@ -86,10 +86,11 @@
     {
       "path": "src_next/core/ИсполнениеЗагрузки.bsl",
       "status": "adapted",
-      "sha256": "d90998f7578e545764a2863caee4bd4b1e3b02124da9e14e13ab5b072c50f286",
+      "sha256": "d8b90fdd1a07f76097bfbdbbf8d80468ddc00cabae4c68c4895a309dba4e27ef",
       "functions": [
         "прочитатьпланзагрузки",
         "индексоперацийзагрузки",
+        "проверитьсохраненныйпланзагрузки",
         "проверитьоснованиепланазагрузки",
         "совпадаетснимокзагрузки",
         "проверитьвосстановлениеединицы",
@@ -457,7 +458,7 @@
     {
       "path": "src_next/modules/ЗагрузкаNext.bsl",
       "status": "new",
-      "sha256": "74dbe3b97d0e171cff83f3e707074a1a7c569fa8f6e05a2e3235309d6d9cbe1a",
+      "sha256": "bab220e78a5c713b0d656b544190f2f6b98f52220e92633a209e4eb92eb851d5",
       "functions": [
         "подготовитьзагрузкуnext",
         "планизjsonnext",

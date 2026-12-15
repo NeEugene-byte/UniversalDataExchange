@@ -1,0 +1,30 @@
+{
+  "id": "pre-acceptance-20261215-01",
+  "status": "PARTIAL / PRE-ACCEPTANCE; A05 BLOCKED; P12 retained; user acceptance pending",
+  "baseHead": "638d8b88ac1231b3698aa90c6ccac995efa10896",
+  "finalHead": "638d8b88ac1231b3698aa90c6ccac995efa10896",
+  "userAcceptance": "pending",
+  "stable": false,
+  "report": "docs/PRE-ACCEPTANCE-REFACTOR-REPORT.md",
+  "userCheck": "docs/PRE-ACCEPTANCE-USER-CHECK.md",
+  "summary": "evidence/pre-acceptance-final-20261215-01/summary.json",
+  "archiveCrc": "PASS",
+  "artifacts": {
+    "README.md": {
+      "bytes": 393,
+      "sha256": "7c293f769a7a0f4b4b936d2d82728cc2fb932b99de2d081647e0b57831a679c2"
+    },
+    "UDE-Next-evidence.zip": {
+      "bytes": 10968287,
+      "sha256": "8bce42fdb91f8d029d493e514f9b4823d445d5c20aec6921d6335b8f5cf64f0d"
+    },
+    "UDE-Next-source.zip": {
+      "bytes": 1595199,
+      "sha256": "1faa347a8d34ab8581c3657044f3636acd71d3d0d8e08d38c0e1a6e0993aa342"
+    },
+    "UDE-Next.epf": {
+      "bytes": 190856,
+      "sha256": "f519a9f26d93d61460245332ab209cbda80f50f607334c0dc7022f4f58979fdc"
+    }
+  }
+}
