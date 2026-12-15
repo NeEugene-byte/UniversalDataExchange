@@ -1,0 +1,33 @@
+{
+  "id": "user-feedback-001-006-20261215-02",
+  "status": "PRELIMINARY; owner acceptance pending",
+  "baseHead": "86c61bbf3a3271be85d4c5c25011aae5d7e5266d",
+  "headAtPackaging": "86c61bbf3a3271be85d4c5c25011aae5d7e5266d",
+  "commit": false,
+  "push": false,
+  "stable": false,
+  "userAcceptance": "pending",
+  "report": "docs/USER-FEEDBACK-001-006-REPORT.md",
+  "userCheck": "docs/USER-FEEDBACK-001-006-USER-CHECK.md",
+  "summary": "evidence/user-feedback-feedback-20261215-01/summary.json",
+  "archiveCrc": "PASS",
+  "issue001": "root cause corrected; author-exact UI regression PASS; owner checks separately recorded",
+  "artifacts": {
+    "README.md": {
+      "bytes": 799,
+      "sha256": "13e05939c6f2be51f427e642497c03bb6d6753f16f5b6bb16ee1f946ab152843"
+    },
+    "UDE-Next-evidence.zip": {
+      "bytes": 17208569,
+      "sha256": "bb99f10a2be21798faf904bcda8c35ce8d70a64a17cf06257039546feec37448"
+    },
+    "UDE-Next-source.zip": {
+      "bytes": 1661215,
+      "sha256": "43cbbdf0c4210939efd86160a7be8356297ce68cc1f7d003a4d40942ce26ad4a"
+    },
+    "UDE-Next.epf": {
+      "bytes": 193699,
+      "sha256": "d5f6f626ae25959e4643568c29dbea5bda9ac2bc57187e59dc85106babef3fbd"
+    }
+  }
+}

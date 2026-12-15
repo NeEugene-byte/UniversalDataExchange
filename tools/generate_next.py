@@ -68,7 +68,8 @@ class Form:
         for column, label, kind, editable in columns:
             definitions.append(f'<Column name="{column}" id="{self.id()}"><Type><v8:Type>xs:{kind}</v8:Type></Type></Column>')
             tag = 'CheckBoxField' if kind == 'boolean' else 'InputField'
-            items.append(f'<{tag} name="{name}{column}" id="{self.id()}"><DataPath>{name}.{column}</DataPath>{title(label)}' + ('' if editable else '<ReadOnly>true</ReadOnly>') + f'</{tag}>')
+            details = '<MultiLine>true</MultiLine><Width>35</Width>' if (name, column) in {('Колонки', 'Тип'), ('Поля', 'ТипИсточника'), ('Поля', 'ТипПриемника')} else ''
+            items.append(f'<{tag} name="{name}{column}" id="{self.id()}"><DataPath>{name}.{column}</DataPath>{title(label)}' + ('' if editable else '<ReadOnly>true</ReadOnly>') + details + f'</{tag}>')
         self.attributes.append(f'<Attribute name="{name}" id="{self.id()}"><Type><v8:Type>v8:ValueTable</v8:Type></Type><Columns>{"".join(definitions)}</Columns></Attribute>')
         change = 'true' if rows else 'false'
         return f'<Table name="{name}" id="{self.id()}"><Height>8</Height><VerticalStretch>false</VerticalStretch><AutoInsertNewRow>{change}</AutoInsertNewRow><ChangeRowSet>{change}</ChangeRowSet><DataPath>{name}</DataPath><ChildItems>{"".join(items)}</ChildItems></Table>'
@@ -151,7 +152,7 @@ def generate():
             forms = ['Арт_Тесты'] + forms
         children = ''.join(f'<Form>{form}</Form>' for form in forms)
         default_form = 'Арт_Тесты' if testing is True else 'Арт_Форма'
-        write(destination / (name + '.xml'), document(f'''<ExternalDataProcessor uuid="{uid(name)}"><InternalInfo><xr:ContainedObject><xr:ClassId>c3831ec8-d8d5-4f93-8a22-f9bfae07327f</xr:ClassId><xr:ObjectId>{uid(name+'contained')}</xr:ObjectId></xr:ContainedObject><xr:GeneratedType name="ExternalDataProcessorObject.{name}" category="Object"><xr:TypeId>{uid(name+'type')}</xr:TypeId><xr:ValueId>{uid(name+'value')}</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>{name}</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>UDE-Next — промежуточная 5.3</v8:content></v8:item></Synonym><DefaultForm>ExternalDataProcessor.{name}.Form.{default_form}</DefaultForm></Properties><ChildObjects>{children}</ChildObjects></ExternalDataProcessor>'''))
+        write(destination / (name + '.xml'), document(f'''<ExternalDataProcessor uuid="{uid(name)}"><InternalInfo><xr:ContainedObject><xr:ClassId>c3831ec8-d8d5-4f93-8a22-f9bfae07327f</xr:ClassId><xr:ObjectId>{uid(name+'contained')}</xr:ObjectId></xr:ContainedObject><xr:GeneratedType name="ExternalDataProcessorObject.{name}" category="Object"><xr:TypeId>{uid(name+'type')}</xr:TypeId><xr:ValueId>{uid(name+'value')}</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>{name}</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>UDE-Next</v8:content></v8:item></Synonym><DefaultForm>ExternalDataProcessor.{name}.Form.{default_form}</DefaultForm></Properties><ChildObjects>{children}</ChildObjects></ExternalDataProcessor>'''))
         module = test_core if testing else core
         if testing:
             module += '\n' + '\n'.join(p.read_text(encoding='utf-8-sig') for p in sorted((ROOT / 'tests/feedback').glob('Проверки*.bsl')))
@@ -252,7 +253,7 @@ def generate():
                 fields += form.button('ИсключитьПоле','Исключить выбранное нестандартное поле')
                 filters = form.editable_table('Отборы',[('Поле','Поле источника','string',True),('Оператор','Оператор','string',True),('ИсточникЗначения','Источник значения','string',True),('ОбщийПараметр','Общий параметр','string',True),('Представление','Значения','string',False),('Данные','Служебное значение','string',False)],rows=True)
                 filters += form.button('РедактироватьОтбор','Задать типизированные значения текущего условия') + form.button('ПрименитьОтборы','Применить отборы')
-                datasets = form.table('НаборыПравила',[('Имя','Набор'),('Роль','Назначение'),('Провайдер','Получение'),('Полнота','Полнота')])
+                datasets = form.table('НаборыПравила',[('Имя','Идентификатор набора'),('Название','Набор'),('Роль','Назначение'),('Провайдер','Получение'),('Полнота','Полнота')])
                 datasets += form.button('ИзменитьНабор','Настроить выбранный набор') + form.button('ДобавитьНабор','Добавить набор данных')
                 datasets += form.button('ПоляНабора','Настроить поля выбранного набора')
                 dependencies = form.table('Зависимости',[('Поле','Поле'),('Тип','Тип зависимости'),('Правило','Идентификатор правила'),('ИмяПравила','Правило обмена'),('Состояние','Состояние'),('Диагностика','Пояснение')])
@@ -277,12 +278,14 @@ def generate():
                 columns += form.editable_table('Колонки',[(c,l,k,e) for c,l,k,e in [
                     ('Колонка','Колонка результата','string',False),('Тип','Тип и квалификаторы','string',False),('ПолеИсточника','Поле контракта','string',False),('ПолеПриемника','Поле приёмника','string',False),
                     ('Выгружать','Выгружать','boolean',False),('Искать','В ключах поиска','boolean',False),('Записывать','Записывать','boolean',False)]])
-                columns += form.field('Просмотр','Первые 20 строк; ограничение не сокращает исполнение запроса',readonly=True,multiline=True)
+                columns += form.field('ПояснениеПросмотра','Первые 20 строк; ограничение не сокращает исполнение запроса',readonly=True)
+                columns += form.table('ПросмотрСтрок', [])
                 columns += form.field('ЗаменаПривязокПодтверждена','Разрешаю исключить прежние привязки, отсутствующие в новом результате',kind='boolean')
                 identity = form.field('КолонкиИдентичности','Естественный ключ независимого регистра (колонки)')
                 identity += form.field('ТипНабора','Тип регистра из схемы приёмника')
-                identity += form.editable_table('ВиртуальныеСвязи',[('Поле','Поле набора','string',True),('Правило','Виртуальное правило','string',True),('Колонки','Упорядоченные колонки ключа через запятую','string',True)],rows=True)
-                pages = form.page('Запрос','1. Набор и запрос',query) + form.page('Параметры','2. Параметры',params) + form.page('КолонкиРезультата','3. Описание результата',columns) + form.page('Идентичность','4. Ключи и связи',identity)
+                identity += form.field('ПояснениеСвязей','Назначение виртуальных связей',readonly=True,multiline=True)
+                identity += form.editable_table('ВиртуальныеСвязи',[('Поле','Поле набора','string',True),('Правило','Правило связанного объекта','string',True),('Колонки','Колонка UUID','string',True)],rows=True)
+                pages = form.page('Запрос','1. Набор и запрос',query) + form.page('Параметры','2. Параметры',params) + form.page('КолонкиРезультата','3. Описание результата',columns) + form.page('Идентичность','Виртуальные связи',identity)
                 items = form.field('Статус','Диагностика',readonly=True,multiline=True) + form.pages('Шаги',pages) + form.button('Применить','Применить набор к черновику правила') + form.button('Отменить','Отмена')
                 content = form.xml(name,items); source = ROOT / 'src_next/forms/Набор.bsl'
             elif form_name == 'Арт_Параметр':
