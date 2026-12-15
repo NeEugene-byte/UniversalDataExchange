@@ -18,6 +18,8 @@ def verify(output, driver=None):
                 raise ValueError('Duplicate definition '+key)
             blocks[key] = (path,match[0])
     roots = {'прогнатьпродукт67','прогнатьзагрузкутест54','проверитьдоработкиэтап53','проверитьмножественныеправила53','проверитьобратнуюсвязь'}
+    if 'прогнатькоррекцию007' in blocks:
+        roots.add('прогнатькоррекцию007')
     forbidden = {'открытьформу','получитьформу','создатьформу','вопрос','предупреждение','показатьвопрос','показатьпредупреждение'}
     pending = list(roots); included = set(); violations = []
     while pending:

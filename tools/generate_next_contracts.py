@@ -13,6 +13,9 @@ def generate():
     schema['$defs']['rules']['properties']['revision']['minimum'] = 0
     schema['$defs']['manifest']['properties']['rulesRevision']['minimum'] = 0
     definitions = schema['$defs']
+    definitions['parameterType'] = copy.deepcopy(definitions['typeDescription'])
+    definitions['parameterType']['properties']['types']['minItems'] = 1
+    definitions['parameterType']['properties']['types']['maxItems'] = 1
     definitions['typeName']['pattern'] = definitions['typeName']['pattern'].replace('ПланСчетов', 'ПланВидовРасчета\\.[^.]+|ПланСчетов')
     definitions['metadataObject']['properties']['kind']['enum'].append('CalculationPlan')
     for collection in ('independentRecords', 'constants'):
@@ -22,7 +25,7 @@ def generate():
     definitions['fieldRule']['properties']['referenceRuleId'] = {'type':'string','pattern':'^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'}
     for binding in definitions['binding']['oneOf']:
         if 'commonName' not in binding.get('properties', {}):
-            binding['properties']['type'] = {'$ref': '#/$defs/typeDescription'}
+            binding['properties']['type'] = {'$ref': '#/$defs/parameterType'}
     definitions['rules']['properties']['formatVersion']['const'] = 2
     definitions['rules']['properties']['objectIdentityVersion'] = {'const': 2}
     definitions['fieldRule']['properties'].pop('codeNumberPolicy')
@@ -37,6 +40,7 @@ def generate():
     rule['properties']['identity']['oneOf'][2]['required'].remove('columns')
     rule['properties']['identity']['oneOf'].append({'type': 'object', 'properties': {'kind': {'const': 'naturalKey'}}, 'required': ['kind'], 'additionalProperties': False})
     parameter = definitions['commonParameter']
+    parameter['properties']['type'] = {'$ref': '#/$defs/parameterType'}
     for prop in ['mode', 'confidential']:
         parameter['properties'].pop(prop, None)
         if prop in parameter['required']:

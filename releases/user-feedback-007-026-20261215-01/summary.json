@@ -1,0 +1,376 @@
+{
+  "status": "PASS",
+  "stable": false,
+  "userAcceptance": "NOT RUN",
+  "baseCommit": "72149f259bdd9965d7f05f34d9394b7387602a56",
+  "productSha256": "baaf2def449ef1cb7eec009e6986df1bff9edbc90623567c4da143d0275c5128",
+  "platform": "8.3.27.2490 training",
+  "configuration": "own synthetic labs; ZUP 3.1.38.169 application tests NOT RUN",
+  "correction": {
+    "status": "PASS",
+    "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/correction007-20261215T183906175.txt",
+    "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-correction007-20261215T183906175.json",
+    "groups": [
+      "A01-A03",
+      "D01",
+      "E02",
+      "A04-A05",
+      "A03-missing",
+      "A03-invalid",
+      "A03-empty",
+      "A03-foreignRule",
+      "B01-B04",
+      "B03-B05",
+      "C01-NUMBER",
+      "C01-CODE",
+      "E03",
+      "D02-E01",
+      "F02-F03",
+      "F06",
+      "END"
+    ]
+  },
+  "registrar": {
+    "1": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-1-bc06e4ee-b5b8-47e6-83c9-d09b727c04ee.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-1-691905527f0f4da0af703a1524cac564.json"
+    },
+    "2": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-2-b3a9265f-ec26-4671-89d4-d7c551966469.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-2-87e0c92b4cf2440281b8821a1e1e1799.json"
+    },
+    "3": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-3-7994a54a-cc22-485d-81ed-ff9a15ffe605.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-3-29155eb0caf44f3a9dd9dec7d613cf7d.json"
+    },
+    "4": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-4-a371511b-27ad-457b-99be-51d7a9525008.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-4-3659ce58342741949d6efb1a6d59b9bd.json"
+    },
+    "5": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-5-e17b7fa5-c326-49f9-accf-86e0092d4194.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-5-981fd6e7d2614b8b9dbb8fffc231c661.json"
+    },
+    "6": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-6-43e2d0bc-14e1-4c42-a417-34987eda1b1b.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-6-8dbd6e5674c642009b03b9c997500833.json"
+    },
+    "7": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-7-7874bc11-dec4-4914-87a4-4da21e7c2e0f.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-7-7faf52a0413945079139e79732b07f15.json"
+    },
+    "8": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-8-336ee059-b149-40b5-996a-6076dc89c40b.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-8-efa4946a55734f59b8f690939892e8f0.json"
+    },
+    "9": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-9-5c7ac25e-f3cc-41bb-81d7-0b8c4ddb4adf.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-9-05c1b839b7bd436398266700eb803f2b.json"
+    },
+    "10": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-10-419f9e6f-375b-4c9e-8df3-f0c796f0993f.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-10-8b718894001844c3b8560b058617ba3a.json"
+    },
+    "11": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-11-bd29681b-b71f-49fc-b6c4-0a3ecbd378a3.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-11-17b101eead9c4cc6a71ee3a619aa26d1.json"
+    },
+    "12": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-12-983a5711-2a66-4a6f-bca6-5e5773f1a78d.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-12-c00d96bf0a4f4db0bb9790d8daa4e857.json"
+    },
+    "13": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-13-bb8d93ab-4d4a-4990-b2c9-35e4389ca11d.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-13-692d20bd68444f81bfddd7d50c489d56.json"
+    },
+    "14": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-14-ba17774a-b18f-4bc5-9573-14b233aa6cf5.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-14-da9a7ca9e5bb4507b4c2047ac87df1da.json"
+    },
+    "15": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-15-db28a62f-98a9-4a3f-b89d-4843fd7f734c.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-15-460c5cbe2a3549869cd274d09cbe4c3d.json"
+    },
+    "16": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-16-f5b8cfea-0a82-41b4-a9d4-b6897fc3e73e.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-16-4c105fb95fef4e73b7f30ed8b5e71316.json"
+    },
+    "17": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-17-854fee45-6125-45b0-a5f4-bd6cdeb454fe.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-17-c78bbd609aae4143bea4d4b09de8a56b.json"
+    },
+    "18": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-18-53ec1147-4257-4969-ada0-48df505bc77b.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-18-b1386c82ba1d4eac97e8244341680e39.json"
+    },
+    "19": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-19-444be709-75cc-40c0-b9a9-a2500342b0a8.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-19-59a1342d4e6a43219a40c0610e1727ff.json"
+    },
+    "20": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-20-0adf665e-5be3-4f5a-a1f9-7126c7a38729.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-20-2ac51fe52d9741f0b758c147bf6735db.json"
+    },
+    "21": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-21-c32fe7bf-cd5d-46c1-a4d4-8f212ce9afbe.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-21-6044a3128def41ad8112470c97124675.json"
+    },
+    "22": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-22-b635a6c8-7a74-41a1-b3ab-14650b427e85.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-22-76726ea19c32413e8c51a5739aa6bdc7.json"
+    },
+    "23": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-23-20315a9d-527d-43d8-9767-b05c2ee3979f.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-23-fa1292c7637a437195c0749a5cb45173.json"
+    },
+    "24": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-24-80928eb7-91df-4411-bffc-3896b6aa4780.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-24-c5a557bf37cc4d4f89994025966f4689.json"
+    },
+    "25": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-25-d0b9c68f-d14b-4291-ab26-de61a948fdcb.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-25-904ff553716f4633953d79777a48a3f3.json"
+    },
+    "26": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-26-c9f1775e-0711-40ac-a626-44da2e74dd28.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-26-ed957e5d146f4505b5429c63b08014f3.json"
+    },
+    "30": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-30-0557c09e-47e5-465d-b240-a052ea399742.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-30-74e4ebcd92c14f06b7b4d57c5202af0e.json"
+    },
+    "31": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-31-b64db443-230e-4ac5-afb2-e2b5439390b5.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-31-7986f53ab7fb40b0b7aa19b5d9fb97dc.json"
+    },
+    "32": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-32-db18c6e6-f7c7-41be-bfc0-9332cc4d1377.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-32-6ff5a92e873b421f825232b1d0ccbb13.json"
+    },
+    "33": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-33-09f1ddef-a5da-4344-9d65-384a24eece13.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-33-cf1e0bdaf48843e9b409e1da17e946f0.json"
+    },
+    "34": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-34-9a47a3d8-f3b4-418c-b0c4-bd9f33340e81.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-34-d39b5e8a3a2d4437b6aa98ec5106b367.json"
+    },
+    "36": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-36-2b9998c6-7f6b-47c6-af52-e4b5022150ac.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-36-e9716c0c8ecc4ab9abc289b3b30d7cd9.json"
+    },
+    "37": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-37-56c671bb-3788-4721-8a22-a7a7565e695d.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-37-126d428b023c4ab9afa10f434db55acf.json"
+    },
+    "39": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-39-cfe1061e-3fb6-40be-a107-e69c062bd11a.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-39-375db7a66f50456bb6c67c78b4d68148.json"
+    },
+    "44": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-20261215-01/runtime-product-44-97fe7a25-99cd-40da-acb3-4e9df211db75.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-20261215-01/binary-product-44-72da14a4f4814c74a7c3fe95d5588d3f.json"
+    },
+    "27": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/runtime-product-27-c413ba01-d975-49b0-bb41-48129597f761.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/binary-product-27-b9a1f0ea9b614e4c92f8b33f6320fccd.json"
+    },
+    "28": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/runtime-product-28-56405ef2-bab5-4c1e-b72c-eb8f29b526ab.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/binary-product-28-d4f6885b97d34da1bb84bb20ade6fb57.json"
+    },
+    "29": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/runtime-product-29-7ba1282c-918f-477e-8fed-efac315807f3.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/binary-product-29-4f14ac990581428c88e40aabc7a1c379.json"
+    },
+    "35": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/runtime-product-35-f2203f09-d981-4ccf-8043-8599e1b11888.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/binary-product-35-21402c2db5c44f38af110ca3c3cfd76f.json"
+    },
+    "38": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/runtime-product-38-273616e8-00c6-4d80-a8de-dde1954c036b.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/binary-product-38-a4724e303b8a42169180aa5eec22a129.json"
+    },
+    "41": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/runtime-product-41-f7951e80-d8c9-4b1f-a1c8-964d1c74c88b.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/binary-product-41-50b22e3a509546b2a89cb773abe8a971.json"
+    },
+    "42": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/runtime-product-42-e0ece6d9-6540-4894-bcb6-409fdea53bfe.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/binary-product-42-a06192602e4546409b3239bea093712c.json"
+    },
+    "43": {
+      "status": "PASS",
+      "protocol": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/runtime-product-43-fcaf8ef2-2b6b-4479-aaa5-70cef0ad66ce.txt",
+      "fingerprint": "evidence/stage6-7-registrar-feedback007-refs-20261215-01/binary-product-43-c8b7544e4baf461b95f8c68743ec4dc1.json"
+    }
+  },
+  "regression": {
+    "status": "PASS",
+    "groups": 27,
+    "path": "evidence/feedback-run-e24f264d-58ed-4a7e-8506-bcbdb220dda8"
+  },
+  "stage53": {
+    "status": "PASS",
+    "groups": 7,
+    "path": "evidence/stage53-tests-540241af-684f-49e1-b6e4-deb1d66ebecd"
+  },
+  "destinations": {
+    "status": "PASS",
+    "groups": 18,
+    "path": "evidence/stage53-destinations-8c10587b-1051-4118-9e17-5a4f097df807"
+  },
+  "loading": {
+    "status": "PASS",
+    "path": "evidence/loading-feedback007-20261215-01"
+  },
+  "compile": {
+    "status": "PASS",
+    "exactAuthoredModules": {
+      "src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl": true,
+      "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_ВыборОбъекта/Ext/Form/Module.bsl": true,
+      "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Значение/Ext/Form/Module.bsl": true,
+      "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form/Module.bsl": true,
+      "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Набор/Ext/Form/Module.bsl": true,
+      "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_ОбщиеПараметры/Ext/Form/Module.bsl": true,
+      "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Параметр/Ext/Form/Module.bsl": true,
+      "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_СписокЗначений/Ext/Form/Module.bsl": true,
+      "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl": true
+    },
+    "formsOpened": false
+  },
+  "roundtrip": {
+    "status": "PASS",
+    "verification": "build/next/stage53-roundtrip-99e1726b877b4bdaa5a6ae3d243d1d46/verification.json"
+  },
+  "static": {
+    "passed": true,
+    "baseline": "72149f259bdd9965d7f05f34d9394b7387602a56",
+    "checks": {
+      "historical_sources_schemas_deliveries_unchanged": true,
+      "head_matches": true,
+      "handlers_exist": true,
+      "literal_form_elements_exist": true,
+      "ordinary_refresh_has_no_static_validation": true,
+      "show_has_no_validation": true,
+      "wizard_refresh_is_partial": true,
+      "full_export_gate_retained": true,
+      "parameter_one_type_only": true,
+      "field_compound_types_retained": true,
+      "compact_parameter_no_pages": true,
+      "manifest_matches_canonical": true,
+      "001_activation_guard_preserved": true,
+      "P12_preserved": true,
+      "A06_A14_preserved": true
+    },
+    "protectedFiles": 103,
+    "protectedDifferences": [],
+    "missingElements": {
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_ВыборОбъекта\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_Значение\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_МастерПравила\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_Набор\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_ОбщиеПараметры\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_Параметр\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_СписокЗначений\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_Форма\\Ext\\Form.xml": []
+    },
+    "missingHandlers": {
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_ВыборОбъекта\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_Значение\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_МастерПравила\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_Набор\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_ОбщиеПараметры\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_Параметр\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_СписокЗначений\\Ext\\Form.xml": [],
+      "src_next\\epf\\Арт_ПроектОбменаДанными\\Forms\\Арт_Форма\\Ext\\Form.xml": []
+    },
+    "productSha256": "baaf2def449ef1cb7eec009e6986df1bff9edbc90623567c4da143d0275c5128",
+    "uiStatus": "NOT RUN"
+  },
+  "performance": {
+    "status": "PASS",
+    "beforeMilliseconds": [
+      5382,
+      5362,
+      5421
+    ],
+    "afterMilliseconds": [
+      1714,
+      1745,
+      1746
+    ],
+    "beforeMedian": 5382,
+    "afterMedian": 1745,
+    "scope": "same 100 rules; baseline static validation + projection versus new projection; not UI latency",
+    "uiMeasurement": "NOT RUN"
+  },
+  "restrictions": {
+    "A05": {
+      "status": "BLOCKED",
+      "reason": "Historical training-platform concurrency limitation; no new two-session test"
+    },
+    "P12": {
+      "status": "BLOCKED",
+      "reason": "Compound accumulation-set clearing guard retained; unsafe native Test=40 NOT RUN"
+    },
+    "UI": {
+      "status": "NOT RUN",
+      "reason": "User prohibits automated window testing"
+    },
+    "ZUP": {
+      "status": "NOT RUN",
+      "reason": "No real user databases modified; application calculation requires manual acceptance"
+    },
+    "uiRuntimeCounters": {
+      "status": "NOT RUN",
+      "reason": "No running forms; static call graph only"
+    }
+  },
+  "independentPackages": {
+    "count": 359,
+    "scope": "CRC, SHA256, schema, XML and internal identities; does not imply successful application load for semantic-negative test inputs"
+  }
+}

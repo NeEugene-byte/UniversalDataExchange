@@ -504,7 +504,7 @@
               "$ref": "#/$defs/value"
             },
             "type": {
-              "$ref": "#/$defs/typeDescription"
+              "$ref": "#/$defs/parameterType"
             }
           },
           "required": [
@@ -522,7 +522,7 @@
               }
             },
             "type": {
-              "$ref": "#/$defs/typeDescription"
+              "$ref": "#/$defs/parameterType"
             }
           },
           "required": [
@@ -1074,7 +1074,7 @@
           "maxLength": 250
         },
         "type": {
-          "$ref": "#/$defs/typeDescription"
+          "$ref": "#/$defs/parameterType"
         },
         "value": {
           "$ref": "#/$defs/value"
@@ -1983,6 +1983,116 @@
         "rulesId",
         "rulesRevision",
         "files"
+      ],
+      "additionalProperties": false
+    },
+    "parameterType": {
+      "type": "object",
+      "properties": {
+        "types": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/typeName"
+          },
+          "minItems": 1,
+          "maxItems": 1
+        },
+        "number": {
+          "type": "object",
+          "properties": {
+            "digits": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 38
+            },
+            "scale": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 38
+            },
+            "sign": {
+              "type": "string",
+              "enum": [
+                "any",
+                "nonnegative"
+              ]
+            }
+          },
+          "required": [
+            "digits",
+            "scale",
+            "sign"
+          ],
+          "additionalProperties": false
+        },
+        "string": {
+          "type": "object",
+          "properties": {
+            "length": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2147483647
+            },
+            "lengthKind": {
+              "type": "string",
+              "enum": [
+                "variable",
+                "fixed"
+              ]
+            }
+          },
+          "required": [
+            "length",
+            "lengthKind"
+          ],
+          "additionalProperties": false
+        },
+        "date": {
+          "type": "object",
+          "properties": {
+            "part": {
+              "type": "string",
+              "enum": [
+                "dateTime",
+                "date",
+                "time"
+              ]
+            }
+          },
+          "required": [
+            "part"
+          ],
+          "additionalProperties": false
+        },
+        "binary": {
+          "type": "object",
+          "properties": {
+            "length": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2147483647
+            },
+            "lengthKind": {
+              "type": "string",
+              "enum": [
+                "variable",
+                "fixed"
+              ]
+            }
+          },
+          "required": [
+            "length",
+            "lengthKind"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "types",
+        "number",
+        "string",
+        "date",
+        "binary"
       ],
       "additionalProperties": false
     }

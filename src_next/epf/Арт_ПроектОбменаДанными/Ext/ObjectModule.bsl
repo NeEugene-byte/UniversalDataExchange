@@ -1,7 +1,7 @@
 ﻿Перем КэшСхемыКонтрактов;
 Функция ВстроеннаяСхемаКонтрактов()
 Если КэшСхемыКонтрактов = Неопределено Тогда
-КэшСхемыКонтрактов = ЗначениеИзJSON("{""$schema"":""https://json-schema.org/draft/2020-12/schema"",""$id"":""urn:ude-next:contracts:v2"",""$defs"":{""typeName"":{""type"":""string"",""minLength"":1,""maxLength"":250,""pattern"":""^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|SystemEnum\\.ВидДвиженияНакопления|Справочник\\.[^.]+|Документ\\.[^.]+|ПланВидовХарактеристик\\.[^.]+|ПланВидовРасчета\\.[^.]+|ПланСчетов\\.[^.]+|Перечисление\\.[^.]+)$""},""typeDescription"":{""type"":""object"",""properties"":{""types"":{""type"":""array"",""items"":{""$ref"":""#/$defs/typeName""}},""number"":{""type"":""object"",""properties"":{""digits"":{""type"":""integer"",""minimum"":0,""maximum"":38},""scale"":{""type"":""integer"",""minimum"":0,""maximum"":38},""sign"":{""type"":""string"",""enum"":[""any"",""nonnegative""]}},""required"":[""digits"",""scale"",""sign""],""additionalProperties"":false},""string"":{""type"":""object"",""properties"":{""length"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""lengthKind"":{""type"":""string"",""enum"":[""variable"",""fixed""]}},""required"":[""length"",""lengthKind""],""additionalProperties"":false},""date"":{""type"":""object"",""properties"":{""part"":{""type"":""string"",""enum"":[""dateTime"",""date"",""time""]}},""required"":[""part""],""additionalProperties"":false},""binary"":{""type"":""object"",""properties"":{""length"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""lengthKind"":{""type"":""string"",""enum"":[""variable"",""fixed""]}},""required"":[""length"",""lengthKind""],""additionalProperties"":false}},""required"":[""types"",""number"",""string"",""date"",""binary""],""additionalProperties"":false},""referenceIdentity"":{""oneOf"":[{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""type"",""uuid""],""additionalProperties"":false}]},""value"":{""oneOf"":[{""type"":""object"",""properties"":{""kind"":{""const"":""Undefined""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Null""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""String""},""value"":{""type"":""string"",""maxLength"":1000000}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Boolean""},""value"":{""type"":""boolean""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Number""},""value"":{""type"":""string"",""pattern"":""^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$"",""maxLength"":1000000}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Date""},""value"":{""type"":""string"",""pattern"":""^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}$""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""UUID""},""value"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""SystemEnum""},""type"":{""const"":""SystemEnum.ВидДвиженияНакопления""},""name"":{""type"":""string"",""enum"":[""receipt"",""expense""]}},""required"":[""kind"",""type"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""EmptyRef""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Ref""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type"",""uuid""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Enum""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Type""},""name"":{""$ref"":""#/$defs/typeName""}},""required"":[""kind"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""TypeDescription""},""description"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""kind"",""description""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Binary""},""value"":{""type"":""string"",""pattern"":""^([A-Za-z0-9+/]{4})*([A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$"",""maxLength"":1400000}},""required"":[""kind"",""value""],""additionalProperties"":false}]},""profile"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""participantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""name"":{""type"":""string"",""minLength"":1,""maxLength"":150}},""required"":[""formatVersion"",""participantId"",""name""],""additionalProperties"":false},""fieldRule"":{""type"":""object"",""properties"":{""source"":{""type"":""string"",""minLength"":1,""maxLength"":250},""target"":{""type"":""string"",""minLength"":1,""maxLength"":250},""export"":{""type"":""boolean""},""search"":{""type"":""boolean""},""write"":{""type"":""boolean""},""emptyPolicy"":{""type"":""string"",""enum"":[""keep"",""clear""]},""referenceRuleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""source"",""target"",""export"",""write""],""additionalProperties"":false},""binding"":{""oneOf"":[{""type"":""object"",""properties"":{""commonName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""commonName""],""additionalProperties"":false},{""type"":""object"",""properties"":{""literal"":{""$ref"":""#/$defs/value""},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""literal""],""additionalProperties"":false},{""type"":""object"",""properties"":{""literals"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""literals""],""additionalProperties"":false}]},""filter"":{""type"":""object"",""properties"":{""field"":{""type"":""string"",""minLength"":1,""maxLength"":250},""operator"":{""type"":""string"",""enum"":[""equal"",""notEqual"",""in"",""greater"",""less"",""greaterOrEqual"",""lessOrEqual""]},""values"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""},""minItems"":0},""commonName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""field"",""operator""],""additionalProperties"":false},""dataset"":{""oneOf"":[{""type"":""object"",""properties"":{""role"":{""const"":""header""},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""provider"":{""type"":""string"",""enum"":[""auto"",""query""]},""queryText"":{""type"":""string"",""maxLength"":1000000},""parameterBindings"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/binding""}},""resultIndex"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""columnMappings"":{""type"":""object"",""additionalProperties"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""ownerKeyColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""orderColumn"":{""type"":""string"",""minLength"":1,""maxLength"":250},""completeness"":{""type"":""string"",""enum"":[""complete"",""absent"",""requiresConfirmation""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""objectType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""confirmedComplete"":{""type"":""boolean""},""referenceMappings"":{""type"":""object"",""additionalProperties"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""column"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""ruleId"",""column""],""additionalProperties"":false}},""sourceName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""},""maxItems"":10000},""resultDescription"":{""type"":""object"",""properties"":{""signature"":{""type"":""string"",""pattern"":""^[a-f0-9]{64}$""},""columns"":{""type"":""array"",""maxItems"":10000,""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""name"",""type""],""additionalProperties"":false}}},""required"":[""signature"",""columns""],""additionalProperties"":false}},""required"":[""role"",""name"",""provider"",""completeness""],""additionalProperties"":false},{""type"":""object"",""properties"":{""role"":{""type"":""string"",""enum"":[""tablePart"",""registerSet"",""independentRegister"",""constant""]},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""provider"":{""type"":""string"",""enum"":[""auto"",""query""]},""queryText"":{""type"":""string"",""maxLength"":1000000},""parameterBindings"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/binding""}},""resultIndex"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""columnMappings"":{""type"":""object"",""additionalProperties"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""identityColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""ownerKeyColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""orderColumn"":{""type"":""string"",""minLength"":1,""maxLength"":250},""completeness"":{""type"":""string"",""enum"":[""complete"",""absent"",""requiresConfirmation""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""objectType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""confirmedComplete"":{""type"":""boolean""},""referenceMappings"":{""type"":""object"",""additionalProperties"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""column"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""ruleId"",""column""],""additionalProperties"":false}},""sourceName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""},""maxItems"":10000},""resultDescription"":{""type"":""object"",""properties"":{""signature"":{""type"":""string"",""pattern"":""^[a-f0-9]{64}$""},""columns"":{""type"":""array"",""maxItems"":10000,""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""name"",""type""],""additionalProperties"":false}}},""required"":[""signature"",""columns""],""additionalProperties"":false}},""required"":[""role"",""name"",""provider"",""completeness""],""additionalProperties"":false}]},""objectRule"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""sourceType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""identity"":{""oneOf"":[{""type"":""object"",""properties"":{""kind"":{""const"":""constant""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""sourceReference""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""virtual""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""naturalKey""}},""required"":[""kind""],""additionalProperties"":false}]},""selection"":{""type"":""string"",""enum"":[""explicit"",""fullDependency""]},""writeMode"":{""type"":""string"",""enum"":[""createOrUpdate"",""createOnly"",""updateOnly"",""matchOnly"",""fillEmpty"",""skip""]},""preserveSourceUuid"":{""type"":""boolean""},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""}},""matchKeys"":{""type"":""array"",""items"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250},""minItems"":1}},""datasets"":{""type"":""array"",""items"":{""$ref"":""#/$defs/dataset""},""minItems"":1},""tablePartMode"":{""type"":""string"",""enum"":[""keep"",""replace""]},""allowPartialReplacement"":{""type"":""boolean""},""documentMode"":{""type"":""string"",""enum"":[""writeOnly"",""post"",""readyRecords""]},""allowAccountStructureChange"":{""type"":""boolean""},""codeNumberPolicy"":{""type"":""string"",""enum"":[""preserve"",""generate""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""useExchangeLoading"":{""type"":""boolean""}},""required"":[""ruleId"",""targetType"",""identity"",""selection"",""writeMode"",""preserveSourceUuid"",""fields"",""matchKeys"",""datasets""],""additionalProperties"":false},""commonParameter"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""},""value"":{""$ref"":""#/$defs/value""},""values"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}},""description"":{""type"":""string"",""maxLength"":1000000}},""required"":[""name"",""type""],""additionalProperties"":false},""rules"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":2},""rulesId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""revision"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""commonParameters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/commonParameter""}},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/objectRule""}},""metadataMappings"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""source"":{""type"":""string"",""minLength"":1,""maxLength"":250},""target"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""source"",""target""],""additionalProperties"":false}},""enumMappings"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""sourceType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""sourceValue"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetValue"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""sourceType"",""sourceValue"",""targetType"",""targetValue""],""additionalProperties"":false}},""parameterSnapshot"":{""type"":""object"",""additionalProperties"":{""oneOf"":[{""$ref"":""#/$defs/value""},{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}}]}},""targetSchema"":{""$ref"":""#/$defs/metadata""},""objectIdentityVersion"":{""const"":2}},""required"":[""formatVersion"",""rulesId"",""revision"",""sourceParticipantId"",""targetParticipantId"",""commonParameters"",""objects""],""additionalProperties"":false},""mappingEntry"":{""type"":""object"",""properties"":{""source"":{""$ref"":""#/$defs/referenceIdentity""},""target"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""type"",""uuid""],""additionalProperties"":false},""method"":{""type"":""string"",""enum"":[""manual"",""savedMapping"",""predefined"",""uuid"",""businessKey"",""created""]},""lastPackageId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""source"",""target"",""method"",""lastPackageId""],""additionalProperties"":false},""mappings"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""revision"":{""type"":""integer"",""minimum"":1,""maximum"":2147483647},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""entries"":{""type"":""array"",""items"":{""$ref"":""#/$defs/mappingEntry""}}},""required"":[""formatVersion"",""revision"",""sourceParticipantId"",""targetParticipantId"",""entries""],""additionalProperties"":false},""fieldDescription"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""},""standard"":{""type"":""boolean""},""readOnly"":{""type"":""boolean""},""required"":{""type"":""boolean""}},""required"":[""name"",""type"",""standard"",""readOnly"",""required""],""additionalProperties"":false},""metadataObject"":{""type"":""object"",""properties"":{""kind"":{""type"":""string"",""enum"":[""Catalog"",""Document"",""Constant"",""Enum"",""CharacteristicPlan"",""AccountPlan"",""InformationRegister"",""AccumulationRegister"",""AccountingRegister"",""CalculationPlan""]},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldDescription""}},""tableParts"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldDescription""}}},""required"":[""name"",""fields""],""additionalProperties"":false}},""ownerTypes"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""hierarchy"":{""type"":""string"",""enum"":[""none"",""items"",""groups""]},""predefined"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""enumValues"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""recorders"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""periodicity"":{""type"":""string"",""minLength"":1,""maxLength"":250},""keyFields"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""specialProperties"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""contractOrigin"":{""type"":""string"",""enum"":[""actualSource"",""importedTarget"",""manualTarget""]}},""required"":[""kind"",""name"",""fields"",""tableParts"",""ownerTypes"",""hierarchy"",""predefined"",""recorders"",""keyFields"",""specialProperties"",""contractOrigin""],""additionalProperties"":false},""metadata"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""participantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""configuration"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""maxLength"":1000000},""version"":{""type"":""string"",""maxLength"":1000000},""platform"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""name"",""version"",""platform""],""additionalProperties"":false},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/metadataObject""}}},""required"":[""formatVersion"",""participantId"",""configuration"",""objects""],""additionalProperties"":false},""references"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""entries"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""identity"":{""$ref"":""#/$defs/referenceIdentity""},""presentation"":{""type"":""string"",""maxLength"":1000000},""searchFields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""identity"",""presentation"",""searchFields""],""additionalProperties"":false}}},""required"":[""formatVersion"",""entries""],""additionalProperties"":false},""tablePart"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""complete"":{""type"":""boolean""},""rows"":{""type"":""array"",""items"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}}}},""required"":[""name"",""complete"",""rows""],""additionalProperties"":false},""typedFields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""subcontoPair"":{""type"":""object"",""properties"":{""kind"":{""$ref"":""#/$defs/value""},""value"":{""$ref"":""#/$defs/value""}},""required"":[""kind"",""value""],""additionalProperties"":false},""accountingAnalytics"":{""oneOf"":[{""type"":""object"",""properties"":{""mode"":{""const"":""correspondent""},""debit"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}},""credit"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}}},""required"":[""mode"",""debit"",""credit""],""additionalProperties"":false},{""type"":""object"",""properties"":{""mode"":{""const"":""single""},""single"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}}},""required"":[""mode"",""single""],""additionalProperties"":false}]},""registerRow"":{""type"":""object"",""properties"":{""fields"":{""$ref"":""#/$defs/typedFields""},""analytics"":{""$ref"":""#/$defs/accountingAnalytics""}},""required"":[""fields""],""additionalProperties"":false},""dataObject"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""id"":{""$ref"":""#/$defs/referenceIdentity""},""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""fields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""tableParts"":{""type"":""array"",""items"":{""$ref"":""#/$defs/tablePart""}},""specialProperties"":{""$ref"":""#/$defs/typedFields""},""subcontoKinds"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""kind"":{""$ref"":""#/$defs/value""},""properties"":{""$ref"":""#/$defs/typedFields""}},""required"":[""kind"",""properties""],""additionalProperties"":false}},""registerSetIds"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}}},""required"":[""type"",""id"",""ruleId"",""fields"",""tableParts"",""registerSetIds""],""additionalProperties"":false},""registerSet"":{""type"":""object"",""properties"":{""id"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""owner"":{""$ref"":""#/$defs/referenceIdentity""},""complete"":{""type"":""boolean""},""rows"":{""type"":""array"",""items"":{""$ref"":""#/$defs/registerRow""}}},""required"":[""id"",""type"",""owner"",""complete"",""rows""],""additionalProperties"":false},""data"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/dataObject""}},""registerSets"":{""type"":""array"",""items"":{""$ref"":""#/$defs/registerSet""}},""independentRecords"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""key"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""fields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""type"",""key"",""fields""],""additionalProperties"":false}},""constants"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""value"":{""$ref"":""#/$defs/value""},""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""type"",""value""],""additionalProperties"":false}}},""required"":[""formatVersion"",""objects"",""registerSets"",""independentRecords"",""constants""],""additionalProperties"":false},""manifest"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":2},""packageId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""createdAt"":{""type"":""string"",""pattern"":""^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$""},""configuration"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""maxLength"":1000000},""version"":{""type"":""string"",""maxLength"":1000000},""platform"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""name"",""version"",""platform""],""additionalProperties"":false},""rulesId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""rulesRevision"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""files"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""size"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""records"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""sha256"":{""type"":""string"",""pattern"":""^[0-9a-f]{64}$""}},""required"":[""name"",""size"",""records"",""sha256""],""additionalProperties"":false},""minItems"":4}},""required"":[""formatVersion"",""packageId"",""sourceParticipantId"",""targetParticipantId"",""createdAt"",""configuration"",""rulesId"",""rulesRevision"",""files""],""additionalProperties"":false}}}");
+КэшСхемыКонтрактов = ЗначениеИзJSON("{""$schema"":""https://json-schema.org/draft/2020-12/schema"",""$id"":""urn:ude-next:contracts:v2"",""$defs"":{""typeName"":{""type"":""string"",""minLength"":1,""maxLength"":250,""pattern"":""^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|SystemEnum\\.ВидДвиженияНакопления|Справочник\\.[^.]+|Документ\\.[^.]+|ПланВидовХарактеристик\\.[^.]+|ПланВидовРасчета\\.[^.]+|ПланСчетов\\.[^.]+|Перечисление\\.[^.]+)$""},""typeDescription"":{""type"":""object"",""properties"":{""types"":{""type"":""array"",""items"":{""$ref"":""#/$defs/typeName""}},""number"":{""type"":""object"",""properties"":{""digits"":{""type"":""integer"",""minimum"":0,""maximum"":38},""scale"":{""type"":""integer"",""minimum"":0,""maximum"":38},""sign"":{""type"":""string"",""enum"":[""any"",""nonnegative""]}},""required"":[""digits"",""scale"",""sign""],""additionalProperties"":false},""string"":{""type"":""object"",""properties"":{""length"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""lengthKind"":{""type"":""string"",""enum"":[""variable"",""fixed""]}},""required"":[""length"",""lengthKind""],""additionalProperties"":false},""date"":{""type"":""object"",""properties"":{""part"":{""type"":""string"",""enum"":[""dateTime"",""date"",""time""]}},""required"":[""part""],""additionalProperties"":false},""binary"":{""type"":""object"",""properties"":{""length"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""lengthKind"":{""type"":""string"",""enum"":[""variable"",""fixed""]}},""required"":[""length"",""lengthKind""],""additionalProperties"":false}},""required"":[""types"",""number"",""string"",""date"",""binary""],""additionalProperties"":false},""referenceIdentity"":{""oneOf"":[{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""type"",""uuid""],""additionalProperties"":false}]},""value"":{""oneOf"":[{""type"":""object"",""properties"":{""kind"":{""const"":""Undefined""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Null""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""String""},""value"":{""type"":""string"",""maxLength"":1000000}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Boolean""},""value"":{""type"":""boolean""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Number""},""value"":{""type"":""string"",""pattern"":""^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$"",""maxLength"":1000000}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Date""},""value"":{""type"":""string"",""pattern"":""^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}$""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""UUID""},""value"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""SystemEnum""},""type"":{""const"":""SystemEnum.ВидДвиженияНакопления""},""name"":{""type"":""string"",""enum"":[""receipt"",""expense""]}},""required"":[""kind"",""type"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""EmptyRef""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Ref""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type"",""uuid""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Enum""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Type""},""name"":{""$ref"":""#/$defs/typeName""}},""required"":[""kind"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""TypeDescription""},""description"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""kind"",""description""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Binary""},""value"":{""type"":""string"",""pattern"":""^([A-Za-z0-9+/]{4})*([A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$"",""maxLength"":1400000}},""required"":[""kind"",""value""],""additionalProperties"":false}]},""profile"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""participantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""name"":{""type"":""string"",""minLength"":1,""maxLength"":150}},""required"":[""formatVersion"",""participantId"",""name""],""additionalProperties"":false},""fieldRule"":{""type"":""object"",""properties"":{""source"":{""type"":""string"",""minLength"":1,""maxLength"":250},""target"":{""type"":""string"",""minLength"":1,""maxLength"":250},""export"":{""type"":""boolean""},""search"":{""type"":""boolean""},""write"":{""type"":""boolean""},""emptyPolicy"":{""type"":""string"",""enum"":[""keep"",""clear""]},""referenceRuleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""source"",""target"",""export"",""write""],""additionalProperties"":false},""binding"":{""oneOf"":[{""type"":""object"",""properties"":{""commonName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""commonName""],""additionalProperties"":false},{""type"":""object"",""properties"":{""literal"":{""$ref"":""#/$defs/value""},""type"":{""$ref"":""#/$defs/parameterType""}},""required"":[""literal""],""additionalProperties"":false},{""type"":""object"",""properties"":{""literals"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}},""type"":{""$ref"":""#/$defs/parameterType""}},""required"":[""literals""],""additionalProperties"":false}]},""filter"":{""type"":""object"",""properties"":{""field"":{""type"":""string"",""minLength"":1,""maxLength"":250},""operator"":{""type"":""string"",""enum"":[""equal"",""notEqual"",""in"",""greater"",""less"",""greaterOrEqual"",""lessOrEqual""]},""values"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""},""minItems"":0},""commonName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""field"",""operator""],""additionalProperties"":false},""dataset"":{""oneOf"":[{""type"":""object"",""properties"":{""role"":{""const"":""header""},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""provider"":{""type"":""string"",""enum"":[""auto"",""query""]},""queryText"":{""type"":""string"",""maxLength"":1000000},""parameterBindings"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/binding""}},""resultIndex"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""columnMappings"":{""type"":""object"",""additionalProperties"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""ownerKeyColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""orderColumn"":{""type"":""string"",""minLength"":1,""maxLength"":250},""completeness"":{""type"":""string"",""enum"":[""complete"",""absent"",""requiresConfirmation""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""objectType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""confirmedComplete"":{""type"":""boolean""},""referenceMappings"":{""type"":""object"",""additionalProperties"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""column"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""ruleId"",""column""],""additionalProperties"":false}},""sourceName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""},""maxItems"":10000},""resultDescription"":{""type"":""object"",""properties"":{""signature"":{""type"":""string"",""pattern"":""^[a-f0-9]{64}$""},""columns"":{""type"":""array"",""maxItems"":10000,""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""name"",""type""],""additionalProperties"":false}}},""required"":[""signature"",""columns""],""additionalProperties"":false}},""required"":[""role"",""name"",""provider"",""completeness""],""additionalProperties"":false},{""type"":""object"",""properties"":{""role"":{""type"":""string"",""enum"":[""tablePart"",""registerSet"",""independentRegister"",""constant""]},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""provider"":{""type"":""string"",""enum"":[""auto"",""query""]},""queryText"":{""type"":""string"",""maxLength"":1000000},""parameterBindings"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/binding""}},""resultIndex"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""columnMappings"":{""type"":""object"",""additionalProperties"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""identityColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""ownerKeyColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""orderColumn"":{""type"":""string"",""minLength"":1,""maxLength"":250},""completeness"":{""type"":""string"",""enum"":[""complete"",""absent"",""requiresConfirmation""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""objectType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""confirmedComplete"":{""type"":""boolean""},""referenceMappings"":{""type"":""object"",""additionalProperties"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""column"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""ruleId"",""column""],""additionalProperties"":false}},""sourceName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""},""maxItems"":10000},""resultDescription"":{""type"":""object"",""properties"":{""signature"":{""type"":""string"",""pattern"":""^[a-f0-9]{64}$""},""columns"":{""type"":""array"",""maxItems"":10000,""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""name"",""type""],""additionalProperties"":false}}},""required"":[""signature"",""columns""],""additionalProperties"":false}},""required"":[""role"",""name"",""provider"",""completeness""],""additionalProperties"":false}]},""objectRule"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""sourceType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""identity"":{""oneOf"":[{""type"":""object"",""properties"":{""kind"":{""const"":""constant""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""sourceReference""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""virtual""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""naturalKey""}},""required"":[""kind""],""additionalProperties"":false}]},""selection"":{""type"":""string"",""enum"":[""explicit"",""fullDependency""]},""writeMode"":{""type"":""string"",""enum"":[""createOrUpdate"",""createOnly"",""updateOnly"",""matchOnly"",""fillEmpty"",""skip""]},""preserveSourceUuid"":{""type"":""boolean""},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""}},""matchKeys"":{""type"":""array"",""items"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250},""minItems"":1}},""datasets"":{""type"":""array"",""items"":{""$ref"":""#/$defs/dataset""},""minItems"":1},""tablePartMode"":{""type"":""string"",""enum"":[""keep"",""replace""]},""allowPartialReplacement"":{""type"":""boolean""},""documentMode"":{""type"":""string"",""enum"":[""writeOnly"",""post"",""readyRecords""]},""allowAccountStructureChange"":{""type"":""boolean""},""codeNumberPolicy"":{""type"":""string"",""enum"":[""preserve"",""generate""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""useExchangeLoading"":{""type"":""boolean""}},""required"":[""ruleId"",""targetType"",""identity"",""selection"",""writeMode"",""preserveSourceUuid"",""fields"",""matchKeys"",""datasets""],""additionalProperties"":false},""commonParameter"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/parameterType""},""value"":{""$ref"":""#/$defs/value""},""values"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}},""description"":{""type"":""string"",""maxLength"":1000000}},""required"":[""name"",""type""],""additionalProperties"":false},""rules"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":2},""rulesId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""revision"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""commonParameters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/commonParameter""}},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/objectRule""}},""metadataMappings"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""source"":{""type"":""string"",""minLength"":1,""maxLength"":250},""target"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""source"",""target""],""additionalProperties"":false}},""enumMappings"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""sourceType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""sourceValue"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetValue"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""sourceType"",""sourceValue"",""targetType"",""targetValue""],""additionalProperties"":false}},""parameterSnapshot"":{""type"":""object"",""additionalProperties"":{""oneOf"":[{""$ref"":""#/$defs/value""},{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}}]}},""targetSchema"":{""$ref"":""#/$defs/metadata""},""objectIdentityVersion"":{""const"":2}},""required"":[""formatVersion"",""rulesId"",""revision"",""sourceParticipantId"",""targetParticipantId"",""commonParameters"",""objects""],""additionalProperties"":false},""mappingEntry"":{""type"":""object"",""properties"":{""source"":{""$ref"":""#/$defs/referenceIdentity""},""target"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""type"",""uuid""],""additionalProperties"":false},""method"":{""type"":""string"",""enum"":[""manual"",""savedMapping"",""predefined"",""uuid"",""businessKey"",""created""]},""lastPackageId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""source"",""target"",""method"",""lastPackageId""],""additionalProperties"":false},""mappings"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""revision"":{""type"":""integer"",""minimum"":1,""maximum"":2147483647},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""entries"":{""type"":""array"",""items"":{""$ref"":""#/$defs/mappingEntry""}}},""required"":[""formatVersion"",""revision"",""sourceParticipantId"",""targetParticipantId"",""entries""],""additionalProperties"":false},""fieldDescription"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""},""standard"":{""type"":""boolean""},""readOnly"":{""type"":""boolean""},""required"":{""type"":""boolean""}},""required"":[""name"",""type"",""standard"",""readOnly"",""required""],""additionalProperties"":false},""metadataObject"":{""type"":""object"",""properties"":{""kind"":{""type"":""string"",""enum"":[""Catalog"",""Document"",""Constant"",""Enum"",""CharacteristicPlan"",""AccountPlan"",""InformationRegister"",""AccumulationRegister"",""AccountingRegister"",""CalculationPlan""]},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldDescription""}},""tableParts"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldDescription""}}},""required"":[""name"",""fields""],""additionalProperties"":false}},""ownerTypes"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""hierarchy"":{""type"":""string"",""enum"":[""none"",""items"",""groups""]},""predefined"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""enumValues"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""recorders"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""periodicity"":{""type"":""string"",""minLength"":1,""maxLength"":250},""keyFields"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""specialProperties"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""contractOrigin"":{""type"":""string"",""enum"":[""actualSource"",""importedTarget"",""manualTarget""]}},""required"":[""kind"",""name"",""fields"",""tableParts"",""ownerTypes"",""hierarchy"",""predefined"",""recorders"",""keyFields"",""specialProperties"",""contractOrigin""],""additionalProperties"":false},""metadata"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""participantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""configuration"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""maxLength"":1000000},""version"":{""type"":""string"",""maxLength"":1000000},""platform"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""name"",""version"",""platform""],""additionalProperties"":false},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/metadataObject""}}},""required"":[""formatVersion"",""participantId"",""configuration"",""objects""],""additionalProperties"":false},""references"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""entries"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""identity"":{""$ref"":""#/$defs/referenceIdentity""},""presentation"":{""type"":""string"",""maxLength"":1000000},""searchFields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""identity"",""presentation"",""searchFields""],""additionalProperties"":false}}},""required"":[""formatVersion"",""entries""],""additionalProperties"":false},""tablePart"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""complete"":{""type"":""boolean""},""rows"":{""type"":""array"",""items"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}}}},""required"":[""name"",""complete"",""rows""],""additionalProperties"":false},""typedFields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""subcontoPair"":{""type"":""object"",""properties"":{""kind"":{""$ref"":""#/$defs/value""},""value"":{""$ref"":""#/$defs/value""}},""required"":[""kind"",""value""],""additionalProperties"":false},""accountingAnalytics"":{""oneOf"":[{""type"":""object"",""properties"":{""mode"":{""const"":""correspondent""},""debit"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}},""credit"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}}},""required"":[""mode"",""debit"",""credit""],""additionalProperties"":false},{""type"":""object"",""properties"":{""mode"":{""const"":""single""},""single"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}}},""required"":[""mode"",""single""],""additionalProperties"":false}]},""registerRow"":{""type"":""object"",""properties"":{""fields"":{""$ref"":""#/$defs/typedFields""},""analytics"":{""$ref"":""#/$defs/accountingAnalytics""}},""required"":[""fields""],""additionalProperties"":false},""dataObject"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""id"":{""$ref"":""#/$defs/referenceIdentity""},""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""fields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""tableParts"":{""type"":""array"",""items"":{""$ref"":""#/$defs/tablePart""}},""specialProperties"":{""$ref"":""#/$defs/typedFields""},""subcontoKinds"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""kind"":{""$ref"":""#/$defs/value""},""properties"":{""$ref"":""#/$defs/typedFields""}},""required"":[""kind"",""properties""],""additionalProperties"":false}},""registerSetIds"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}}},""required"":[""type"",""id"",""ruleId"",""fields"",""tableParts"",""registerSetIds""],""additionalProperties"":false},""registerSet"":{""type"":""object"",""properties"":{""id"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""owner"":{""$ref"":""#/$defs/referenceIdentity""},""complete"":{""type"":""boolean""},""rows"":{""type"":""array"",""items"":{""$ref"":""#/$defs/registerRow""}}},""required"":[""id"",""type"",""owner"",""complete"",""rows""],""additionalProperties"":false},""data"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/dataObject""}},""registerSets"":{""type"":""array"",""items"":{""$ref"":""#/$defs/registerSet""}},""independentRecords"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""key"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""fields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""type"",""key"",""fields""],""additionalProperties"":false}},""constants"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""value"":{""$ref"":""#/$defs/value""},""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""type"",""value""],""additionalProperties"":false}}},""required"":[""formatVersion"",""objects"",""registerSets"",""independentRecords"",""constants""],""additionalProperties"":false},""manifest"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":2},""packageId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""createdAt"":{""type"":""string"",""pattern"":""^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$""},""configuration"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""maxLength"":1000000},""version"":{""type"":""string"",""maxLength"":1000000},""platform"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""name"",""version"",""platform""],""additionalProperties"":false},""rulesId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""rulesRevision"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""files"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""size"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""records"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""sha256"":{""type"":""string"",""pattern"":""^[0-9a-f]{64}$""}},""required"":[""name"",""size"",""records"",""sha256""],""additionalProperties"":false},""minItems"":4}},""required"":[""formatVersion"",""packageId"",""sourceParticipantId"",""targetParticipantId"",""createdAt"",""configuration"",""rulesId"",""rulesRevision"",""files""],""additionalProperties"":false},""parameterType"":{""type"":""object"",""properties"":{""types"":{""type"":""array"",""items"":{""$ref"":""#/$defs/typeName""},""minItems"":1,""maxItems"":1},""number"":{""type"":""object"",""properties"":{""digits"":{""type"":""integer"",""minimum"":0,""maximum"":38},""scale"":{""type"":""integer"",""minimum"":0,""maximum"":38},""sign"":{""type"":""string"",""enum"":[""any"",""nonnegative""]}},""required"":[""digits"",""scale"",""sign""],""additionalProperties"":false},""string"":{""type"":""object"",""properties"":{""length"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""lengthKind"":{""type"":""string"",""enum"":[""variable"",""fixed""]}},""required"":[""length"",""lengthKind""],""additionalProperties"":false},""date"":{""type"":""object"",""properties"":{""part"":{""type"":""string"",""enum"":[""dateTime"",""date"",""time""]}},""required"":[""part""],""additionalProperties"":false},""binary"":{""type"":""object"",""properties"":{""length"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""lengthKind"":{""type"":""string"",""enum"":[""variable"",""fixed""]}},""required"":[""length"",""lengthKind""],""additionalProperties"":false}},""required"":[""types"",""number"",""string"",""date"",""binary""],""additionalProperties"":false}}}");
 КонецЕсли;
 Возврат КэшСхемыКонтрактов;
 КонецФункции
@@ -273,7 +273,10 @@
             Если Поле(Набор, "role") = "registerSet" Тогда
                 ТипРегистра = Поле(Набор, "objectType", Поле(Набор, "name")); БылоОписание = Ложь;
                 Для Каждого Описание Из Схема.objects Цикл Если Поле(Описание, "name") = ТипРегистра Тогда БылоОписание = Истина; КонецЕсли; КонецЦикла;
-                Если Не БылоОписание Тогда Схема.objects.Добавить(ОписаниеОбъектаСхемыЦели(ТипРегистра)); КонецЕсли;
+                Если Не БылоОписание Тогда
+                    ОписаниеРегистра = КопияДокументаПроекта(ЦелевоеОписаниеНабора(Правила, Правило, Набор));
+                    ОписаниеРегистра.Вставить("contractOrigin", "importedTarget"); Схема.objects.Добавить(ОписаниеРегистра);
+                КонецЕсли;
             КонецЕсли;
             Если Поле(Набор, "provider") = "query" Тогда
                 Если Поле(Набор, "role") = "header" И Поле(Поле(Правило, "identity"), "kind") = "sourceReference" Тогда ДополнитьСтандартныеПравилаПровайдера(Правило); КонецЕсли;
@@ -1961,24 +1964,12 @@
     Возврат Записи;
 КонецФункции
 Функция КонтрактПоляПровайдера(Задание, Правило, Набор, Имя, Шапка)
-    ИмяОбъекта = Поле(Правило, "targetType"); ИмяПоля = Имя; Роль = Поле(Набор, "role");
+    ИмяПоля = Имя;
     Если Шапка Тогда
         Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл Если Поле(ПолеПравила, "source") = Имя Тогда ИмяПоля = Поле(ПолеПравила, "target"); КонецЕсли; КонецЦикла;
     КонецЕсли;
-    Если Роль = "registerSet" Тогда ИмяОбъекта = ТипПриемникаПоКарте(Поле(Набор, "objectType", Поле(Набор, "name")), Задание.rules); КонецЕсли;
-    Если ЕстьПоле(Задание.rules, "targetSchema") Тогда
-        Схема = Неопределено;
-        Для Каждого Описание Из Поле(Поле(Задание.rules, "targetSchema"), "objects") Цикл Если Поле(Описание, "name") = ИмяОбъекта Тогда Схема = Описание; КонецЕсли; КонецЦикла;
-        Если Схема = Неопределено Тогда ОшибкаКонтракта("query.schema", НСтр("ru='Целевой контракт набора отсутствует в импортированной схеме.'")); КонецЕсли;
-    Иначе Схема = ОписаниеОбъектаСхемыЦели(ИмяОбъекта); КонецЕсли;
-    Если Роль = "tablePart" Тогда
-        Для Каждого Часть Из Поле(Схема, "tableParts") Цикл
-            Если Поле(Часть, "name") <> Поле(Набор, "name") Тогда Продолжить; КонецЕсли;
-            Для Каждого ОписаниеПоля Из Поле(Часть, "fields") Цикл Если Поле(ОписаниеПоля, "name") = ИмяПоля Тогда Возврат Поле(ОписаниеПоля, "type"); КонецЕсли; КонецЦикла;
-        КонецЦикла;
-        ОшибкаКонтракта("query.tablepart", НСтр("ru='Поле табличной части отсутствует в целевом контракте.'"));
-    КонецЕсли;
-    Возврат Поле(ОписаниеПоляСхемы(Схема, ИмяПоля), "type");
+    Цель = ЦелевоеОписаниеНабора(Задание.rules, Правило, Набор);
+    Возврат Поле(ОписаниеПоляСхемы(Цель, ИмяПоля), "type");
 КонецФункции
 Процедура ПроверитьЗначениеКонтрактаПровайдера(Узел, ОписаниеТипов, Правила)
     Вид = Поле(Узел, "kind"); ИмяТипа = Вид;
@@ -2006,7 +1997,7 @@
     КонецЦикла;
     Порядок = Поле(Набор, "orderColumn", ""); Если Не ПустаяСтрока(Порядок) Тогда Нужные.Вставить(Порядок, Истина); КонецЕсли;
     Роль = Поле(Набор, "role");
-    Если Роль = "header" Или Роль = "tablePart" Тогда
+    Если СтрРазделить("header,tablePart,registerSet", ",").Найти(Роль) <> Неопределено Тогда
         Нужные.Вставить("UUID", Истина);
         КолонкаUUID = РезультатПровайдера.Колонки.Найти("UUID");
         Если КолонкаUUID <> Неопределено Тогда
@@ -2031,8 +2022,7 @@
     КонецЕсли;
     Для Каждого Пара Из Нужные Цикл Если РезультатПровайдера.Колонки.Найти(Пара.Ключ) = Неопределено Тогда ОшибкаКонтракта("query.column." + Пара.Ключ, НСтр("ru='Обязательная колонка отсутствует в результате, в том числе в пустом наборе.'")); КонецЕсли; КонецЦикла;
     Если Роль = "registerSet" Тогда
-        ДлинаКлюча = 1;
-        Если Поле(Набор, "ownerKeyColumns", Новый Массив).Количество() <> ДлинаКлюча Тогда ОшибкаКонтракта("query.owner", НСтр("ru='Колонки владельца не соответствуют полному ключу шапки.'")); КонецЕсли;
+        ПроверитьКлючВладельцаНабора(Набор);
     КонецЕсли;
 КонецПроцедуры
 Функция СоответствуетТипуJSON(Значение, ОжидаемыйТип)
@@ -2386,6 +2376,7 @@
             КолонкиВладельца = ?(Роль = "tablePart", МассивИзОдногоЗначения("UUID"), Поле(Набор, "ownerKeyColumns", Новый Массив));
             Владелец = ИдентичностьСтрокиПровайдера(Выборка, Правило, КолонкиВладельца, Задание.rules); КлючВладельца = КлючСсылкиСопоставления(Владелец);
             Если Не ЕстьПоле(Задание.queryHeaders, КлючВладельца) Тогда ОшибкаКонтракта("query.orphan", НСтр("ru='Строка дочернего набора не имеет единственной передаваемой шапки.'")); КонецЕсли;
+            Если Поле(Поле(Задание.queryHeaders.Получить(КлючВладельца), "rule"), "ruleId") <> Поле(Правило, "ruleId") Тогда ОшибкаКонтракта("query.owner.rule", НСтр("ru='UUID владельца дочернего набора принадлежит другому правилу.'")); КонецЕсли;
             КлючНабора = КлючВладельца + ":" + Поле(Набор, "name"); Строки = Задание.queryChildren.Получить(КлючНабора);
             Если Строки = Неопределено Тогда Строки = Новый ТаблицаЗначений; Строки.Колонки.Добавить("Порядок"); Строки.Колонки.Добавить("Путь"); Задание.queryChildren.Вставить(КлючНабора, Строки); КонецЕсли;
             ИмяПорядка = ?(Роль = "tablePart", "", Поле(Набор, "orderColumn", "")); Порядок = ?(ПустаяСтрока(ИмяПорядка), Строки.Количество() + 1, Выборка[ИмяПорядка]);
@@ -2407,10 +2398,12 @@
     ЗаписатьНовыйТекстФайла(Путь, Текст);
 КонецПроцедуры
 Процедура ПроверитьПривязкиКолонокПровайдера(Набор)
-    Если (Поле(Набор, "role") = "header" Или Поле(Набор, "role") = "tablePart") И ЕстьПоле(Поле(Набор, "columnMappings", Новый Соответствие), "UUID") Тогда ОшибкаКонтракта("query.uuid.mapping", НСтр("ru='Служебную колонку UUID нельзя привязывать к обычному записываемому реквизиту.'")); КонецЕсли;
+    Если (СтрРазделить("header,tablePart,registerSet", ",").Найти(Поле(Набор, "role")) <> Неопределено) И ЕстьПоле(Поле(Набор, "columnMappings", Новый Соответствие), "UUID") Тогда ОшибкаКонтракта("query.uuid.mapping", НСтр("ru='Служебную колонку UUID нельзя привязывать к обычному записываемому реквизиту.'")); КонецЕсли;
+    ПроверитьКлючВладельцаНабора(Набор);
     Цели = Новый Соответствие;
     Для Каждого Пара Из Поле(Набор, "columnMappings", Новый Соответствие) Цикл ДобавитьУникальныйКлюч(Цели, Пара.Значение, "query.columns.duplicate"); КонецЦикла;
     Для Каждого Пара Из Поле(Набор, "referenceMappings", Новый Соответствие) Цикл
+        Если СлужебнаяКолонкаНабора(Набор, Поле(Пара.Значение, "column")) Тогда ОшибкаКонтракта("query.uuid.mapping", НСтр("ru='Служебную колонку владельца нельзя использовать как обычную UUID-связь.'")); КонецЕсли;
         Если ЕстьПоле(Цели, Пара.Ключ) Тогда
             КолонкаСвязи = Поле(Пара.Значение, "column");
             Если Поле(Поле(Набор, "columnMappings", Новый Соответствие), КолонкаСвязи, "") <> Пара.Ключ Тогда ОшибкаКонтракта("query.columns.duplicate", НСтр("ru='Обычная привязка и UUID-связь противоречат друг другу.'")); КонецЕсли;
@@ -3222,15 +3215,14 @@
     Результат = Новый Соответствие;
     Для Каждого Параметр Из Поле(Правила, "commonParameters") Цикл
         Имя = Поле(Параметр, "name");
+        ПроверитьЕдинственныйТипПараметра(Поле(Параметр, "type"));
         Если ЕстьПоле(Параметр, "value") = ЕстьПоле(Параметр, "values") Тогда ОшибкаКонтракта("query.parameter." + Имя, НСтр("ru='Задайте одно значение или один список значений общего параметра.'")); КонецЕсли;
         Узел = Поле(Параметр, ?(ЕстьПоле(Параметр, "value"), "value", "values"));
         Список = Новый Массив;
         Если ТипЗнч(Узел) = Тип("Массив") Тогда Список = Узел; Иначе Список.Добавить(Узел); КонецЕсли;
         Для Каждого Элемент Из Список Цикл
             Значение = ЗначениеПараметраИсточника(Элемент, ПроверятьСуществованиеСсылок);
-            Ожидаемое = Новый Структура("kind,description", "TypeDescription", Поле(Параметр, "type"));
-            ТипПараметра = ЗначениеПараметраИсточника(Ожидаемое);
-            ПроверитьЗначениеПоляЦели(Новый Структура("Тип", ТипПараметра), Значение);
+            ПроверитьТипЗначенияПараметра(Поле(Параметр, "type"), Значение);
         КонецЦикла;
         Результат.Вставить(Имя, Узел);
     КонецЦикла;
@@ -3248,10 +3240,16 @@
             Узел = Поле(Общие, ОбщееИмя);
         Иначе Узел = Поле(Привязка, ?(ЕстьПоле(Привязка, "literal"), "literal", "literals")); КонецЕсли;
         Значение = ЗначениеПараметраИсточника(Узел, ПроверятьСуществованиеСсылок);
+        Если ТипЗнч(Значение) = Тип("Массив") И Значение.Количество() > 0 Тогда
+            ТипЭлемента = ТипЗнч(Значение[0]);
+            Для Каждого Элемент Из Значение Цикл
+                Если ТипЗнч(Элемент) <> ТипЭлемента Тогда ОшибкаКонтракта("query.binding." + Имя, НСтр("ru='Параметр запроса должен содержать однородный список одного типа.'")); КонецЕсли;
+            КонецЦикла;
+        КонецЕсли;
         Если ЕстьПоле(Привязка, "type") Тогда
-            ТипПараметра = ОписаниеТипаРедактораПроекта(JSONИзЗначения(Поле(Привязка, "type")));
+            ПроверитьЕдинственныйТипПараметра(Поле(Привязка, "type"));
             Значения = ?(ТипЗнч(Значение) = Тип("Массив"), Значение, МассивИзОдногоЗначения(Значение));
-            Для Каждого Элемент Из Значения Цикл ПроверитьЗначениеПоляЦели(Новый Структура("Тип", ТипПараметра), Элемент); КонецЦикла;
+            Для Каждого Элемент Из Значения Цикл ПроверитьТипЗначенияПараметра(Поле(Привязка, "type"), Элемент); КонецЦикла;
         КонецЕсли;
         ЗапросДанных.УстановитьПараметр(Имя, Значение); Найденные.Вставить(Имя, Истина);
     КонецЦикла;
@@ -3363,9 +3361,6 @@
     Возврат Разрешенные;
 КонецФункции
 Функция ПолитикаКодаЗагрузки(Правило)
-    Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл
-        Если Поле(ПолеПравила, "target") = "Код" И ЕстьПоле(ПолеПравила, "codeNumberPolicy") Тогда Возврат Поле(ПолеПравила, "codeNumberPolicy"); КонецЕсли;
-    КонецЦикла;
     Возврат Поле(Правило, "codeNumberPolicy", "");
 КонецФункции
 Функция ПоляНазначенияЗагрузки(ПоляИсточника, Правило, Правила, Разрешенные, До, Создание)
@@ -3374,19 +3369,22 @@
     Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл
         Имя = Поле(ПолеПравила, "target"); ИмяИсточника = Поле(ПолеПравила, "source");
         Если Лев(Поле(Правило, "targetType"), 9) = "Документ." И Имя = "Проведен" Тогда Продолжить; КонецЕсли;
-        Если Не Поле(ПолеПравила, "write") Тогда Продолжить; КонецЕсли;
+        КодИлиНомер = Имя = "Код" Или Имя = "Номер";
+        Если КодИлиНомер И Создание И ПолитикаКодаЗагрузки(Правило) = "generate" Тогда Продолжить; КонецЕсли;
+        Если Не Поле(ПолеПравила, "write") И Не (КодИлиНомер И Создание И ПолитикаКодаЗагрузки(Правило) = "preserve") Тогда Продолжить; КонецЕсли;
         Если Не ЕстьПоле(ПоляИсточника, ИмяИсточника) Тогда ОшибкаКонтракта("load.field.missing", СтрШаблон(НСтр("ru='В пакете отсутствует записываемое поле: %1.'"), ИмяИсточника)); КонецЕсли;
         ОписаниеПоля = МетаданныеПоляЦели(ОписаниеСсылочногоТипаВыгрузки(Поле(Правило, "targetType")), Имя);
         Если ОписаниеПоляВыгрузки(ОписаниеПоля, Ложь).readOnly Тогда ОшибкаКонтракта("load.readonly", НСтр("ru='Обычная запись служебного поля или разделителя запрещена.'")); КонецЕсли;
 
         Если Имя = "Код" Или Имя = "Номер" Тогда
-            Политика = Поле(ПолеПравила, "codeNumberPolicy", Поле(Правило, "codeNumberPolicy", ""));
+            Политика = ПолитикаКодаЗагрузки(Правило);
             Если ПустаяСтрока(Политика) Тогда ОшибкаКонтракта("load.code", НСтр("ru='Для кода нужна явная политика сохранения или генерации.'")); КонецЕсли;
-            Если Политика = "generate" Тогда Продолжить; КонецЕсли;
+            Если Создание И Политика = "generate" Тогда Продолжить; КонецЕсли;
         КонецЕсли;
         Новое = РазрешитьЗначениеПакета(Поле(ПоляИсточника, ИмяИсточника), Разрешенные, Правила);
         Если Не Новое.resolved Тогда ОшибкаКонтракта("load.dependency", НСтр("ru='Записываемое значение не разрешено. Подстановка пустой ссылки запрещена.'")); КонецЕсли;
         ПроверитьЗначениеПоляЦели(ОписаниеПоля, Новое.value);
+        Если Создание И КодИлиНомер И ПолитикаКодаЗагрузки(Правило) = "preserve" И Не ЗначениеЗаполнено(Новое.value) Тогда ОшибкаКонтракта("load.code.empty", НСтр("ru='При создании с политикой сохранения требуется непустой код или номер.'")); КонецЕсли;
         Если Не ЗначениеЗаполнено(Новое.value) И Поле(ПолеПравила, "emptyPolicy", "keep") <> "clear" Тогда Продолжить; КонецЕсли;
         Если Не Создание И Поле(Правило, "writeMode") = "fillEmpty" Тогда
             Старое = Поле(Поле(До, "fields"), Имя); ВидСтарого = Поле(Старое, "kind");
@@ -4394,7 +4392,7 @@
             ИмяКолонки = Поле(ПолеПравила, "source");
             Для Каждого Пара Из Поле(Набор, "columnMappings", Новый Соответствие) Цикл Если Пара.Значение = ИмяКолонки Тогда ИмяКолонки = Пара.Ключ; Прервать; КонецЕсли; КонецЦикла;
             Для Каждого Колонка Из Поле(Поле(Набор, "resultDescription"), "columns", Новый Массив) Цикл
-                Если Поле(Колонка, "name") = ИмяКолонки Тогда ОписаниеПоля.Вставить("type", ОписаниеТиповКолонкиДляПривязки(Поле(Колонка, "type"))); КонецЕсли;
+                Если Поле(Колонка, "name") = ИмяКолонки Тогда ОписаниеПоля.Вставить("type", ОписаниеКолонкиДляЦелевогоПоля(Поле(Колонка, "type"), Поле(ОписаниеПоля, "type"))); КонецЕсли;
             КонецЦикла;
             Связь = Поле(Поле(Набор, "referenceMappings", Новый Соответствие), Поле(ПолеПравила, "source"));
             Если Связь <> Неопределено Тогда
@@ -4560,50 +4558,10 @@
     КонецЦикла;
     Возврат Таблица;
 КонецФункции
-Функция ПроверитьПравилаАдресно(Корень, ИмяНабора, ПравилаJSON, ПрежниеJSON, ПрежняяДиагностикаJSON) Экспорт
-    Если ПустаяСтрока(ПрежниеJSON) Тогда Возврат ПроверитьПравилаПроекта(Корень, ИмяНабора, ПравилаJSON); КонецЕсли;
-    Правила = ЗначениеИзJSON(ПравилаJSON); Прежние = ЗначениеИзJSON(ПрежниеJSON);
-    ГлобальныеНовые = КопияДокументаПроекта(Правила); ГлобальныеПрежние = КопияДокументаПроекта(Прежние);
-    ГлобальныеНовые.Удалить("objects"); ГлобальныеПрежние.Удалить("objects"); ГлобальныеНовые.Удалить("revision"); ГлобальныеПрежние.Удалить("revision");
-    Если Не РавныЗначенияКонтракта(ГлобальныеНовые, ГлобальныеПрежние) Тогда Возврат ПроверитьПравилаПроекта(Корень, ИмяНабора, ПравилаJSON); КонецЕсли;
-    Для Каждого Правило Из Поле(Правила, "objects") Цикл
-        Для Каждого Набор Из Поле(Правило, "datasets") Цикл
-            Если Поле(Набор, "provider") = "query" И Не ЕстьПоле(Набор, "resultDescription") Тогда Возврат ПроверитьПравилаПроекта(Корень, ИмяНабора, ПравилаJSON); КонецЕсли;
-        КонецЦикла;
-    КонецЦикла;
-    ИндексНовых = Новый Соответствие; ИндексПрежних = Новый Соответствие; Проверяемые = Новый Соответствие; Типы = Новый Соответствие;
-    Для Каждого Правило Из Поле(Правила, "objects") Цикл ИндексНовых.Вставить(Поле(Правило, "ruleId"), Правило); КонецЦикла;
-    Для Каждого Правило Из Поле(Прежние, "objects") Цикл ИндексПрежних.Вставить(Поле(Правило, "ruleId"), Правило); КонецЦикла;
-    Для Каждого Индекс Из МассивИзДвухЗначенийПроекта(ИндексНовых, ИндексПрежних) Цикл
-        Для Каждого Пара Из Индекс Цикл
-            Если РавныЗначенияКонтракта(ИндексНовых.Получить(Пара.Ключ), ИндексПрежних.Получить(Пара.Ключ)) Тогда Продолжить; КонецЕсли;
-            Проверяемые.Вставить(Пара.Ключ, Истина); Типы.Вставить(Поле(Пара.Значение, "sourceType"), Истина); Типы.Вставить(Поле(Пара.Значение, "targetType"), Истина);
-        КонецЦикла;
-    КонецЦикла;
-    Попытка
-        Пока Истина Цикл
-            Было = Проверяемые.Количество();
-            Для Каждого Правило Из Поле(Правила, "objects") Цикл
-                Зависимости = ЗависимостиПравилаИзДокумента(Правила, Правило); Затронуто = ЕстьПоле(Типы, Поле(Правило, "sourceType"));
-                Для Каждого Связь Из Зависимости Цикл Если ЕстьПоле(Типы, Связь.Тип) Тогда Затронуто = Истина; КонецЕсли; КонецЦикла;
-                Если Не Затронуто Тогда Продолжить; КонецЕсли;
-                Проверяемые.Вставить(Поле(Правило, "ruleId"), Истина); Типы.Вставить(Поле(Правило, "sourceType"), Истина);
-                Для Каждого Связь Из Зависимости Цикл Типы.Вставить(Связь.Тип, Истина); Если Не ПустаяСтрока(Связь.Правило) Тогда Проверяемые.Вставить(Связь.Правило, Истина); КонецЕсли; КонецЦикла;
-            КонецЦикла;
-            Если Было = Проверяемые.Количество() Тогда Прервать; КонецЕсли;
-        КонецЦикла;
-    Исключение
-        Если СтрНайти(ОписаниеОшибки(), "UDE_CONTRACT:") = 0 Тогда ВызватьИсключение; КонецЕсли;
-        Возврат ПроверитьПравилаПроекта(Корень, ИмяНабора, ПравилаJSON);
-    КонецПопытки;
-    Результат = ПроверитьПравилаПроекта(Корень, ИмяНабора, ПравилаJSON, Проверяемые);
-    Для Каждого Данные Из ЗначениеИзJSON(ПрежняяДиагностикаJSON) Цикл
-        Идентификатор = Поле(Данные, "Правило");
-        Если ПустаяСтрока(Идентификатор) Или ЭтоПравилоПеречисления(Идентификатор) Или ЕстьПоле(Проверяемые, Идентификатор) Или Не ЕстьПоле(ИндексНовых, Идентификатор) Тогда Продолжить; КонецЕсли;
-        СтрокаТаблицы = Результат.Добавить();
-        Для Каждого Колонка Из Результат.Колонки Цикл СтрокаТаблицы[Колонка.Имя] = Поле(Данные, Колонка.Имя, ""); КонецЦикла;
-    КонецЦикла;
-    Результат.Сортировать("Правило,Поле,Код"); Возврат Результат;
+Функция ПроверитьПравилаАдресно(Корень, ИмяНабора, ПравилаJSON, Идентификатор) Экспорт
+    Если ПустаяСтрока(Идентификатор) Тогда ОшибкаКонтракта("diagnostics.rule", НСтр("ru='Выберите правило для проверки.'")); КонецЕсли;
+    Проверяемые = Новый Соответствие; Проверяемые.Вставить(Идентификатор, Истина);
+    Возврат ПроверитьПравилаПроекта(Корень, ИмяНабора, ПравилаJSON, Проверяемые);
 КонецФункции
 Функция МассивИзДвухЗначенийПроекта(Первое, Второе)
     Результат = МассивИзОдногоЗначения(Первое); Результат.Добавить(Второе); Возврат Результат;
@@ -4611,14 +4569,11 @@
 Функция ВариантыПравилаСсылкиПоля(ПравилаJSON, Идентификатор, ДокументJSON, ИмяНабора, ИмяИсточника, ИмяЦели, Корень = "") Экспорт
     Результат = Новый Структура("Доступно,Варианты", Ложь, Новый СписокЗначений);
     Результат.Варианты.Добавить("", "Автоматически");
+    Если ИмяЦели = "Ссылка" Тогда Результат.Варианты.Очистить(); Возврат Результат; КонецЕсли;
     Если ПустаяСтрока(ИмяЦели) Тогда Возврат Результат; КонецЕсли;
     Правила = ЗначениеИзJSON(ПравилаJSON); Правило = ПравилоПоИдентификатору(Правила, Идентификатор);
     Набор = НаборПравилаЗапроса(Правила, Идентификатор, ИмяНабора);
-    Цель = КонтрактОбъектаПроекта(ЗначениеИзJSON(ДокументJSON), Поле(Правило, "targetType"));
-    Если Поле(Набор, "role") = "tablePart" Тогда
-        Части = Поле(Цель, "tableParts"); Цель = Неопределено;
-        Для Каждого Часть Из Части Цикл Если Поле(Часть, "name") = ИмяНабора Тогда Цель = Часть; КонецЕсли; КонецЦикла;
-    КонецЕсли;
+    Цель = ЦелевоеОписаниеНабора(Правила, Правило, Набор, ЗначениеИзJSON(ДокументJSON));
     Если Цель = Неопределено Тогда Возврат Результат; КонецЕсли;
     ОписаниеЦели = ОписаниеПоляСхемы(Цель, ИмяЦели); ТипыЦели = Поле(Поле(ОписаниеЦели, "type"), "types");
     Если Поле(Набор, "provider") = "query" Тогда Описания = Поле(Поле(Набор, "resultDescription"), "columns", Новый Массив);
@@ -4647,6 +4602,7 @@
         КонецЕсли;
         Результат.Варианты.Добавить(Поле(Кандидат, "ruleId"), Представление);
     КонецЦикла;
+    Если Не Результат.Доступно Тогда Результат.Варианты.Очистить(); КонецЕсли;
     // Удалённое правило не исчезает из самой настройки: его диагностирует проверка.
     Возврат Результат;
 КонецФункции
@@ -4680,6 +4636,81 @@
         Если Не НезависимаяОшибкаПодготовки(ОписаниеОшибки()) Тогда ВызватьИсключение; КонецЕсли;
         ЗарегистрироватьОшибкуПодготовки(Задание, ОписаниеОшибки(), Поле(Задание, "currentRule", ""), Поле(Задание, "currentPath", ""), Поле(Узел, "type", "") + "." + Поле(Узел, "name", ""));
     КонецПопытки;
+КонецПроцедуры
+Функция ОграниченияПоляНабора(Правила, Правило, Набор, СтрокаПоля, ПоляЦели) Экспорт
+    Результат = Новый Структура("ОбязательнаяПередача,МожноЗаписывать,Пояснение", Ложь, Ложь, "");
+    ИмяЦели = СтрокаПоля.ЦелевоеПоле; Описание = Неопределено;
+    Для Каждого ПолеЦели Из ПоляЦели Цикл Если Поле(ПолеЦели, "name") = ИмяЦели Тогда Описание = ПолеЦели; КонецЕсли; КонецЦикла;
+    Роль = Поле(Набор, "role"); Основной = Роль = "header" Или Роль = "independentRegister";
+    Результат.ОбязательнаяПередача = СтрокаПоля.Стандартное Или (Основной И ПолеУчаствуетВКлючах(Правило, СтрокаПоля.ПолеКонтракта));
+    Если Основной И (ИмяЦели = "Код" Или ИмяЦели = "Номер") И ПолитикаКодаЗагрузки(Правило) = "preserve" Тогда Результат.ОбязательнаяПередача = Истина; КонецЕсли;
+    Если Роль = "independentRegister" Тогда
+        Цель = ЦелевоеОписаниеНабора(Правила, Правило, Набор);
+        Результат.ОбязательнаяПередача = Результат.ОбязательнаяПередача Или Поле(Цель, "keyFields", Новый Массив).Найти(ИмяЦели) <> Неопределено;
+    КонецЕсли;
+    Если Описание <> Неопределено И Не СлужебнаяКолонкаНабора(Набор, СтрокаПоля.Имя) Тогда
+        Результат.МожноЗаписывать = Не Поле(Описание, "readOnly", Ложь);
+        Если ИмяЦели = "Проведен" И Роль = "header" Тогда Результат.МожноЗаписывать = Истина; КонецЕсли;
+        Результат.МожноЗаписывать = Результат.МожноЗаписывать И СовместимоПолеРедактора(Правила, Правило, Набор, СтрокаПоля, Описание);
+    КонецЕсли;
+    Если ИмяЦели = "ЭтоГруппа" Или ИмяЦели = "Ссылка" Тогда Результат.МожноЗаписывать = Ложь; КонецЕсли;
+    Если Роль = "registerSet" И СтрРазделить("Регистратор,НомерСтроки", ",").Найти(ИмяЦели) <> Неопределено Тогда Результат.МожноЗаписывать = Ложь; КонецЕсли;
+    Если ИмяЦели = "ЭтоГруппа" Тогда Результат.ОбязательнаяПередача = Истина; Результат.Пояснение = НСтр("ru='Определяет создание группы или элемента; напрямую не записывается.'");
+    ИначеЕсли ИмяЦели = "Проведен" Тогда Результат.Пояснение = НСтр("ru='Специальный флаг; запись документа без прикладного проведения.'");
+    ИначеЕсли ИмяЦели = "Код" Или ИмяЦели = "Номер" Тогда Результат.Пояснение = НСтр("ru='Создание — по политике кода/номера; флажок записи управляет обновлением.'");
+    ИначеЕсли Не Результат.МожноЗаписывать Тогда Результат.Пояснение = НСтр("ru='Обычная запись недоступна: служебное, отсутствующее либо несовместимое поле.'"); КонецЕсли;
+    Если Результат.ОбязательнаяПередача Тогда Результат.Пояснение = НСтр("ru='Обязательная выгрузка. '") + Результат.Пояснение; КонецЕсли;
+    Возврат Результат;
+КонецФункции
+Функция СовместимоПолеРедактора(Правила, Правило, Набор, СтрокаПоля, Цель)
+    Если Поле(Набор, "provider") = "query" Тогда Описания = Поле(Поле(Набор, "resultDescription"), "columns", Новый Массив);
+    Иначе
+        Источник = ОписаниеОбъектаСхемыЦели(Поле(Правило, "sourceType")); Описания = Поле(Источник, "fields");
+        Если Поле(Набор, "role") = "tablePart" Тогда
+            Описания = Новый Массив;
+            Для Каждого Часть Из Поле(Источник, "tableParts") Цикл Если Поле(Часть, "name") = Поле(Набор, "sourceName", Поле(Набор, "name")) Тогда Описания = Поле(Часть, "fields"); КонецЕсли; КонецЦикла;
+        КонецЕсли;
+    КонецЕсли;
+    Для Каждого Описание Из Описания Цикл
+        Если Поле(Описание, "name") <> СтрокаПоля.Имя Тогда Продолжить; КонецЕсли;
+        ТипИсточника = ОписаниеКолонкиДляЦелевогоПоля(Поле(Описание, "type"), Поле(Цель, "type"));
+        Для Каждого Связь Из Поле(Набор, "referenceMappings", Новый Соответствие) Цикл
+            Если Поле(Связь.Значение, "column") = СтрокаПоля.Имя Тогда ТипИсточника.Вставить("types", МассивИзОдногоЗначения(Поле(ПравилоПоИдентификатору(Правила, Поле(Связь.Значение, "ruleId")), "sourceType"))); КонецЕсли;
+        КонецЦикла;
+        Возврат ПустаяСтрока(ДиагностикаТиповПроекта(ТипИсточника, Поле(Цель, "type"), Правила, СтрокаПоля.ПравилоСсылки));
+    КонецЦикла;
+    // Без нового описания разрешено сохранить прежний корректный флажок,
+    // но его изменение потребует предпросмотра в сервисе применения полей.
+    Для Каждого Настройка Из Поле(?(Поле(Набор, "role") = "header", Правило, Набор), "fields", Новый Массив) Цикл
+        Если Поле(Настройка, "source") = СтрокаПоля.ПолеКонтракта И Поле(Настройка, "target") = СтрокаПоля.ЦелевоеПоле Тогда Возврат Поле(Настройка, "write"); КонецЕсли;
+    КонецЦикла;
+    Возврат Ложь;
+КонецФункции
+Функция МассовыеФлажкиНабора(ПравилаJSON, Идентификатор, ДокументJSON, ИмяНабора, Таблица, Флаг, ЗначениеФлага, Индексы = Неопределено) Экспорт
+    Правила = ЗначениеИзJSON(ПравилаJSON); Правило = ПравилоПоИдентификатору(Правила, Идентификатор); Набор = НаборПравилаЗапроса(Правила, Идентификатор, ИмяНабора);
+    ПоляЦели = ЦелевыеПоляНабораПроекта(ПравилаJSON, Идентификатор, ДокументJSON, ИмяНабора); Пропущено = 0;
+    Если Флаг <> "Выгружать" И Флаг <> "Записывать" Тогда ОшибкаКонтракта("editor.flag", НСтр("ru='Недопустимая операция над полем.'")); КонецЕсли;
+    Для Индекс = 0 По Таблица.Количество() - 1 Цикл
+        Если Индексы <> Неопределено И Индексы.Найти(Индекс) = Неопределено Тогда Продолжить; КонецЕсли;
+        СтрокаПоля = Таблица[Индекс]; Ограничения = ОграниченияПоляНабора(Правила, Правило, Набор, СтрокаПоля, ПоляЦели);
+        Если (Флаг = "Выгружать" И Не ЗначениеФлага И Ограничения.ОбязательнаяПередача)
+            Или (Флаг = "Записывать" И ЗначениеФлага И Не Ограничения.МожноЗаписывать)
+            Или СлужебнаяКолонкаНабора(Набор, СтрокаПоля.Имя) Тогда Пропущено = Пропущено + 1; Продолжить; КонецЕсли;
+        СтрокаПоля[Флаг] = ЗначениеФлага;
+        Если Флаг = "Записывать" И ЗначениеФлага Тогда СтрокаПоля.Выгружать = Истина;
+        ИначеЕсли Флаг = "Выгружать" И Не ЗначениеФлага Тогда СтрокаПоля.Записывать = Ложь; КонецЕсли;
+    КонецЦикла;
+    Возврат СтрШаблон(НСтр("ru='Пропущено строк: %1. Обязательные поля и запреты записи сохранены.'"), Пропущено);
+КонецФункции
+Процедура ПроверитьФлажкиТаблицыНабора(Правила, Правило, Набор, Таблица)
+    ПоляЦели = Поле(ЦелевоеОписаниеНабора(Правила, Правило, Набор), "fields", Новый Массив);
+    Для Каждого СтрокаПоля Из Таблица Цикл
+        Ограничения = ОграниченияПоляНабора(Правила, Правило, Набор, СтрокаПоля, ПоляЦели);
+        Если (Ограничения.ОбязательнаяПередача И Не СтрокаПоля.Выгружать)
+            Или (СтрокаПоля.Записывать И (Не СтрокаПоля.Выгружать Или Не Ограничения.МожноЗаписывать)) Тогда
+            ОшибкаКонтракта("editor.field." + СтрокаПоля.Имя, НСтр("ru='Флажки поля противоречат обязательной передаче или допустимости записи.'"));
+        КонецЕсли;
+    КонецЦикла;
 КонецПроцедуры
 Функция ПодготовитьЗагрузкуNext(Путь, Источник, Приемник, Каталог, РучныеJSON = "{}", ПутьКарты = "") Экспорт
     ПроверенныйUUIDПроекта(Источник); ПроверенныйUUIDПроекта(Приемник);
@@ -5340,7 +5371,124 @@
             СтрСоединить(Типы, ", ") + ": " + ОписаниеОшибки()));
     КонецПопытки;
 КонецПроцедуры
-Функция СписокОбъектовМастера(Корень, Приемник, Роль, Способ = "") Экспорт
+Функция ОписаниеЕдинственногоТипаПараметра(Имя) Экспорт
+    Описание = КодироватьОписаниеТипов(Новый ОписаниеТипов("Строка"));
+    Описание.Вставить("types", МассивИзОдногоЗначения(Имя));
+    ОписаниеТипаРедактораПроекта(JSONИзЗначения(Описание));
+    Возврат JSONИзЗначения(Описание);
+КонецФункции
+Функция ЗначениеКомпактногоПараметра(Знач Значение, ИмяТипа) Экспорт
+    Если ИмяТипа = "UUID" Тогда
+        Попытка Значение = Новый УникальныйИдентификатор(СокрЛП(Строка(Значение)));
+        Исключение ОшибкаКонтракта("parameter.uuid", НСтр("ru='Введите корректный UUID либо явно нажмите Сгенерировать.'")); КонецПопытки;
+    ИначеЕсли ИмяТипа = "Undefined" Тогда Значение = Неопределено;
+    ИначеЕсли ИмяТипа = "Null" Тогда Значение = Null; КонецЕсли;
+    ПроверитьТипЗначенияПараметра(ЗначениеИзJSON(ОписаниеЕдинственногоТипаПараметра(ИмяТипа)), Значение);
+    Возврат ЗначениеИзJSON(НормализоватьЗначениеРедактора(Значение));
+КонецФункции
+Процедура ПроверитьТипЗначенияПараметра(Описание, Значение)
+    ПроверитьЕдинственныйТипПараметра(Описание);
+    Типы = Поле(Описание, "types");
+    // Пустое платформенное ОписаниеТипов не содержит тип Неопределено.
+    Если Типы.Количество() = 1 И Типы[0] = "Undefined" И Значение = Неопределено Тогда Возврат; КонецЕсли;
+    ТипПараметра = ОписаниеТипаРедактораПроекта(JSONИзЗначения(Описание));
+    ПроверитьЗначениеПоляЦели(Новый Структура("Тип", ТипПараметра), Значение);
+КонецПроцедуры
+Процедура ПроверитьЕдинственныйТипПараметра(Описание)
+    Если Поле(Описание, "types").Количество() <> 1 Тогда ОшибкаКонтракта("query.parameter.type", НСтр("ru='Параметр должен иметь ровно один тип. Создайте настройку параметра заново.'")); КонецЕсли;
+КонецПроцедуры
+Функция ПредставлениеПараметраРедактора(Параметр) Экспорт
+    Если Не ЕстьПоле(Параметр, "value") И Не ЕстьПоле(Параметр, "values") Тогда Возврат НСтр("ru='Не задано'"); КонецЕсли;
+    Если ЕстьПоле(Параметр, "value") Тогда Возврат ЯвноеПредставлениеЗначения(Поле(Параметр, "value")); КонецЕсли;
+    Значения = Поле(Параметр, "values"); Части = Новый Массив;
+    Для Индекс = 0 По Мин(Значения.Количество(), 5) - 1 Цикл Части.Добавить(ЯвноеПредставлениеЗначения(Значения[Индекс])); КонецЦикла;
+    Возврат "[" + СтрСоединить(Части, "; ") + "] (" + Строка(Значения.Количество()) + ")";
+КонецФункции
+Функция ЯвноеПредставлениеЗначения(Узел)
+    Вид = Поле(Узел, "kind");
+    Если Вид = "String" Тогда Возврат """" + Поле(Узел, "value") + """"; КонецЕсли;
+    Если Вид = "EmptyRef" Тогда Возврат НСтр("ru='Пустая ссылка: '") + Поле(Узел, "type"); КонецЕсли;
+    Если Вид = "Undefined" Тогда Возврат НСтр("ru='Неопределено'"); КонецЕсли;
+    Если Вид = "Null" Тогда Возврат "NULL"; КонецЕсли;
+    Возврат ПредставлениеЗначенияРедактора(JSONИзЗначения(Узел));
+КонецФункции
+Процедура ОбновитьОбщиеПривязкиРедактора(ПравилаJSON, Таблица) Экспорт
+    Для Каждого СтрокаПривязки Из Таблица Цикл
+        Если ПустаяСтрока(СтрокаПривязки.Общий) Тогда
+            Если ПустаяСтрока(СтрокаПривязки.Данные) Тогда СтрокаПривязки.Представление = НСтр("ru='Не задано'"); КонецЕсли;
+            Продолжить;
+        КонецЕсли;
+        Параметр = ЗначениеИзJSON(ОбщийПараметрПоИмениПроекта(ПравилаJSON, СтрокаПривязки.Общий));
+        СтрокаПривязки.Режим = "common"; СтрокаПривязки.Данные = ""; СтрокаПривязки.Тип = "";
+        СтрокаПривязки.Представление = ПредставлениеПараметраРедактора(Параметр);
+    КонецЦикла;
+КонецПроцедуры
+Функция СпособДобавленияОбъекта(Источник, Приемник) Экспорт
+    Если ПустаяСтрока(Приемник) Тогда ОшибкаКонтракта("editor.target", НСтр("ru='Выберите объект приёмника.'")); КонецЕсли;
+    Если Не ДопустимаПараТиповМастера(Источник, Приемник) Тогда ОшибкаКонтракта("editor.kind", НСтр("ru='Эта пара видов объектов не поддерживается.'")); КонецЕсли;
+    Если ПустаяСтрока(Источник) Тогда
+        Если СтрРазделить("Справочник,Документ", ",").Найти(СтрРазделить(Приемник, ".")[0]) = Неопределено Тогда ОшибкаКонтракта("editor.virtual", НСтр("ru='Без источника поддерживается виртуальный справочник или документ.'")); КонецЕсли;
+        Возврат "virtual";
+    КонецЕсли;
+    ВидИсточника = СтрРазделить(Источник, ".")[0]; ВидЦели = СтрРазделить(Приемник, ".")[0];
+    Если ВидИсточника = "Константа" Или ВидИсточника = "Перечисление" Тогда
+        Если ВидЦели <> ВидИсточника Тогда ОшибкаКонтракта("editor.kind", НСтр("ru='Для константы и перечисления вид приёмника должен совпадать.'")); КонецЕсли;
+        Возврат "auto";
+    КонецЕсли;
+    Если ВидИсточника = "РегистрСведений" Тогда Возврат "query"; КонецЕсли;
+    Если ВидИсточника = ВидЦели Тогда Возврат "auto"; КонецЕсли;
+    Возврат "query";
+КонецФункции
+Функция ДопустимаПараТиповМастера(Источник, Приемник)
+    Если ПустаяСтрока(Источник) Или ПустаяСтрока(Приемник) Тогда Возврат Истина; КонецЕсли;
+    ВидИсточника = СтрРазделить(Источник, ".")[0]; ВидЦели = СтрРазделить(Приемник, ".")[0];
+    Если ВидИсточника = ВидЦели Тогда Возврат Истина; КонецЕсли;
+    Возврат СтрРазделить("Справочник,Документ", ",").Найти(ВидИсточника) <> Неопределено И СтрРазделить("Справочник,Документ", ",").Найти(ВидЦели) <> Неопределено;
+КонецФункции
+Функция ДопустимыеЦелиДочернихНаборов(ПравилаJSON, Идентификатор, ДокументJSON, ИсходноеИмя = "") Экспорт
+    Правила = ЗначениеИзJSON(ПравилаJSON); Правило = ПравилоПоИдентификатору(Правила, Идентификатор); Документ = ЗначениеИзJSON(ДокументJSON);
+    Таблица = ТаблицаТекстаПредпросмотра("Роль,Цель"); Тип = Поле(Правило, "targetType");
+    Если СтрРазделить("Справочник,Документ", ",").Найти(СтрРазделить(Тип, ".")[0]) = Неопределено Тогда Возврат Таблица; КонецЕсли;
+    ЗанятыеТЧ = Новый Соответствие; ЗанятыеРегистры = Новый Соответствие;
+    Для Каждого Набор Из Поле(Правило, "datasets") Цикл
+        Если Поле(Набор, "name") = ИсходноеИмя Тогда Продолжить; КонецЕсли;
+        Если Поле(Набор, "role") = "tablePart" Тогда ЗанятыеТЧ.Вставить(Поле(Набор, "name"), Истина);
+        ИначеЕсли Поле(Набор, "role") = "registerSet" Тогда ЗанятыеРегистры.Вставить(Поле(Набор, "objectType"), Истина); КонецЕсли;
+    КонецЦикла;
+    Цель = КонтрактОбъектаПроекта(Документ, Тип);
+    Для Каждого Часть Из Поле(Цель, "tableParts", Новый Массив) Цикл
+        Если Не ЕстьПоле(ЗанятыеТЧ, Поле(Часть, "name")) Тогда СтрокаЦели = Таблица.Добавить(); СтрокаЦели.Роль = "tablePart"; СтрокаЦели.Цель = Поле(Часть, "name"); КонецЕсли;
+    КонецЦикла;
+    Если Лев(Тип, 9) <> "Документ." Тогда Возврат Таблица; КонецЕсли;
+    Для Каждого Объект Из СписокОбъектовСхемыПроекта(Документ) Цикл
+        Если СтрРазделить("AccumulationRegister,InformationRegister", ",").Найти(Поле(Объект, "kind")) = Неопределено Или ЕстьПоле(ЗанятыеРегистры, Поле(Объект, "name")) Тогда Продолжить; КонецЕсли;
+        Описание = КонтрактОбъектаПроекта(Документ, Поле(Объект, "name"));
+        Если Поле(Описание, "recorders", Новый Массив).Найти(Тип) = Неопределено Тогда Продолжить; КонецЕсли;
+        СтрокаЦели = Таблица.Добавить(); СтрокаЦели.Роль = "registerSet"; СтрокаЦели.Цель = Поле(Объект, "name");
+    КонецЦикла;
+    Возврат Таблица;
+КонецФункции
+Процедура ПроверитьИзменениеНабораРедактора(Правила, Правило, ИсходныйНабор, Набор)
+    СтароеИмя = Поле(ИсходныйНабор, "name", ""); Найден = Ложь;
+    Для Каждого Существующий Из Поле(Правило, "datasets") Цикл
+        Если Поле(Существующий, "name") = СтароеИмя И Не ПустаяСтрока(СтароеИмя) Тогда
+            Найден = Истина;
+            Если Поле(Существующий, "role") <> Поле(Набор, "role") Тогда ОшибкаКонтракта("dataset.role", НСтр("ru='Роль существующего набора неизменна.'")); КонецЕсли;
+            Продолжить;
+        КонецЕсли;
+        Если Поле(Существующий, "name") = Поле(Набор, "name") Или (Поле(Набор, "role") = "registerSet" И Поле(Существующий, "role") = "registerSet" И Поле(Существующий, "objectType") = Поле(Набор, "objectType")) Тогда
+            ОшибкаКонтракта("dataset.duplicate", НСтр("ru='Целевая табличная часть или регистр уже добавлены в правило.'"));
+        КонецЕсли;
+    КонецЦикла;
+    Если Не Найден И Не ПустаяСтрока(СтароеИмя) Тогда ОшибкаКонтракта("dataset.stale", НСтр("ru='Редактируемый набор отсутствует. Откройте редактор повторно.'")); КонецЕсли;
+    Если Не Найден И СтрРазделить("tablePart,registerSet", ",").Найти(Поле(Набор, "role")) = Неопределено Тогда ОшибкаКонтракта("dataset.primary", НСтр("ru='Основной набор создаётся автоматически один раз.'")); КонецЕсли;
+    ЦелевоеОписаниеНабора(Правила, Правило, Набор);
+    Если СтрРазделить("registerSet,independentRegister", ",").Найти(Поле(Набор, "role")) <> Неопределено И Поле(Набор, "provider") <> "query" Тогда ОшибкаКонтракта("dataset.provider", НСтр("ru='Набор регистра настраивается запросом.'")); КонецЕсли;
+    Если Поле(Набор, "role") = "constant" И Поле(Набор, "provider") <> "auto" Тогда ОшибкаКонтракта("dataset.provider", НСтр("ru='Константа использует автоматический провайдер.'")); КонецЕсли;
+    Если Поле(Набор, "role") = "tablePart" И Поле(Набор, "provider") = "auto" Тогда ОписаниеАвтоматическойТЧ(Правило, Набор); КонецЕсли;
+    Если Поле(Набор, "provider") = "auto" И Поле(Поле(Правило, "identity"), "kind") = "virtual" Тогда ОшибкаКонтракта("dataset.provider", НСтр("ru='Набор виртуального объекта настраивается запросом.'")); КонецЕсли;
+КонецПроцедуры
+Функция СписокОбъектовМастера(Корень, Приемник, Роль, Способ = "", КонтекстТипа = "") Экспорт
     Если Роль = "target" Тогда
         Документ = ПоследняяСхемаПроекта(Корень, Приемник);
         Если Документ = Неопределено Тогда ОшибкаКонтракта("project.schema", НСтр("ru='В проекте отсутствует схема приёмника.'")); КонецЕсли;
@@ -5354,6 +5502,18 @@
     Таблица = ТаблицаТекстаПредпросмотра("Вид,Имя,Представление,Возможности");
     Для Каждого Описание Из Объекты Цикл
         Имя = Поле(Описание, "name");
+        Вид = СтрРазделить(Имя, ".")[0];
+        Если СтрРазделить("Справочник,Документ,Константа,Перечисление,РегистрСведений,ПланВидовХарактеристик,ПланСчетов,ПланВидовРасчета", ",").Найти(Вид) = Неопределено Тогда Продолжить; КонецЕсли;
+        Если Вид = "РегистрСведений" Тогда
+            Если Роль = "source" Тогда
+                МД = Метаданные.НайтиПоПолномуИмени(Имя);
+                Если МД.РежимЗаписи <> Метаданные.СвойстваОбъектов.РежимЗаписиРегистра.Независимый Тогда Продолжить; КонецЕсли;
+            Иначе
+                Если Поле(КонтрактОбъектаПроекта(Документ, Имя), "recorders", Новый Массив).Количество() > 0 Тогда Продолжить; КонецЕсли;
+            КонецЕсли;
+        КонецЕсли;
+        Если Не ДопустимаПараТиповМастера(?(Роль = "source", Имя, КонтекстТипа), ?(Роль = "source", КонтекстТипа, Имя)) Тогда Продолжить; КонецЕсли;
+
         Если Способ = "query" И (Лев(Имя, 13) = "Перечисление." Или ЭтоИмяКонстанты(Имя)) Тогда Продолжить; КонецЕсли;
         СтрокаОбъекта = Таблица.Добавить(); СтрокаОбъекта.Вид = СтрРазделить(Имя, ".")[0]; СтрокаОбъекта.Имя = Имя;
         СтрокаОбъекта.Представление = СтрРазделить(Имя, ".")[1];
@@ -5432,7 +5592,7 @@
         Для Каждого ОписаниеПоля Из Поле(СхемаИсточника, "fields") Цикл
             ИмяПоля = Поле(ОписаниеПоля, "name"); Правило.fields.Добавить(Новый Структура("source,target,export,search,write", ИмяПоля, ИмяПоля, Истина, Ложь, Ложь));
         КонецЦикла;
-        Правило.datasets.Добавить(Новый Структура("role,name,provider,completeness,identityColumns", "independentRegister", Источник, "query", "complete", КопияДокументаПроекта(Поле(СхемаИсточника, "keyFields"))));
+        Правило.datasets.Добавить(Новый Структура("role,name,provider,completeness,identityColumns", "independentRegister", Источник, "query", "complete", КопияДокументаПроекта(Поле(Цель, "keyFields"))));
     Иначе
         Описание = ОписаниеСсылочногоТипаВыгрузки(Источник);
         Правило = Новый Структура("ruleId,sourceType,targetType,identity,selection,writeMode,preserveSourceUuid,fields,matchKeys,datasets",
@@ -5576,7 +5736,7 @@
         Иначе
             ЭтоСписок = ЕстьПоле(Пара.Значение, "literals"); СтрокаПривязки.Режим = ?(ЭтоСписок, "literals", "literal");
             СтрокаПривязки.Данные = JSONИзЗначения(?(ЭтоСписок, Поле(Пара.Значение, "literals"), МассивИзОдногоЗначения(Поле(Пара.Значение, "literal"))));
-            СтрокаПривязки.Представление = ПредставлениеСпискаРедактора(СтрокаПривязки.Данные);
+            СтрокаПривязки.Представление = ПредставлениеПараметраРедактора(Новый Структура(?(ЭтоСписок, "values", "value"), ?(ЭтоСписок, Поле(Пара.Значение, "literals"), Поле(Пара.Значение, "literal"))));
             Если ЕстьПоле(Пара.Значение, "type") Тогда СтрокаПривязки.Тип = JSONИзЗначения(Поле(Пара.Значение, "type")); КонецЕсли;
         КонецЕсли;
     КонецЦикла;
@@ -5600,10 +5760,13 @@
     ИначеЕсли Не ПустаяСтрока(ТипJSON) Тогда
         Параметр.type = ЗначениеИзJSON(ТипJSON);
     КонецЕсли;
+    ПроверитьЕдинственныйТипПараметра(Поле(Параметр, "type"));
     Возврат JSONИзЗначения(Параметр);
 КонецФункции
 Функция ИзменитьНаборИзФормыПроекта(ПравилаJSON, Идентификатор, ИсходныйНаборJSON, Настройки, ТаблицаПараметров, ТаблицаСвязей, Колонки) Экспорт
     Набор = ЗначениеИзJSON(ИсходныйНаборJSON);
+    ИсходныйНабор = КопияДокументаПроекта(Набор);
+    Правила = ЗначениеИзJSON(ПравилаJSON); Правило = ПравилоПоИдентификатору(Правила, Идентификатор);
     Для Каждого Пара Из Новый Структура("name,role,provider", Настройки.Имя, Настройки.Роль, Настройки.Провайдер) Цикл Набор.Вставить(Пара.Ключ, Пара.Значение); КонецЦикла;
     Если Настройки.Свойство("ИсточникТЧ") И Настройки.Роль = "tablePart" Тогда
         Если ПустаяСтрока(Настройки.ИсточникТЧ) Тогда Набор.Удалить("sourceName"); Иначе Набор.Вставить("sourceName", Настройки.ИсточникТЧ); КонецЕсли;
@@ -5612,7 +5775,7 @@
         Набор.Вставить("queryText", Настройки.Текст);
     КонецЕсли;
     Для Каждого Пара Из Новый Структура("identityColumns", Настройки.Идентичность) Цикл
-        Если Не ПустаяСтрока(Пара.Значение) Или ЕстьПоле(Набор, Пара.Ключ) Тогда Набор.Вставить(Пара.Ключ, СтрРазделить(Пара.Значение, ",", Ложь)); КонецЕсли;
+        Если Настройки.Роль <> "independentRegister" И (Не ПустаяСтрока(Пара.Значение) Или ЕстьПоле(Набор, Пара.Ключ)) Тогда Набор.Вставить(Пара.Ключ, СтрРазделить(Пара.Значение, ",", Ложь)); КонецЕсли;
     КонецЦикла;
     // Прежние полнота, индекс и ключи сохраняются для адресной диагностики;
     // открытие/сохранение редактора не переинтерпретирует старую редакцию.
@@ -5620,12 +5783,31 @@
         Для Каждого ИмяНастройки Из СтрРазделить("queryText,parameterBindings,resultDescription,resultIndex,referenceMappings", ",") Цикл Набор.Удалить(ИмяНастройки); КонецЦикла;
     ИначеЕсли Настройки.Роль = "tablePart" Тогда Набор.Удалить("sourceName"); КонецЕсли;
     Если Не ПустаяСтрока(Настройки.Тип) Тогда Набор.Вставить("objectType", Настройки.Тип); Иначе Набор.Удалить("objectType"); КонецЕсли;
+    Если Настройки.Роль = "registerSet" Тогда
+        Набор.Вставить("name", Настройки.Тип);
+        Набор.Вставить("ownerKeyColumns", МассивИзОдногоЗначения("UUID"));
+        Если Настройки.Свойство("СхемаJSON") Тогда
+            ВключитьЦельВПравилаПроекта(Правила, ЗначениеИзJSON(Настройки.СхемаJSON), Настройки.Тип);
+        КонецЕсли;
+        ЦелевоеОписаниеНабора(Правила, Правило, Набор);
+        ПравилаJSON = JSONИзЗначения(Правила);
+    КонецЕсли;
+    ПроверитьИзменениеНабораРедактора(Правила, Правило, ИсходныйНабор, Набор);
+    Если Поле(ИсходныйНабор, "name", "") <> Поле(Набор, "name") Тогда
+        Для Индекс = 0 По Поле(Правило, "datasets").Количество() - 1 Цикл
+            Если Поле(Поле(Правило, "datasets")[Индекс], "name") = Поле(ИсходныйНабор, "name", "") Тогда Поле(Правило, "datasets").Удалить(Индекс); Прервать; КонецЕсли;
+        КонецЦикла;
+        ПравилаJSON = JSONИзЗначения(Правила);
+    КонецЕсли;
     Привязки = Новый Соответствие;
     Если Настройки.Провайдер = "query" Тогда
     Для Каждого СтрокаПривязки Из ТаблицаПараметров Цикл
         Если ЕстьПоле(Привязки, СтрокаПривязки.Имя) Тогда ОшибкаКонтракта("project.parameter", НСтр("ru='Повтор привязки параметра.'")); КонецЕсли;
-        Если СтрокаПривязки.Режим = "common" Тогда Привязки.Вставить(СтрокаПривязки.Имя, Новый Структура("commonName", СтрокаПривязки.Общий));
+        Если Не ПустаяСтрока(СтрокаПривязки.Общий) Тогда Привязки.Вставить(СтрокаПривязки.Имя, Новый Структура("commonName", СтрокаПривязки.Общий));
         Иначе
+            Если ПустаяСтрока(СтрокаПривязки.Данные) Тогда
+                ОшибкаКонтракта("query.binding." + СтрокаПривязки.Имя, СтрШаблон(НСтр("ru='Параметр запроса %1 не настроен. Выберите общий параметр или задайте собственное значение.'"), СтрокаПривязки.Имя));
+            КонецЕсли;
             Значения = ЗначениеИзJSON(СтрокаПривязки.Данные);
             Если СтрокаПривязки.Режим <> "literals" И Значения.Количество() <> 1 Тогда ОшибкаКонтракта("project.parameter", НСтр("ru='Для скалярной локальной привязки требуется одно значение.'")); КонецЕсли;
             Привязка = Новый Структура(?(СтрокаПривязки.Режим = "literals", "literals", "literal"), ?(СтрокаПривязки.Режим = "literals", Значения, Значения[0]));
@@ -6123,7 +6305,7 @@
     Список = Новый СписокЗначений;
     Список.Добавить("String", "Строка"); Список.Добавить("Number", "Число"); Список.Добавить("Boolean", "Булево"); Список.Добавить("Date", "Дата");
     Список.Добавить("Undefined", "Неопределено"); Список.Добавить("Null", "NULL результата запроса"); Список.Добавить("UUID", "Уникальный идентификатор");
-    Коллекции = Новый Массив; Коллекции.Добавить(Метаданные.Справочники); Коллекции.Добавить(Метаданные.Документы); Коллекции.Добавить(Метаданные.ПланыВидовХарактеристик); Коллекции.Добавить(Метаданные.ПланыСчетов); Коллекции.Добавить(Метаданные.Перечисления);
+    Коллекции = Новый Массив; Коллекции.Добавить(Метаданные.Справочники); Коллекции.Добавить(Метаданные.Документы); Коллекции.Добавить(Метаданные.ПланыВидовХарактеристик); Коллекции.Добавить(Метаданные.ПланыСчетов); Коллекции.Добавить(Метаданные.ПланыВидовРасчета); Коллекции.Добавить(Метаданные.Перечисления);
     Для Каждого Коллекция Из Коллекции Цикл Для Каждого Описание Из Коллекция Цикл Список.Добавить(Описание.ПолноеИмя(), Описание.ПолноеИмя()); КонецЦикла; КонецЦикла;
     Возврат Список;
 КонецФункции
@@ -6139,23 +6321,6 @@
         Иначе Имена.Добавить(Имя); КонецЕсли;
     КонецЦикла;
     Возврат СтрСоединить(Имена, "; ");
-КонецФункции
-Функция ТипПараметраИзФормы(ИсходныйJSON, Типы, Разрядность, Точность, Неотрицательное, Длина, ЧастьДаты) Экспорт
-    Для Каждого ЧислоТекст Из МассивЧиселПараметра(Разрядность, Точность, Длина) Цикл
-        Если Не СтрПодобнаПоРегулярномуВыражению(ЧислоТекст, "^[0-9]{1,6}$") Тогда ОшибкаКонтракта("project.parameter", НСтр("ru='Квалификаторы задаются целыми неотрицательными числами.'")); КонецЕсли;
-    КонецЦикла;
-    Параметр = ЗначениеИзJSON(ИсходныйJSON); Описание = КопияДокументаПроекта(Поле(Параметр, "type")); ИменаТипов = Новый Массив;
-    Для Каждого СтрокаТипа Из Типы Цикл
-        Если ИменаТипов.Найти(СтрокаТипа.Имя) <> Неопределено Тогда ОшибкаКонтракта("project.parameter", НСтр("ru='Тип повторяется в составе допустимых типов.'")); КонецЕсли;
-        ИменаТипов.Добавить(СтрокаТипа.Имя);
-    КонецЦикла;
-    Описание.Вставить("types", ИменаТипов);
-    Поле(Описание, "number").Вставить("digits", Число(Разрядность)); Поле(Описание, "number").Вставить("scale", Число(Точность)); Поле(Описание, "number").Вставить("sign", ?(Неотрицательное, "nonnegative", "any"));
-    Поле(Описание, "string").Вставить("length", Число(Длина)); Поле(Описание, "date").Вставить("part", ЧастьДаты);
-    ОписаниеТипаРедактораПроекта(JSONИзЗначения(Описание)); Возврат JSONИзЗначения(Описание);
-КонецФункции
-Функция МассивЧиселПараметра(Первое, Второе, Третье)
-    Результат = Новый Массив; Результат.Добавить(Первое); Результат.Добавить(Второе); Результат.Добавить(Третье); Возврат Результат;
 КонецФункции
 Функция ПараметрИзФормыПроекта(ИсходныйJSON, Имя, ТипJSON, ЭтоСписок, ЗначенияJSON) Экспорт
     Параметр = ЗначениеИзJSON(ИсходныйJSON);
@@ -6174,7 +6339,7 @@
         СтрокаПараметра.Тип = ПредставлениеОписанияТиповПроекта(Поле(Параметр, "type"));
         Значения = Поле(Параметр, "values", Новый Массив);
         Если ЕстьПоле(Параметр, "value") Тогда Значения = МассивИзОдногоЗначения(Поле(Параметр, "value")); КонецЕсли;
-        СтрокаПараметра.Представление = ПредставлениеСпискаРедактора(JSONИзЗначения(Значения));
+        СтрокаПараметра.Представление = ПредставлениеПараметраРедактора(Параметр);
     КонецЦикла; Возврат Таблица;
 КонецФункции
 Функция ОбщийПараметрПоИмениПроекта(ПравилаJSON, Имя) Экспорт
@@ -6302,11 +6467,12 @@
     Если ПустаяСтрока(ИмяЦели) Тогда ОшибкаКонтракта("enum.value.missing", НСтр("ru='Нет явного соответствия фактически используемого значения: '") + Источник + "." + Поле(Узел, "name")); КонецЕсли;
     Если Поле(ОписаниеЦели, "enumValues", Новый Массив).Найти(ИмяЦели) = Неопределено Тогда ОшибкаКонтракта("enum.value.target", НСтр("ru='Целевое значение перечисления отсутствует в схеме приёмника.'")); КонецЕсли;
 КонецПроцедуры
-Процедура ПроверитьСоответствияПеречислений(Правила, Документ, Диагностика)
+Процедура ПроверитьСоответствияПеречислений(Правила, Документ, Диагностика, ПроверяемыеПравила = Неопределено)
     Типы = Новый Соответствие; Значения = Новый Соответствие;
     Для Каждого Карта Из Поле(Правила, "metadataMappings", Новый Массив) Цикл
         Источник = Поле(Карта, "source"); Если Лев(Источник, 13) <> "Перечисление." Тогда Продолжить; КонецЕсли;
         Идентификатор = ИдентификаторПравилаПеречисления(Источник);
+        Если ПроверяемыеПравила <> Неопределено И Не ЕстьПоле(ПроверяемыеПравила, Идентификатор) Тогда Продолжить; КонецЕсли;
         Попытка
             ДобавитьУникальныйКлюч(Типы, Источник, "enum.type.duplicate");
             Описание = Метаданные.НайтиПоПолномуИмени(Источник);
@@ -6324,6 +6490,7 @@
     КонецЦикла;
     Для Каждого Карта Из Поле(Правила, "enumMappings", Новый Массив) Цикл
         Источник = Поле(Карта, "sourceType"); Идентификатор = ИдентификаторПравилаПеречисления(Источник);
+        Если ПроверяемыеПравила <> Неопределено И Не ЕстьПоле(ПроверяемыеПравила, Идентификатор) Тогда Продолжить; КонецЕсли;
         Попытка
             ДобавитьУникальныйКлюч(Значения, КаноническийКлюч(Новый Структура("type,name", Источник, Поле(Карта, "sourceValue"))), "enum.value.duplicate");
             Описание = Метаданные.НайтиПоПолномуИмени(Источник);
@@ -6348,9 +6515,10 @@
     Если Поле(Конфигурация, "name") <> Текущая.name Или Поле(Конфигурация, "version") <> Текущая.version Тогда
         ДобавитьДиагностикуПравил(Диагностика, "", "configuration", "configuration", НСтр("ru='Имя или релиз конфигурации источника и приёмника различаются.'"));
     КонецЕсли;
-    Попытка ПодготовитьПараметрыЗапросов(Правила, Ложь);
+    ОбщиеПараметры = Новый Соответствие;
+    Попытка ОбщиеПараметры = ПодготовитьПараметрыЗапросов(Правила, Ложь);
     Исключение ДобавитьДиагностикуПравил(Диагностика, "", "commonParameters", "parameters", ОписаниеОшибки()); КонецПопытки;
-    ПроверитьСоответствияПеречислений(Правила, Документ, Диагностика);
+    ПроверитьСоответствияПеречислений(Правила, Документ, Диагностика, ПроверяемыеПравила);
     ИндексРеальных = Новый Соответствие;
     КэшЦелей = Новый Соответствие;
     Для Каждого Проверяемое Из Поле(Правила, "objects") Цикл
@@ -6360,6 +6528,7 @@
     КонецЦикла;
     Для Каждого Правило Из Поле(Правила, "objects") Цикл
         Идентификатор = Поле(Правило, "ruleId");
+        Если ПроверяемыеПравила <> Неопределено И Не ЕстьПоле(ПроверяемыеПравила, Идентификатор) Тогда Продолжить; КонецЕсли;
         Если Лев(Поле(Правило, "targetType"), 9) = "Документ." Тогда
             Попытка ПроверитьРежимДокументаNext(Правило);
             Исключение ДобавитьДиагностикуПравил(Диагностика, Идентификатор, "useExchangeLoading", "document.loading", ОписаниеОшибки()); КонецПопытки;
@@ -6419,6 +6588,7 @@
                     Если Поле(ПолеПравила, "write") И Поле(Целевое, "readOnly") Тогда ОшибкаКонтракта("rules.readonly", НСтр("ru='Служебное поле нельзя записывать обычным назначением.'")); КонецЕсли;
                     Если Не Виртуальное Тогда
                         Исходное = ИсходноеОписаниеПоляПравила(Правило, Имя, СхемаИсточника, Правила);
+                        Если QueryШапкаПравила(Правило) <> Неопределено Тогда Исходное.Вставить("type", ОписаниеКолонкиДляЦелевогоПоля(Поле(Исходное, "type"), Поле(Целевое, "type"))); КонецЕсли;
                         ПроверитьСовместимостьТиповПредпросмотра(ПеренестиОписаниеТиповДляЦели(Поле(Исходное, "type"), Поле(Целевое, "type"), Правила, Поле(ПолеПравила, "referenceRuleId", "")), Поле(Целевое, "type"));
                     КонецЕсли;
                 Исключение ДобавитьДиагностикуПравил(Диагностика, Идентификатор, "fields." + Имя, "field.invalid", ОписаниеОшибки()); КонецПопытки;
@@ -6451,7 +6621,7 @@
                     Если ПустаяСтрока(Поле(Набор, "queryText", "")) Тогда ОшибкаКонтракта("rules.query", НСтр("ru='Задайте текст запроса.'")); КонецЕсли;
                     ИндексЕдинственногоРезультатаЗапроса(Набор);
                     ПроверитьПривязкиКолонокПровайдера(Набор);
-                    СвязатьПараметрыЗапроса(Набор, ПодготовитьПараметрыЗапросов(Правила, Ложь), Ложь);
+                    СвязатьПараметрыЗапроса(Набор, ОбщиеПараметры, Ложь);
                     Если Поле(Правило, "filters", Новый Массив).Количество() > 0 И Поле(Набор, "role") = "header" Тогда ОшибкаКонтракта("rules.filters", НСтр("ru='Обычные отборы не накладываются поверх запроса. Используйте параметры запроса.'")); КонецЕсли;
                 ИначеЕсли СхемаИсточника <> Неопределено Тогда
                     Если Поле(Набор, "role") = "header" Тогда
@@ -6576,29 +6746,38 @@
     КонецЦикла;
     Возврат Неопределено;
 КонецФункции
+Функция ОписаниеКолонкиДляЦелевогоПоля(Описание, Цель)
+    Результат = ОписаниеТиповКолонкиДляПривязки(Описание);
+    // Платформа возвращает для чисел запроса квалификатор (0,0), в том числе
+    // после ВЫРАЗИТЬ. Это отсутствие статической границы, а не бесконечное число.
+    // Фактическое значение обязательно проверяет ПроверитьЗначениеКонтрактаПровайдера.
+    Если Поле(Результат, "types").Найти("Number") <> Неопределено И Поле(Поле(Результат, "number"), "digits") = 0 Тогда
+        Результат.Вставить("number", КопияДокументаПроекта(Поле(Цель, "number")));
+    КонецЕсли;
+    Возврат Результат;
+КонецФункции
 Функция ИсключитьОбычныеОтборыQueryШапки(ПравилаJSON, Идентификатор) Экспорт
     Правила = ЗначениеИзJSON(ПравилаJSON); Правило = ПравилоПоИдентификатору(Правила, Идентификатор); Набор = QueryШапкаПравила(Правило);
     Если Набор = Неопределено Тогда ОшибкаКонтракта("query.filters", НСтр("ru='Обычный отбор шапки сохраняется для автоматического провайдера.'")); КонецЕсли;
     Правило.Удалить("filters"); Набор.Удалить("filters"); ПроверитьКонтракт("rules", Правила); Возврат JSONИзЗначения(Правила);
 КонецФункции
 Процедура ПроверитьСтатикуПолейНабора(Правила, Правило, Набор)
-    Если Поле(Набор, "role") <> "tablePart" Тогда Возврат; КонецЕсли;
+    Если СтрРазделить("tablePart,registerSet", ",").Найти(Поле(Набор, "role")) = Неопределено Тогда Возврат; КонецЕсли;
+    ПроверитьКлючВладельцаНабора(Набор);
     Если Поле(Набор, "provider") = "auto" И Поле(Набор, "completeness") <> "complete" Тогда ОшибкаКонтракта("tablepart.complete", НСтр("ru='Автоматическая ТЧ должна быть полной либо отсутствующей.'")); КонецЕсли;
-    Цель = НайтиКонтрактЦелиЗапроса(Правила, Поле(Правило, "targetType")); ОписаниеЧасти = Неопределено;
-    Для Каждого Часть Из Поле(Цель, "tableParts") Цикл Если Поле(Часть, "name") = Поле(Набор, "name") Тогда ОписаниеЧасти = Часть; КонецЕсли; КонецЦикла;
-    Если ОписаниеЧасти = Неопределено Тогда ОшибкаКонтракта("tablepart.target", НСтр("ru='Целевая табличная часть отсутствует.'")); КонецЕсли;
+    ОписаниеЧасти = ЦелевоеОписаниеНабора(Правила, Правило, Набор);
     Колонки = Поле(Поле(Набор, "resultDescription"), "columns", Новый Массив);
     Если Поле(Набор, "provider") = "auto" Тогда
         ИсходнаяЧасть = ОписаниеАвтоматическойТЧ(Правило, Набор); Колонки = Новый Массив;
         Для Каждого Реквизит Из ИсходнаяЧасть.Реквизиты Цикл Колонки.Добавить(ОписаниеПоляВыгрузки(Реквизит, Ложь)); КонецЦикла;
     КонецЕсли;
     Для Каждого Пара Из Поле(Набор, "columnMappings", Новый Соответствие) Цикл
-        Если Не АктивнаЯвнаяСвязьНабора(Правило, Набор, Пара.Значение) Тогда Продолжить; КонецЕсли;
         Если СлужебнаяКолонкаНабора(Набор, Пара.Ключ) Тогда ОшибкаКонтракта("tablepart.service", НСтр("ru='Колонки владельца и порядка нельзя привязывать к обычным реквизитам.'")); КонецЕсли;
+        Если Поле(Набор, "role") = "registerSet" И СтрРазделить("Регистратор,НомерСтроки", ",").Найти(Пара.Значение) <> Неопределено Тогда ОшибкаКонтракта("register.service", НСтр("ru='Регистратор и номера строк определяются загрузчиком набора; обычное соответствие запрещено.'")); КонецЕсли;
         ОписаниеЦели = ОписаниеПоляСхемы(ОписаниеЧасти, Пара.Значение); Найдено = Ложь;
         Для Каждого Колонка Из Колонки Цикл
             Если Поле(Колонка, "name") <> Пара.Ключ Тогда Продолжить; КонецЕсли;
-            Найдено = Истина; ПроверитьСовместимостьТиповПредпросмотра(ПеренестиОписаниеТиповПакета(ОписаниеТиповКолонкиДляПривязки(Поле(Колонка, "type")), Правила), Поле(ОписаниеЦели, "type"));
+            Найдено = Истина; ПроверитьСовместимостьТиповПредпросмотра(ПеренестиОписаниеТиповПакета(ОписаниеКолонкиДляЦелевогоПоля(Поле(Колонка, "type"), Поле(ОписаниеЦели, "type")), Правила), Поле(ОписаниеЦели, "type"));
         КонецЦикла;
         Если Не Найдено И Колонки.Количество() > 0 Тогда ОшибкаКонтракта("tablepart.column", НСтр("ru='Сопоставленная колонка отсутствует в описании результата.'")); КонецЕсли;
     КонецЦикла;
@@ -6608,7 +6787,7 @@
 КонецПроцедуры
 Процедура ДополнитьЗависимостиДочернихНаборов(Таблица, Правила, Правило, Индекс)
     Для Каждого Набор Из Поле(Правило, "datasets") Цикл
-        Если Поле(Набор, "role") <> "tablePart" Или Поле(Набор, "completeness") = "absent" Тогда Продолжить; КонецЕсли;
+        Если СтрРазделить("tablePart,registerSet", ",").Найти(Поле(Набор, "role")) = Неопределено Или Поле(Набор, "completeness") = "absent" Тогда Продолжить; КонецЕсли;
         Описания = Поле(Поле(Набор, "resultDescription"), "columns", Новый Массив);
         Если Поле(Набор, "provider") = "auto" Тогда
             Схема = ОписаниеОбъектаСхемыЦели(Поле(Правило, "sourceType"));
@@ -6658,7 +6837,7 @@
     КонецПопытки;
 КонецФункции
 Функция СлужебнаяКолонкаНабора(Набор, Имя)
-    Если (Поле(Набор, "role") = "header" Или Поле(Набор, "role") = "tablePart") И Имя = "UUID" Тогда Возврат Истина; КонецЕсли;
+    Если (СтрРазделить("header,tablePart,registerSet", ",").Найти(Поле(Набор, "role")) <> Неопределено) И Имя = "UUID" Тогда Возврат Истина; КонецЕсли;
     Если Поле(Набор, "ownerKeyColumns", Новый Массив).Найти(Имя) <> Неопределено Тогда Возврат Истина; КонецЕсли;
     Возврат Поле(Набор, "orderColumn", "") = Имя;
 КонецФункции
@@ -6678,12 +6857,7 @@
     Таблица = Новый ТаблицаЗначений;
     Для Каждого Имя Из СтрРазделить("Имя,ПолеКонтракта,ТипИсточника,ЦелевоеПоле,ТипПриемника,Диагностика,ПустоеЗначение,ПравилоСсылки", ",") Цикл Таблица.Колонки.Добавить(Имя, Новый ОписаниеТипов("Строка")); КонецЦикла;
     Для Каждого Имя Из СтрРазделить("Выгружать,Искать,Записывать,Стандартное", ",") Цикл Таблица.Колонки.Добавить(Имя, Новый ОписаниеТипов("Булево")); КонецЦикла;
-    Цель = ДоступныйКонтрактОбъектаПроекта(ЗначениеИзJSON(ДокументJSON), Поле(Правило, "targetType"));
-    ПоляЦели = Поле(Цель, "fields", Новый Массив);
-    Если Не КорневойНабор Тогда
-        ПоляЦели = Новый Массив;
-        Для Каждого Часть Из Поле(Цель, "tableParts", Новый Массив) Цикл Если Поле(Часть, "name") = ИмяНабора Тогда ПоляЦели = Поле(Часть, "fields"); КонецЕсли; КонецЦикла;
-    КонецЕсли;
+    ПоляЦели = ЦелевыеПоляНабораПроекта(ПравилаJSON, Идентификатор, ДокументJSON, ИмяНабора);
     Колонки = Поле(Поле(Набор, "resultDescription"), "columns", Новый Массив);
     Если Поле(Набор, "provider") = "query" И Не ЕстьПоле(Набор, "resultDescription") Тогда
         // Это сохранённые привязки, не утверждение о фактической схеме запроса.
@@ -6719,12 +6893,12 @@
         КонецЦикла;
         Если Не Шапка И Не ЕстьНастройка И ЕстьПоле(Карта, Имя) Тогда СтрокаПоля.ЦелевоеПоле = Поле(Карта, Имя); СтрокаПоля.Выгружать = Истина; КонецЕсли;
         Для Каждого ПолеЦели Из ПоляЦели Цикл
-            Если Не ЕстьНастройка И Поле(ПолеЦели, "name") = Имя И СовместимыТипыПроекта(ОписаниеТиповКолонкиДляПривязки(Поле(Колонка, "type")), Поле(ПолеЦели, "type"), Правила) Тогда
+            Если Не ЕстьНастройка И Поле(ПолеЦели, "name") = Имя И СовместимыТипыПроекта(ОписаниеКолонкиДляЦелевогоПоля(Поле(Колонка, "type"), Поле(ПолеЦели, "type")), Поле(ПолеЦели, "type"), Правила) Тогда
                 СтрокаПоля.ЦелевоеПоле = Имя; СтрокаПоля.Выгружать = Истина;
             КонецЕсли;
             Если Поле(ПолеЦели, "name") = СтрокаПоля.ЦелевоеПоле Тогда
                 СтрокаПоля.ТипПриемника = ПредставлениеТипаПроекта(JSONИзЗначения(Поле(ПолеЦели, "type")));
-                СтрокаПоля.Диагностика = ДиагностикаТиповПроекта(ОписаниеТиповКолонкиДляПривязки(Поле(Колонка, "type")), Поле(ПолеЦели, "type"), Правила);
+                СтрокаПоля.Диагностика = ДиагностикаТиповПроекта(ОписаниеКолонкиДляЦелевогоПоля(Поле(Колонка, "type"), Поле(ПолеЦели, "type")), Поле(ПолеЦели, "type"), Правила);
             КонецЕсли;
         КонецЦикла;
         Если Поле(Набор, "provider") = "query" И Не ОписаниеРезультатаАктуально(Правила, Набор, Правило) Тогда
@@ -6746,6 +6920,7 @@
 Функция ПрименитьПоляВыбранногоНабора(ПравилаJSON, Идентификатор, ИмяНабора, Таблица, Политика, РежимЗаписи, Ключи) Экспорт
     Правила = ЗначениеИзJSON(ПравилаJSON); Правило = ПравилоПоИдентификатору(Правила, Идентификатор); Набор = НаборПравилаЗапроса(Правила, Идентификатор, ИмяНабора);
     ПроверитьНепустуюТаблицуПолей(Правило, Набор, Таблица);
+    ПроверитьФлажкиТаблицыНабора(Правила, Правило, Набор, Таблица);
     Шапка = Поле(Набор, "role") = "header";
     КорневойНабор = Шапка Или Поле(Набор, "role") = "independentRegister";
     Если Шапка И Поле(Набор, "provider") = "auto" Тогда Возврат ПрименитьПоляМастера(ПравилаJSON, Идентификатор, Таблица, Политика, РежимЗаписи, Ключи); КонецЕсли;
@@ -6781,6 +6956,16 @@
     Набор.Вставить("columnMappings", Карта);
     Если ЕстьПоле(Набор, "referenceMappings") Тогда Набор.Вставить("referenceMappings", НовыеСвязи); КонецЕсли;
     Если КорневойНабор Тогда
+        Если Поле(Набор, "role") = "independentRegister" Тогда
+            Цель = ЦелевоеОписаниеНабора(Правила, Правило, Набор); КолонкиКлюча = Новый Массив;
+            Для Каждого ИмяКлюча Из Поле(Цель, "keyFields") Цикл
+                КолонкаКлюча = "";
+                Для Каждого Пара Из Карта Цикл Если Пара.Значение = ИмяКлюча Тогда КолонкаКлюча = Пара.Ключ; КонецЕсли; КонецЦикла;
+                Если ПустаяСтрока(КолонкаКлюча) Тогда ОшибкаКонтракта("register.key.mapping", НСтр("ru='Настройте соответствия всех полей естественного ключа регистра приёмника.'")); КонецЕсли;
+                КолонкиКлюча.Добавить(КолонкаКлюча);
+            КонецЦикла;
+            Набор.Вставить("identityColumns", КолонкиКлюча);
+        КонецЕсли;
         Правило.Вставить("fields", Поля);
         Возврат ПрименитьПоляМастера(JSONИзЗначения(Правила), Идентификатор, Таблица, Политика, РежимЗаписи, Ключи);
     КонецЕсли;
@@ -7219,14 +7404,7 @@
     Если ПустаяСтрока(ИмяЦели) Тогда Возврат Результат; КонецЕсли;
     Правила = ЗначениеИзJSON(ПравилаJSON); Правило = ПравилоПоИдентификатору(Правила, Идентификатор);
     Набор = НаборПравилаЗапроса(Правила, Идентификатор, ИмяНабора);
-    Цель = ДоступныйКонтрактОбъектаПроекта(ЗначениеИзJSON(ДокументJSON), Поле(Правило, "targetType"));
-    ПоляЦели = Поле(Цель, "fields", Новый Массив);
-    Если Поле(Набор, "role") = "tablePart" Тогда
-        ПоляЦели = Новый Массив;
-        Для Каждого Часть Из Поле(Цель, "tableParts", Новый Массив) Цикл
-            Если Поле(Часть, "name") = ИмяНабора Тогда ПоляЦели = Поле(Часть, "fields"); КонецЕсли;
-        КонецЦикла;
-    КонецЕсли;
+    ПоляЦели = ЦелевыеПоляНабораПроекта(ПравилаJSON, Идентификатор, ДокументJSON, ИмяНабора);
     ОписаниеЦели = Неопределено;
     Для Каждого ПолеЦели Из ПоляЦели Цикл Если Поле(ПолеЦели, "name") = ИмяЦели Тогда ОписаниеЦели = ПолеЦели; КонецЕсли; КонецЦикла;
     Если ОписаниеЦели = Неопределено Тогда Результат.Диагностика = НСтр("ru='Поле отсутствует в текущем наборе схемы приёмника.'"); Возврат Результат; КонецЕсли;
@@ -7246,7 +7424,7 @@
     Для Каждого Описание Из Описания Цикл
         Если Поле(Описание, "name") <> ИмяИсточника Тогда Продолжить; КонецЕсли;
         Найдено = Истина;
-        ТипИсточника = ОписаниеТиповКолонкиДляПривязки(Поле(Описание, "type"));
+        ТипИсточника = ОписаниеКолонкиДляЦелевогоПоля(Поле(Описание, "type"), Поле(ОписаниеЦели, "type"));
         Для Каждого Связь Из Поле(Набор, "referenceMappings", Новый Соответствие) Цикл
             Если Поле(Связь.Значение, "column") = ИмяИсточника Тогда ТипИсточника.Вставить("types", МассивИзОдногоЗначения(Поле(ПравилоПоИдентификатору(Правила, Поле(Связь.Значение, "ruleId")), "sourceType"))); КонецЕсли;
         КонецЦикла;
@@ -7370,3 +7548,40 @@
     Исключение Блокировка.Закрыть(); ВызватьИсключение; КонецПопытки;
     Возврат Профиль;
 КонецФункции
+Функция ЦелевоеОписаниеНабора(Правила, Правило, Набор, Документ = Неопределено) Экспорт
+    Роль = Поле(Набор, "role"); Имя = Поле(Правило, "targetType");
+    Если Роль = "registerSet" Тогда
+        Имя = Поле(Набор, "objectType", "");
+        Если ПустаяСтрока(Имя) Тогда ОшибкаКонтракта("dataset.register.target", НСтр("ru='Выберите регистр приёмника для набора регистратора.'")); КонецЕсли;
+    КонецЕсли;
+    Если Документ = Неопределено Тогда
+        Цель = Неопределено; Схема = Поле(Правила, "targetSchema");
+        Если Схема = Неопределено Или Поле(Схема, "participantId") <> Поле(Правила, "targetParticipantId") Тогда ОшибкаКонтракта("dataset.schema", НСтр("ru='Не загружена схема выбранного приёмника.'")); КонецЕсли;
+        Для Каждого Описание Из Поле(Схема, "objects") Цикл Если Поле(Описание, "name") = Имя Тогда Цель = Описание; Прервать; КонецЕсли; КонецЦикла;
+        Если Цель = Неопределено Тогда ОшибкаКонтракта("dataset.target", СтрШаблон(НСтр("ru='Правило %1, набор %2: целевой объект %3 отсутствует в контракте схемы.'"), Поле(Правило, "ruleId"), Поле(Набор, "name"), Имя)); КонецЕсли;
+    Иначе Цель = КонтрактОбъектаПроекта(Документ, Имя); КонецЕсли;
+    Если Роль = "registerSet" Тогда
+        Если СтрРазделить("AccumulationRegister,InformationRegister", ",").Найти(Поле(Цель, "kind")) = Неопределено
+            Или Лев(Поле(Правило, "targetType"), 9) <> "Документ."
+            Или Поле(Цель, "recorders", Новый Массив).Найти(Поле(Правило, "targetType")) = Неопределено Тогда
+            ОшибкаКонтракта("dataset.register.recorder", СтрШаблон(НСтр("ru='Правило %1, набор %2: регистр %3 не поддерживается либо не допускает выбранный документ как регистратор.'"), Поле(Правило, "ruleId"), Поле(Набор, "name"), Имя));
+        КонецЕсли;
+    ИначеЕсли Роль = "tablePart" Тогда
+        Для Каждого Часть Из Поле(Цель, "tableParts", Новый Массив) Цикл
+            Если Поле(Часть, "name") = Поле(Набор, "name") Тогда Возврат Часть; КонецЕсли;
+        КонецЦикла;
+        ОшибкаКонтракта("dataset.tablepart.target", НСтр("ru='Целевая табличная часть отсутствует в схеме приёмника.'"));
+    КонецЕсли;
+    Возврат Цель;
+КонецФункции
+Функция ЦелевыеПоляНабораПроекта(ПравилаJSON, Идентификатор, ДокументJSON, ИмяНабора) Экспорт
+    Правила = ЗначениеИзJSON(ПравилаJSON); Правило = ПравилоПоИдентификатору(Правила, Идентификатор);
+    Набор = НаборПравилаЗапроса(Правила, Идентификатор, ИмяНабора);
+    Возврат Поле(ЦелевоеОписаниеНабора(Правила, Правило, Набор, ЗначениеИзJSON(ДокументJSON)), "fields", Новый Массив);
+КонецФункции
+Процедура ПроверитьКлючВладельцаНабора(Набор)
+    Если Поле(Набор, "role") <> "registerSet" Тогда Возврат; КонецЕсли;
+    Ключи = Поле(Набор, "ownerKeyColumns", Новый Массив);
+    Если Ключи.Количество() <> 1 Тогда ОшибкаКонтракта("dataset.register.owner", НСтр("ru='Набор регистратора должен содержать единственную служебную колонку владельца UUID.'")); КонецЕсли;
+    Если Ключи[0] <> "UUID" Тогда ОшибкаКонтракта("dataset.register.owner", НСтр("ru='Колонка владельца набора регистратора должна называться UUID.'")); КонецЕсли;
+КонецПроцедуры

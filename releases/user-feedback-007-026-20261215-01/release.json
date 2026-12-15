@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "delivery": "user-feedback-007-026-20261215-01",
+  "createdAt": "2026-12-15T18:53:24.579921+07:00",
+  "baseCommit": "72149f259bdd9965d7f05f34d9394b7387602a56",
+  "status": "preliminary",
+  "stable": false,
+  "userAcceptance": "NOT RUN",
+  "checks": "summary.json",
+  "artifacts": {
+    "IMPLEMENTATION-PLAN.md": {
+      "bytes": 47673,
+      "sha256": "a733230871fc2a977095f42b9979d2ad8f13b017ed125395fb05f0f5bec15b86"
+    },
+    "IMPLEMENTATION-REPORT.md": {
+      "bytes": 21919,
+      "sha256": "d9d35a3cea7abd48d778700d70f912a1cc2d2ab4f96084bf5af37102aa680a54"
+    },
+    "README.md": {
+      "bytes": 844,
+      "sha256": "a78837cf11e0869f7d35233114b00af5ec0fea831feca00f269679f067590b9a"
+    },
+    "summary.json": {
+      "bytes": 20676,
+      "sha256": "dffa3f3c73ee6b615116d6d2cc45f32ba370d7a8ae56793f5df4f4036e620ded"
+    },
+    "UDE-Next-evidence.zip": {
+      "bytes": 19232857,
+      "sha256": "e8e2e268295ec700532ca012f15211b38017c38976732a4d4df60d5a1ca2d114"
+    },
+    "UDE-Next-source.zip": {
+      "bytes": 1775522,
+      "sha256": "8895a118b93ef8074ee042136f895dc393e3fc75ab2e1bb0f750e23a6c40f815"
+    },
+    "UDE-Next.epf": {
+      "bytes": 200519,
+      "sha256": "baaf2def449ef1cb7eec009e6986df1bff9edbc90623567c4da143d0275c5128"
+    },
+    "USER-ACCEPTANCE.md": {
+      "bytes": 14968,
+      "sha256": "b50d20ad21a04d7e22cbc9e26afa8f54c64d87940120c6ebb49b275cde706fd0"
+    }
+  }
+}
