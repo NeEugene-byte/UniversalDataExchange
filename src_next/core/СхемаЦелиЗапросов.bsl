@@ -81,5 +81,6 @@
     КонецЦикла;
     Правило.datasets.Добавить(Новый Структура("role,name,provider,completeness,queryText,columnMappings,parameterBindings",
         "header", "header", "query", "complete", "", Новый Соответствие, Новый Соответствие));
+    Если Лев(ИмяЦели, 9) = "Документ." Тогда Правило.Вставить("useExchangeLoading", Истина); КонецЕсли;
     Поле(Правила, "objects").Добавить(Правило); ПроверитьКонтракт("rules", Правила); Возврат Правила;
 КонецФункции

@@ -1,0 +1,29 @@
+{
+  "id": "stage6-7-registrar-20261215-01",
+  "status": "PARTIAL; BLOCKED: native empty accumulation record set with compound dimension",
+  "baseHead": "65d4b7eb84f06a30029c8c808ccda898f06275c9",
+  "finalHead": "65d4b7eb84f06a30029c8c808ccda898f06275c9",
+  "userAcceptance": "pending",
+  "report": "docs/STAGE6-7-REGISTRAR-REPORT.md",
+  "userCheck": "docs/STAGE6-7-REGISTRAR-USER-CHECK.md",
+  "summary": "evidence/stage6-7-registrar-final-20261215-01/summary.json",
+  "archiveCrc": "PASS",
+  "artifacts": {
+    "README.md": {
+      "bytes": 420,
+      "sha256": "0db4230b057d0c8b4f6aade271759de5bb5c08c1168fe720e9bd7ad0212bfa53"
+    },
+    "UDE-Next-evidence.zip": {
+      "bytes": 20870408,
+      "sha256": "d18eee1a7f4c106b542112e867776d08966020d7995c1787053fff94a123abd6"
+    },
+    "UDE-Next-source.zip": {
+      "bytes": 1538874,
+      "sha256": "521086db9a822d158c1e7894d662565d76d92860b50de97807ff20957404aa1e"
+    },
+    "UDE-Next.epf": {
+      "bytes": 190543,
+      "sha256": "5991f52f0da3873456f5a308fe5519a1827aafda5e21133f388860bddd75d885"
+    }
+  }
+}
