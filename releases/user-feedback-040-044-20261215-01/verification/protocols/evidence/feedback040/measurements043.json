@@ -1,0 +1,1333 @@
+{
+  "platform": "8.3.27.2490",
+  "mode": "synthetic file databases; native BeforeStart server driver",
+  "selectedRules": 1,
+  "selectedKind": "Enum",
+  "osCache": "not flushed",
+  "coldDefinition": "fresh external processor per repeat; same application process; explicit passport read before routes; schema re-read within each diagnostic call",
+  "warmDefinition": "same processor, second sequence; no cache shared across diagnostic operations",
+  "routes": {
+    "1": "selected enum",
+    "2": "all configured rules (one enum)",
+    "3": "full final gate"
+  },
+  "schemas": {
+    "small": {
+      "baseline": {
+        "objects": 29,
+        "jsonBytes": 103591,
+        "samples": [
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 1,
+            "ms": 468,
+            "passportMs": 48
+          },
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 2,
+            "ms": 474,
+            "passportMs": 48
+          },
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 3,
+            "ms": 460,
+            "passportMs": 48
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 1,
+            "ms": 476,
+            "passportMs": 13
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 2,
+            "ms": 479,
+            "passportMs": 13
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 3,
+            "ms": 463,
+            "passportMs": 13
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 1,
+            "ms": 460,
+            "passportMs": 45
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 2,
+            "ms": 461,
+            "passportMs": 45
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 3,
+            "ms": 453,
+            "passportMs": 45
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 1,
+            "ms": 460,
+            "passportMs": 14
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 2,
+            "ms": 481,
+            "passportMs": 14
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 3,
+            "ms": 454,
+            "passportMs": 14
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 1,
+            "ms": 476,
+            "passportMs": 44
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 2,
+            "ms": 448,
+            "passportMs": 44
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 3,
+            "ms": 494,
+            "passportMs": 44
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 1,
+            "ms": 449,
+            "passportMs": 14
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 2,
+            "ms": 465,
+            "passportMs": 14
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 3,
+            "ms": 448,
+            "passportMs": 14
+          }
+        ],
+        "medianMs": {
+          "1-1": 468,
+          "1-2": 460,
+          "2-1": 461,
+          "2-2": 479,
+          "3-1": 460,
+          "3-2": 454
+        },
+        "source": "evidence/stage6-7-registrar-feedback040-small-01/baseline040.txt"
+      },
+      "current": {
+        "objects": 29,
+        "jsonBytes": 103591,
+        "samples": [
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 1,
+            "ms": 87,
+            "passportMs": 51
+          },
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 2,
+            "ms": 87,
+            "passportMs": 51
+          },
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 3,
+            "ms": 468,
+            "passportMs": 51
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 1,
+            "ms": 90,
+            "passportMs": 12
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 2,
+            "ms": 87,
+            "passportMs": 12
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 3,
+            "ms": 481,
+            "passportMs": 12
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 1,
+            "ms": 96,
+            "passportMs": 46
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 2,
+            "ms": 91,
+            "passportMs": 46
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 3,
+            "ms": 475,
+            "passportMs": 46
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 1,
+            "ms": 86,
+            "passportMs": 12
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 2,
+            "ms": 91,
+            "passportMs": 12
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 3,
+            "ms": 465,
+            "passportMs": 12
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 1,
+            "ms": 88,
+            "passportMs": 45
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 2,
+            "ms": 88,
+            "passportMs": 45
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 3,
+            "ms": 463,
+            "passportMs": 45
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 1,
+            "ms": 88,
+            "passportMs": 12
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 2,
+            "ms": 88,
+            "passportMs": 12
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 3,
+            "ms": 467,
+            "passportMs": 12
+          }
+        ],
+        "medianMs": {
+          "1-1": 88,
+          "1-2": 88,
+          "2-1": 88,
+          "2-2": 88,
+          "3-1": 468,
+          "3-2": 467
+        },
+        "source": "evidence/stage6-7-registrar-feedback040-small-01/current040.txt"
+      },
+      "instrumentedSamples": [
+        {
+          "version": "baseline",
+          "repeat": 1,
+          "route": 1,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 21,
+          "integrityMs": 383,
+          "rulesMs": 69,
+          "indexReadMs": 135,
+          "contractReadMs": 306,
+          "fileCheckMs": 66,
+          "parseMs": 375,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 1,
+          "route": 2,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 23,
+          "integrityMs": 395,
+          "rulesMs": 76,
+          "indexReadMs": 142,
+          "contractReadMs": 313,
+          "fileCheckMs": 70,
+          "parseMs": 385,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 1,
+          "route": 3,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 20,
+          "integrityMs": 386,
+          "rulesMs": 70,
+          "indexReadMs": 134,
+          "contractReadMs": 309,
+          "fileCheckMs": 75,
+          "parseMs": 368,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 2,
+          "route": 1,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 18,
+          "integrityMs": 378,
+          "rulesMs": 73,
+          "indexReadMs": 127,
+          "contractReadMs": 310,
+          "fileCheckMs": 66,
+          "parseMs": 371,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 2,
+          "route": 2,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 24,
+          "integrityMs": 373,
+          "rulesMs": 82,
+          "indexReadMs": 140,
+          "contractReadMs": 306,
+          "fileCheckMs": 71,
+          "parseMs": 375,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 2,
+          "route": 3,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 22,
+          "integrityMs": 394,
+          "rulesMs": 71,
+          "indexReadMs": 135,
+          "contractReadMs": 324,
+          "fileCheckMs": 74,
+          "parseMs": 385,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 3,
+          "route": 1,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 19,
+          "integrityMs": 384,
+          "rulesMs": 72,
+          "indexReadMs": 138,
+          "contractReadMs": 306,
+          "fileCheckMs": 70,
+          "parseMs": 374,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 3,
+          "route": 2,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 18,
+          "integrityMs": 394,
+          "rulesMs": 72,
+          "indexReadMs": 136,
+          "contractReadMs": 322,
+          "fileCheckMs": 77,
+          "parseMs": 381,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 3,
+          "route": 3,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 20,
+          "integrityMs": 384,
+          "rulesMs": 73,
+          "indexReadMs": 142,
+          "contractReadMs": 301,
+          "fileCheckMs": 63,
+          "parseMs": 380,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 1,
+          "route": 1,
+          "indexReads": 27,
+          "contractReads": 1,
+          "deserializations": 28,
+          "initialMs": 19,
+          "integrityMs": 0,
+          "rulesMs": 72,
+          "indexReadMs": 67,
+          "contractReadMs": 3,
+          "fileCheckMs": 25,
+          "parseMs": 45,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 1,
+          "route": 2,
+          "indexReads": 27,
+          "contractReads": 1,
+          "deserializations": 28,
+          "initialMs": 18,
+          "integrityMs": 0,
+          "rulesMs": 79,
+          "indexReadMs": 72,
+          "contractReadMs": 3,
+          "fileCheckMs": 17,
+          "parseMs": 58,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 1,
+          "route": 3,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 20,
+          "integrityMs": 373,
+          "rulesMs": 73,
+          "indexReadMs": 135,
+          "contractReadMs": 296,
+          "fileCheckMs": 66,
+          "parseMs": 365,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 2,
+          "route": 1,
+          "indexReads": 27,
+          "contractReads": 1,
+          "deserializations": 28,
+          "initialMs": 18,
+          "integrityMs": 0,
+          "rulesMs": 74,
+          "indexReadMs": 70,
+          "contractReadMs": 3,
+          "fileCheckMs": 23,
+          "parseMs": 50,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 2,
+          "route": 2,
+          "indexReads": 27,
+          "contractReads": 1,
+          "deserializations": 28,
+          "initialMs": 20,
+          "integrityMs": 0,
+          "rulesMs": 77,
+          "indexReadMs": 73,
+          "contractReadMs": 2,
+          "fileCheckMs": 26,
+          "parseMs": 49,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 2,
+          "route": 3,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 18,
+          "integrityMs": 381,
+          "rulesMs": 70,
+          "indexReadMs": 129,
+          "contractReadMs": 305,
+          "fileCheckMs": 60,
+          "parseMs": 374,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 3,
+          "route": 1,
+          "indexReads": 27,
+          "contractReads": 1,
+          "deserializations": 28,
+          "initialMs": 22,
+          "integrityMs": 0,
+          "rulesMs": 74,
+          "indexReadMs": 71,
+          "contractReadMs": 2,
+          "fileCheckMs": 23,
+          "parseMs": 50,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 3,
+          "route": 2,
+          "indexReads": 27,
+          "contractReads": 1,
+          "deserializations": 28,
+          "initialMs": 19,
+          "integrityMs": 0,
+          "rulesMs": 80,
+          "indexReadMs": 73,
+          "contractReadMs": 2,
+          "fileCheckMs": 18,
+          "parseMs": 57,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 3,
+          "route": 3,
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 19,
+          "integrityMs": 382,
+          "rulesMs": 69,
+          "indexReadMs": 132,
+          "contractReadMs": 305,
+          "fileCheckMs": 64,
+          "parseMs": 373,
+          "snapshotMs": 0
+        }
+      ],
+      "probeNote": "Build-only copies of exact baseline/current object modules with local accessCounters attachment and phase timers; not shipping EPFs and not substituted for native end-to-end times.",
+      "probeMedians": {
+        "baseline-1": {
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 19,
+          "integrityMs": 383,
+          "rulesMs": 72,
+          "indexReadMs": 135,
+          "contractReadMs": 306,
+          "fileCheckMs": 66,
+          "parseMs": 374,
+          "snapshotMs": 0
+        },
+        "baseline-2": {
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 23,
+          "integrityMs": 394,
+          "rulesMs": 76,
+          "indexReadMs": 140,
+          "contractReadMs": 313,
+          "fileCheckMs": 71,
+          "parseMs": 381,
+          "snapshotMs": 0
+        },
+        "baseline-3": {
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 20,
+          "integrityMs": 386,
+          "rulesMs": 71,
+          "indexReadMs": 135,
+          "contractReadMs": 309,
+          "fileCheckMs": 74,
+          "parseMs": 380,
+          "snapshotMs": 0
+        },
+        "current-1": {
+          "indexReads": 27,
+          "contractReads": 1,
+          "deserializations": 28,
+          "initialMs": 19,
+          "integrityMs": 0,
+          "rulesMs": 74,
+          "indexReadMs": 70,
+          "contractReadMs": 3,
+          "fileCheckMs": 23,
+          "parseMs": 50,
+          "snapshotMs": 0
+        },
+        "current-2": {
+          "indexReads": 27,
+          "contractReads": 1,
+          "deserializations": 28,
+          "initialMs": 19,
+          "integrityMs": 0,
+          "rulesMs": 79,
+          "indexReadMs": 73,
+          "contractReadMs": 2,
+          "fileCheckMs": 18,
+          "parseMs": 57,
+          "snapshotMs": 0
+        },
+        "current-3": {
+          "indexReads": 54,
+          "contractReads": 30,
+          "deserializations": 84,
+          "initialMs": 19,
+          "integrityMs": 381,
+          "rulesMs": 70,
+          "indexReadMs": 132,
+          "contractReadMs": 305,
+          "fileCheckMs": 64,
+          "parseMs": 373,
+          "snapshotMs": 0
+        }
+      }
+    },
+    "large": {
+      "baseline": {
+        "objects": 189,
+        "jsonBytes": 266565,
+        "samples": [
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 1,
+            "ms": 1652,
+            "passportMs": 88
+          },
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 2,
+            "ms": 1665,
+            "passportMs": 88
+          },
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 3,
+            "ms": 1726,
+            "passportMs": 88
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 1,
+            "ms": 1642,
+            "passportMs": 54
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 2,
+            "ms": 1679,
+            "passportMs": 54
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 3,
+            "ms": 1603,
+            "passportMs": 54
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 1,
+            "ms": 1487,
+            "passportMs": 80
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 2,
+            "ms": 1482,
+            "passportMs": 80
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 3,
+            "ms": 2547,
+            "passportMs": 80
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 1,
+            "ms": 1779,
+            "passportMs": 57
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 2,
+            "ms": 1480,
+            "passportMs": 57
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 3,
+            "ms": 1474,
+            "passportMs": 57
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 1,
+            "ms": 1464,
+            "passportMs": 82
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 2,
+            "ms": 1489,
+            "passportMs": 82
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 3,
+            "ms": 1470,
+            "passportMs": 82
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 1,
+            "ms": 1471,
+            "passportMs": 47
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 2,
+            "ms": 1557,
+            "passportMs": 47
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 3,
+            "ms": 1703,
+            "passportMs": 47
+          }
+        ],
+        "medianMs": {
+          "1-1": 1487,
+          "1-2": 1642,
+          "2-1": 1489,
+          "2-2": 1557,
+          "3-1": 1726,
+          "3-2": 1603
+        },
+        "source": "evidence/stage6-7-registrar-feedback040-large-01/baseline040.txt"
+      },
+      "current": {
+        "objects": 189,
+        "jsonBytes": 266565,
+        "samples": [
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 1,
+            "ms": 420,
+            "passportMs": 81
+          },
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 2,
+            "ms": 425,
+            "passportMs": 81
+          },
+          {
+            "repeat": 1,
+            "temperature": 1,
+            "route": 3,
+            "ms": 1551,
+            "passportMs": 81
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 1,
+            "ms": 431,
+            "passportMs": 51
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 2,
+            "ms": 433,
+            "passportMs": 51
+          },
+          {
+            "repeat": 1,
+            "temperature": 2,
+            "route": 3,
+            "ms": 1583,
+            "passportMs": 51
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 1,
+            "ms": 425,
+            "passportMs": 81
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 2,
+            "ms": 423,
+            "passportMs": 81
+          },
+          {
+            "repeat": 2,
+            "temperature": 1,
+            "route": 3,
+            "ms": 1532,
+            "passportMs": 81
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 1,
+            "ms": 432,
+            "passportMs": 51
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 2,
+            "ms": 409,
+            "passportMs": 51
+          },
+          {
+            "repeat": 2,
+            "temperature": 2,
+            "route": 3,
+            "ms": 1545,
+            "passportMs": 51
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 1,
+            "ms": 411,
+            "passportMs": 83
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 2,
+            "ms": 409,
+            "passportMs": 83
+          },
+          {
+            "repeat": 3,
+            "temperature": 1,
+            "route": 3,
+            "ms": 1524,
+            "passportMs": 83
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 1,
+            "ms": 425,
+            "passportMs": 52
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 2,
+            "ms": 407,
+            "passportMs": 52
+          },
+          {
+            "repeat": 3,
+            "temperature": 2,
+            "route": 3,
+            "ms": 1515,
+            "passportMs": 52
+          }
+        ],
+        "medianMs": {
+          "1-1": 420,
+          "1-2": 431,
+          "2-1": 423,
+          "2-2": 409,
+          "3-1": 1532,
+          "3-2": 1545
+        },
+        "source": "evidence/stage6-7-registrar-feedback040-large-01/current040.txt"
+      },
+      "instrumentedSamples": [
+        {
+          "version": "baseline",
+          "repeat": 1,
+          "route": 1,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 58,
+          "integrityMs": 1164,
+          "rulesMs": 385,
+          "indexReadMs": 753,
+          "contractReadMs": 731,
+          "fileCheckMs": 362,
+          "parseMs": 1122,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 1,
+          "route": 2,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 59,
+          "integrityMs": 1176,
+          "rulesMs": 387,
+          "indexReadMs": 743,
+          "contractReadMs": 740,
+          "fileCheckMs": 370,
+          "parseMs": 1113,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 1,
+          "route": 3,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 60,
+          "integrityMs": 1163,
+          "rulesMs": 369,
+          "indexReadMs": 713,
+          "contractReadMs": 740,
+          "fileCheckMs": 358,
+          "parseMs": 1095,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 2,
+          "route": 1,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 54,
+          "integrityMs": 1174,
+          "rulesMs": 376,
+          "indexReadMs": 728,
+          "contractReadMs": 737,
+          "fileCheckMs": 368,
+          "parseMs": 1097,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 2,
+          "route": 2,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 60,
+          "integrityMs": 1115,
+          "rulesMs": 373,
+          "indexReadMs": 714,
+          "contractReadMs": 699,
+          "fileCheckMs": 353,
+          "parseMs": 1060,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 2,
+          "route": 3,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 55,
+          "integrityMs": 1151,
+          "rulesMs": 361,
+          "indexReadMs": 716,
+          "contractReadMs": 734,
+          "fileCheckMs": 367,
+          "parseMs": 1083,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 3,
+          "route": 1,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 59,
+          "integrityMs": 1134,
+          "rulesMs": 367,
+          "indexReadMs": 714,
+          "contractReadMs": 716,
+          "fileCheckMs": 362,
+          "parseMs": 1068,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 3,
+          "route": 2,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 55,
+          "integrityMs": 1148,
+          "rulesMs": 370,
+          "indexReadMs": 712,
+          "contractReadMs": 714,
+          "fileCheckMs": 344,
+          "parseMs": 1082,
+          "snapshotMs": 0
+        },
+        {
+          "version": "baseline",
+          "repeat": 3,
+          "route": 3,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 55,
+          "integrityMs": 1198,
+          "rulesMs": 382,
+          "indexReadMs": 740,
+          "contractReadMs": 766,
+          "fileCheckMs": 391,
+          "parseMs": 1115,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 1,
+          "route": 1,
+          "indexReads": 134,
+          "contractReads": 1,
+          "deserializations": 135,
+          "initialMs": 54,
+          "integrityMs": 0,
+          "rulesMs": 378,
+          "indexReadMs": 368,
+          "contractReadMs": 2,
+          "fileCheckMs": 97,
+          "parseMs": 273,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 1,
+          "route": 2,
+          "indexReads": 134,
+          "contractReads": 1,
+          "deserializations": 135,
+          "initialMs": 55,
+          "integrityMs": 0,
+          "rulesMs": 376,
+          "indexReadMs": 363,
+          "contractReadMs": 3,
+          "fileCheckMs": 110,
+          "parseMs": 256,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 1,
+          "route": 3,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 54,
+          "integrityMs": 1211,
+          "rulesMs": 358,
+          "indexReadMs": 718,
+          "contractReadMs": 757,
+          "fileCheckMs": 360,
+          "parseMs": 1115,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 2,
+          "route": 1,
+          "indexReads": 134,
+          "contractReads": 1,
+          "deserializations": 135,
+          "initialMs": 54,
+          "integrityMs": 0,
+          "rulesMs": 360,
+          "indexReadMs": 348,
+          "contractReadMs": 2,
+          "fileCheckMs": 103,
+          "parseMs": 247,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 2,
+          "route": 2,
+          "indexReads": 134,
+          "contractReads": 1,
+          "deserializations": 135,
+          "initialMs": 55,
+          "integrityMs": 0,
+          "rulesMs": 354,
+          "indexReadMs": 342,
+          "contractReadMs": 3,
+          "fileCheckMs": 102,
+          "parseMs": 243,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 2,
+          "route": 3,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 53,
+          "integrityMs": 1153,
+          "rulesMs": 367,
+          "indexReadMs": 724,
+          "contractReadMs": 713,
+          "fileCheckMs": 359,
+          "parseMs": 1078,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 3,
+          "route": 1,
+          "indexReads": 134,
+          "contractReads": 1,
+          "deserializations": 135,
+          "initialMs": 54,
+          "integrityMs": 0,
+          "rulesMs": 367,
+          "indexReadMs": 356,
+          "contractReadMs": 3,
+          "fileCheckMs": 99,
+          "parseMs": 260,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 3,
+          "route": 2,
+          "indexReads": 134,
+          "contractReads": 1,
+          "deserializations": 135,
+          "initialMs": 57,
+          "integrityMs": 0,
+          "rulesMs": 357,
+          "indexReadMs": 343,
+          "contractReadMs": 3,
+          "fileCheckMs": 96,
+          "parseMs": 250,
+          "snapshotMs": 0
+        },
+        {
+          "version": "current",
+          "repeat": 3,
+          "route": 3,
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 56,
+          "integrityMs": 1150,
+          "rulesMs": 373,
+          "indexReadMs": 728,
+          "contractReadMs": 726,
+          "fileCheckMs": 354,
+          "parseMs": 1100,
+          "snapshotMs": 0
+        }
+      ],
+      "probeNote": "Build-only copies of exact baseline/current object modules with local accessCounters attachment and phase timers; not shipping EPFs and not substituted for native end-to-end times.",
+      "probeMedians": {
+        "baseline-1": {
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 58,
+          "integrityMs": 1164,
+          "rulesMs": 376,
+          "indexReadMs": 728,
+          "contractReadMs": 731,
+          "fileCheckMs": 362,
+          "parseMs": 1097,
+          "snapshotMs": 0
+        },
+        "baseline-2": {
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 59,
+          "integrityMs": 1148,
+          "rulesMs": 373,
+          "indexReadMs": 714,
+          "contractReadMs": 714,
+          "fileCheckMs": 353,
+          "parseMs": 1082,
+          "snapshotMs": 0
+        },
+        "baseline-3": {
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 55,
+          "integrityMs": 1163,
+          "rulesMs": 369,
+          "indexReadMs": 716,
+          "contractReadMs": 740,
+          "fileCheckMs": 367,
+          "parseMs": 1095,
+          "snapshotMs": 0
+        },
+        "current-1": {
+          "indexReads": 134,
+          "contractReads": 1,
+          "deserializations": 135,
+          "initialMs": 54,
+          "integrityMs": 0,
+          "rulesMs": 367,
+          "indexReadMs": 356,
+          "contractReadMs": 2,
+          "fileCheckMs": 99,
+          "parseMs": 260,
+          "snapshotMs": 0
+        },
+        "current-2": {
+          "indexReads": 134,
+          "contractReads": 1,
+          "deserializations": 135,
+          "initialMs": 55,
+          "integrityMs": 0,
+          "rulesMs": 357,
+          "indexReadMs": 343,
+          "contractReadMs": 3,
+          "fileCheckMs": 102,
+          "parseMs": 250,
+          "snapshotMs": 0
+        },
+        "current-3": {
+          "indexReads": 268,
+          "contractReads": 190,
+          "deserializations": 458,
+          "initialMs": 54,
+          "integrityMs": 1153,
+          "rulesMs": 367,
+          "indexReadMs": 724,
+          "contractReadMs": 726,
+          "fileCheckMs": 359,
+          "parseMs": 1100,
+          "snapshotMs": 0
+        }
+      }
+    }
+  },
+  "notRun": [
+    "managed form refresh/painting",
+    "full ZUP scheme",
+    "client-server",
+    "OS cold cache",
+    "nonempty diagnostic snapshot scaling"
+  ]
+}

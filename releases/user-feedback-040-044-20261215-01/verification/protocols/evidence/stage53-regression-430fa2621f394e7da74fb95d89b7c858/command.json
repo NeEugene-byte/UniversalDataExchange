@@ -1,0 +1,14 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "started": "2026-12-15T23:08:07.2485058+07:00",
+  "arguments": [
+    "ENTERPRISE",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final02",
+    "/C",
+    "regression",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-regression-430fa2621f394e7da74fb95d89b7c858\\platform.log"
+  ]
+}

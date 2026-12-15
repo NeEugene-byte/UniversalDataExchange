@@ -1,0 +1,14 @@
+{
+  "started": "2026-12-15T22:36:51.5690056+07:00",
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "arguments": [
+    "ENTERPRISE",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+    "/C",
+    "baseline040",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-baseline040-e385a825f0c140068b7f08e00ec1cf3b\\platform.log"
+  ]
+}

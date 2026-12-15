@@ -1,0 +1,11 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "started": "2026-12-15T23:03:18.0256331+07:00",
+  "arguments": [
+    "CREATEINFOBASE",
+    "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-matrix-01;",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-create-e0f758c286244b95800cf619b9cfbcdc\\platform.log"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "started": "2026-12-15T23:08:58.4817803+07:00",
+  "arguments": [
+    "CREATEINFOBASE",
+    "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-target;",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-create-target-7092d25501a94778a8fde84b5eaf9ffb\\platform.log"
+  ]
+}

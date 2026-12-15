@@ -1,0 +1,15 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "started": "2026-12-15T23:03:11.7549167+07:00",
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-stage4",
+    "/LoadExternalDataProcessorOrReportFromFiles",
+    "D:\\Work\\Codex\\UniversalDataExchange\\src_next\\epf\\Арт_ПроектОбменаДанными.xml",
+    "D:\\Work\\Codex\\UniversalDataExchange\\build\\next\\Арт_ПроектОбменаДанными.epf",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\next-build-ff15a6afdd2749d8a2fd897194bc9d4f\\platform.log"
+  ]
+}

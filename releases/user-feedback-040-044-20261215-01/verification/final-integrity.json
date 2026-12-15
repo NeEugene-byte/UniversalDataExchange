@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "epfSha256": "b88163622f95e90b222057399f842cda0ce574278f2e1dd378cae17a1870a9d4",
+  "sourceZipCrc": "PASS",
+  "releaseDocumentLinks": "localized to bundle aliases; source documents unchanged",
+  "reports": [
+    "releases\\user-feedback-040-044-20261215-01\\IMPLEMENTATION-PLAN.md",
+    "releases\\user-feedback-040-044-20261215-01\\IMPLEMENTATION-REPORT.md",
+    "releases\\user-feedback-040-044-20261215-01\\README.md",
+    "releases\\user-feedback-040-044-20261215-01\\USER-ACCEPTANCE.md"
+  ],
+  "localMarkdownLinksChecked": 7,
+  "missingLocalLinks": []
+}

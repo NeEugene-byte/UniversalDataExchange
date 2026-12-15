@@ -1,0 +1,15 @@
+{
+  "started": "2026-12-15T22:52:16.6885704+07:00",
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final",
+    "/LoadExternalDataProcessorOrReportFromFiles",
+    "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-8e3a01320dd14fe0aca8624678a0ef70/first/Арт_ПроектОбменаДанными.xml",
+    "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-8e3a01320dd14fe0aca8624678a0ef70/rebuilt.epf",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-roundtrip-build-7c496d6432bf4aefbb1d48552cf46915\\platform.log"
+  ],
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+}

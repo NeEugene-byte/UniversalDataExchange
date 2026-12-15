@@ -1,0 +1,38 @@
+﻿SCHEMA|29|D:/Work/Codex/UniversalDataExchange/evidence/stage6-7-registrar-feedback040-matrix-01/project-current040-39d0e690-bc79-4a4e-9594-99d65ce38e7a
+BENCH043|1|1|1|86|44
+BENCH043|1|1|2|90|44
+BENCH043|1|1|3|465|44
+BENCH043|1|2|1|93|13
+BENCH043|1|2|2|86|13
+BENCH043|1|2|3|473|13
+BENCH043|2|1|1|87|44
+BENCH043|2|1|2|86|44
+BENCH043|2|1|3|474|44
+BENCH043|2|2|1|88|11
+BENCH043|2|2|2|94|11
+BENCH043|2|2|3|476|11
+BENCH043|3|1|1|94|47
+BENCH043|3|1|2|90|47
+BENCH043|3|1|3|466|47
+BENCH043|3|2|1|91|14
+BENCH043|3|2|2|91|14
+BENCH043|3|2|3|483|14
+041|PASS|exact client checkbox body with form bindings replaced by arguments; three transitions; required/readOnly/service guards. Painting NOT RUN
+040TABLEPART|PASS|Справочник.Арт_ОрганизацииЭтап4|auto|Арт_Строки040
+040TABLEPART|PASS|Справочник.Арт_ОрганизацииЭтап4|query|Арт_Строки040
+040TABLEPART|PASS|Справочник.Арт_ОрганизацииЭтап4|auto|Арт_Строки040
+040TABLEPART|PASS|Справочник.Арт_ОрганизацииЭтап4|query|Арт_Строки040
+040TABLEPART|PASS|Документ.Арт_Регистратор|auto|Арт_СтрокиЭтап5
+040TABLEPART|PASS|Документ.Арт_Регистратор|query|Арт_СтрокиЭтап5
+040TABLEPART|PASS|Документ.Арт_Регистратор|auto|Арт_ВторыеСтрокиЭтап52
+040TABLEPART|PASS|Документ.Арт_Регистратор|query|Арт_ВторыеСтрокиЭтап52
+040TABLEPART|PASS|Документ.Арт_Регистратор|auto|Арт_СтрокиЭтап5
+040TABLEPART|PASS|Документ.Арт_Регистратор|query|Арт_СтрокиЭтап5
+040TABLEPART|PASS|Документ.Арт_Регистратор|auto|Арт_ВторыеСтрокиЭтап52
+040TABLEPART|PASS|Документ.Арт_Регистратор|query|Арт_ВторыеСтрокиЭтап52
+040|PASS|empty/multiple links; signature components; parameter types; root editor services. UI NOT RUN
+044BASE|PASS|baseline EPF retains dependency with stale search=true and empty matchKeys; exact UI sequence NOT RUN
+042|PASS|typed reference/equal/literal roundtrip; invalid manual code rejected; operator type matrix. UI NOT RUN
+044|PASS|current fields on/off; other dependency retained; stale search ignored and canonicalized. UI NOT RUN
+043|PASS|unused corrupt fragment: manual passes, full rejects; used corrupt fragment: manual rejects; files restored
+END|PASS|current040

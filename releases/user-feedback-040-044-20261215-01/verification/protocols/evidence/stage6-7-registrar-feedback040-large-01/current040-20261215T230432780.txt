@@ -1,0 +1,34 @@
+﻿SCHEMA|189|D:/Work/Codex/UniversalDataExchange/evidence/stage6-7-registrar-feedback040-large-01/project-current040-292c3b40-2451-4969-93ae-8bdc74223c64
+BENCH043|1|1|1|420|81
+BENCH043|1|1|2|425|81
+BENCH043|1|1|3|1551|81
+BENCH043|1|2|1|431|51
+BENCH043|1|2|2|433|51
+BENCH043|1|2|3|1583|51
+BENCH043|2|1|1|425|81
+BENCH043|2|1|2|423|81
+BENCH043|2|1|3|1532|81
+BENCH043|2|2|1|432|51
+BENCH043|2|2|2|409|51
+BENCH043|2|2|3|1545|51
+BENCH043|3|1|1|411|83
+BENCH043|3|1|2|409|83
+BENCH043|3|1|3|1524|83
+BENCH043|3|2|1|425|52
+BENCH043|3|2|2|407|52
+BENCH043|3|2|3|1515|52
+041|PASS|exact client checkbox body with form bindings replaced by arguments; three transitions; required/readOnly/service guards. Painting NOT RUN
+040TABLEPART|PASS|Документ.Арт_Регистратор|auto|Арт_СтрокиЭтап5
+040TABLEPART|PASS|Документ.Арт_Регистратор|query|Арт_СтрокиЭтап5
+040TABLEPART|PASS|Документ.Арт_Регистратор|auto|Арт_ВторыеСтрокиЭтап52
+040TABLEPART|PASS|Документ.Арт_Регистратор|query|Арт_ВторыеСтрокиЭтап52
+040TABLEPART|PASS|Документ.Арт_Регистратор|auto|Арт_СтрокиЭтап5
+040TABLEPART|PASS|Документ.Арт_Регистратор|query|Арт_СтрокиЭтап5
+040TABLEPART|PASS|Документ.Арт_Регистратор|auto|Арт_ВторыеСтрокиЭтап52
+040TABLEPART|PASS|Документ.Арт_Регистратор|query|Арт_ВторыеСтрокиЭтап52
+040|PASS|empty/multiple links; signature components; parameter types; root editor services. UI NOT RUN
+044BASE|PASS|baseline EPF retains dependency with stale search=true and empty matchKeys; exact UI sequence NOT RUN
+042|PASS|typed reference/equal/literal roundtrip; invalid manual code rejected; operator type matrix. UI NOT RUN
+044|PASS|current fields on/off; other dependency retained; stale search ignored and canonicalized. UI NOT RUN
+043|PASS|unused corrupt fragment: manual passes, full rejects; used corrupt fragment: manual rejects; files restored
+END|PASS|current040

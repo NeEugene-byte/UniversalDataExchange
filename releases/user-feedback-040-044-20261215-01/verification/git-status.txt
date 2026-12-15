@@ -1,0 +1,34 @@
+ M AGENTS.md
+ M HANDOFF.md
+ M README.md
+ M src_next/core-manifest.json
+ M src_next/core/КартаМетаданныхПакета.bsl
+ M src_next/dependency-manifest.json
+ M src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Набор/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl
+ M src_next/forms/МастерПравила.bsl
+ M src_next/forms/Набор.bsl
+ M src_next/forms/Проект.bsl
+ M src_next/modules/АдреснаяДиагностика.bsl
+ M src_next/modules/МастерПравила.bsl
+ M src_next/modules/НаборыРедактора.bsl
+ M src_next/modules/ОтборыИЗависимостиПроекта.bsl
+ M src_next/modules/ПодготовкаПроекта.bsl
+?? docs/UDE-Next-040-044-Implementation-Plan.md
+?? docs/USER-FEEDBACK-040-044-REPORT.md
+?? docs/USER-FEEDBACK-040-044-USER-CHECK.md
+?? releases/user-feedback-040-044-20261215-01/
+?? tests/feedback/Коррекция040.bsl
+?? tools/feedback040.ps1
+?? tools/finalize_feedback040.py
+?? tools/implement_feedback040.py
+?? tools/measure_feedback043.py
+?? tools/package_feedback040.py
+?? tools/prepare_feedback040.py
+?? tools/prepare_feedback043_probe.py
+?? tools/regress_feedback040.ps1
+?? tools/update_feedback040_docs.py
+?? tools/verify_feedback040.py
+?? tools/verify_feedback040_generation.py

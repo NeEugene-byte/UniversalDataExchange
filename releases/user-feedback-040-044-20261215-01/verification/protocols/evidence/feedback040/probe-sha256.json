@@ -1,0 +1,18 @@
+{
+  "build/probe043-baseline/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl": {
+    "lastWriteTime": "2026-12-15T23:13:19.7460527+07:00",
+    "sha256": "b74fcb8ea2849cce1ced5b6c65aa20530463bed32a8edabdb2873624b3b0aea5"
+  },
+  "build/probe043-current/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl": {
+    "lastWriteTime": "2026-12-15T23:13:19.8058754+07:00",
+    "sha256": "e8a540327a94462c4fec5c1efe34d723c54cefd6f067833bd77623a159dc1bb9"
+  },
+  "build/probe043-current.epf": {
+    "lastWriteTime": "2026-12-15T23:20:17.3857401+07:00",
+    "sha256": "0c91496c81271969e88b90df0c79ff49abf90d4b41309016b2f2338678b938b4"
+  },
+  "build/probe043-baseline.epf": {
+    "lastWriteTime": "2026-12-15T23:20:16.2173791+07:00",
+    "sha256": "dba26a9460572348daa068b714386b306479b579cf10335717af5c9cb999e1b9"
+  }
+}

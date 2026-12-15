@@ -1,0 +1,4443 @@
+[
+  {
+    "directory": "evidence/stage53-feedback040-create-c65d02398dbb4c7b8440519d95211e5d",
+    "command": {
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-create-c65d02398dbb4c7b8440519d95211e5d\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T22:35:05.8819757+07:00"
+    },
+    "result": {
+      "finished": "2026-12-15T22:35:06.7982107+07:00",
+      "exitCode": 0,
+      "pid": 23512,
+      "elapsedSeconds": 0.7366227
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-baf04f20473c470cb404de447efddbb1",
+    "command": {
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-small-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-baf04f20473c470cb404de447efddbb1\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T22:35:06.8165895+07:00"
+    },
+    "result": {
+      "finished": "2026-12-15T22:35:07.6252456+07:00",
+      "exitCode": 1,
+      "pid": 6184,
+      "elapsedSeconds": 0.711405
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-033bbb1c649a49b896d4f0871aef7c7f",
+    "command": {
+      "started": "2026-12-15T22:35:22.3731069+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-small-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-033bbb1c649a49b896d4f0871aef7c7f\\platform.log"
+      ]
+    },
+    "result": {
+      "exitCode": 0,
+      "finished": "2026-12-15T22:35:23.8594468+07:00",
+      "elapsedSeconds": 1.3898675,
+      "pid": 4576
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-baseline040-fc596cbca4c9443898f12e37fc0bc58d",
+    "command": {
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/C",
+        "baseline040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-baseline040-fc596cbca4c9443898f12e37fc0bc58d\\platform.log"
+      ],
+      "started": "2026-12-15T22:35:33.5729110+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "pid": 13072,
+      "finished": "2026-12-15T22:35:44.1648148+07:00",
+      "exitCode": 0,
+      "elapsedSeconds": 10.5032145
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-create-f066a982d69f43a7b372d5a3962a2007",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-create-f066a982d69f43a7b372d5a3962a2007\\platform.log"
+      ],
+      "started": "2026-12-15T22:36:33.6102927+07:00"
+    },
+    "result": {
+      "pid": 4564,
+      "exitCode": 0,
+      "finished": "2026-12-15T22:36:34.3280225+07:00",
+      "elapsedSeconds": 0.60273
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-5040f84c8610442f9950ebff654f8d36",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-large-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-5040f84c8610442f9950ebff654f8d36\\platform.log"
+      ],
+      "started": "2026-12-15T22:36:34.3454047+07:00"
+    },
+    "result": {
+      "pid": 5212,
+      "exitCode": 0,
+      "finished": "2026-12-15T22:36:38.1926553+07:00",
+      "elapsedSeconds": 3.7232481
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-baseline040-e385a825f0c140068b7f08e00ec1cf3b",
+    "command": {
+      "started": "2026-12-15T22:36:51.5690056+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+        "/C",
+        "baseline040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-baseline040-e385a825f0c140068b7f08e00ec1cf3b\\platform.log"
+      ]
+    },
+    "result": {
+      "exitCode": 0,
+      "pid": 4392,
+      "finished": "2026-12-15T22:37:26.8340121+07:00",
+      "elapsedSeconds": 35.1695187
+    }
+  },
+  {
+    "directory": "evidence/next-build-505df8ae25184eb48490a3656c657652",
+    "command": {
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-stage4",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange\\src_next\\epf\\Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange\\build\\next\\Арт_ПроектОбменаДанными.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\next-build-505df8ae25184eb48490a3656c657652\\platform.log"
+      ],
+      "started": "2026-12-15T22:38:41.9467794+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:38:46.8605115+07:00",
+      "elapsedSeconds": 4.6824418,
+      "exitCode": 0,
+      "pid": 3904
+    }
+  },
+  {
+    "directory": "evidence/next-test-build-fb5d32af4abb460e9e9da880937f6e95",
+    "command": {
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-stage4",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange\\build\\next-tests-src\\Арт_ПроектОбменаДаннымиТесты.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange\\build\\next\\Арт_ПроектОбменаДаннымиТесты.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\next-test-build-fb5d32af4abb460e9e9da880937f6e95\\platform.log"
+      ],
+      "started": "2026-12-15T22:38:46.8762938+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:38:48.1118448+07:00",
+      "elapsedSeconds": 1.2090946,
+      "exitCode": 0,
+      "pid": 2656
+    }
+  },
+  {
+    "directory": "evidence/stage53-compile-create-59e84f7463bd4d3b8d75b09c02f1b32e",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T22:39:08.0120908+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-feedback040-01;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-create-59e84f7463bd4d3b8d75b09c02f1b32e\\platform.log"
+      ]
+    },
+    "result": {
+      "pid": 7588,
+      "finished": "2026-12-15T22:39:09.5994791+07:00",
+      "exitCode": 0,
+      "elapsedSeconds": 0.6317447
+    }
+  },
+  {
+    "directory": "evidence/stage53-compile-load-1cd2c27773d245fc8c4b7ad0eb17fdfa",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T22:39:09.6147262+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-feedback040-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/stage53-compile-config-feedback040-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-load-1cd2c27773d245fc8c4b7ad0eb17fdfa\\platform.log"
+      ]
+    },
+    "result": {
+      "pid": 23728,
+      "finished": "2026-12-15T22:39:11.3084392+07:00",
+      "exitCode": 0,
+      "elapsedSeconds": 1.6149952
+    }
+  },
+  {
+    "directory": "evidence/stage53-compile-modules-c97ddae85bdd403a8c751eff2c3a6bce",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T22:39:11.3210852+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-feedback040-01",
+        "/CheckConfig",
+        "-ThinClient",
+        "-Server",
+        "-HandlersExistence",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-modules-c97ddae85bdd403a8c751eff2c3a6bce\\platform.log"
+      ]
+    },
+    "result": {
+      "pid": 17732,
+      "finished": "2026-12-15T22:39:12.5484930+07:00",
+      "exitCode": 0,
+      "elapsedSeconds": 1.1595765
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-a65dd65c286340d9ab302803356200e6",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T22:41:19.0023470+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-small-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-a65dd65c286340d9ab302803356200e6\\platform.log"
+      ]
+    },
+    "result": {
+      "pid": 21336,
+      "elapsedSeconds": 1.2869552,
+      "finished": "2026-12-15T22:41:20.3883417+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-current040-9386881c7bb54bb5bc3ef790b7260e90",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T22:41:20.5875317+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/C",
+        "current040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-current040-9386881c7bb54bb5bc3ef790b7260e90\\platform.log"
+      ]
+    },
+    "result": {
+      "pid": 4300,
+      "elapsedSeconds": 7.1197098,
+      "finished": "2026-12-15T22:41:27.8111815+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-965054e28f48406f805afe49a9ca4682",
+    "command": {
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-small-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-965054e28f48406f805afe49a9ca4682\\platform.log"
+      ],
+      "started": "2026-12-15T22:42:01.1699490+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "exitCode": 0,
+      "elapsedSeconds": 1.1925784,
+      "pid": 7732,
+      "finished": "2026-12-15T22:42:02.4687428+07:00"
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-current040-ad8e3cf5581a4db6a99b7809fc22c28e",
+    "command": {
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/C",
+        "current040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-current040-ad8e3cf5581a4db6a99b7809fc22c28e\\platform.log"
+      ],
+      "started": "2026-12-15T22:42:02.6499845+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "exitCode": 0,
+      "elapsedSeconds": 7.5284659,
+      "pid": 11380,
+      "finished": "2026-12-15T22:42:10.2657270+07:00"
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-e93d1f58a6c448739cad42d920eac1a4",
+    "command": {
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-large-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-e93d1f58a6c448739cad42d920eac1a4\\platform.log"
+      ],
+      "started": "2026-12-15T22:42:25.6428635+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "elapsedSeconds": 2.2109524,
+      "pid": 16780,
+      "exitCode": 0,
+      "finished": "2026-12-15T22:42:27.9589828+07:00"
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-current040-b6e28a525e9543bfb014ba179ba97990",
+    "command": {
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+        "/C",
+        "current040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-current040-b6e28a525e9543bfb014ba179ba97990\\platform.log"
+      ],
+      "started": "2026-12-15T22:42:28.1259400+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "elapsedSeconds": 22.75178,
+      "pid": 21816,
+      "exitCode": 0,
+      "finished": "2026-12-15T22:42:50.9703684+07:00"
+    }
+  },
+  {
+    "directory": "evidence/correction027-08a1b88a4386459db7c02be6deaf49e8",
+    "command": {
+      "started": "2026-12-15T22:42:58.0589762+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback007-027-01",
+        "/C",
+        "correction027",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\correction027-08a1b88a4386459db7c02be6deaf49e8\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "pid": 18332,
+      "elapsedSeconds": 10.2824966,
+      "exitCode": 0,
+      "finished": "2026-12-15T22:43:08.3901198+07:00"
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback007-correction007-2c374a2f2a2d4ec3be5bf29b58dc7fa7",
+    "command": {
+      "started": "2026-12-15T22:43:08.8211226+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback007-027-01",
+        "/C",
+        "correction007",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback007-correction007-2c374a2f2a2d4ec3be5bf29b58dc7fa7\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "pid": 12832,
+      "elapsedSeconds": 128.7780943,
+      "exitCode": 0,
+      "finished": "2026-12-15T22:45:17.6836709+07:00"
+    }
+  },
+  {
+    "directory": "evidence/next-build-922dd5bfb9c741f9abc595914e9740dd",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-stage4",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange\\src_next\\epf\\Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange\\build\\next\\Арт_ПроектОбменаДанными.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\next-build-922dd5bfb9c741f9abc595914e9740dd\\platform.log"
+      ],
+      "started": "2026-12-15T22:46:04.1637865+07:00"
+    },
+    "result": {
+      "exitCode": 0,
+      "finished": "2026-12-15T22:46:05.3694822+07:00",
+      "elapsedSeconds": 1.1520073,
+      "pid": 8820
+    }
+  },
+  {
+    "directory": "evidence/next-test-build-fccaaa46bea340c3a9d53ffe49b9872d",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-stage4",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange\\build\\next-tests-src\\Арт_ПроектОбменаДаннымиТесты.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange\\build\\next\\Арт_ПроектОбменаДаннымиТесты.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\next-test-build-fccaaa46bea340c3a9d53ffe49b9872d\\platform.log"
+      ],
+      "started": "2026-12-15T22:46:05.3850649+07:00"
+    },
+    "result": {
+      "exitCode": 0,
+      "finished": "2026-12-15T22:46:06.5891751+07:00",
+      "elapsedSeconds": 1.1773853,
+      "pid": 17316
+    }
+  },
+  {
+    "directory": "evidence/stage53-compile-create-cddffd17e49d4040a8e2b7bde6ab9ff7",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-feedback040-final;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-create-cddffd17e49d4040a8e2b7bde6ab9ff7\\platform.log"
+      ],
+      "started": "2026-12-15T22:46:06.8509915+07:00"
+    },
+    "result": {
+      "exitCode": 0,
+      "finished": "2026-12-15T22:46:07.5178782+07:00",
+      "elapsedSeconds": 0.5218645,
+      "pid": 26000
+    }
+  },
+  {
+    "directory": "evidence/stage53-compile-load-7795cf1b17f44ec7b03b9774ccbba63e",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-feedback040-final",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/stage53-compile-config-feedback040-final",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-load-7795cf1b17f44ec7b03b9774ccbba63e\\platform.log"
+      ],
+      "started": "2026-12-15T22:46:07.5255652+07:00"
+    },
+    "result": {
+      "exitCode": 0,
+      "finished": "2026-12-15T22:46:08.9285560+07:00",
+      "elapsedSeconds": 1.3553366,
+      "pid": 24752
+    }
+  },
+  {
+    "directory": "evidence/stage53-compile-modules-4745004e5fd349b08a7feb66012f614b",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-feedback040-final",
+        "/CheckConfig",
+        "-ThinClient",
+        "-Server",
+        "-HandlersExistence",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-modules-4745004e5fd349b08a7feb66012f614b\\platform.log"
+      ],
+      "started": "2026-12-15T22:46:08.9403631+07:00"
+    },
+    "result": {
+      "exitCode": 0,
+      "finished": "2026-12-15T22:46:10.0097614+07:00",
+      "elapsedSeconds": 1.0219535,
+      "pid": 10936
+    }
+  },
+  {
+    "directory": "evidence/stage53-probe043-build-baseline-7b93873872c74bbdb04a3484c37cb038",
+    "command": {
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/probe043-baseline/Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/probe043-baseline.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-probe043-build-baseline-7b93873872c74bbdb04a3484c37cb038\\platform.log"
+      ],
+      "started": "2026-12-15T22:46:31.2717994+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "elapsedSeconds": 1.1436857,
+      "pid": 4208,
+      "exitCode": 0,
+      "finished": "2026-12-15T22:46:32.5332925+07:00"
+    }
+  },
+  {
+    "directory": "evidence/stage53-probe043-build-current-688dfa10cf5a482cbb35063b54f64914",
+    "command": {
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/probe043-current/Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/probe043-current.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-probe043-build-current-688dfa10cf5a482cbb35063b54f64914\\platform.log"
+      ],
+      "started": "2026-12-15T22:46:32.5486180+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "elapsedSeconds": 1.11529,
+      "pid": 19468,
+      "exitCode": 0,
+      "finished": "2026-12-15T22:46:33.7410633+07:00"
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-bb4d56aa2a214619919f35514a20b76f",
+    "command": {
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-small-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-bb4d56aa2a214619919f35514a20b76f\\platform.log"
+      ],
+      "started": "2026-12-15T22:46:34.0446431+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "elapsedSeconds": 1.1588341,
+      "pid": 22444,
+      "exitCode": 0,
+      "finished": "2026-12-15T22:46:35.2579325+07:00"
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-current040-cf8bd830dad14afd9e5c491b60765072",
+    "command": {
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/C",
+        "current040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-current040-cf8bd830dad14afd9e5c491b60765072\\platform.log"
+      ],
+      "started": "2026-12-15T22:46:35.4224516+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "elapsedSeconds": 7.6571747,
+      "pid": 16844,
+      "exitCode": 0,
+      "finished": "2026-12-15T22:46:43.1294472+07:00"
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-probe043-cd8ebc82f518430c9245f22f1b819c9c",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/C",
+        "probe043",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-probe043-cd8ebc82f518430c9245f22f1b819c9c\\platform.log"
+      ],
+      "started": "2026-12-15T22:47:05.4457677+07:00"
+    },
+    "result": {
+      "finished": "2026-12-15T22:47:14.3788865+07:00",
+      "pid": 8316,
+      "elapsedSeconds": 8.836121,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-cd36300258094fb08c1c3b1d4e61f1c8",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-large-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-cd36300258094fb08c1c3b1d4e61f1c8\\platform.log"
+      ],
+      "started": "2026-12-15T22:47:14.6837082+07:00"
+    },
+    "result": {
+      "finished": "2026-12-15T22:47:16.4300068+07:00",
+      "pid": 25364,
+      "elapsedSeconds": 1.6600247,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-current040-715fe21429f643fd827023b6d5730b21",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+        "/C",
+        "current040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-current040-715fe21429f643fd827023b6d5730b21\\platform.log"
+      ],
+      "started": "2026-12-15T22:47:16.5910341+07:00"
+    },
+    "result": {
+      "finished": "2026-12-15T22:47:39.9612548+07:00",
+      "pid": 10176,
+      "elapsedSeconds": 23.3056253,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-probe043-9032e88c8b7244d4a8e4038841cb6b6c",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+        "/C",
+        "probe043",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-probe043-9032e88c8b7244d4a8e4038841cb6b6c\\platform.log"
+      ],
+      "started": "2026-12-15T22:47:40.1225913+07:00"
+    },
+    "result": {
+      "finished": "2026-12-15T22:48:08.1306044+07:00",
+      "pid": 26072,
+      "elapsedSeconds": 27.9558625,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/correction027-8a600aa38bc94fd8bf1664be791d496a",
+    "command": {
+      "started": "2026-12-15T22:48:20.9201263+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback007-027-01",
+        "/C",
+        "correction027",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\correction027-8a600aa38bc94fd8bf1664be791d496a\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:48:30.8444375+07:00",
+      "pid": 1204,
+      "exitCode": 0,
+      "elapsedSeconds": 9.877708
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback007-correction007-4ec133af67f249e4b2524e5eab70c93e",
+    "command": {
+      "started": "2026-12-15T22:48:31.2716578+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback007-027-01",
+        "/C",
+        "correction007",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback007-correction007-4ec133af67f249e4b2524e5eab70c93e\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:50:37.3389338+07:00",
+      "pid": 7740,
+      "exitCode": 0,
+      "elapsedSeconds": 125.9688236
+    }
+  },
+  {
+    "directory": "evidence/stage53-create-603e169d70954082bd1c1eb646da6cdb",
+    "command": {
+      "started": "2026-12-15T22:50:37.5512241+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-create-603e169d70954082bd1c1eb646da6cdb\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:50:38.1913592+07:00",
+      "pid": 11468,
+      "exitCode": 0,
+      "elapsedSeconds": 0.5786342
+    }
+  },
+  {
+    "directory": "evidence/stage53-model-7f91f41cd6e1428f9157e803b389cac2",
+    "command": {
+      "started": "2026-12-15T22:50:38.1992878+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/stage53-config-feedback040-final",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-model-7f91f41cd6e1428f9157e803b389cac2\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:50:39.4559618+07:00",
+      "pid": 15832,
+      "exitCode": 0,
+      "elapsedSeconds": 1.2015636
+    }
+  },
+  {
+    "directory": "evidence/stage53-stage53-e635e5a725b1442baac4bcd67bf64a5d",
+    "command": {
+      "started": "2026-12-15T22:50:39.6335869+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final",
+        "/C",
+        "stage53",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-stage53-e635e5a725b1442baac4bcd67bf64a5d\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:50:47.7131843+07:00",
+      "pid": 23192,
+      "exitCode": 0,
+      "elapsedSeconds": 8.031897
+    }
+  },
+  {
+    "directory": "evidence/stage53-destinations-b5c60f55b5b74bc3878c561cf3278b5d",
+    "command": {
+      "started": "2026-12-15T22:50:47.7289337+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final",
+        "/C",
+        "destinations",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-destinations-b5c60f55b5b74bc3878c561cf3278b5d\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:51:30.5397717+07:00",
+      "pid": 20948,
+      "exitCode": 0,
+      "elapsedSeconds": 42.7615563
+    }
+  },
+  {
+    "directory": "evidence/stage53-regression-0c96d1b756024a17bfdd5554b1b97a54",
+    "command": {
+      "started": "2026-12-15T22:51:30.5587254+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final",
+        "/C",
+        "regression",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-regression-0c96d1b756024a17bfdd5554b1b97a54\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:52:15.6022869+07:00",
+      "pid": 16508,
+      "exitCode": 0,
+      "elapsedSeconds": 44.9741425
+    }
+  },
+  {
+    "directory": "evidence/stage53-roundtrip-1-0d545f4e8c5240cbbfcc6d8f36fefb9d",
+    "command": {
+      "started": "2026-12-15T22:52:15.6242031+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final",
+        "/DumpExternalDataProcessorOrReportToFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-8e3a01320dd14fe0aca8624678a0ef70/first/Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/Арт_ПроектОбменаДанными.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-roundtrip-1-0d545f4e8c5240cbbfcc6d8f36fefb9d\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:52:16.6808727+07:00",
+      "pid": 10756,
+      "exitCode": 0,
+      "elapsedSeconds": 1.0082413
+    }
+  },
+  {
+    "directory": "evidence/stage53-roundtrip-build-7c496d6432bf4aefbb1d48552cf46915",
+    "command": {
+      "started": "2026-12-15T22:52:16.6885704+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-8e3a01320dd14fe0aca8624678a0ef70/first/Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-8e3a01320dd14fe0aca8624678a0ef70/rebuilt.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-roundtrip-build-7c496d6432bf4aefbb1d48552cf46915\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:52:17.7874628+07:00",
+      "pid": 14908,
+      "exitCode": 0,
+      "elapsedSeconds": 1.0519215
+    }
+  },
+  {
+    "directory": "evidence/stage53-roundtrip-2-571af048b80243e09cd222a291c358e3",
+    "command": {
+      "started": "2026-12-15T22:52:17.7945896+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final",
+        "/DumpExternalDataProcessorOrReportToFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-8e3a01320dd14fe0aca8624678a0ef70/second/Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-8e3a01320dd14fe0aca8624678a0ef70/rebuilt.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-roundtrip-2-571af048b80243e09cd222a291c358e3\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:52:18.8848136+07:00",
+      "pid": 26284,
+      "exitCode": 0,
+      "elapsedSeconds": 1.0381712
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-create-source-ccafeb7d6ef443ab96a74d6f0a878461",
+    "command": {
+      "started": "2026-12-15T22:52:19.3241359+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-source;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-create-source-ccafeb7d6ef443ab96a74d6f0a878461\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:52:19.9262944+07:00",
+      "pid": 7528,
+      "exitCode": 0,
+      "elapsedSeconds": 0.5510556
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-model-source-7ff9b798a871430c9008df7027024abb",
+    "command": {
+      "started": "2026-12-15T22:52:19.9337254+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-source",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/loading-config-feedback027-040-final-source",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-model-source-7ff9b798a871430c9008df7027024abb\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:52:21.1628877+07:00",
+      "pid": 16440,
+      "exitCode": 0,
+      "elapsedSeconds": 1.1783444
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-create-target-6258e6d380b447ab8d4644e3390cc378",
+    "command": {
+      "started": "2026-12-15T22:52:21.3714407+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-target;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-create-target-6258e6d380b447ab8d4644e3390cc378\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:52:21.9549346+07:00",
+      "pid": 17572,
+      "exitCode": 0,
+      "elapsedSeconds": 0.5227035
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-model-target-fdec446db276441f8a66c2156bc2bd1d",
+    "command": {
+      "started": "2026-12-15T22:52:21.9610654+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-target",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/loading-config-feedback027-040-final-target",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-model-target-fdec446db276441f8a66c2156bc2bd1d\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:52:23.1496065+07:00",
+      "pid": 7832,
+      "exitCode": 0,
+      "elapsedSeconds": 1.1415831
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-source1-599c9fc6e1614f899eb6ffd1c641b631",
+    "command": {
+      "started": "2026-12-15T22:52:23.4832701+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-source",
+        "/C",
+        "source1",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source1-599c9fc6e1614f899eb6ffd1c641b631\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:52:43.1925632+07:00",
+      "pid": 17316,
+      "exitCode": 0,
+      "elapsedSeconds": 19.6579037
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-target1-6c3589c67e8a4578b06db3593a4f9c47",
+    "command": {
+      "started": "2026-12-15T22:52:43.3058543+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-target",
+        "/C",
+        "target1",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target1-6c3589c67e8a4578b06db3593a4f9c47\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:52:54.1388852+07:00",
+      "pid": 19280,
+      "exitCode": 0,
+      "elapsedSeconds": 10.7828167
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-source2-f0cc435992c34795960b0199a84d9d1e",
+    "command": {
+      "started": "2026-12-15T22:52:54.1518764+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-source",
+        "/C",
+        "source2",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source2-f0cc435992c34795960b0199a84d9d1e\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:53:02.2270947+07:00",
+      "pid": 12076,
+      "exitCode": 0,
+      "elapsedSeconds": 8.0172391
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-target2-5fd7737949f44764831d3ff4a866599e",
+    "command": {
+      "started": "2026-12-15T22:53:02.2400561+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-target",
+        "/C",
+        "target2",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target2-5fd7737949f44764831d3ff4a866599e\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:53:12.1519706+07:00",
+      "pid": 24132,
+      "exitCode": 0,
+      "elapsedSeconds": 9.8544168
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-source3-84ad65a673fa410b9f164a3700e9b07e",
+    "command": {
+      "started": "2026-12-15T22:53:12.1671985+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-source",
+        "/C",
+        "source3",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source3-84ad65a673fa410b9f164a3700e9b07e\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:53:20.0084468+07:00",
+      "pid": 26520,
+      "exitCode": 0,
+      "elapsedSeconds": 7.7894739
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-target3-0cc4369440b84d468a8706eb0232d029",
+    "command": {
+      "started": "2026-12-15T22:53:20.0201548+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-target",
+        "/C",
+        "target3",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target3-0cc4369440b84d468a8706eb0232d029\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:53:30.7233103+07:00",
+      "pid": 16804,
+      "exitCode": 0,
+      "elapsedSeconds": 10.6522591
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-checks-f52403e2da4945de93b8ac2a7d3b2ef1",
+    "command": {
+      "started": "2026-12-15T22:53:30.7357710+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-target",
+        "/C",
+        "checks",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-checks-f52403e2da4945de93b8ac2a7d3b2ef1\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:54:14.2228469+07:00",
+      "pid": 7592,
+      "exitCode": 0,
+      "elapsedSeconds": 43.4367861
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-modes-a8111079e3994c89886f7e7a0657c3e8",
+    "command": {
+      "started": "2026-12-15T22:54:14.2391613+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-target",
+        "/C",
+        "modes",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-modes-a8111079e3994c89886f7e7a0657c3e8\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:54:20.8650633+07:00",
+      "pid": 11716,
+      "exitCode": 0,
+      "elapsedSeconds": 6.5742652
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-create-f30dcbb6fe304db394159ab161daf2c1",
+    "command": {
+      "started": "2026-12-15T22:54:21.3768146+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-create-f30dcbb6fe304db394159ab161daf2c1\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:54:21.9567996+07:00",
+      "pid": 20740,
+      "exitCode": 0,
+      "elapsedSeconds": 0.5307231
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-model-e8a87ea3ac2243efa4ee952d437b6324",
+    "command": {
+      "started": "2026-12-15T22:54:21.9715242+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback027-040-final-core",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-model-e8a87ea3ac2243efa4ee952d437b6324\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:54:23.3192243+07:00",
+      "pid": 3272,
+      "exitCode": 0,
+      "elapsedSeconds": 1.2969169
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-create-ce23daadb6f345608db58767ea9cb4e8",
+    "command": {
+      "started": "2026-12-15T22:54:23.5604646+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-refs;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-create-ce23daadb6f345608db58767ea9cb4e8\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:54:24.1499766+07:00",
+      "pid": 17520,
+      "exitCode": 0,
+      "elapsedSeconds": 0.541101
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-model-1e27854703494f0f82f1fda01ccf6098",
+    "command": {
+      "started": "2026-12-15T22:54:24.1605134+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-refs",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback027-040-final-refs",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-model-1e27854703494f0f82f1fda01ccf6098\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:54:25.4668635+07:00",
+      "pid": 18788,
+      "exitCode": 0,
+      "elapsedSeconds": 1.2523639
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product1-a50414405b904d859c4526b4facee228",
+    "command": {
+      "started": "2026-12-15T22:54:25.8084529+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product1",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product1-a50414405b904d859c4526b4facee228\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:54:48.7064700+07:00",
+      "pid": 18840,
+      "exitCode": 0,
+      "elapsedSeconds": 22.8499984
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product2-d4d9bdd5814d45a4afd7aa9c1b86903a",
+    "command": {
+      "started": "2026-12-15T22:54:48.7262357+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product2",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product2-d4d9bdd5814d45a4afd7aa9c1b86903a\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:55:08.9616950+07:00",
+      "pid": 26512,
+      "exitCode": 0,
+      "elapsedSeconds": 20.1810555
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product3-ca94b55730374d7b9d705f78ace63c10",
+    "command": {
+      "started": "2026-12-15T22:55:08.9742944+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product3",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product3-ca94b55730374d7b9d705f78ace63c10\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:55:24.5747288+07:00",
+      "pid": 17760,
+      "exitCode": 0,
+      "elapsedSeconds": 15.5467896
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product4-2ccf362b124243f89dce9aebef62d769",
+    "command": {
+      "started": "2026-12-15T22:55:24.5878137+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product4",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product4-2ccf362b124243f89dce9aebef62d769\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:55:50.8873205+07:00",
+      "pid": 14068,
+      "exitCode": 0,
+      "elapsedSeconds": 26.2476383
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product5-2859803a10504383b416a5ccfe11af2b",
+    "command": {
+      "started": "2026-12-15T22:55:50.9053794+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product5",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product5-2859803a10504383b416a5ccfe11af2b\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:55:59.1652569+07:00",
+      "pid": 20776,
+      "exitCode": 0,
+      "elapsedSeconds": 8.2055573
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product6-e47636254d6841ec867c8d46bd970a2b",
+    "command": {
+      "started": "2026-12-15T22:55:59.1809394+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product6",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product6-e47636254d6841ec867c8d46bd970a2b\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:56:15.8771147+07:00",
+      "pid": 25528,
+      "exitCode": 0,
+      "elapsedSeconds": 16.6449687
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product7-1ff84a8ccf3a41dba4bf44481f0b95fe",
+    "command": {
+      "started": "2026-12-15T22:56:15.8923389+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product7",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product7-1ff84a8ccf3a41dba4bf44481f0b95fe\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:56:31.7121697+07:00",
+      "pid": 26248,
+      "exitCode": 0,
+      "elapsedSeconds": 15.7652455
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product8-6f99e82c47374aa8940078dc941ad19f",
+    "command": {
+      "started": "2026-12-15T22:56:31.7251266+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product8",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product8-6f99e82c47374aa8940078dc941ad19f\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:56:47.1153345+07:00",
+      "pid": 16448,
+      "exitCode": 0,
+      "elapsedSeconds": 15.3407519
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product9-fefaf596b77f491a8c8f5aade272b5b6",
+    "command": {
+      "started": "2026-12-15T22:56:47.1289366+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product9",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product9-fefaf596b77f491a8c8f5aade272b5b6\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:57:03.0352130+07:00",
+      "pid": 13372,
+      "exitCode": 0,
+      "elapsedSeconds": 15.8572824
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product10-afa8a01d0ef1482f9667cdf5a974820b",
+    "command": {
+      "started": "2026-12-15T22:57:03.0506114+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product10",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product10-afa8a01d0ef1482f9667cdf5a974820b\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:57:18.7754184+07:00",
+      "pid": 25372,
+      "exitCode": 0,
+      "elapsedSeconds": 15.6742139
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product11-b5fa6753ecb64170b995f5300ffc7035",
+    "command": {
+      "started": "2026-12-15T22:57:18.7904989+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product11",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product11-b5fa6753ecb64170b995f5300ffc7035\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:57:34.6293387+07:00",
+      "pid": 23228,
+      "exitCode": 0,
+      "elapsedSeconds": 15.7896929
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product12-fcea225ace8c40f8b25746153d1bcacb",
+    "command": {
+      "started": "2026-12-15T22:57:34.6450846+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product12",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product12-fcea225ace8c40f8b25746153d1bcacb\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:57:50.5146512+07:00",
+      "pid": 24248,
+      "exitCode": 0,
+      "elapsedSeconds": 15.8090507
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product13-09efe2a49cd04231a594f09613963ab5",
+    "command": {
+      "started": "2026-12-15T22:57:50.5284798+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product13",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product13-09efe2a49cd04231a594f09613963ab5\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:58:06.4625348+07:00",
+      "pid": 24424,
+      "exitCode": 0,
+      "elapsedSeconds": 15.8878512
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product14-fb9fa33356e3436ca92786d366ee9fa4",
+    "command": {
+      "started": "2026-12-15T22:58:06.4856088+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product14",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product14-fb9fa33356e3436ca92786d366ee9fa4\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:58:22.5051526+07:00",
+      "pid": 12920,
+      "exitCode": 0,
+      "elapsedSeconds": 15.9702754
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product15-a10a44c31f3c4551b03d2b60aa3be516",
+    "command": {
+      "started": "2026-12-15T22:58:22.5186786+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product15",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product15-a10a44c31f3c4551b03d2b60aa3be516\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:58:29.9138738+07:00",
+      "pid": 26132,
+      "exitCode": 0,
+      "elapsedSeconds": 7.3467595
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product16-96538d19496d47cd9e7ceccfc2ca1320",
+    "command": {
+      "started": "2026-12-15T22:58:29.9271422+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product16",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product16-96538d19496d47cd9e7ceccfc2ca1320\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:58:37.4195718+07:00",
+      "pid": 15356,
+      "exitCode": 0,
+      "elapsedSeconds": 7.4422464
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product17-7accad30f1074d05a3d95ab5003dc4ea",
+    "command": {
+      "started": "2026-12-15T22:58:37.4333452+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product17",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product17-7accad30f1074d05a3d95ab5003dc4ea\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:58:43.0292316+07:00",
+      "pid": 17064,
+      "exitCode": 0,
+      "elapsedSeconds": 5.5465496
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product18-a03e3189d33946d4a8826cd455b0a680",
+    "command": {
+      "started": "2026-12-15T22:58:43.0417194+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product18",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product18-a03e3189d33946d4a8826cd455b0a680\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:58:47.8756523+07:00",
+      "pid": 8904,
+      "exitCode": 0,
+      "elapsedSeconds": 4.7846973
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product19-59e2ddbcdcf943d5a7e8982019b5e2fc",
+    "command": {
+      "started": "2026-12-15T22:58:47.8888486+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product19",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product19-59e2ddbcdcf943d5a7e8982019b5e2fc\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:58:55.0984718+07:00",
+      "pid": 14244,
+      "exitCode": 0,
+      "elapsedSeconds": 7.1592575
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product20-86e19f64ac1d40cba76ea82dea0d3fc6",
+    "command": {
+      "started": "2026-12-15T22:58:55.1103157+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product20",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product20-86e19f64ac1d40cba76ea82dea0d3fc6\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:59:01.4465207+07:00",
+      "pid": 3416,
+      "exitCode": 0,
+      "elapsedSeconds": 6.2871934
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product21-4fe7df956b4442bf96ecc814aef3fc47",
+    "command": {
+      "started": "2026-12-15T22:59:01.4584478+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product21",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product21-4fe7df956b4442bf96ecc814aef3fc47\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:59:09.7761631+07:00",
+      "pid": 20916,
+      "exitCode": 0,
+      "elapsedSeconds": 8.2586789
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product22-30e496b1a6da4ea496e9a434fcd79e3a",
+    "command": {
+      "started": "2026-12-15T22:59:09.7920323+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product22",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product22-30e496b1a6da4ea496e9a434fcd79e3a\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:59:17.9278964+07:00",
+      "pid": 7280,
+      "exitCode": 0,
+      "elapsedSeconds": 8.0865057
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product23-d81660de7fda44809f39e15f29b2dc31",
+    "command": {
+      "started": "2026-12-15T22:59:17.9411652+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product23",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product23-d81660de7fda44809f39e15f29b2dc31\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:59:21.1224576+07:00",
+      "pid": 15168,
+      "exitCode": 0,
+      "elapsedSeconds": 3.1317138
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product24-a3a21fe6a8de4485a7a0e2ef79bf9941",
+    "command": {
+      "started": "2026-12-15T22:59:21.1360548+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product24",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product24-a3a21fe6a8de4485a7a0e2ef79bf9941\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:59:24.1577358+07:00",
+      "pid": 20828,
+      "exitCode": 0,
+      "elapsedSeconds": 2.9630066
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product25-4bd4382dcaad40889a2dc2168becf424",
+    "command": {
+      "started": "2026-12-15T22:59:24.1702102+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product25",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product25-4bd4382dcaad40889a2dc2168becf424\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:59:26.9039791+07:00",
+      "pid": 24176,
+      "exitCode": 0,
+      "elapsedSeconds": 2.6832996
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product26-f7fa96774d7e4c0db1e26106d86e29c1",
+    "command": {
+      "started": "2026-12-15T22:59:26.9178156+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product26",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product26-f7fa96774d7e4c0db1e26106d86e29c1\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:59:30.4246646+07:00",
+      "pid": 18788,
+      "exitCode": 0,
+      "elapsedSeconds": 3.4551559
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product30-89064c6493064f978ef76c34d779a70a",
+    "command": {
+      "started": "2026-12-15T22:59:30.4384573+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product30",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product30-89064c6493064f978ef76c34d779a70a\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:59:37.2356564+07:00",
+      "pid": 19984,
+      "exitCode": 0,
+      "elapsedSeconds": 6.7474091
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product31-44ac99079e4f4351a7e22243c34f09de",
+    "command": {
+      "started": "2026-12-15T22:59:37.2481091+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product31",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product31-44ac99079e4f4351a7e22243c34f09de\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:59:44.2639019+07:00",
+      "pid": 6904,
+      "exitCode": 0,
+      "elapsedSeconds": 6.9687591
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product32-984ac297d7be40a0881dd8ede6c8c135",
+    "command": {
+      "started": "2026-12-15T22:59:44.2761215+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product32",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product32-984ac297d7be40a0881dd8ede6c8c135\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T22:59:56.2210287+07:00",
+      "pid": 14636,
+      "exitCode": 0,
+      "elapsedSeconds": 11.8918296
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product33-d604a599e12e4352a5f3d91d06d83a23",
+    "command": {
+      "started": "2026-12-15T22:59:56.2369733+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product33",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product33-d604a599e12e4352a5f3d91d06d83a23\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:00:01.5933713+07:00",
+      "pid": 7476,
+      "exitCode": 0,
+      "elapsedSeconds": 5.3080715
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product34-e42d5d1636e44a4dafc58ef99835f0ec",
+    "command": {
+      "started": "2026-12-15T23:00:01.6081526+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product34",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product34-e42d5d1636e44a4dafc58ef99835f0ec\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:00:07.9294654+07:00",
+      "pid": 10936,
+      "exitCode": 0,
+      "elapsedSeconds": 6.2711719
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product36-5396eb82d16143f792c7d0069ab7e8d2",
+    "command": {
+      "started": "2026-12-15T23:00:07.9454952+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product36",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product36-5396eb82d16143f792c7d0069ab7e8d2\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:00:13.3802581+07:00",
+      "pid": 12148,
+      "exitCode": 0,
+      "elapsedSeconds": 5.3861171
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product37-69f9042ec7ab44f29eee78a5a29dae7c",
+    "command": {
+      "started": "2026-12-15T23:00:13.3924328+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product37",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product37-69f9042ec7ab44f29eee78a5a29dae7c\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:00:20.6823653+07:00",
+      "pid": 16844,
+      "exitCode": 0,
+      "elapsedSeconds": 7.2423677
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product39-0e2c5b22c9624d13a720d554fc456e6e",
+    "command": {
+      "started": "2026-12-15T23:00:20.6947446+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product39",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product39-0e2c5b22c9624d13a720d554fc456e6e\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:00:26.6268524+07:00",
+      "pid": 25548,
+      "exitCode": 0,
+      "elapsedSeconds": 5.8792669
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product44-795940c1991141779bf7b6659f882ec0",
+    "command": {
+      "started": "2026-12-15T23:00:26.6407935+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-core",
+        "/C",
+        "product44",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product44-795940c1991141779bf7b6659f882ec0\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:00:39.8351651+07:00",
+      "pid": 24848,
+      "exitCode": 0,
+      "elapsedSeconds": 13.1389209
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product27-1a152e15d09d4228958c055b3611aabf",
+    "command": {
+      "started": "2026-12-15T23:00:39.8489696+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-refs",
+        "/C",
+        "product27",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product27-1a152e15d09d4228958c055b3611aabf\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:01:00.7320486+07:00",
+      "pid": 8236,
+      "exitCode": 0,
+      "elapsedSeconds": 20.8284573
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product28-1e4df07f0d5d4075a7d2cd931aaa7432",
+    "command": {
+      "started": "2026-12-15T23:01:00.7460158+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-refs",
+        "/C",
+        "product28",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product28-1e4df07f0d5d4075a7d2cd931aaa7432\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:01:22.3259621+07:00",
+      "pid": 20172,
+      "exitCode": 0,
+      "elapsedSeconds": 21.5313737
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product29-0671e923b94f4219b0c18a914243726f",
+    "command": {
+      "started": "2026-12-15T23:01:22.3408997+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-refs",
+        "/C",
+        "product29",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product29-0671e923b94f4219b0c18a914243726f\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:01:46.7411806+07:00",
+      "pid": 19108,
+      "exitCode": 0,
+      "elapsedSeconds": 24.3437725
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product35-ddcc7bfb6ef74945b67dd1d661d98056",
+    "command": {
+      "started": "2026-12-15T23:01:46.7556632+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-refs",
+        "/C",
+        "product35",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product35-ddcc7bfb6ef74945b67dd1d661d98056\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:01:56.8388232+07:00",
+      "pid": 23080,
+      "exitCode": 0,
+      "elapsedSeconds": 10.0134063
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product38-0537aaf042aa460d9ef41aad7f585107",
+    "command": {
+      "started": "2026-12-15T23:01:56.9790594+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-refs",
+        "/C",
+        "product38",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product38-0537aaf042aa460d9ef41aad7f585107\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:02:10.6598341+07:00",
+      "pid": 7832,
+      "exitCode": 0,
+      "elapsedSeconds": 13.6228512
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product41-af98e4436f834a5fa53f4720633e28c3",
+    "command": {
+      "started": "2026-12-15T23:02:10.6722216+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-refs",
+        "/C",
+        "product41",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product41-af98e4436f834a5fa53f4720633e28c3\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:02:16.8814633+07:00",
+      "pid": 21488,
+      "exitCode": 0,
+      "elapsedSeconds": 6.1630604
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product42-28eb526e963b489eba9bf8ca59885601",
+    "command": {
+      "started": "2026-12-15T23:02:16.8942151+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-refs",
+        "/C",
+        "product42",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product42-28eb526e963b489eba9bf8ca59885601\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:02:23.0988124+07:00",
+      "pid": 26184,
+      "exitCode": 0,
+      "elapsedSeconds": 6.1451426
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product43-733c2f11dfba41a58fec70ee99745aed",
+    "command": {
+      "started": "2026-12-15T23:02:23.1112817+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final-refs",
+        "/C",
+        "product43",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product43-733c2f11dfba41a58fec70ee99745aed\\platform.log"
+      ],
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:02:25.1983024+07:00",
+      "pid": 16980,
+      "exitCode": 0,
+      "elapsedSeconds": 2.0393936
+    }
+  },
+  {
+    "directory": "evidence/next-build-ff15a6afdd2749d8a2fd897194bc9d4f",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:03:11.7549167+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-stage4",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange\\src_next\\epf\\Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange\\build\\next\\Арт_ПроектОбменаДанными.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\next-build-ff15a6afdd2749d8a2fd897194bc9d4f\\platform.log"
+      ]
+    },
+    "result": {
+      "finished": "2026-12-15T23:03:12.9680356+07:00",
+      "elapsedSeconds": 1.1589361,
+      "pid": 1992,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/next-test-build-62711cf33259496bb8250786ee4d9c2c",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:03:12.9822004+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-stage4",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange\\build\\next-tests-src\\Арт_ПроектОбменаДаннымиТесты.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange\\build\\next\\Арт_ПроектОбменаДаннымиТесты.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\next-test-build-62711cf33259496bb8250786ee4d9c2c\\platform.log"
+      ]
+    },
+    "result": {
+      "finished": "2026-12-15T23:03:14.2036385+07:00",
+      "elapsedSeconds": 1.195756,
+      "pid": 26272,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-compile-create-aa63ebd69bbc4eedb956bcafb44770dc",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:03:14.4754851+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-feedback040-final02;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-create-aa63ebd69bbc4eedb956bcafb44770dc\\platform.log"
+      ]
+    },
+    "result": {
+      "finished": "2026-12-15T23:03:15.1707192+07:00",
+      "elapsedSeconds": 0.5409957,
+      "pid": 9528,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-compile-load-689cce01265a428a936c4d2b65508b20",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:03:15.1782337+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-feedback040-final02",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/stage53-compile-config-feedback040-final02",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-load-689cce01265a428a936c4d2b65508b20\\platform.log"
+      ]
+    },
+    "result": {
+      "finished": "2026-12-15T23:03:16.6328107+07:00",
+      "elapsedSeconds": 1.4053345,
+      "pid": 26604,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-compile-modules-0aa013e0b77e4010bc138eb7c4af52fc",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:03:16.6437134+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-feedback040-final02",
+        "/CheckConfig",
+        "-ThinClient",
+        "-Server",
+        "-HandlersExistence",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-modules-0aa013e0b77e4010bc138eb7c4af52fc\\platform.log"
+      ]
+    },
+    "result": {
+      "finished": "2026-12-15T23:03:17.7142231+07:00",
+      "elapsedSeconds": 1.0215771,
+      "pid": 24212,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-create-e0f758c286244b95800cf619b9cfbcdc",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:03:18.0256331+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-matrix-01;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-create-e0f758c286244b95800cf619b9cfbcdc\\platform.log"
+      ]
+    },
+    "result": {
+      "finished": "2026-12-15T23:03:18.6177753+07:00",
+      "elapsedSeconds": 0.5387141,
+      "pid": 23904,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-faf989925c9a48488c45f3f565a98ce9",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:03:18.6249777+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-matrix-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-matrix-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-faf989925c9a48488c45f3f565a98ce9\\platform.log"
+      ]
+    },
+    "result": {
+      "finished": "2026-12-15T23:03:19.9376493+07:00",
+      "elapsedSeconds": 1.2635491,
+      "pid": 10736,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-current040-d66ca2e1ec864b8eb13e935a3bf8b40a",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:03:20.1010244+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-matrix-01",
+        "/C",
+        "current040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-current040-d66ca2e1ec864b8eb13e935a3bf8b40a\\platform.log"
+      ]
+    },
+    "result": {
+      "finished": "2026-12-15T23:03:20.9724079+07:00",
+      "elapsedSeconds": 0.8089779,
+      "pid": 7488,
+      "exitCode": 1
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-d1fac97e01af4c3c907e731e9138eb7d",
+    "command": {
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-matrix-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-matrix-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-d1fac97e01af4c3c907e731e9138eb7d\\platform.log"
+      ],
+      "started": "2026-12-15T23:03:49.1633229+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:03:50.4101156+07:00",
+      "exitCode": 0,
+      "elapsedSeconds": 1.1506328,
+      "pid": 17708
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-current040-9a62c731c2c04ba78bb8fafca7cf05b9",
+    "command": {
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-matrix-01",
+        "/C",
+        "current040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-current040-9a62c731c2c04ba78bb8fafca7cf05b9\\platform.log"
+      ],
+      "started": "2026-12-15T23:03:50.5817468+07:00",
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+    },
+    "result": {
+      "finished": "2026-12-15T23:03:59.1675421+07:00",
+      "exitCode": 0,
+      "elapsedSeconds": 8.4980545,
+      "pid": 8448
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-4b17dd6f2a464107aefe282f593c3128",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:04:20.8344146+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-small-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-4b17dd6f2a464107aefe282f593c3128\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 1.1426745,
+      "pid": 21404,
+      "finished": "2026-12-15T23:04:22.0817931+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-current040-429b666dab0a43bb8f349a6b72ed5762",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:04:22.2458477+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/C",
+        "current040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-current040-429b666dab0a43bb8f349a6b72ed5762\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 8.2265539,
+      "pid": 23444,
+      "finished": "2026-12-15T23:04:30.5570646+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-fb176cdef1ae4bbb8ce0862ec8feacbd",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:04:30.8811015+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-large-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-fb176cdef1ae4bbb8ce0862ec8feacbd\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 1.6771983,
+      "pid": 1632,
+      "finished": "2026-12-15T23:04:32.6226401+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-current040-fe18aa8c1da64e0cbad7f2f542de8263",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:04:32.7875140+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+        "/C",
+        "current040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-current040-fe18aa8c1da64e0cbad7f2f542de8263\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 23.9011847,
+      "pid": 22996,
+      "finished": "2026-12-15T23:04:56.7448158+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/correction027-85ba08938fa34574b25d2eaba43e13be",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:04:56.9875909+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback007-027-01",
+        "/C",
+        "correction027",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\correction027-85ba08938fa34574b25d2eaba43e13be\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 9.7450285,
+      "pid": 26476,
+      "finished": "2026-12-15T23:05:06.7542088+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback007-correction007-11063533a27c449092ab810f518d437c",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:05:07.1534663+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback007-027-01",
+        "/C",
+        "correction007",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback007-correction007-11063533a27c449092ab810f518d437c\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 126.3894099,
+      "pid": 3904,
+      "finished": "2026-12-15T23:07:13.6015771+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-create-12a6ab275a6349c08d917d02242deef7",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:07:13.8032601+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final02;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-create-12a6ab275a6349c08d917d02242deef7\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 0.556344,
+      "pid": 20336,
+      "finished": "2026-12-15T23:07:14.4170159+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-model-4d62a71a6a8241289b0932b064645592",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:07:14.4256062+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final02",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/stage53-config-feedback040-final02",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-model-4d62a71a6a8241289b0932b064645592\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 1.2102309,
+      "pid": 9536,
+      "finished": "2026-12-15T23:07:15.6988795+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-stage53-2bc1255b818e45eeb1832a462957390e",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:07:15.8688300+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final02",
+        "/C",
+        "stage53",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-stage53-2bc1255b818e45eeb1832a462957390e\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 8.1961291,
+      "pid": 25952,
+      "finished": "2026-12-15T23:07:24.1126250+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-destinations-1817fba443bf4d9c98641df08f4b676d",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:07:24.1281516+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final02",
+        "/C",
+        "destinations",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-destinations-1817fba443bf4d9c98641df08f4b676d\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 43.050129,
+      "pid": 26464,
+      "finished": "2026-12-15T23:08:07.2289023+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-regression-430fa2621f394e7da74fb95d89b7c858",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:08:07.2485058+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final02",
+        "/C",
+        "regression",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-regression-430fa2621f394e7da74fb95d89b7c858\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 45.4840172,
+      "pid": 16452,
+      "finished": "2026-12-15T23:08:52.7828543+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-roundtrip-1-82ff949b60d340d7b85fa0f8562756aa",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:08:52.8055619+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final02",
+        "/DumpExternalDataProcessorOrReportToFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-3adf404d64ff4edead3ce45b515de23b/first/Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/Арт_ПроектОбменаДанными.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-roundtrip-1-82ff949b60d340d7b85fa0f8562756aa\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 0.9991129,
+      "pid": 11232,
+      "finished": "2026-12-15T23:08:53.8684867+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-roundtrip-build-a966f298f10549668b2928264c9872dc",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:08:53.8754792+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final02",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-3adf404d64ff4edead3ce45b515de23b/first/Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-3adf404d64ff4edead3ce45b515de23b/rebuilt.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-roundtrip-build-a966f298f10549668b2928264c9872dc\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 1.0436912,
+      "pid": 11184,
+      "finished": "2026-12-15T23:08:54.9696030+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-roundtrip-2-1c8d6a94065a4801bb54dc46a90ba9a3",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:08:54.9791518+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-feedback040-final02",
+        "/DumpExternalDataProcessorOrReportToFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-3adf404d64ff4edead3ce45b515de23b/second/Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/next/stage53-roundtrip-3adf404d64ff4edead3ce45b515de23b/rebuilt.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-roundtrip-2-1c8d6a94065a4801bb54dc46a90ba9a3\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 0.9687308,
+      "pid": 432,
+      "finished": "2026-12-15T23:08:55.9984899+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-create-source-9b1ecbad96db40fb874a013f167587da",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:08:56.4337544+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-source;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-create-source-9b1ecbad96db40fb874a013f167587da\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 0.5294436,
+      "pid": 26596,
+      "finished": "2026-12-15T23:08:57.0117922+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-model-source-7acbfc93ad834ec49fcdad9820a572e0",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:08:57.0189508+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-source",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/loading-config-feedback027-040-final02-source",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-model-source-7acbfc93ad834ec49fcdad9820a572e0\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 1.2046397,
+      "pid": 8764,
+      "finished": "2026-12-15T23:08:58.2746158+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-create-target-7092d25501a94778a8fde84b5eaf9ffb",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:08:58.4817803+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-target;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-create-target-7092d25501a94778a8fde84b5eaf9ffb\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 0.5255595,
+      "pid": 17292,
+      "finished": "2026-12-15T23:08:59.0585433+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-model-target-51245ced960b405e8d3e1fdbfc181249",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:08:59.0651380+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-target",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/loading-config-feedback027-040-final02-target",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-model-target-51245ced960b405e8d3e1fdbfc181249\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 1.1643792,
+      "pid": 26156,
+      "finished": "2026-12-15T23:09:00.2787143+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-source1-62bea438d52a49eab67fae33ae97d5b8",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:09:00.6162568+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-source",
+        "/C",
+        "source1",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source1-62bea438d52a49eab67fae33ae97d5b8\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 20.0546514,
+      "pid": 22740,
+      "finished": "2026-12-15T23:09:20.7225166+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-target1-4b4bab0b5cbf4632b6e4fca06083305c",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:09:20.8388093+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-target",
+        "/C",
+        "target1",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target1-4b4bab0b5cbf4632b6e4fca06083305c\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 10.5167953,
+      "pid": 9248,
+      "finished": "2026-12-15T23:09:31.4264323+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-source2-01a7c92c4e124fff982eefd4d1d64bc8",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:09:31.4382006+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-source",
+        "/C",
+        "source2",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source2-01a7c92c4e124fff982eefd4d1d64bc8\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 8.1170817,
+      "pid": 8696,
+      "finished": "2026-12-15T23:09:39.6115362+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-target2-914a62887a834afea5a8bd3e31701fe0",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:09:39.6249112+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-target",
+        "/C",
+        "target2",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target2-914a62887a834afea5a8bd3e31701fe0\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 9.9672976,
+      "pid": 17764,
+      "finished": "2026-12-15T23:09:49.6516995+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-source3-3b71ce3aed274ee08daed84c3eb972d3",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:09:49.6625494+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-source",
+        "/C",
+        "source3",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source3-3b71ce3aed274ee08daed84c3eb972d3\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 7.6987835,
+      "pid": 744,
+      "finished": "2026-12-15T23:09:57.4133481+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-target3-3bcb310443fa4849a1c60c5ef434e648",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:09:57.4258122+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-target",
+        "/C",
+        "target3",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target3-3bcb310443fa4849a1c60c5ef434e648\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 10.6967334,
+      "pid": 15384,
+      "finished": "2026-12-15T23:10:08.1727545+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-checks-34723cba810e4aa7baee240101321315",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:10:08.1841329+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-target",
+        "/C",
+        "checks",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-checks-34723cba810e4aa7baee240101321315\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 43.3130571,
+      "pid": 22960,
+      "finished": "2026-12-15T23:10:51.5461161+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-loading-modes-ffd7d654e3454c61a63a987f105c00ff",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:10:51.5592427+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final02-target",
+        "/C",
+        "modes",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-modes-ffd7d654e3454c61a63a987f105c00ff\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 6.2537355,
+      "pid": 17400,
+      "finished": "2026-12-15T23:10:57.8639722+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-create-12aa9a0e9c9d412286c547dbb91a8bda",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:10:58.3252064+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-create-12aa9a0e9c9d412286c547dbb91a8bda\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 0.5193362,
+      "pid": 17732,
+      "finished": "2026-12-15T23:10:58.8928132+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-model-a1d8926db70f46d19192a834d7b487b9",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:10:58.9079067+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback027-040-final02-core",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-model-a1d8926db70f46d19192a834d7b487b9\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 1.2660163,
+      "pid": 10988,
+      "finished": "2026-12-15T23:11:00.2236905+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-create-7a3f6b3f95254d1baca0dfe83b80337f",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:11:00.4403401+07:00",
+      "arguments": [
+        "CREATEINFOBASE",
+        "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-refs;",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-create-7a3f6b3f95254d1baca0dfe83b80337f\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 0.5213814,
+      "pid": 21952,
+      "finished": "2026-12-15T23:11:01.0119902+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-model-bc2fcfc05d7c4528bb3edd55a7468ac0",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:11:01.0220745+07:00",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-refs",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback027-040-final02-refs",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-model-bc2fcfc05d7c4528bb3edd55a7468ac0\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 1.2267922,
+      "pid": 20848,
+      "finished": "2026-12-15T23:11:02.2953533+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product1-a25f4d728a594128b29de96bff15f0fd",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:11:02.6338823+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product1",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product1-a25f4d728a594128b29de96bff15f0fd\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 22.1974107,
+      "pid": 2252,
+      "finished": "2026-12-15T23:11:24.8793246+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product2-380a26105c97436ab658f4d80ec18354",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:11:24.8999647+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product2",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product2-380a26105c97436ab658f4d80ec18354\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 20.1545388,
+      "pid": 25892,
+      "finished": "2026-12-15T23:11:45.1052100+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product3-eafa50a9eadf4529bac83ee9fa2f7c80",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:11:45.1189600+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product3",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product3-eafa50a9eadf4529bac83ee9fa2f7c80\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 15.6671247,
+      "pid": 19596,
+      "finished": "2026-12-15T23:12:00.8368939+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product4-5a91b25d2660423d9eb985d5e67aad5d",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:12:00.8571546+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product4",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product4-5a91b25d2660423d9eb985d5e67aad5d\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 26.0663674,
+      "pid": 19668,
+      "finished": "2026-12-15T23:12:26.9744556+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product5-4a9bb6fa33324213a31c0c054878b2a1",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:12:27.0038884+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product5",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product5-4a9bb6fa33324213a31c0c054878b2a1\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 7.9134759,
+      "pid": 7464,
+      "finished": "2026-12-15T23:12:34.9888876+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product6-8e79458c7ef643a697d762eb9b04b210",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:12:35.0048830+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product6",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product6-8e79458c7ef643a697d762eb9b04b210\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 16.4732312,
+      "pid": 9104,
+      "finished": "2026-12-15T23:12:51.5306282+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product7-03cec9077cf04b40b92d7683ca415903",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:12:51.5473916+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product7",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product7-03cec9077cf04b40b92d7683ca415903\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 16.0169076,
+      "pid": 7492,
+      "finished": "2026-12-15T23:13:07.6157192+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product8-a787eb76cfb046fa889a1edd993fe535",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:13:07.6290546+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product8",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product8-a787eb76cfb046fa889a1edd993fe535\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 15.5129833,
+      "pid": 12696,
+      "finished": "2026-12-15T23:13:23.1945840+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product9-b16962d9c4474945bec5acbc346586ef",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:13:23.2096472+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product9",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product9-b16962d9c4474945bec5acbc346586ef\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 17.4546017,
+      "pid": 25900,
+      "finished": "2026-12-15T23:13:40.7125962+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product10-816f864fabaa4dad8ad41028206962f5",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:13:40.7480625+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product10",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product10-816f864fabaa4dad8ad41028206962f5\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 18.9317476,
+      "pid": 24752,
+      "finished": "2026-12-15T23:14:01.5645869+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product11-cb39c685358d46b0b022c8d55898d659",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:14:01.5791948+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product11",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product11-cb39c685358d46b0b022c8d55898d659\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 15.8644959,
+      "pid": 14340,
+      "finished": "2026-12-15T23:14:17.4910420+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product12-1961fee66bdc42c8a0455a96c7e30db1",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:14:17.5048004+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product12",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product12-1961fee66bdc42c8a0455a96c7e30db1\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 15.7051977,
+      "pid": 17292,
+      "finished": "2026-12-15T23:14:33.2594281+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product13-09ff866451ba4a60ac389371fb6c68c2",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:14:33.2719063+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product13",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product13-09ff866451ba4a60ac389371fb6c68c2\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 15.6740793,
+      "pid": 16548,
+      "finished": "2026-12-15T23:14:48.9947041+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product14-84bab1fcfee9459cb71843ef14b9803b",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:14:49.0075382+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product14",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product14-84bab1fcfee9459cb71843ef14b9803b\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 15.9363988,
+      "pid": 12696,
+      "finished": "2026-12-15T23:15:04.9949689+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product15-a22018a450f74350bc10575ac46ddfa6",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:15:05.0075489+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product15",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product15-a22018a450f74350bc10575ac46ddfa6\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 7.3693327,
+      "pid": 8216,
+      "finished": "2026-12-15T23:15:12.4249307+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product16-ee865cd2fff3438397bb5a905410a60c",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:15:12.4386182+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product16",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product16-ee865cd2fff3438397bb5a905410a60c\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 7.2875557,
+      "pid": 7720,
+      "finished": "2026-12-15T23:15:19.7798065+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product17-f42da7fc09a54335b9c476d4c3f19e0f",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:15:19.7929060+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product17",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product17-f42da7fc09a54335b9c476d4c3f19e0f\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 5.4614851,
+      "pid": 15732,
+      "finished": "2026-12-15T23:15:25.3069871+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product18-ff2e2efa2474425eae1d22a191cc2e13",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:15:25.3208782+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product18",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product18-ff2e2efa2474425eae1d22a191cc2e13\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 4.7517913,
+      "pid": 26344,
+      "finished": "2026-12-15T23:15:30.1216628+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product19-5f850189052a4154a4618c890dff8e1f",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:15:30.1355880+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product19",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product19-5f850189052a4154a4618c890dff8e1f\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 7.0451131,
+      "pid": 26436,
+      "finished": "2026-12-15T23:15:37.2313985+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product20-2ec4f9e4f0cf4b9989a42899fdb8d30a",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:15:37.2450804+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product20",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product20-2ec4f9e4f0cf4b9989a42899fdb8d30a\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 6.3695154,
+      "pid": 25604,
+      "finished": "2026-12-15T23:15:43.6625759+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product21-45fcf33dffc54eb7ac26f8d4b7ba797e",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:15:43.6747097+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product21",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product21-45fcf33dffc54eb7ac26f8d4b7ba797e\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 8.2343453,
+      "pid": 14584,
+      "finished": "2026-12-15T23:15:51.9638105+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product22-c0cf16d0fc414c109e79695a85b6fa83",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:15:51.9767271+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product22",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product22-c0cf16d0fc414c109e79695a85b6fa83\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 8.1575959,
+      "pid": 8816,
+      "finished": "2026-12-15T23:16:00.1851109+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product23-3e285a9524a14abfb52eff9a9d66aebc",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:16:00.1984515+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product23",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product23-3e285a9524a14abfb52eff9a9d66aebc\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 3.0797953,
+      "pid": 17732,
+      "finished": "2026-12-15T23:16:03.3332801+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product24-d15a2759155249d796ed5e1d8fb99ab3",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:16:03.3482388+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product24",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product24-d15a2759155249d796ed5e1d8fb99ab3\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 2.9898867,
+      "pid": 23092,
+      "finished": "2026-12-15T23:16:06.3844295+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product25-7d3e0a41f0e34413b7283a19745064f1",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:16:06.3977584+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product25",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product25-7d3e0a41f0e34413b7283a19745064f1\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 2.741891,
+      "pid": 12944,
+      "finished": "2026-12-15T23:16:09.1893730+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product26-5f5cf401d5a94e5faea95d397ba4c9dd",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:16:09.2036370+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product26",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product26-5f5cf401d5a94e5faea95d397ba4c9dd\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 3.4989705,
+      "pid": 20968,
+      "finished": "2026-12-15T23:16:12.7830785+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product30-22ffa8fc4b204e44bdad4b7d7d66fdad",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:16:12.7948989+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product30",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product30-22ffa8fc4b204e44bdad4b7d7d66fdad\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 6.6989155,
+      "pid": 22608,
+      "finished": "2026-12-15T23:16:19.5424710+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product31-1fb81f66c63d455bacda07d3a6e2e8df",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:16:19.5553723+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product31",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product31-1fb81f66c63d455bacda07d3a6e2e8df\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 6.8764553,
+      "pid": 18772,
+      "finished": "2026-12-15T23:16:26.4824748+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product32-c9c81ec9d15040928f579cec2c4184b9",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:16:26.4945795+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product32",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product32-c9c81ec9d15040928f579cec2c4184b9\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 11.6910143,
+      "pid": 25812,
+      "finished": "2026-12-15T23:16:38.2376151+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product33-6deb3a1377af4e37b4553068eb9edbb1",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:16:38.2501454+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product33",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product33-6deb3a1377af4e37b4553068eb9edbb1\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 5.3887551,
+      "pid": 20776,
+      "finished": "2026-12-15T23:16:43.6862690+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product34-ae6729c609cd47d6949ce3a15e116ba2",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:16:43.7007680+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product34",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product34-ae6729c609cd47d6949ce3a15e116ba2\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 6.3477273,
+      "pid": 26332,
+      "finished": "2026-12-15T23:16:50.1008597+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product36-25b70e95bd6b477b9d5abbaf7a8307a4",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:16:50.1151796+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product36",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product36-25b70e95bd6b477b9d5abbaf7a8307a4\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 5.5036426,
+      "pid": 19260,
+      "finished": "2026-12-15T23:16:55.6700881+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product37-66fb97eeabac47ce89d502a3e216db74",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:16:55.6822912+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product37",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product37-66fb97eeabac47ce89d502a3e216db74\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 7.3678661,
+      "pid": 18348,
+      "finished": "2026-12-15T23:17:03.1005836+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product39-d0dda27dda91410cb554b717dfcc9b04",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:17:03.1146891+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product39",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product39-d0dda27dda91410cb554b717dfcc9b04\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 5.779101,
+      "pid": 424,
+      "finished": "2026-12-15T23:17:08.9428897+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product44-baabf21352d94d30b55921a3e435cdf3",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:17:08.9558197+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-core",
+        "/C",
+        "product44",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product44-baabf21352d94d30b55921a3e435cdf3\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 13.3426924,
+      "pid": 9184,
+      "finished": "2026-12-15T23:17:22.3517203+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product27-2dec5bc7ccbf43689c15a0e5cf4f06e8",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:17:22.3675113+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-refs",
+        "/C",
+        "product27",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product27-2dec5bc7ccbf43689c15a0e5cf4f06e8\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 20.906764,
+      "pid": 15152,
+      "finished": "2026-12-15T23:17:43.3250558+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product28-9e3619617859417481eacad116b6babe",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:17:43.3400274+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-refs",
+        "/C",
+        "product28",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product28-9e3619617859417481eacad116b6babe\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 21.7617497,
+      "pid": 25900,
+      "finished": "2026-12-15T23:18:05.1534522+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product29-a24e8b5e921042cab597c244851c6bde",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:18:05.1689135+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-refs",
+        "/C",
+        "product29",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product29-a24e8b5e921042cab597c244851c6bde\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 24.4061604,
+      "pid": 9108,
+      "finished": "2026-12-15T23:18:29.6246158+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product35-1427ffe8d38240fd9e407c04bb7d3e16",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:18:29.6383818+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-refs",
+        "/C",
+        "product35",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product35-1427ffe8d38240fd9e407c04bb7d3e16\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 10.1574329,
+      "pid": 764,
+      "finished": "2026-12-15T23:18:39.8513965+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product38-10368922045c4ffa8aed18085205e21b",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:18:40.0130264+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-refs",
+        "/C",
+        "product38",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product38-10368922045c4ffa8aed18085205e21b\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 13.7070558,
+      "pid": 26256,
+      "finished": "2026-12-15T23:18:53.7713124+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product41-3d10bed60f1b4ad4983af318e2fb71a5",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:18:53.7848554+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-refs",
+        "/C",
+        "product41",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product41-3d10bed60f1b4ad4983af318e2fb71a5\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 6.0650065,
+      "pid": 26036,
+      "finished": "2026-12-15T23:18:59.8988968+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product42-c2ddd93dc1d54d1c82f1451da253c373",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:18:59.9104448+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-refs",
+        "/C",
+        "product42",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product42-c2ddd93dc1d54d1c82f1451da253c373\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 6.0708973,
+      "pid": 14472,
+      "finished": "2026-12-15T23:19:06.0306702+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-registrar-product43-7ab826d70d76413ab6b60a63106b3682",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "started": "2026-12-15T23:19:06.0418801+07:00",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-040-final02-refs",
+        "/C",
+        "product43",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product43-7ab826d70d76413ab6b60a63106b3682\\platform.log"
+      ]
+    },
+    "result": {
+      "elapsedSeconds": 2.0226078,
+      "pid": 7264,
+      "finished": "2026-12-15T23:19:08.1149179+07:00",
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-ec85e4e193e5439d996e9acbe7ca0b8c",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-matrix-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-matrix-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-ec85e4e193e5439d996e9acbe7ca0b8c\\platform.log"
+      ],
+      "started": "2026-12-15T23:20:04.3171976+07:00"
+    },
+    "result": {
+      "pid": 25752,
+      "finished": "2026-12-15T23:20:06.0885093+07:00",
+      "elapsedSeconds": 1.6706099,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-current040-87e083f31f1940c295f83e01947a7910",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-matrix-01",
+        "/C",
+        "current040",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-current040-87e083f31f1940c295f83e01947a7910\\platform.log"
+      ],
+      "started": "2026-12-15T23:20:06.2536175+07:00"
+    },
+    "result": {
+      "pid": 12032,
+      "finished": "2026-12-15T23:20:15.0491700+07:00",
+      "elapsedSeconds": 8.7061047,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-probe043-final-build-baseline-63f1f9960fbf4099a87f12966f0ec2ef",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/probe043-baseline/Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/probe043-baseline.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-probe043-final-build-baseline-63f1f9960fbf4099a87f12966f0ec2ef\\platform.log"
+      ],
+      "started": "2026-12-15T23:20:15.0671120+07:00"
+    },
+    "result": {
+      "pid": 8800,
+      "finished": "2026-12-15T23:20:16.3267285+07:00",
+      "elapsedSeconds": 1.1922329,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-probe043-final-build-current-cf2ef15d5f9a46a2afd356eba29b6455",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/LoadExternalDataProcessorOrReportFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/probe043-current/Арт_ПроектОбменаДанными.xml",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/probe043-current.epf",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-probe043-final-build-current-cf2ef15d5f9a46a2afd356eba29b6455\\platform.log"
+      ],
+      "started": "2026-12-15T23:20:16.3351680+07:00"
+    },
+    "result": {
+      "pid": 3604,
+      "finished": "2026-12-15T23:20:17.4901286+07:00",
+      "elapsedSeconds": 1.0960765,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-37f02421696d4a4abf549917d8552a75",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-small-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-37f02421696d4a4abf549917d8552a75\\platform.log"
+      ],
+      "started": "2026-12-15T23:20:17.7951889+07:00"
+    },
+    "result": {
+      "pid": 21016,
+      "finished": "2026-12-15T23:20:19.1285177+07:00",
+      "elapsedSeconds": 1.2798664,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-probe043-3f5a151220284b988aff4b26875170d6",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+        "/C",
+        "probe043",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-probe043-3f5a151220284b988aff4b26875170d6\\platform.log"
+      ],
+      "started": "2026-12-15T23:20:19.3011697+07:00"
+    },
+    "result": {
+      "pid": 19596,
+      "finished": "2026-12-15T23:20:28.5642762+07:00",
+      "elapsedSeconds": 9.2132461,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-load-a48ec73ffb45415fa54819fe896e6be7",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "DESIGNER",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+        "/LoadConfigFromFiles",
+        "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback040-large-01",
+        "/UpdateDBCfg",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-load-a48ec73ffb45415fa54819fe896e6be7\\platform.log"
+      ],
+      "started": "2026-12-15T23:20:28.8703391+07:00"
+    },
+    "result": {
+      "pid": 23808,
+      "finished": "2026-12-15T23:20:31.8023040+07:00",
+      "elapsedSeconds": 2.8793195,
+      "exitCode": 0
+    }
+  },
+  {
+    "directory": "evidence/stage53-feedback040-probe043-e6500bd18c4b48f6a946f12efc1e73a4",
+    "command": {
+      "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+      "arguments": [
+        "ENTERPRISE",
+        "/F",
+        "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-large-01",
+        "/C",
+        "probe043",
+        "/DisableStartupDialogs",
+        "/Out",
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-feedback040-probe043-e6500bd18c4b48f6a946f12efc1e73a4\\platform.log"
+      ],
+      "started": "2026-12-15T23:20:31.9616494+07:00"
+    },
+    "result": {
+      "pid": 16184,
+      "finished": "2026-12-15T23:21:01.5535089+07:00",
+      "elapsedSeconds": 29.5377686,
+      "exitCode": 0
+    }
+  }
+]

@@ -1,0 +1,160 @@
+{
+  "passed": true,
+  "scope": "export checks only; loading requires separate paired evidence",
+  "runtime": "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-tests-7b4e2c0f-774f-4fb3-bc8f-f2488f221461",
+  "groups": 7,
+  "package": {
+    "sha256": "17e009cb6cd79b520c3dbc0599c118505ec7c7bfdee338fea6f8d84b6241206e",
+    "objects": 2,
+    "identities": [
+      [
+        "Документ.Арт_Регистратор",
+        "11111111-2222-4333-8444-555555555555",
+        "Документ.Арт_Регистратор"
+      ],
+      [
+        "Документ.Арт_Регистратор",
+        "22222222-2222-4333-8444-555555555555",
+        "Документ.Арт_Регистратор"
+      ]
+    ]
+  },
+  "rowOrder": [
+    {
+      "owner": "11111111-2222-4333-8444-555555555555",
+      "tablePart": "Арт_СтрокиЭтап5",
+      "rows": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "owner": "11111111-2222-4333-8444-555555555555",
+      "tablePart": "Арт_ВторыеСтрокиЭтап52",
+      "rows": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "owner": "22222222-2222-4333-8444-555555555555",
+      "tablePart": "Арт_СтрокиЭтап5",
+      "rows": [
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "owner": "22222222-2222-4333-8444-555555555555",
+      "tablePart": "Арт_ВторыеСтрокиЭтап52",
+      "rows": [
+        "B1",
+        "B2"
+      ]
+    }
+  ],
+  "checks": {
+    "noRemovedControls": true,
+    "newDatasetLabel": true,
+    "immediateTargetTypeEvent": true,
+    "singleQueryMechanism": true,
+    "loaderScope": true
+  },
+  "preservedHistoricalFiles": {
+    "src\\epf\\Арт_УправляемыйОбменДанными.xml": true,
+    "src\\epf\\Арт_УправляемыйОбменДанными\\Ext\\ObjectModule.bsl": true,
+    "src\\epf\\Арт_УправляемыйОбменДанными\\Forms\\Арт_Форма.xml": true,
+    "src\\epf\\Арт_УправляемыйОбменДанными\\Forms\\Арт_Форма\\Ext\\Form.xml": true,
+    "src\\epf\\Арт_УправляемыйОбменДанными\\Forms\\Арт_Форма\\Ext\\Form\\Module.bsl": true,
+    "src\\forms\\АвтовыгрузкаФормы.bsl": true,
+    "src\\forms\\ЗаписьФормы.bsl": true,
+    "src\\forms\\ЗапросыФормы.bsl": true,
+    "src\\forms\\МодульФормы.bsl": true,
+    "src\\modules\\АвтоматическаяВыгрузка.bsl": true,
+    "src\\modules\\ВыгрузкаЗапросами.bsl": true,
+    "src\\modules\\ВыгрузкаСправочника.bsl": true,
+    "src\\modules\\Дефлейт.bsl": true,
+    "src\\modules\\ЖурналЗагрузки.bsl": true,
+    "src\\modules\\ЗависимостиЗапросов.bsl": true,
+    "src\\modules\\ИсполнениеЗагрузки.bsl": true,
+    "src\\modules\\ИсторияВиртуальныхКлючей.bsl": true,
+    "src\\modules\\КартаМетаданныхПакета.bsl": true,
+    "src\\modules\\Кодек.bsl": true,
+    "src\\modules\\КонстантыОбмена.bsl": true,
+    "src\\modules\\Контейнер.bsl": true,
+    "src\\modules\\КонтрактПровайдеров.bsl": true,
+    "src\\modules\\Контракты.bsl": true,
+    "src\\modules\\МетаданныеВыгрузки.bsl": true,
+    "src\\modules\\НаборыПровайдеров.bsl": true,
+    "src\\modules\\Основа.bsl": true,
+    "src\\modules\\Пакет.bsl": true,
+    "src\\modules\\ПакетноеСопоставление.bsl": true,
+    "src\\modules\\ПараметрыЗапросов.bsl": true,
+    "src\\modules\\ПланЗаписиСправочников.bsl": true,
+    "src\\modules\\ПодтверждениеСоответствий.bsl": true,
+    "src\\modules\\ПорцииАвтовыгрузки.bsl": true,
+    "src\\modules\\ПредпросмотрПакета.bsl": true,
+    "src\\modules\\ПредпросмотрСправочника.bsl": true,
+    "src\\modules\\РедакторЗапросов.bsl": true,
+    "src\\modules\\Семантика.bsl": true,
+    "src\\modules\\СопоставлениеСправочника.bsl": true,
+    "src\\modules\\СхемаАвтовыгрузки.bsl": true,
+    "src\\modules\\СхемаЦелиЗапросов.bsl": true,
+    "schemas\\contracts.schema.json": true,
+    "schemas\\data.schema.json": true,
+    "schemas\\manifest.schema.json": true,
+    "schemas\\mappings.schema.json": true,
+    "schemas\\metadata.schema.json": true,
+    "schemas\\profile.schema.json": true,
+    "schemas\\references.schema.json": true,
+    "schemas\\rules.schema.json": true,
+    "schemas\\value.schema.json": true,
+    "releases\\0.6.0\\release.json": true,
+    "releases\\0.6.0\\UDE.epf": true,
+    "releases\\0.7.0\\release.json": true,
+    "releases\\0.7.0\\UDE.epf": true,
+    "releases\\0.8.0\\release.json": true,
+    "releases\\0.8.0\\UDE.epf": true,
+    "releases\\stage5.1-feedback-20261214-01\\release.json": true,
+    "releases\\stage5.1-feedback-20261214-01\\UDE-Next-source.zip": true,
+    "releases\\stage5.1-feedback-20261214-01\\UDE-Next.epf": true,
+    "releases\\stage5.1-feedback-20261214-02\\release.json": true,
+    "releases\\stage5.1-feedback-20261214-02\\UDE-Next-source.zip": true,
+    "releases\\stage5.1-feedback-20261214-02\\UDE-Next.epf": true,
+    "releases\\stage5.1-feedback-20261214-02\\working-copy-final.txt": true,
+    "releases\\stage5.1-review-20261214\\README.md": true,
+    "releases\\stage5.1-review-20261214\\release.json": true,
+    "releases\\stage5.1-review-20261214\\UDE-Next-source.zip": true,
+    "releases\\stage5.1-review-20261214\\UDE-Next.epf": true,
+    "releases\\stage5.1-review-20261214-02\\README.md": true,
+    "releases\\stage5.1-review-20261214-02\\release.json": true,
+    "releases\\stage5.1-review-20261214-02\\UDE-Next-source.zip": true,
+    "releases\\stage5.1-review-20261214-02\\UDE-Next.epf": true,
+    "releases\\stage5.2-feedback-20261214-01\\release.json": true,
+    "releases\\stage5.2-feedback-20261214-01\\UDE-Next-source.zip": true,
+    "releases\\stage5.2-feedback-20261214-01\\UDE-Next.epf": true,
+    "experiments\\config-stage4\\ConfigDumpInfo.xml": true,
+    "experiments\\config-stage4\\Configuration.xml": true,
+    "experiments\\config-stage4\\AccumulationRegisters\\Арт_Движения.xml": true,
+    "experiments\\config-stage4\\Catalogs\\Арт_ЛицаЭтап4.xml": true,
+    "experiments\\config-stage4\\Catalogs\\Арт_ОбъектыЭтап5.xml": true,
+    "experiments\\config-stage4\\Catalogs\\Арт_ОрганизацииЭтап4.xml": true,
+    "experiments\\config-stage4\\Catalogs\\Арт_СотрудникиЭтап4.xml": true,
+    "experiments\\config-stage4\\Catalogs\\Арт_Узлы.xml": true,
+    "experiments\\config-stage4\\Catalogs\\Арт_Этап2Группы.xml": true,
+    "experiments\\config-stage4\\Catalogs\\Арт_Этап2Элементы.xml": true,
+    "experiments\\config-stage4\\Catalogs\\Арт_Узлы\\Ext\\ObjectModule.bsl": true,
+    "experiments\\config-stage4\\Catalogs\\Арт_Этап2Группы\\Ext\\Predefined.xml": true,
+    "experiments\\config-stage4\\ChartsOfAccounts\\Арт_Счета.xml": true,
+    "experiments\\config-stage4\\ChartsOfCharacteristicTypes\\Арт_Свойства.xml": true,
+    "experiments\\config-stage4\\CommonAttributes\\Арт_ОбщаяМетка.xml": true,
+    "experiments\\config-stage4\\Constants\\Арт_ЛицоЭтап4.xml": true,
+    "experiments\\config-stage4\\Constants\\Арт_ТекстЭтап4.xml": true,
+    "experiments\\config-stage4\\Constants\\Арт_ФлагЭтап4.xml": true,
+    "experiments\\config-stage4\\Documents\\Арт_Регистратор.xml": true,
+    "experiments\\config-stage4\\Enums\\Арт_ТестовыеЗначения.xml": true,
+    "experiments\\config-stage4\\InformationRegisters\\Арт_Значения.xml": true,
+    "experiments\\config-stage4\\Languages\\Русский.xml": true
+  },
+  "productCoreSha256": "337f5a58aeea3e336dd92d990ee1b5458fe5eef0fbcdfeaa019861a554117068"
+}

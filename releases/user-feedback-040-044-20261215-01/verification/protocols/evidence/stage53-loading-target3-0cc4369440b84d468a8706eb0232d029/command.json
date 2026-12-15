@@ -1,0 +1,14 @@
+{
+  "started": "2026-12-15T22:53:20.0201548+07:00",
+  "arguments": [
+    "ENTERPRISE",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-feedback027-040-final-target",
+    "/C",
+    "target3",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target3-0cc4369440b84d468a8706eb0232d029\\platform.log"
+  ],
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+}

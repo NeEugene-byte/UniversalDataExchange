@@ -1,0 +1,15 @@
+{
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback040-small-01",
+    "/LoadExternalDataProcessorOrReportFromFiles",
+    "D:\\Work\\Codex\\UniversalDataExchange/build/probe043-baseline/Арт_ПроектОбменаДанными.xml",
+    "D:\\Work\\Codex\\UniversalDataExchange/build/probe043-baseline.epf",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-probe043-build-baseline-7b93873872c74bbdb04a3484c37cb038\\platform.log"
+  ],
+  "started": "2026-12-15T22:46:31.2717994+07:00",
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+}

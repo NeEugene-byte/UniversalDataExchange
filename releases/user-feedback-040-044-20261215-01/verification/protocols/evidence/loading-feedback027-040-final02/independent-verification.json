@@ -1,0 +1,337 @@
+{
+  "passed": true,
+  "scope": "own synthetic paired databases; actual product EPF; user acceptance pending",
+  "protocols": [
+    "source1",
+    "target1",
+    "source2",
+    "target2",
+    "source3",
+    "target3",
+    "checks",
+    "modes"
+  ],
+  "packages": {
+    "evidence\\loading-feedback027-040-final02\\project\\Packages\\f15c16f0-8842-42fa-ba53-9fb470451438\\Загрузка54v1.exchange.zip": {
+      "sha256": "87b24d295e147d31632b9cf45f053b9c0d7384654044d6d59172372de594352c",
+      "objects": 8,
+      "identities": [
+        [
+          "Документ.Арт_Регистратор",
+          "d6b95867-f8a1-11f1-af42-047c165b389e",
+          "Документ.Арт_Регистратор"
+        ],
+        [
+          "Документ.Арт_Регистратор",
+          "d6b95868-f8a1-11f1-af42-047c165b389e",
+          "Документ.Арт_Регистратор"
+        ],
+        [
+          "ПланВидовРасчета.Арт_Начисления54",
+          "d6b95869-f8a1-11f1-af42-047c165b389e",
+          "ПланВидовРасчета.Арт_Начисления54"
+        ],
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "d6b95863-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ЛицаЭтап4"
+        ],
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "d6b95864-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ЛицаЭтап4"
+        ],
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "d6b95865-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ЛицаЭтап4"
+        ],
+        [
+          "Справочник.Арт_ОрганизацииЭтап4",
+          "d6b95862-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ОрганизацииЭтап4"
+        ],
+        [
+          "Справочник.Арт_СотрудникиЭтап4",
+          "d6b95866-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_СотрудникиЭтап4"
+        ]
+      ]
+    },
+    "evidence\\loading-feedback027-040-final02\\project\\Packages\\f15c16f0-8842-42fa-ba53-9fb470451438\\Загрузка54v2.exchange.zip": {
+      "sha256": "dc297d98f9caaa0afc85ac57ca28dfeebc7a69ef85d8bdd6e5b531cd7dca10f1",
+      "objects": 8,
+      "identities": [
+        [
+          "Документ.Арт_Регистратор",
+          "d6b95867-f8a1-11f1-af42-047c165b389e",
+          "Документ.Арт_Регистратор"
+        ],
+        [
+          "Документ.Арт_Регистратор",
+          "d6b95868-f8a1-11f1-af42-047c165b389e",
+          "Документ.Арт_Регистратор"
+        ],
+        [
+          "ПланВидовРасчета.Арт_Начисления54",
+          "d6b95869-f8a1-11f1-af42-047c165b389e",
+          "ПланВидовРасчета.Арт_Начисления54"
+        ],
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "d6b95863-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ЛицаЭтап4"
+        ],
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "d6b95864-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ЛицаЭтап4"
+        ],
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "d6b95865-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ЛицаЭтап4"
+        ],
+        [
+          "Справочник.Арт_ОрганизацииЭтап4",
+          "d6b95862-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ОрганизацииЭтап4"
+        ],
+        [
+          "Справочник.Арт_СотрудникиЭтап4",
+          "d6b95866-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_СотрудникиЭтап4"
+        ]
+      ]
+    },
+    "evidence\\loading-feedback027-040-final02\\project\\Packages\\f15c16f0-8842-42fa-ba53-9fb470451438\\Загрузка54v3.exchange.zip": {
+      "sha256": "6e94b7abe0dbf61fa2f44119761d51d8d6a89dc44468631fa98a58956287f53b",
+      "objects": 8,
+      "identities": [
+        [
+          "Документ.Арт_Регистратор",
+          "d6b95867-f8a1-11f1-af42-047c165b389e",
+          "Документ.Арт_Регистратор"
+        ],
+        [
+          "Документ.Арт_Регистратор",
+          "d6b95868-f8a1-11f1-af42-047c165b389e",
+          "Документ.Арт_Регистратор"
+        ],
+        [
+          "ПланВидовРасчета.Арт_Начисления54",
+          "d6b95869-f8a1-11f1-af42-047c165b389e",
+          "ПланВидовРасчета.Арт_Начисления54"
+        ],
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "d6b95863-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ЛицаЭтап4"
+        ],
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "d6b95864-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ЛицаЭтап4"
+        ],
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "d6b95865-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ЛицаЭтап4"
+        ],
+        [
+          "Справочник.Арт_ОрганизацииЭтап4",
+          "d6b95862-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_ОрганизацииЭтап4"
+        ],
+        [
+          "Справочник.Арт_СотрудникиЭтап4",
+          "d6b95866-f8a1-11f1-af42-047c165b389e",
+          "Справочник.Арт_СотрудникиЭтап4"
+        ]
+      ]
+    },
+    "evidence\\loading-feedback027-040-final02\\project\\Packages\\f15c16f0-8842-42fa-ba53-9fb470451438\\Режим54-createOrUpdate.exchange.zip": {
+      "sha256": "e71d547287b9cc5ca9e46ba30e34b0d4bb03436f6250dead20cb0ea1f73040d9",
+      "objects": 1,
+      "identities": [
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "7097045f-da45-47ca-b649-f9dd7dfcecac",
+          "Справочник.Арт_ЛицаЭтап4"
+        ]
+      ]
+    },
+    "evidence\\loading-feedback027-040-final02\\project\\Packages\\f15c16f0-8842-42fa-ba53-9fb470451438\\Режим54-fillEmpty.exchange.zip": {
+      "sha256": "5fd7963fbf86053b811748547398274efcada6a8b598444b28c78bac6c51bb24",
+      "objects": 1,
+      "identities": [
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "7b0092fe-2cdf-458f-a12e-0e98465c2f7f",
+          "Справочник.Арт_ЛицаЭтап4"
+        ]
+      ]
+    },
+    "evidence\\loading-feedback027-040-final02\\project\\Packages\\f15c16f0-8842-42fa-ba53-9fb470451438\\Режим54-updateOnly.exchange.zip": {
+      "sha256": "e406ded9de2b024db37f7828e02e7539f5ac9c875d7a1cb9f7583db9de6bcfe1",
+      "objects": 1,
+      "identities": [
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "c234cb57-f79d-4b2e-9e69-9d8411a1f44d",
+          "Справочник.Арт_ЛицаЭтап4"
+        ]
+      ]
+    },
+    "evidence\\loading-feedback027-040-final02\\project\\Packages\\f15c16f0-8842-42fa-ba53-9fb470451438\\Режим54-skip.exchange.zip": {
+      "sha256": "82922aaf9de6475046ddfd6e61792eb704e97188b79ec67eb32924b5c444ce34",
+      "objects": 1,
+      "identities": [
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "cb32d664-8db5-4ed2-b234-1aa18fda62dc",
+          "Справочник.Арт_ЛицаЭтап4"
+        ]
+      ]
+    },
+    "evidence\\loading-feedback027-040-final02\\project\\Packages\\f15c16f0-8842-42fa-ba53-9fb470451438\\Режим54-createOnly.exchange.zip": {
+      "sha256": "bcb49b8b12beb9bccb162e2d7b35e10acf4b8f1c615b0677c74e46fd5770aa75",
+      "objects": 1,
+      "identities": [
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "3a6f5c31-c524-48c3-9305-edb9b15d989c",
+          "Справочник.Арт_ЛицаЭтап4"
+        ]
+      ]
+    },
+    "evidence\\loading-feedback027-040-final02\\project\\Packages\\f15c16f0-8842-42fa-ba53-9fb470451438\\Режим54-matchOnly.exchange.zip": {
+      "sha256": "dda3cb82dd3d8b7aabbceeb3596c146cd86173d9d12527c01af03dc6b1d37a8a",
+      "objects": 1,
+      "identities": [
+        [
+          "Справочник.Арт_ЛицаЭтап4",
+          "4df9e659-f458-4b9c-b94a-4e7a55a4c4e9",
+          "Справочник.Арт_ЛицаЭтап4"
+        ]
+      ]
+    }
+  },
+  "facts": {
+    "1": {
+      "Справочник.Арт_ОрганизацииЭтап4": 1,
+      "Справочник.Арт_ЛицаЭтап4": 3,
+      "Справочник.Арт_СотрудникиЭтап4": 1,
+      "Документ.Арт_Регистратор": 2,
+      "РегистрСведений.Арт_Значения": 4,
+      "РегистрНакопления.Арт_Движения": 2,
+      "Константа.Арт_ТекстЭтап4": 1
+    },
+    "2": {
+      "Справочник.Арт_ОрганизацииЭтап4": 1,
+      "Справочник.Арт_ЛицаЭтап4": 3,
+      "Справочник.Арт_СотрудникиЭтап4": 1,
+      "Документ.Арт_Регистратор": 2,
+      "РегистрСведений.Арт_Значения": 4,
+      "РегистрНакопления.Арт_Движения": 2,
+      "Константа.Арт_ТекстЭтап4": 1
+    },
+    "3": {
+      "Справочник.Арт_ОрганизацииЭтап4": 1,
+      "Справочник.Арт_ЛицаЭтап4": 3,
+      "Справочник.Арт_СотрудникиЭтап4": 1,
+      "Документ.Арт_Регистратор": 2,
+      "РегистрСведений.Арт_Значения": 4,
+      "РегистрНакопления.Арт_Движения": 0,
+      "Константа.Арт_ТекстЭтап4": 1
+    }
+  },
+  "persistentReferences": 8,
+  "mappingGenerations": 28,
+  "journalSha256": {
+    "done-1936e269-8348-40a1-adc1-a9636660ac50-0.json": "78f9766170656b613ed4816b3e94479a78f65c90b515bd90384ddb0b1a2843a7",
+    "done-1936e269-8348-40a1-adc1-a9636660ac50-1.json": "8567fb927ef591c7f04dad0bbb120e8c3d9f06d157e788281255065557658870",
+    "done-1936e269-8348-40a1-adc1-a9636660ac50-2.json": "4d95452f76b83084c38585d62b11b181cacf0e31194ada87081f55c461e8e22f",
+    "done-4d6c9f17-9aa8-42dc-902e-73347640fece-0.json": "eae38fa6b4261a70b3fa94adfc845f0ba7e7cc8f4270b34a1c4e5fc1379f03d9",
+    "done-4d6c9f17-9aa8-42dc-902e-73347640fece-1.json": "dad917ff0fddffe5eee08fdcd93840a66257f87e3f9b1ac9c238046fe873813d",
+    "done-4d6c9f17-9aa8-42dc-902e-73347640fece-2.json": "fa9caeb5a4ddc5932b88cc133864b6f9aaae34edd3e6de705c0e73a01b097ec8",
+    "done-4d6c9f17-9aa8-42dc-902e-73347640fece-3.json": "f2efbc122bc084bf04aa19f1fb67086a35818cddd836d9484a16b17ef0c09961",
+    "done-883e89e4-10ce-441a-9da8-98d6435aa84b-0.json": "46ab72e15ef06b00554bd8c1024f61615a45c5ce71aba6d4756aaa28ed631e4f",
+    "done-883e89e4-10ce-441a-9da8-98d6435aa84b-1.json": "7a641a55c5c7deb6425b4eeaf8c9f2443bb62cf5241c92e70414f36faa94895e",
+    "done-883e89e4-10ce-441a-9da8-98d6435aa84b-2.json": "4d95452f76b83084c38585d62b11b181cacf0e31194ada87081f55c461e8e22f",
+    "done-95971ce3-4427-43ba-ac34-b1af16259ad4-0.json": "711cfdbdf69599b83f19ec64856e8115dd93e72bd764a19c6f5df4c3a9fafcb5",
+    "done-95971ce3-4427-43ba-ac34-b1af16259ad4-1.json": "edae6d74ea58113fc5d9cb6927a9f9c7be7b4ba266cb16a28f099e12d7e8fac6",
+    "done-95971ce3-4427-43ba-ac34-b1af16259ad4-2.json": "4d95452f76b83084c38585d62b11b181cacf0e31194ada87081f55c461e8e22f",
+    "done-95971ce3-4427-43ba-ac34-b1af16259ad4-3.json": "cfe225b596f6769c21ea459a45f17a363734b49ca0f046be899f2f68baa0e03f",
+    "done-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-0.json": "1fd9b1afa36a50ce0649fe38fe6ceeea1d8f411c029da6e1968acda1c94bd32d",
+    "done-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-1.json": "0dd3aa103c7011efd4c6591637f0b3dece3b59b61bf02e82798335662550b198",
+    "done-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-2.json": "752c04de04c919259767ded8d8491d3fc584ba045348e2cc41208fd4b0e59b9d",
+    "done-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-3.json": "0586bb3d277af1ab70320db4501b837fedc3596ec2161b7a3dd152dcee6b183d",
+    "done-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-4.json": "a2748e90dac28f28d4027c623b1b88e1fb03ef6ebfb8fb9e3e2557b809ae08cb",
+    "done-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-5.json": "ece743f48fea98fe0a3f723d6d04158af5102885ab2078e4341a3269adc23605",
+    "done-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-6.json": "22f374625bb1f6536a62f0eb775ae45105068ce030a070d71148d6040e1f2d28",
+    "intent-1936e269-8348-40a1-adc1-a9636660ac50-0.json": "233dbdcd8cb0790a7ff12058166c1dca56d3120bf4b10cc5604076a33d40244e",
+    "intent-1936e269-8348-40a1-adc1-a9636660ac50-1.json": "933fd95b4ba919d73dac9310c672c315d0a037a58c2de9bee420ea770a6cf28e",
+    "intent-1936e269-8348-40a1-adc1-a9636660ac50-2.json": "cec72638ed5bd7da4a532b95bc237d742b242490a3efca757ca92c4dea1ecdbd",
+    "intent-4d6c9f17-9aa8-42dc-902e-73347640fece-0.json": "a16e1856d92ed2aa1a5d6f4229aabbf455a5ed8713fb4083c3293691292e3278",
+    "intent-4d6c9f17-9aa8-42dc-902e-73347640fece-1.json": "1a3150a66300221295af7eac77e082efffa9a33deb6127a9fd276ddcad13d9b5",
+    "intent-4d6c9f17-9aa8-42dc-902e-73347640fece-2.json": "993f0db930001189311eda001991b1c9fce8a3ce948a78e76862ff7e40fbebb7",
+    "intent-4d6c9f17-9aa8-42dc-902e-73347640fece-3.json": "b50aa0c3668c72d7f1ac3152a843b60f96b274860b0e5dd4d89b10155e90f99b",
+    "intent-883e89e4-10ce-441a-9da8-98d6435aa84b-0.json": "280918032c108e33664cc21276991bcab2e5cb4dfbe5e870f09b817ee6c52f35",
+    "intent-883e89e4-10ce-441a-9da8-98d6435aa84b-1.json": "52c330807ad3153db1dd5a71653a81d30f191857afee66bd0a5233c23481b79d",
+    "intent-883e89e4-10ce-441a-9da8-98d6435aa84b-2.json": "efae73d3b0a3515c617f9ac5b34f61848dabc009e71e4cc6942f6044b194feac",
+    "intent-95971ce3-4427-43ba-ac34-b1af16259ad4-0.json": "99cb0f2e7a38becb693a4fdd559a8d21e1fd4fce5d385d779d82121959f6ddab",
+    "intent-95971ce3-4427-43ba-ac34-b1af16259ad4-1.json": "3e4d75025aed70b79042d1be5cc990901ffd0e29c53f5cf23053bde466bf84ee",
+    "intent-95971ce3-4427-43ba-ac34-b1af16259ad4-2.json": "5eb84a197ed049d4cd93d661421e69eceaa5201f8b9714bf6d726bea9ec4966a",
+    "intent-95971ce3-4427-43ba-ac34-b1af16259ad4-3.json": "72bf0ce34d30ccd9440b2a22f39ba909428e32290244028e14ae0628691c4e42",
+    "intent-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-0.json": "13a78920341b5f25e2cfbd187bcbc57e43b79e52460d536e8af0f139f8de9ebb",
+    "intent-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-1.json": "281c95cae9282f2b1121fbaa0ca4a973ce0a418e2541ddf6338bf98be25cd46c",
+    "intent-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-2.json": "b1ffe014e8cccc03accb007b8e66aafdde481c21df38f2db42a9ec26aace33dc",
+    "intent-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-3.json": "e5f68472f5ed065a10393c73ab0a0c6711d382362ed38edf80335e574079b061",
+    "intent-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-4.json": "9bcd63b0b045b902045caeb6a80d17c886744474ba783d797d1bfebbba408442",
+    "intent-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-5.json": "271d925d5974672647a7e491bf43316cb612e23b52d6099f3690ca0a674cf009",
+    "intent-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-6.json": "b67a9996877f733a07fbba4df0929c3d2b53c7b348d8f6f3eaf71d4e71336bcc",
+    "plan-141fd48f-3349-446e-b1f7-eec955c8b4a1.json": "3bc4d285ab181d671525beed0f1b1ddee9605190675b9f3670ebc003f3d4e0c3",
+    "plan-1936e269-8348-40a1-adc1-a9636660ac50.json": "3671146918d94f67ff4bd8fbd807c4ef505d21877291114b8f840ed2790ae328",
+    "plan-4d6c9f17-9aa8-42dc-902e-73347640fece.json": "efe09cc6bace2db91fe67644dc51d480e3f710318b74855496bfda26b3cb516c",
+    "plan-883e89e4-10ce-441a-9da8-98d6435aa84b.json": "1aecb19d6e687e52a6736242c5ecfd0e1a081e2fe98fae3627a025e3cff5e220",
+    "plan-95971ce3-4427-43ba-ac34-b1af16259ad4.json": "6d62a262a89b7e2f03b38c5f42138dac4f484e496bc87a5d8a42a66297f9d960",
+    "plan-f2d20b06-ee34-4b33-8ef4-c683e9d94c67.json": "b4b5f7566fdd3ed9072721a8adbec91643e0b6465aa56cc3cbb3f597b1be2a7d",
+    "prepared-1936e269-8348-40a1-adc1-a9636660ac50-0-78f9766170656b613ed4816b3e94479a78f65c90b515bd90384ddb0b1a2843a7.json": "78f9766170656b613ed4816b3e94479a78f65c90b515bd90384ddb0b1a2843a7",
+    "prepared-1936e269-8348-40a1-adc1-a9636660ac50-1-8567fb927ef591c7f04dad0bbb120e8c3d9f06d157e788281255065557658870.json": "8567fb927ef591c7f04dad0bbb120e8c3d9f06d157e788281255065557658870",
+    "prepared-1936e269-8348-40a1-adc1-a9636660ac50-2-4d95452f76b83084c38585d62b11b181cacf0e31194ada87081f55c461e8e22f.json": "4d95452f76b83084c38585d62b11b181cacf0e31194ada87081f55c461e8e22f",
+    "prepared-4d6c9f17-9aa8-42dc-902e-73347640fece-0-eae38fa6b4261a70b3fa94adfc845f0ba7e7cc8f4270b34a1c4e5fc1379f03d9.json": "eae38fa6b4261a70b3fa94adfc845f0ba7e7cc8f4270b34a1c4e5fc1379f03d9",
+    "prepared-4d6c9f17-9aa8-42dc-902e-73347640fece-1-dad917ff0fddffe5eee08fdcd93840a66257f87e3f9b1ac9c238046fe873813d.json": "dad917ff0fddffe5eee08fdcd93840a66257f87e3f9b1ac9c238046fe873813d",
+    "prepared-4d6c9f17-9aa8-42dc-902e-73347640fece-2-fa9caeb5a4ddc5932b88cc133864b6f9aaae34edd3e6de705c0e73a01b097ec8.json": "fa9caeb5a4ddc5932b88cc133864b6f9aaae34edd3e6de705c0e73a01b097ec8",
+    "prepared-4d6c9f17-9aa8-42dc-902e-73347640fece-3-f2efbc122bc084bf04aa19f1fb67086a35818cddd836d9484a16b17ef0c09961.json": "f2efbc122bc084bf04aa19f1fb67086a35818cddd836d9484a16b17ef0c09961",
+    "prepared-883e89e4-10ce-441a-9da8-98d6435aa84b-0-46ab72e15ef06b00554bd8c1024f61615a45c5ce71aba6d4756aaa28ed631e4f.json": "46ab72e15ef06b00554bd8c1024f61615a45c5ce71aba6d4756aaa28ed631e4f",
+    "prepared-883e89e4-10ce-441a-9da8-98d6435aa84b-1-7a641a55c5c7deb6425b4eeaf8c9f2443bb62cf5241c92e70414f36faa94895e.json": "7a641a55c5c7deb6425b4eeaf8c9f2443bb62cf5241c92e70414f36faa94895e",
+    "prepared-883e89e4-10ce-441a-9da8-98d6435aa84b-2-4d95452f76b83084c38585d62b11b181cacf0e31194ada87081f55c461e8e22f.json": "4d95452f76b83084c38585d62b11b181cacf0e31194ada87081f55c461e8e22f",
+    "prepared-95971ce3-4427-43ba-ac34-b1af16259ad4-0-711cfdbdf69599b83f19ec64856e8115dd93e72bd764a19c6f5df4c3a9fafcb5.json": "711cfdbdf69599b83f19ec64856e8115dd93e72bd764a19c6f5df4c3a9fafcb5",
+    "prepared-95971ce3-4427-43ba-ac34-b1af16259ad4-1-edae6d74ea58113fc5d9cb6927a9f9c7be7b4ba266cb16a28f099e12d7e8fac6.json": "edae6d74ea58113fc5d9cb6927a9f9c7be7b4ba266cb16a28f099e12d7e8fac6",
+    "prepared-95971ce3-4427-43ba-ac34-b1af16259ad4-2-4d95452f76b83084c38585d62b11b181cacf0e31194ada87081f55c461e8e22f.json": "4d95452f76b83084c38585d62b11b181cacf0e31194ada87081f55c461e8e22f",
+    "prepared-95971ce3-4427-43ba-ac34-b1af16259ad4-3-cfe225b596f6769c21ea459a45f17a363734b49ca0f046be899f2f68baa0e03f.json": "cfe225b596f6769c21ea459a45f17a363734b49ca0f046be899f2f68baa0e03f",
+    "prepared-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-0-1fd9b1afa36a50ce0649fe38fe6ceeea1d8f411c029da6e1968acda1c94bd32d.json": "1fd9b1afa36a50ce0649fe38fe6ceeea1d8f411c029da6e1968acda1c94bd32d",
+    "prepared-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-1-0dd3aa103c7011efd4c6591637f0b3dece3b59b61bf02e82798335662550b198.json": "0dd3aa103c7011efd4c6591637f0b3dece3b59b61bf02e82798335662550b198",
+    "prepared-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-2-752c04de04c919259767ded8d8491d3fc584ba045348e2cc41208fd4b0e59b9d.json": "752c04de04c919259767ded8d8491d3fc584ba045348e2cc41208fd4b0e59b9d",
+    "prepared-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-3-0586bb3d277af1ab70320db4501b837fedc3596ec2161b7a3dd152dcee6b183d.json": "0586bb3d277af1ab70320db4501b837fedc3596ec2161b7a3dd152dcee6b183d",
+    "prepared-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-4-a2748e90dac28f28d4027c623b1b88e1fb03ef6ebfb8fb9e3e2557b809ae08cb.json": "a2748e90dac28f28d4027c623b1b88e1fb03ef6ebfb8fb9e3e2557b809ae08cb",
+    "prepared-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-5-ece743f48fea98fe0a3f723d6d04158af5102885ab2078e4341a3269adc23605.json": "ece743f48fea98fe0a3f723d6d04158af5102885ab2078e4341a3269adc23605",
+    "prepared-f2d20b06-ee34-4b33-8ef4-c683e9d94c67-6-22f374625bb1f6536a62f0eb775ae45105068ce030a070d71148d6040e1f2d28.json": "22f374625bb1f6536a62f0eb775ae45105068ce030a070d71148d6040e1f2d28",
+    "rollback-1936e269-8348-40a1-adc1-a9636660ac50-0.json": "2ed7c48bc8cb93d3f732b46926dbd30e2df079e383e131facc9bb1f872f9c22d"
+  },
+  "protectedFiles": 82,
+  "negatives": [
+    "preview no write",
+    "confirmation",
+    "tampered plan",
+    "rollback",
+    "retry",
+    "after-commit recovery",
+    "reopened plan",
+    "6 malformed ZIPs",
+    "wrong direction",
+    "stale plan",
+    "ambiguous key"
+  ]
+}

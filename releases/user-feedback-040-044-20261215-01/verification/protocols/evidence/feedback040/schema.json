@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "root": "evidence\\stage6-7-registrar-feedback007-027-01\\metadata-47f7535d-8328-49e2-8985-a5a1ba3dc3df",
+  "schema": "evidence\\stage6-7-registrar-feedback007-027-01\\metadata-47f7535d-8328-49e2-8985-a5a1ba3dc3df\\Metadata\\4091e6c8-35bc-4546-a868-ba81cd88a635\\schema-000002.json",
+  "objects": 29,
+  "indexParts": 27,
+  "recorderDocuments": 3,
+  "revision": 2,
+  "scope": "persisted synthetic schema only; no managed forms"
+}

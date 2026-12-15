@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "commands": [
+    {
+      "tool": "verify_stage53.py",
+      "arguments": [
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-tests-7b4e2c0f-774f-4fb3-bc8f-f2488f221461",
+        "--loading"
+      ],
+      "exitCode": 0,
+      "stdout": "{\"passed\": true, \"groups\": 7, \"protected\": 94, \"rowGroups\": 4}\n",
+      "stderr": ""
+    },
+    {
+      "tool": "verify_destinations.py",
+      "arguments": [
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-destinations-a548ef53-c3d3-4489-aeac-151a93d69e95"
+      ],
+      "exitCode": 0,
+      "stdout": "{\"passed\": true, \"groups\": 18, \"packages\": 12, \"childRowGroups\": 4}\n",
+      "stderr": ""
+    },
+    {
+      "tool": "verify_feedback_evidence.py",
+      "arguments": [
+        "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\feedback-run-0485712f-2284-4173-95b0-f3b2c858c23f"
+      ],
+      "exitCode": 0,
+      "stdout": "{\"passed\": true, \"packages\": 14, \"n30Changes\": [\"/objects/0/fields/4/write\"]}\n",
+      "stderr": ""
+    },
+    {
+      "tool": "measure_feedback043.py",
+      "arguments": [],
+      "exitCode": 0,
+      "stdout": "small baseline {'1-1': 468, '1-2': 460, '2-1': 461, '2-2': 479, '3-1': 460, '3-2': 454} current {'1-1': 88, '1-2': 88, '2-1': 88, '2-2': 88, '3-1': 468, '3-2': 467} manualCounters {'indexReads': 27, 'contractReads': 1, 'deserializations': 28, 'initialMs': 19, 'integrityMs': 0, 'rulesMs': 74, 'indexReadMs': 70, 'contractReadMs': 3, 'fileCheckMs': 23, 'parseMs': 50, 'snapshotMs': 0}\nlarge baseline {'1-1': 1487, '1-2': 1642, '2-1': 1489, '2-2': 1557, '3-1': 1726, '3-2': 1603} current {'1-1': 420, '1-2': 431, '2-1': 423, '2-2': 409, '3-1': 1532, '3-2': 1545} manualCounters {'indexReads': 134, 'contractReads': 1, 'deserializations': 135, 'initialMs': 54, 'integrityMs': 0, 'rulesMs': 367, 'indexReadMs': 356, 'contractReadMs': 2, 'fileCheckMs': 99, 'parseMs': 260, 'snapshotMs': 0}\n",
+      "stderr": ""
+    },
+    {
+      "tool": "verify_feedback040_generation.py",
+      "arguments": [],
+      "exitCode": 0,
+      "stdout": "{'passed': True, 'files': 38, 'differences': [], 'generator': 'tools/generate_next.py'}\n",
+      "stderr": ""
+    },
+    {
+      "tool": "verify_feedback040.py",
+      "arguments": [],
+      "exitCode": 0,
+      "stdout": "{\"passed\": true, \"checks\": {\"baseline_head\": true, \"no_server_current_table_properties\": true, \"form_elements_exist\": true, \"zero_server_edges_МастерПравила\": true, \"zero_server_edges_Набор\": true, \"uuid_not_form_property\": true, \"lazy_master_open\": true, \"lazy_unloaded_not_applied\": true, \"one_new_dataset_targets\": true, \"header_no_register_scan\": true, \"effective_name_all_preview_paths\": true, \"recorders_use_reverse_index\": true, \"no_selection_contract_reads\": true, \"full_gate_preserved\": true, \"P12_preserved\": true, \"no_private_cache_in_rules_schema\": true, \"generated_manifest_current\": true, \"history_unchanged\": true}}\n{\"passed\": true, \"checks\": {\"baseline_head\": true, \"no_server_current_table_properties\": true, \"form_elements_exist\": true, \"zero_server_edges_МастерПравила\": true, \"zero_server_edges_Набор\": true, \"uuid_not_form_property\": true, \"lazy_master_open\": true, \"lazy_unloaded_not_applied\": true, \"one_new_dataset_targets\": true, \"header_no_register_scan\": true, \"effective_name_all_preview_paths\": true, \"recorders_use_reverse_index\": true, \"no_selection_contract_reads\": true, \"full_gate_preserved\": true, \"P12_preserved\": true, \"no_private_cache_in_rules_schema\": true, \"generated_manifest_current\": true, \"history_unchanged\": true, \"040_no_table_json\": true, \"040_shared_converter\": true, \"040_signature_after_context\": true, \"041_no_active_column_availability\": true, \"041_cell_readonly\": true, \"042_standard_choice\": true, \"042_defaults\": true, \"042_no_manual_operator_coercion\": true, \"043_safe_default\": true, \"043_manual_explicit\": true, \"043_final_calls_default\": true, \"044_search_derived\": true, \"044_flush_before_search\": true, \"044_apply_normalizes_search\": true}}\n",
+      "stderr": ""
+    },
+    {
+      "tool": "verify_feedback027_schema.py",
+      "arguments": [],
+      "exitCode": 0,
+      "stdout": "{\"passed\": true, \"root\": \"evidence\\\\stage6-7-registrar-feedback007-027-01\\\\metadata-47f7535d-8328-49e2-8985-a5a1ba3dc3df\", \"schema\": \"evidence\\\\stage6-7-registrar-feedback007-027-01\\\\metadata-47f7535d-8328-49e2-8985-a5a1ba3dc3df\\\\Metadata\\\\4091e6c8-35bc-4546-a868-ba81cd88a635\\\\schema-000002.json\", \"objects\": 29, \"indexParts\": 27, \"recorderDocuments\": 3, \"revision\": 2, \"scope\": \"persisted synthetic schema only; no managed forms\"}\n",
+      "stderr": ""
+    }
+  ]
+}

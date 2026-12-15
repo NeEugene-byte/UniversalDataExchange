@@ -1,0 +1,19 @@
+ AGENTS.md                                          | 16 ++++-
+ HANDOFF.md                                         | 16 ++++-
+ README.md                                          | 16 ++++-
+ src_next/core-manifest.json                        | 17 +++---
+ src_next/core/КартаМетаданныхПакета.bsl            |  3 +-
+ src_next/dependency-manifest.json                  | 17 ++++++
+ .../Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl   | 28 +++++++--
+ .../Forms/Арт_МастерПравила/Ext/Form/Module.bsl    | 71 +++++++++++++++++++---
+ .../Forms/Арт_Набор/Ext/Form/Module.bsl            |  6 +-
+ .../Forms/Арт_Форма/Ext/Form/Module.bsl            |  2 +-
+ src_next/forms/МастерПравила.bsl                   | 71 +++++++++++++++++++---
+ src_next/forms/Набор.bsl                           |  6 +-
+ src_next/forms/Проект.bsl                          |  4 +-
+ src_next/modules/АдреснаяДиагностика.bsl           |  6 +-
+ src_next/modules/МастерПравила.bsl                 |  1 +
+ src_next/modules/НаборыРедактора.bsl               |  8 +++
+ src_next/modules/ОтборыИЗависимостиПроекта.bsl     |  9 +++
+ src_next/modules/ПодготовкаПроекта.bsl             |  4 +-
+ 18 files changed, 256 insertions(+), 45 deletions(-)

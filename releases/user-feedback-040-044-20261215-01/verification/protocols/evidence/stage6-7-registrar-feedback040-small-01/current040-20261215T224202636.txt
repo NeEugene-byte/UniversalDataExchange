@@ -1,0 +1,25 @@
+﻿SCHEMA|29|D:/Work/Codex/UniversalDataExchange/evidence/stage6-7-registrar-feedback040-small-01/project-current040-61615489-81e6-46b8-af2d-97ebe22cb338
+BENCH043|1|1|1|90|43
+BENCH043|1|1|2|86|43
+BENCH043|1|1|3|527|43
+BENCH043|1|2|1|97|15
+BENCH043|1|2|2|95|15
+BENCH043|1|2|3|531|15
+BENCH043|2|1|1|104|44
+BENCH043|2|1|2|95|44
+BENCH043|2|1|3|490|44
+BENCH043|2|2|1|96|12
+BENCH043|2|2|2|96|12
+BENCH043|2|2|3|459|12
+BENCH043|3|1|1|85|47
+BENCH043|3|1|2|87|47
+BENCH043|3|1|3|479|47
+BENCH043|3|2|1|88|13
+BENCH043|3|2|2|85|13
+BENCH043|3|2|3|485|13
+040|PASS|empty/multiple links; signature components; parameter types; root editor services. UI NOT RUN
+044BASE|PASS|baseline EPF retains dependency with stale search=true and empty matchKeys; exact UI sequence NOT RUN
+042|PASS|typed reference/equal/literal roundtrip; invalid manual code rejected; operator type matrix. UI NOT RUN
+044|PASS|current fields on/off; other dependency retained; stale search ignored and canonicalized. UI NOT RUN
+043|PASS|unused corrupt fragment: manual passes, full rejects; used corrupt fragment: manual rejects; files restored
+END|PASS|current040

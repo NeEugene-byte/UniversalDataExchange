@@ -1,0 +1,16 @@
+﻿[
+  {
+    "version": "baseline",
+    "changes": "only local counters attachment and phase/read timers; exported getter",
+    "directory": "D:\\Work\\Codex\\UniversalDataExchange\\build\\probe043-baseline",
+    "originalModuleTextSha256": "193fd16bc2c8cc76f6f62aa48690568533ca75526d39ff8409d110d7c61f46d0",
+    "instrumentedModuleFileSha256": "b74fcb8ea2849cce1ced5b6c65aa20530463bed32a8edabdb2873624b3b0aea5"
+  },
+  {
+    "version": "current",
+    "changes": "only local counters attachment and phase/read timers; exported getter",
+    "directory": "D:\\Work\\Codex\\UniversalDataExchange\\build\\probe043-current",
+    "originalModuleTextSha256": "55e98617edbb9ebe83aadef813dcaafe2f17ecd8d7dbb2340d69152361b4ede5",
+    "instrumentedModuleFileSha256": "e8a540327a94462c4fec5c1efe34d723c54cefd6f067833bd77623a159dc1bb9"
+  }
+]

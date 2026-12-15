@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "files": 38,
+  "differences": [],
+  "generator": "tools/generate_next.py"
+}
