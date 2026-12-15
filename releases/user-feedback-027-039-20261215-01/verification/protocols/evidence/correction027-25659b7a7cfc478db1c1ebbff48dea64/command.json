@@ -1,0 +1,14 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "started": "2026-12-15T21:24:40.0442957+07:00",
+  "arguments": [
+    "ENTERPRISE",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback007-027-01",
+    "/C",
+    "correction027",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\correction027-25659b7a7cfc478db1c1ebbff48dea64\\platform.log"
+  ]
+}

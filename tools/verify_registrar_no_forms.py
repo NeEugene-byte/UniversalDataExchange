@@ -6,7 +6,7 @@ from pathlib import Path
 from generate_next import ROOT
 
 
-def verify(output, driver=None):
+def verify(output, driver=None, entry_points=None):
     paths = [ROOT/'build/next-tests-src/Арт_ПроектОбменаДаннымиТесты/Ext/ObjectModule.bsl',
              Path(driver).resolve() if driver else ROOT/'build/registrar-config-20261215-core-final02/CommonModules/Арт_ПрограммныеПроверки/Ext/Module.bsl']
     pattern = r'(?ms)^(?:Функция|Процедура)\s+(\w+)\s*\([^\n]*\n.*?^Конец(?:Функции|Процедуры)'
@@ -20,6 +20,10 @@ def verify(output, driver=None):
     roots = {'прогнатьпродукт67','прогнатьзагрузкутест54','проверитьдоработкиэтап53','проверитьмножественныеправила53','проверитьобратнуюсвязь'}
     if 'прогнатькоррекцию007' in blocks:
         roots.add('прогнатькоррекцию007')
+    if 'прогнатькоррекцию027' in blocks:
+        roots.add('прогнатькоррекцию027')
+    if entry_points:
+        roots = {name.casefold() for name in entry_points}
     forbidden = {'открытьформу','получитьформу','создатьформу','вопрос','предупреждение','показатьвопрос','показатьпредупреждение'}
     pending = list(roots); included = set(); violations = []
     while pending:
@@ -43,4 +47,4 @@ def verify(output, driver=None):
 
 
 if __name__ == '__main__':
-    verify(Path(sys.argv[1]).resolve(), sys.argv[2] if len(sys.argv) > 2 else None)
+    verify(Path(sys.argv[1]).resolve(), sys.argv[2] if len(sys.argv) > 2 else None, sys.argv[3:] or None)

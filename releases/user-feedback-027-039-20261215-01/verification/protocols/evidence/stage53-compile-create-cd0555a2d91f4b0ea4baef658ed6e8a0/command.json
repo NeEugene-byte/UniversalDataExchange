@@ -1,0 +1,11 @@
+{
+  "arguments": [
+    "CREATEINFOBASE",
+    "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-feedback027-01;",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-create-cd0555a2d91f4b0ea4baef658ed6e8a0\\platform.log"
+  ],
+  "started": "2026-12-15T21:13:29.7201857+07:00",
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+}

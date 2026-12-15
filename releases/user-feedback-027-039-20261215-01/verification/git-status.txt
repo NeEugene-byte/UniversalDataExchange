@@ -1,0 +1,50 @@
+ M AGENTS.md
+ M HANDOFF.md
+ M README.md
+ M docs/NEXT-FORMAT-V2.md
+ M src_next/core-manifest.json
+ M src_next/dependency-manifest.json
+ M src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_ВыборОбъекта/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Набор/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Набор/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Параметр/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl
+ M src_next/forms/ВыборОбъекта.bsl
+ M src_next/forms/МастерПравила.bsl
+ M src_next/forms/Набор.bsl
+ M src_next/forms/Параметр.bsl
+ M src_next/forms/Проект.bsl
+ M src_next/modules/ВыборПравилаСсылки.bsl
+ M src_next/modules/ДопустимостьПолей.bsl
+ M src_next/modules/КонтекстНаборовРедактора.bsl
+ M src_next/modules/МастерПравила.bsl
+ M src_next/modules/НаборыРедактора.bsl
+ M src_next/modules/ОтборыИЗависимостиПроекта.bsl
+ M src_next/modules/ПеречисленияПроекта.bsl
+ M src_next/modules/ПодготовкаПроекта.bsl
+ M src_next/modules/ПоляНаборовПроекта.bsl
+ M src_next/modules/СхемыПроекта.bsl
+ M src_next/modules/ТипыВыбранныхПолей.bsl
+ M src_next/modules/ЦельНабора.bsl
+ M tests/feedback/КоррекцияПараметровПолитик007.bsl
+ M tools/generate_next.py
+ M tools/verify_registrar_no_forms.py
+?? docs/METADATA-SEGMENTED-2.md
+?? docs/UDE-Next-027-039-Implementation-Plan.md
+?? docs/USER-FEEDBACK-027-039-REPORT.md
+?? docs/USER-FEEDBACK-027-039-USER-CHECK.md
+?? releases/user-feedback-027-039-20261215-01/
+?? src_next/modules/КонтекстМетаданныхРедактора.bsl
+?? src_next/schemas/project-schema.schema.json
+?? tests/feedback/МетаданныеИРедактор027.bsl
+?? tools/feedback027.ps1
+?? tools/package_feedback027.py
+?? tools/prepare_feedback027.py
+?? tools/regress_feedback027.ps1
+?? tools/update_feedback027_docs.py
+?? tools/verify_feedback027.py
+?? tools/verify_feedback027_schema.py

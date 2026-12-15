@@ -1,0 +1,15 @@
+{
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback007-027-01",
+    "/LoadConfigFromFiles",
+    "D:\\Work\\Codex\\UniversalDataExchange/build/registrar-config-feedback007-027-01",
+    "/UpdateDBCfg",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\feedback027-driver-invalidation-ad48397116134d65bdddae85972aaac9\\platform.log"
+  ],
+  "started": "2026-12-15T21:34:36.9889573+07:00",
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+}

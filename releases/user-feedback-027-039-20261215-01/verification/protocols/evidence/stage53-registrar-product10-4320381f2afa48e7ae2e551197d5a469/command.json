@@ -1,0 +1,14 @@
+{
+  "arguments": [
+    "ENTERPRISE",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback027-final-core",
+    "/C",
+    "product10",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-product10-4320381f2afa48e7ae2e551197d5a469\\platform.log"
+  ],
+  "started": "2026-12-15T21:39:23.4977438+07:00",
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+}

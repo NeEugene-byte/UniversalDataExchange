@@ -1,0 +1,11 @@
+﻿CREATE_PRODUCT|PASS|server-native-create;no-forms;no-security-dialog-automation
+D:/Work/Codex/UniversalDataExchange/evidence/stage53-tests-f8b70dc6-2bb8-4a86-bd7f-46edfeb2bea7
+005_QUERY|PASS|select;temporary;two-temporaries;destroy;zero-rows-with-columns;multi-result-rejected;only-temp-rejected;legacy-index-rejected
+004|PASS|scalar-types;UUID;enum-Beta;empty-ref;empty-enum;single-type;compound-and-mixed-rejected;typed-empty-list;lost-type-diagnostic;signature;effective-execution
+001_CORE|PASS|target-required;real;virtual;no-implicit-conversion
+003_CORE|PASS|tablepart-schema;compatible-to-incompatible;clear;no-query-execution;other-settings-preserved
+004_SAVE|PASS|editor-service;typed-empty-list;save-revision;readback;qualifiers-preserved
+006_ORDER|PASS|two-owners;interleaved-rows;two-tableparts;batch-size-1;XML-order;no-row-UUID;ZIP-published
+005_006_NEGATIVE|PASS|legacy-owner;legacy-order;legacy-completeness;invalid-zero-orphan-owner;publication-denied
+END|PASS|stage53
+END|PASS|stage53

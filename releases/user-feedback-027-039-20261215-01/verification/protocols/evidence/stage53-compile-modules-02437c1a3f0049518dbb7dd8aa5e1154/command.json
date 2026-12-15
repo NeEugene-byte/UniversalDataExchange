@@ -1,0 +1,16 @@
+{
+  "started": "2026-12-15T21:32:20.5598292+07:00",
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-feedback027-final",
+    "/CheckConfig",
+    "-ThinClient",
+    "-Server",
+    "-HandlersExistence",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-modules-02437c1a3f0049518dbb7dd8aa5e1154\\platform.log"
+  ],
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+}

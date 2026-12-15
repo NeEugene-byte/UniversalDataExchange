@@ -1,0 +1,19 @@
+{
+  "name": "UDE-Next UDE-027–039",
+  "status": "provisional-user-acceptance-pending",
+  "stable": false,
+  "baseCommit": "daf6898e6449a416838beff112ac3935dbfb9d9b",
+  "artifact": "UDE-Next.epf",
+  "sha256": "cd22d0cde6c5d2d67b1d0253fc763d089ade826072a77c6622225caec4da9f19",
+  "bytes": 204657,
+  "baselineArtifact": "releases/user-feedback-007-026-20261215-01/UDE-Next.epf",
+  "baselineSha256": "baaf2def449ef1cb7eec009e6986df1bff9edbc90623567c4da143d0275c5128",
+  "planSha256": "5a1f50a65901312727d959f7212de3991f0f5d33119e0e7f06ec63008dee34c1",
+  "platform": "8.3.27.2490",
+  "schemaStorage": "segmented-2",
+  "compatibilityRequired": false,
+  "manualAcceptance": "NOT RUN",
+  "verification": "verification/summary.json",
+  "sourceManifest": "verification/source-sha256.json",
+  "createdAt": "2026-12-15T21:47:33.974169+07:00"
+}

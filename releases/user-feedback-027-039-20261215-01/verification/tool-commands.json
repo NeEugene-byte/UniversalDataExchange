@@ -1,0 +1,56 @@
+[
+  {
+    "command": "tools/generate_next.py",
+    "status": "PASS",
+    "purpose": "authored sources to generated modules and forms"
+  },
+  {
+    "command": "tools/verify_feedback027.py",
+    "status": "PASS",
+    "protocol": "evidence/feedback027/static.json"
+  },
+  {
+    "command": "tools/verify_feedback027_schema.py (initial)",
+    "status": "FAIL",
+    "reason": "validator initially read the existing project integrity envelope as its data; corrected and rerun"
+  },
+  {
+    "command": "tools/verify_feedback027_schema.py",
+    "status": "PASS",
+    "protocol": "evidence/feedback027/schema.json"
+  },
+  {
+    "command": "tools/verify_stage53.py evidence/stage53-tests-f8b70dc6-2bb8-4a86-bd7f-46edfeb2bea7 --loading",
+    "status": "PASS"
+  },
+  {
+    "command": "tools/verify_destinations.py evidence/stage53-destinations-d13a2fc4-a608-4dba-a99c-bca810353e5c",
+    "status": "PASS"
+  },
+  {
+    "command": "tools/verify_feedback_evidence.py evidence/feedback-run-dca11fc3-1abe-4c01-a050-816aa6a58fbb",
+    "status": "PASS"
+  },
+  {
+    "command": "tools/verify_loading.py evidence/loading-feedback027-final",
+    "status": "PASS"
+  },
+  {
+    "command": "Python py_compile tools/prepare_feedback027.py tools/feedback027.ps1",
+    "status": "FAIL",
+    "reason": "PowerShell script was mistakenly passed to Python; no product execution; replaced with native PowerShell parser"
+  },
+  {
+    "command": "Python py_compile tools/prepare_feedback027.py tools/verify_feedback027.py tools/verify_feedback027_schema.py tools/package_feedback027.py tools/update_feedback027_docs.py",
+    "status": "PASS"
+  },
+  {
+    "command": "PowerShell Language.Parser.ParseFile: tools/feedback027.ps1, tools/regress_feedback027.ps1",
+    "status": "PASS"
+  },
+  {
+    "command": "git diff --check",
+    "status": "WARN",
+    "reason": "extra blank lines at EOF in individual authored/generated files; exact tested sources retained"
+  }
+]

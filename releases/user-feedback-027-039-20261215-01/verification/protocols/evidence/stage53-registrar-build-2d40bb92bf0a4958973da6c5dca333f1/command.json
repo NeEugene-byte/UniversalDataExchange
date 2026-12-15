@@ -1,0 +1,15 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "started": "2026-12-15T21:24:38.6843868+07:00",
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-registrar-feedback007-027-01",
+    "/LoadExternalDataProcessorOrReportFromFiles",
+    "D:\\Work\\Codex\\UniversalDataExchange/build/next-tests-src/Арт_ПроектОбменаДаннымиТесты.xml",
+    "D:\\Work\\Codex\\UniversalDataExchange/build/next/Арт_ПроектОбменаДаннымиТесты.epf",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-registrar-build-2d40bb92bf0a4958973da6c5dca333f1\\platform.log"
+  ]
+}

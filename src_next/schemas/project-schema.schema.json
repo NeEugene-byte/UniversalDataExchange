@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UDE-Next local segmented-2 schema passport",
+  "type": "object",
+  "required": ["storageFormat", "revision", "createdAt", "schema", "directory", "indexParts", "objectsCount", "diagnosticCount", "recorderIndex"],
+  "additionalProperties": false,
+  "properties": {
+    "storageFormat": {"const": "segmented-2"},
+    "revision": {"type": "integer", "minimum": 1, "maximum": 999999},
+    "createdAt": {"type": "string"},
+    "schema": {"type": "object", "description": "Validated by the existing metadata contract at runtime."},
+    "directory": {"type": "string", "pattern": "^Metadata/[a-f0-9-]{36}/v-[0-9]{6}-[a-f0-9-]{36}$"},
+    "objectsCount": {"type": "integer", "minimum": 0},
+    "diagnosticCount": {"type": "integer", "minimum": 0},
+    "indexParts": {"type": "object", "additionalProperties": {"$ref": "#/$defs/fragment"}},
+    "recorderIndex": {"type": "object", "additionalProperties": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}}
+  },
+  "$defs": {
+    "fragment": {
+      "type": "object",
+      "required": ["file", "bytes", "sha256"],
+      "properties": {
+        "file": {"type": "string", "pattern": "^(object-[0-9]{6}|index-[a-f0-9]{2})\\.json$"},
+        "bytes": {"type": "integer", "minimum": 0},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    },
+    "projection": {
+      "allOf": [{"$ref": "#/$defs/fragment"}],
+      "required": ["name", "kind", "synonym", "recorders", "independent", "tableParts"],
+      "properties": {
+        "name": {"type": "string"}, "kind": {"type": "string"}, "synonym": {"type": "string"},
+        "recorders": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "independent": {"type": "boolean"},
+        "tableParts": {"type": "array", "items": {"type": "object", "required": ["name"], "additionalProperties": false, "properties": {"name": {"type": "string"}}}}
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+﻿CHECKS54|PASS|preview-no-write;confirmation;tampered-plan;rollback;retry;after-commit-recovery;reopened-plan;no-duplicates;6-negative-ZIPs;wrong-direction;stale-plan;ambiguous-key
+END|PASS|checks

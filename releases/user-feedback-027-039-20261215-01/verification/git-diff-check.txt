@@ -1,0 +1,13 @@
+src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Набор/Ext/Form/Module.bsl:339: new blank line at EOF.
+src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl:710: new blank line at EOF.
+src_next/forms/Набор.bsl:339: new blank line at EOF.
+src_next/forms/Проект.bsl:710: new blank line at EOF.
+src_next/modules/ВыборПравилаСсылки.bsl:41: new blank line at EOF.
+src_next/modules/КонтекстНаборовРедактора.bsl:68: new blank line at EOF.
+src_next/modules/МастерПравила.bsl:248: new blank line at EOF.
+src_next/modules/НаборыРедактора.bsl:147: new blank line at EOF.
+src_next/modules/ПеречисленияПроекта.bsl:153: new blank line at EOF.
+src_next/modules/ПоляНаборовПроекта.bsl:296: new blank line at EOF.
+src_next/modules/СхемыПроекта.bsl:208: new blank line at EOF.
+src_next/modules/ЦельНабора.bsl:40: new blank line at EOF.
+tools/generate_next.py:323: new blank line at EOF.

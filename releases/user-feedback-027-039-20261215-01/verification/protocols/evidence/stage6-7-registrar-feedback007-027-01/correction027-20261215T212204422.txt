@@ -1,0 +1,9 @@
+﻿BENCH027|1|308|80|0|27|0|19
+BENCH027|2|274|1|0|27|0|19
+BENCH027|3|286|1|0|27|0|19
+INDEX027|PASS|all projections versus full contracts; reverse recorders; zero selection contract reads
+IDENTITY027|PASS|РегистрНакопления.Арт_Остатки67|preview before save; result description; reopen; signature
+IDENTITY027|PASS|РегистрНакопления.Арт_Обороты67|preview before save; result description; reopen; signature
+IDENTITY027|PASS|РегистрСведений.Арт_РС67Second|preview before save; result description; reopen; signature
+PROVIDER027|PASS|matrix; fresh schema revision
+END|PASS|correction027

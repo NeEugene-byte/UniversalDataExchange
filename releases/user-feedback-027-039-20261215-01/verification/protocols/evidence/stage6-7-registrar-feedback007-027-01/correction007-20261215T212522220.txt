@@ -1,0 +1,91 @@
+﻿FIELD|Период|Дата (дата и время); NULL|Дата (дата и время)|
+FIELD|Активность|Булево; NULL|Булево|
+FIELD|Ключ|Строка (4); NULL|Строка (50)|
+FIELD|Значение|NULL; Число (0, 0)|Число (15, 2)|
+FIELD|ВидДвижения|SystemEnum.ВидДвиженияНакопления; NULL|SystemEnum.ВидДвиженияНакопления|
+A01-A03|PASS|editor;owner;preview;types;mapping;apply;reopen;service rejection
+D01|PASS|bulk write/export implications;selected indices only
+E02|PASS|duplicate rejected by server
+A04-A05|PASS|editor to package/plan/write;three registers;repeat;foreign recorder unchanged
+ACTUAL_NEGATIVE|missing|{ОбщийМодуль.Арт_ПрограммныеПроверки.Модуль(18)}: Объектов: 1; зависимостей обработано: 0 из 0; частей: 1. Состояние: failed. [
+{
+"key": "O6:\"code\"19:\"query.column.UUID\"9:\"example\"2:\"\"6:\"path\"33:\"РегистрНакопления.Арт_Остатки67\"6:\"rule\"38:\"51971207-257c-4af5-bc31-b8803af9c306\"E",
+"code": "query.column.UUID",
+"rule": "51971207-257c-4af5-bc31-b8803af9c306",
+"path": "РегистрНакопления.Арт_Остатки67",
+"phase": "Фактические данные",
+"level": "Ошибка",
+"count": 1,
+"description": "{ВнешняяОбработка.Арт_ПроектОбменаДанными.МодульОбъекта(2446)}: UDE_CONTRACT: query.column.UUID: Обязательная колонка отсутствует в результате, в том числе в пустом наборе.",
+"example": ""
+}
+]
+A03-missing|PASS|query.column.UUID
+ACTUAL_NEGATIVE|invalid|{ОбщийМодуль.Арт_ПрограммныеПроверки.Модуль(18)}: Объектов: 1; зависимостей обработано: 0 из 0; частей: 1. Состояние: failed. [
+{
+"key": "O6:\"code\"19:\"query.uuid.format\"9:\"example\"2:\"\"6:\"path\"33:\"РегистрНакопления.Арт_Остатки67\"6:\"rule\"38:\"51971207-257c-4af5-bc31-b8803af9c306\"E",
+"code": "query.uuid.format",
+"rule": "51971207-257c-4af5-bc31-b8803af9c306",
+"path": "РегистрНакопления.Арт_Остатки67",
+"phase": "Фактические данные",
+"level": "Ошибка",
+"count": 1,
+"description": "{ВнешняяОбработка.Арт_ПроектОбменаДанными.МодульОбъекта(2446)}: UDE_CONTRACT: query.uuid.format: Неверный формат UUID: требуется 36 символов с дефисами.",
+"example": ""
+}
+]
+A03-invalid|PASS|query.uuid
+ACTUAL_NEGATIVE|empty|{ОбщийМодуль.Арт_ПрограммныеПроверки.Модуль(18)}: Объектов: 1; зависимостей обработано: 0 из 0; частей: 1. Состояние: failed. [
+{
+"key": "O6:\"code\"19:\"query.uuid.format\"9:\"example\"2:\"\"6:\"path\"33:\"РегистрНакопления.Арт_Остатки67\"6:\"rule\"38:\"51971207-257c-4af5-bc31-b8803af9c306\"E",
+"code": "query.uuid.format",
+"rule": "51971207-257c-4af5-bc31-b8803af9c306",
+"path": "РегистрНакопления.Арт_Остатки67",
+"phase": "Фактические данные",
+"level": "Ошибка",
+"count": 1,
+"description": "{ВнешняяОбработка.Арт_ПроектОбменаДанными.МодульОбъекта(2446)}: UDE_CONTRACT: query.uuid.format: Неверный формат UUID: требуется 36 символов с дефисами.",
+"example": ""
+}
+]
+A03-empty|PASS|query.uuid
+ACTUAL_NEGATIVE|foreignRule|{ОбщийМодуль.Арт_ПрограммныеПроверки.Модуль(18)}: Объектов: 2; зависимостей обработано: 0 из 0; частей: 1. Состояние: failed. [
+{
+"key": "O6:\"code\"18:\"query.owner.rule\"9:\"example\"2:\"\"6:\"path\"33:\"РегистрНакопления.Арт_Остатки67\"6:\"rule\"38:\"51971207-257c-4af5-bc31-b8803af9c306\"E",
+"code": "query.owner.rule",
+"rule": "51971207-257c-4af5-bc31-b8803af9c306",
+"path": "РегистрНакопления.Арт_Остатки67",
+"phase": "Фактические данные",
+"level": "Ошибка",
+"count": 1,
+"description": "{ВнешняяОбработка.Арт_ПроектОбменаДанными.МодульОбъекта(2446)}: UDE_CONTRACT: query.owner.rule: UUID владельца дочернего набора принадлежит другому правилу.",
+"example": ""
+}
+]
+A03-foreignRule|PASS|query.owner.rule
+PARAMETER_TYPE|Перечисление.Арт_ТестовыеЗначения
+PARAMETER_TYPE|Справочник.Арт_ЛицаЭтап4
+PARAMETER_TYPE|Null
+PARAMETER_TYPE|Date
+PARAMETER_TYPE|Boolean
+PARAMETER_TYPE|UUID
+PARAMETER_TYPE|Number
+PARAMETER_TYPE|Undefined
+PARAMETER_TYPE|String
+B01-B04|PASS|9 types;scalar/list;empty values;UUID parser
+B03-B05|PASS|common over literal;no local JSON;query executed;unset binding rejected before decode
+C01-NUMBER|PASS|4 combinations;create and update;actual write
+C01-CODE|PASS|4 combinations;create and update;actual write
+E03|PASS|independent register;target key;query alias;apply;package;repeat write
+D02-E01|PASS|hierarchy service flags;parent/deletion allowed;provider selection;recorder sets excluded from primary selection
+F02-F03|PASS|selected excludes two independent invalid documents and unrelated invalid enum value;full detects all
+END|FAIL|UDE_CONTRACT: project.schema: Неизвестный локальный формат схемы.
+{ВнешняяОбработка.Арт_ПроектОбменаДанными.МодульОбъекта(2451)}:ВызватьИсключение СтрШаблон(НСтр("ru='UDE_CONTRACT: %1: %2'"), Путь, Причина);
+{ВнешняяОбработка.Арт_ПроектОбменаДанными.МодульОбъекта(7110)}:Если Поле(Последняя, "storageFormat") <> "segmented-1" Тогда ОшибкаКонтракта("project.schema", НСтр("ru='Неизвестный локальный формат схемы.'")); КонецЕсли;
+{ВнешняяОбработка.Арт_ПроектОбменаДанными.МодульОбъекта(6344)}:Документ = ПоследняяСхемаПроекта(Корень, Приемник);
+{ОбщийМодуль.Арт_ПрограммныеПроверки.Модуль(764)}:ИсходныйПродукт.ПроверитьПравилаПроекта(Каталог, "Тест", ПравилаJSON); ИсходныйПродукт.ПроекцияПравилПроекта(ПравилаJSON);
+{ОбщийМодуль.Арт_ПрограммныеПроверки.Модуль(629)}:ЗамерыДиагностики007(Продукт, Каталог + "/benchmark", Журнал);
+{ОбщийМодуль.Арт_ПрограммныеПроверки.Модуль(132)}:Если СтрРазделить("baseline007,correction007,code007,natural007,bench007", ",").Найти(Режим) <> Неопределено Тогда ПрогнатьКоррекцию007(Режим); Возврат; КонецЕсли;
+{МодульУправляемогоПриложения(3)}:Арт_ПрограммныеПроверки.Прогнать(ПараметрЗапуска);
+
+[ОшибкаВоВремяВыполненияВстроенногоЯзыка, ИсключениеВызванноеИзВстроенногоЯзыка]

@@ -1,0 +1,17 @@
+﻿BENCH027|1|275|72|1|27|0|19|250
+BENCHSOURCE027|1|0|1|1|19|1
+BENCHCHILD027|1|219|76|1|12|223
+BENCH027|2|269|71|1|27|0|19|237
+BENCHSOURCE027|2|2|2|0|19|1
+BENCHCHILD027|2|224|78|1|12|225
+BENCH027|3|272|71|0|27|0|19|244
+BENCHSOURCE027|3|1|1|1|19|1
+BENCHCHILD027|3|231|76|2|12|222
+INDEX027|PASS|all projections versus full contracts; reverse recorders; zero selection contract reads
+IDENTITY027|PASS|РегистрНакопления.Арт_Остатки67|preview before save; result description; reopen; signature
+IDENTITY027|PASS|РегистрНакопления.Арт_Обороты67|preview before save; result description; reopen; signature
+IDENTITY027|PASS|РегистрСведений.Арт_РС67Second|preview before save; result description; reopen; signature
+BULK027|PASS|8 actual client algorithms adapted only for ValueTable; server equivalence; no forms
+INVALIDATION027|PASS|stale temporary snapshot rejected; parsed schema revision replaced
+PROVIDER027|PASS|matrix; fresh schema revision
+END|PASS|correction027
