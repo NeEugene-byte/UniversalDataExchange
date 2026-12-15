@@ -6,7 +6,7 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 250,
-      "pattern": "^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|SystemEnum\\.ВидДвиженияНакопления|Справочник\\.[^.]+|Документ\\.[^.]+|ПланВидовХарактеристик\\.[^.]+|ПланСчетов\\.[^.]+|Перечисление\\.[^.]+)$"
+      "pattern": "^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|SystemEnum\\.ВидДвиженияНакопления|Справочник\\.[^.]+|Документ\\.[^.]+|ПланВидовХарактеристик\\.[^.]+|ПланВидовРасчета\\.[^.]+|ПланСчетов\\.[^.]+|Перечисление\\.[^.]+)$"
     },
     "typeDescription": {
       "type": "object",
@@ -131,6 +131,11 @@
               "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
             },
             "predefinedName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            },
+            "destinationType": {
               "type": "string",
               "minLength": 1,
               "maxLength": 250
@@ -289,6 +294,11 @@
               "type": "string",
               "minLength": 1,
               "maxLength": 250
+            },
+            "destinationType": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
             }
           },
           "required": [
@@ -313,6 +323,11 @@
               "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
             },
             "predefinedName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 250
+            },
+            "destinationType": {
               "type": "string",
               "minLength": 1,
               "maxLength": 250
@@ -452,6 +467,10 @@
             "keep",
             "clear"
           ]
+        },
+        "referenceRuleId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
         }
       },
       "required": [
@@ -483,6 +502,9 @@
           "properties": {
             "literal": {
               "$ref": "#/$defs/value"
+            },
+            "type": {
+              "$ref": "#/$defs/typeDescription"
             }
           },
           "required": [
@@ -498,6 +520,9 @@
               "items": {
                 "$ref": "#/$defs/value"
               }
+            },
+            "type": {
+              "$ref": "#/$defs/typeDescription"
             }
           },
           "required": [
@@ -1182,6 +1207,9 @@
         },
         "targetSchema": {
           "$ref": "#/$defs/metadata"
+        },
+        "objectIdentityVersion": {
+          "const": 2
         }
       },
       "required": [
@@ -1323,7 +1351,8 @@
             "AccountPlan",
             "InformationRegister",
             "AccumulationRegister",
-            "AccountingRegister"
+            "AccountingRegister",
+            "CalculationPlan"
           ]
         },
         "name": {
@@ -1794,6 +1823,15 @@
                 "additionalProperties": {
                   "$ref": "#/$defs/value"
                 }
+              },
+              "ruleId": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "destinationType": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
               }
             },
             "required": [
@@ -1816,6 +1854,15 @@
               },
               "value": {
                 "$ref": "#/$defs/value"
+              },
+              "ruleId": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "destinationType": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250
               }
             },
             "required": [

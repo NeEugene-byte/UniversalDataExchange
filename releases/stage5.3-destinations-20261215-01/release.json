@@ -1,0 +1,31 @@
+{
+  "id": "stage5.3-destinations-20261215-01",
+  "status": "002 export implementation verified; 5.4 remains unimplemented; user acceptance pending",
+  "baseHead": "fe1a4b1d7ad66b679262b619466b244043a95925",
+  "product": "UDE-Next.epf",
+  "userAcceptance": "pending",
+  "stage54": "not implemented",
+  "stage6": "not started",
+  "summary": "evidence/stage53-002-final-20261215-01/summary.json",
+  "report": "docs/STAGE5-3-002-REPORT.md",
+  "userCheck": "docs/STAGE5-3-002-USER-CHECK.md",
+  "archiveCrc": "PASS",
+  "artifacts": {
+    "README.md": {
+      "bytes": 901,
+      "sha256": "7400639b739df709372a21115d330596afeecc4091aab1232ce3dd896fb49ab9"
+    },
+    "UDE-Next-evidence.zip": {
+      "bytes": 1039398,
+      "sha256": "f93b30429c8b2a99b14177fd2a12be8247b1f34666a0a1f08d582a652d66b7b4"
+    },
+    "UDE-Next-source.zip": {
+      "bytes": 1355181,
+      "sha256": "c3a0036ec019ca2f51defbb85010d474a97f3ddf5b6c35729962e70969e99c14"
+    },
+    "UDE-Next.epf": {
+      "bytes": 159493,
+      "sha256": "8bcdba31a73e54f03488af21ad4b1c473914846e1aff5b4f4c5c43f995046604"
+    }
+  }
+}

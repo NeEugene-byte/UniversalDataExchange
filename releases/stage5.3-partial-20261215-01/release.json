@@ -1,0 +1,32 @@
+{
+  "id": "stage5.3-partial-20261215-01",
+  "status": "partial implementation; 5.3/5.4 not technically complete",
+  "baseHead": "fe1a4b1d7ad66b679262b619466b244043a95925",
+  "userAcceptance": "pending",
+  "stage6": "not started",
+  "product": "UDE-Next.epf",
+  "productCoreSha256": "5029f8ef84d71958bbcea234f2db85e9ded93b37b7fc71ef4bf996bbb073a75e",
+  "summary": "evidence/stage53-20261215-02/summary.json",
+  "report": "docs/STAGE5-3-IMPLEMENTATION-REPORT.md",
+  "userCheck": "docs/STAGE5-3-USER-CHECK.md",
+  "artifacts": {
+    "README.md": {
+      "bytes": 890,
+      "sha256": "466fc383ca45056d5292751f94ec5d1045fdf7b91b078262e8648f82e466f7d5"
+    },
+    "UDE-Next-evidence.zip": {
+      "bytes": 1638395,
+      "sha256": "4e6d3dab49224c6d095c73e04f5cd65a427160be59bed10dd230ada79e764a50"
+    },
+    "UDE-Next-source.zip": {
+      "bytes": 1301042,
+      "sha256": "4ac9c3fc12c5c57f8323888114f424c3d75708d101242804797fb3a9526d5d79"
+    },
+    "UDE-Next.epf": {
+      "bytes": 152016,
+      "sha256": "b68c3d5f17e516a880bc5df43b8aca15b9b6f566155e1b217e2633768479c8ab"
+    }
+  },
+  "archiveCrc": "PASS",
+  "generated": "src_next/epf, src_next/schemas, core-manifest.json, dependency-manifest.json"
+}

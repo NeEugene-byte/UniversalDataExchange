@@ -1,6 +1,8 @@
 # Preserve exact bytes: hashes, 1C XML, BOMs and agreed documents must not change
 # during checkout because of a user's global core.autocrlf setting.
 * -text
+# CRLF is intentional in platform-generated sources; still check real trailing spaces.
+* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 *.epf binary
 *.erf binary
 *.zip binary

@@ -90,8 +90,8 @@ def assemble_core():
     records = []
     for path in modules + additions:
         records.append(dict(path=path.relative_to(ROOT).as_posix(), status='adapted' if path.parent.name == 'core' else 'reused' if path in modules else 'new', sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
-    # Keep only functions reachable from Next services/forms. Historical loading
-    # executors and virtual-key history are not shipped to close old dependencies.
+    # Keep only functions reachable from Next services/forms. Loading algorithms
+    # are adapted under the approved scope; historical virtual-key history stays out.
     sources = {path: path.read_text(encoding='utf-8-sig') for path in modules + additions}
     pattern = r'(?ms)^(?:Функция|Процедура)\s+(\w+)\s*\([^\n]*\n.*?^Конец(?:Функции|Процедуры)'
     blocks = {}
@@ -125,7 +125,7 @@ def assemble_core():
     definitions = re.findall(r'^(?:Функция|Процедура)\s+(\w+)\s*\(', core, re.M | re.I)
     if len(set(s.casefold() for s in definitions)) != len(definitions):
         raise ValueError('Duplicate BSL procedure/function')
-    manifest = dict(formatVersion=2, baseline='155080f675d1baeb0447e58b11d2234206f036a6', order='lexicographic, reachable functions only', modules=records, adapted=[r['path'] for r in records if r['status']=='adapted'], excludedForms=[p.name for p in (ROOT / 'src/forms').glob('*.bsl')], note='Independent Next export product; source-level call graph in dependency-manifest.json; no legacy loader compatibility gate.')
+    manifest = dict(formatVersion=2, baseline='155080f675d1baeb0447e58b11d2234206f036a6', order='lexicographic, reachable functions only', modules=records, adapted=[r['path'] for r in records if r['status']=='adapted'], excludedForms=[p.name for p in (ROOT / 'src/forms').glob('*.bsl')], note='Next export and adapted loading; source-level call graph in dependency-manifest.json; historical sources retained.')
     write(ROOT / 'src_next/core-manifest.json', json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
     return core
 
@@ -140,7 +140,7 @@ def generate():
             forms = ['Арт_Тесты'] + forms
         children = ''.join(f'<Form>{form}</Form>' for form in forms)
         default_form = 'Арт_Тесты' if testing is True else 'Арт_Форма'
-        write(destination / (name + '.xml'), document(f'''<ExternalDataProcessor uuid="{uid(name)}"><InternalInfo><xr:ContainedObject><xr:ClassId>c3831ec8-d8d5-4f93-8a22-f9bfae07327f</xr:ClassId><xr:ObjectId>{uid(name+'contained')}</xr:ObjectId></xr:ContainedObject><xr:GeneratedType name="ExternalDataProcessorObject.{name}" category="Object"><xr:TypeId>{uid(name+'type')}</xr:TypeId><xr:ValueId>{uid(name+'value')}</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>{name}</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Проект обмена данными — этап 5.2</v8:content></v8:item></Synonym><DefaultForm>ExternalDataProcessor.{name}.Form.{default_form}</DefaultForm></Properties><ChildObjects>{children}</ChildObjects></ExternalDataProcessor>'''))
+        write(destination / (name + '.xml'), document(f'''<ExternalDataProcessor uuid="{uid(name)}"><InternalInfo><xr:ContainedObject><xr:ClassId>c3831ec8-d8d5-4f93-8a22-f9bfae07327f</xr:ClassId><xr:ObjectId>{uid(name+'contained')}</xr:ObjectId></xr:ContainedObject><xr:GeneratedType name="ExternalDataProcessorObject.{name}" category="Object"><xr:TypeId>{uid(name+'type')}</xr:TypeId><xr:ValueId>{uid(name+'value')}</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>{name}</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>UDE-Next — промежуточная 5.3</v8:content></v8:item></Synonym><DefaultForm>ExternalDataProcessor.{name}.Form.{default_form}</DefaultForm></Properties><ChildObjects>{children}</ChildObjects></ExternalDataProcessor>'''))
         module = core
         if testing:
             module += '\n' + '\n'.join(p.read_text(encoding='utf-8-sig') for p in sorted((ROOT / 'tests/feedback').glob('Проверки*.bsl')))
@@ -190,7 +190,14 @@ def generate():
                 export += form.field('РазмерПакета','Размер ZIP, байт',readonly=True) + form.button('ОткрытьПапкуПакета','Открыть папку пакета')
                 export += form.field('ГраницаРеализации', 'Поддерживаемая среда', readonly=True)
                 items = form.field('Состояние', 'Проект и состояние', readonly=True)
-                pages = form.page('Проект','Проект обмена',project) + form.page('Правила','Правила обмена',rules) + form.page('Объекты','Объекты обмена',objects) + form.page('Выгрузка','Выгрузка',export)
+                loading = form.field('ПакетДляЗагрузки','Пакет для загрузки: путь, доступный серверу')
+                loading += form.button('ПодготовитьЗагрузку','Сопоставить и подготовить план')
+                loading += form.editable_table('СопоставленияЗагрузки',[(n,l,'string',n=='РучнойUUID') for n,l in [('ИдентичностьИсточника','Идентичность источника'),('ТипИсточника','Исходный тип'),('UUIDИсточника','UUID источника'),('КлючЗаписи','Ключ независимой записи'),('ТипПриемника','Целевой тип'),('UUIDПриемника','UUID цели / планируемого объекта'),('РучнойUUID','Ручное соответствие: UUID цели'),('Действие','Действие'),('Наборы','Полная замена наборов: строк было → будет'),('Причина','Диагностика'),('Было','Текущие поля'),('Будет','Планируемые поля')]])
+                loading += form.field('ПодтвержденаЗагрузка','Подтверждаю запись по подготовленному плану',kind='boolean')
+                loading += form.button('ВыполнитьЗагрузку','Выполнить подготовленный план')
+                loading += form.field('СостояниеЗагрузки','Результат загрузки',readonly=True,multiline=True)
+                form.field('ПланЗагрузкиJSON','Внутренний план')
+                pages = form.page('Проект','Проект обмена',project) + form.page('Правила','Правила обмена',rules) + form.page('Объекты','Объекты обмена',objects) + form.page('Выгрузка','Выгрузка',export) + form.page('Загрузка','Загрузка',loading)
                 items += f'<Pages name="СтраницыПроекта" id="{form.id()}"><ChildItems>{pages}</ChildItems></Pages>'
                 content = form.xml(name, items).replace('</Events>', '<Event name="BeforeClose">ПередЗакрытием</Event></Events>')
                 source = ROOT / 'src_next/forms/Проект.bsl'
@@ -215,10 +222,9 @@ def generate():
             elif form_name == 'Арт_МастерПравила':
                 for stored in ['БазовыеПравилаJSON','ЧерновикПравилJSON','СхемаJSON','ИдентификаторПравила','Способ','КореньПроекта','UUIDПриемника','ИсходноеПолеОтбора','ИсходныйОператорОтбора']:
                     form.field(stored, stored)
-                types = form.field('ИсточникТип','Объект источника',readonly=True) + form.button('ВыбратьИсточник','Выбрать объект источника')
+                types = form.field('ИсточникТип','Объект источника (необязательно для запроса)').replace('</InputField>', '<TextEdit>false</TextEdit><ClearButton>true</ClearButton></InputField>') + form.button('ВыбратьИсточник','Выбрать объект источника')
                 types += form.field('ПриемникТип','Объект приёмника',readonly=True) + form.button('ВыбратьЦель','Выбрать объект из схемы приёмника')
                 types += form.button('СоздатьЧерновик','Начать настройку объекта')
-                types += form.button('БезОбъектаИсточника','Без объекта источника (виртуальный запрос)')
                 types += form.button('ПрименитьПереносКонстанты','Применить фиксированный перенос значения константы')
                 types += form.button('ИсключитьПрежниеОтборы','Исключить прежние обычные отборы query-шапки')
                 form.field('ПредыдущийНаборПолей','ПредыдущийНаборПолей')
@@ -228,7 +234,7 @@ def generate():
                 fields += form.field('РазрешитьРежимЗагрузки','Использовать режим ОбменДанными.Загрузка',kind='boolean')
                 fields += form.editable_table('Поля',[(c,l,k,e) for c,l,k,e in [
                     ('Имя','Поле / колонка источника','string',False),('ПолеКонтракта','Служебное имя поля','string',False),('ТипИсточника','Тип источника','string',False),('ЦелевоеПоле','Поле приёмника','string',True),('ТипПриемника','Тип приёмника','string',False),
-                    ('ПустоеЗначение','Пустое значение','string',True),('Выгружать','Выгружать','boolean',True),('Искать','В ключах поиска','boolean',False),('Записывать','Записывать','boolean',True),('Стандартное','Стандартное','boolean',False),('Диагностика','Диагностика','string',False)]])
+                    ('ПравилоСсылки','Правило разрешения ссылки','string',True),('ПустоеЗначение','Пустое значение','string',True),('Выгружать','Выгружать','boolean',True),('Искать','В ключах поиска','boolean',False),('Записывать','Записывать','boolean',True),('Стандартное','Стандартное','boolean',False),('Диагностика','Диагностика','string',False)]])
                 fields += form.field('ПояснениеКлючей','Ключи поиска объектов в приёмнике',readonly=True,multiline=True)
                 fields += form.editable_table('Ключи',[('Номер','Номер ключа','string',True),('Поле','Поле источника','string',True)],rows=True)
                 fields += form.button('ПрименитьПоля','Проверить и применить поля и ключи к черновику')
@@ -236,7 +242,7 @@ def generate():
                 filters = form.editable_table('Отборы',[('Поле','Поле источника','string',True),('Оператор','Оператор','string',True),('ИсточникЗначения','Источник значения','string',True),('ОбщийПараметр','Общий параметр','string',True),('Представление','Значения','string',False),('Данные','Служебное значение','string',False)],rows=True)
                 filters += form.button('РедактироватьОтбор','Задать типизированные значения текущего условия') + form.button('ПрименитьОтборы','Применить отборы')
                 datasets = form.table('НаборыПравила',[('Имя','Набор'),('Роль','Назначение'),('Провайдер','Получение'),('Полнота','Полнота')])
-                datasets += form.button('ИзменитьНабор','Настроить выбранный набор') + form.button('ДобавитьНабор','Добавить независимый набор')
+                datasets += form.button('ИзменитьНабор','Настроить выбранный набор') + form.button('ДобавитьНабор','Добавить набор данных')
                 datasets += form.button('ПоляНабора','Настроить поля выбранного набора')
                 dependencies = form.table('Зависимости',[('Поле','Поле'),('Тип','Тип зависимости'),('Правило','Идентификатор правила'),('ИмяПравила','Правило обмена'),('Состояние','Состояние'),('Диагностика','Пояснение')])
                 dependencies += form.button('ПроверитьЗависимости','Найти потенциальные зависимости') + form.button('ДобавитьЗависимость','Добавить правило зависимости')
@@ -252,10 +258,9 @@ def generate():
                 for stored in ['ИсходныеПравилаJSON','ЧерновикJSON','ИдентификаторПравила','ИсходныйНаборJSON','СхемаJSON','ОписаниеКолонокJSON','ПодписьПредпросмотра','БазоваяПодписьЗапроса']:
                     form.field(stored,stored)
                 query = form.field('ИмяНабора','Имя набора') + form.field('Роль','Назначение набора') + form.field('Провайдер','Способ получения')
-                query += form.field('ИсточникТЧ','Исходная ТЧ для auto (пусто — одноимённая); имя набора выше — целевая ТЧ')
-                query += form.field('ТекстЗапроса','Текст запроса',multiline=True) + form.button('Конструктор','Конструктор запроса') + form.field('ИндексРезультата','Индекс табличного результата с нуля')
-                query += form.field('Полнота','Полнота набора') + form.field('ПолнотаПодтверждена','Подтверждаю полноту результата',kind='boolean')
-                params = form.editable_table('ПараметрыЗапроса',[('Имя','Параметр запроса','string',False),('Режим','Способ задания','string',True),('Общий','Общий параметр','string',True),('Представление','Значение','string',False),('Данные','Служебное значение','string',False)],rows=True)
+                query += form.field('ИсточникТЧ','Исходная табличная часть')
+                query += form.field('ТекстЗапроса','Текст запроса',multiline=True) + form.button('Конструктор','Конструктор запроса')
+                params = form.editable_table('ПараметрыЗапроса',[('Имя','Параметр запроса','string',False),('Режим','Способ задания','string',True),('Общий','Общий параметр','string',True),('Представление','Значение','string',False),('Данные','Служебное значение','string',False),('Тип','Сохранённое описание типа','string',False)],rows=True)
                 params += form.button('НайтиПараметры','Найти параметры платформенным механизмом') + form.button('ЗначениеПараметра','Задать собственное значение / список')
                 columns = form.button('Предпросмотр','Выполнить предпросмотр запроса')
                 columns += form.editable_table('Колонки',[(c,l,k,e) for c,l,k,e in [
@@ -263,8 +268,8 @@ def generate():
                     ('Выгружать','Выгружать','boolean',False),('Искать','В ключах поиска','boolean',False),('Записывать','Записывать','boolean',False)]])
                 columns += form.field('Просмотр','Первые 20 строк; ограничение не сокращает исполнение запроса',readonly=True,multiline=True)
                 columns += form.field('ЗаменаПривязокПодтверждена','Разрешаю исключить прежние привязки, отсутствующие в новом результате',kind='boolean')
-                identity = form.field('КолонкиИдентичности','Естественный ключ независимого регистра (колонки)') + form.field('КолонкиВладельца','Колонка UUID владельца')
-                identity += form.field('КолонкаПорядка','Колонка порядка') + form.field('ТипНабора','Тип регистра из схемы приёмника')
+                identity = form.field('КолонкиИдентичности','Естественный ключ независимого регистра (колонки)')
+                identity += form.field('ТипНабора','Тип регистра из схемы приёмника')
                 identity += form.editable_table('ВиртуальныеСвязи',[('Поле','Поле набора','string',True),('Правило','Виртуальное правило','string',True),('Колонки','Упорядоченные колонки ключа через запятую','string',True)],rows=True)
                 pages = form.page('Запрос','1. Набор и запрос',query) + form.page('Параметры','2. Параметры',params) + form.page('КолонкиРезультата','3. Описание результата',columns) + form.page('Идентичность','4. Ключи и связи',identity)
                 items = form.field('Статус','Диагностика',readonly=True,multiline=True) + form.pages('Шаги',pages) + form.button('Применить','Применить набор к черновику правила') + form.button('Отменить','Отмена')

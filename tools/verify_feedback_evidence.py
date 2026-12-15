@@ -75,6 +75,7 @@ def verify_package(path):
         require(str(rules['revision']) == manifest.attrib['rulesRevision'] and rules['rulesId'] == manifest.attrib['rulesId'], 'rules snapshot')
         require(rules['sourceParticipantId'] == manifest.attrib['sourceParticipantId'] and rules['targetParticipantId'] == manifest.attrib['targetParticipantId'], 'direction')
         rule_ids = {r['ruleId'] for r in rules['objects']}
+        rules_by_id = {r['ruleId']: r for r in rules['objects']}
         for rule in rules['objects']:
             for field in rule['fields']:
                 require(field.get('search', False) == any(field['source'] in key for key in rule['matchKeys']), 'derived search indicator')
@@ -87,6 +88,8 @@ def verify_package(path):
         identities = set()
         references = []
         object_count = 0
+        record_keys = set()
+        constant_targets = set()
         for entry in files:
             name = entry.attrib['name']
             content = archive.read(name)
@@ -102,17 +105,40 @@ def verify_package(path):
             require(records == int(entry.attrib['records']), 'record count: ' + name)
             for obj in data.findall('Objects/Object'):
                 obj_id = obj.find('Identity/Ref')
-                require(obj_id is not None and set(obj_id.attrib) <= {'type', 'uuid', 'predefinedName'}, 'UUID identity structure')
+                require(obj_id is not None and set(obj_id.attrib) <= {'type', 'uuid', 'predefinedName', 'destinationType'}, 'UUID identity structure')
                 object_uuid = obj_id.attrib['uuid']
                 require(str(uuid.UUID(object_uuid)) == object_uuid and uuid.UUID(object_uuid).int != 0, 'canonical nonzero UUID')
-                key = (obj_id.attrib['type'], object_uuid)
+                key = (obj_id.attrib['type'], object_uuid, obj_id.attrib.get('destinationType',''))
                 require(key not in identities, 'duplicate object identity')
                 identities.add(key)
                 require(obj.attrib['ruleId'] in rule_ids and obj.attrib['type'] == key[0], 'object contract')
+                rule = rules_by_id[obj.attrib['ruleId']]
+                require(rule['sourceType'] == key[0], 'object source rule')
+                if rules.get('objectIdentityVersion') == 2:
+                    require(key[2] == rule['targetType'], 'object destination rule')
                 object_count += 1
                 for node in obj.findall('.//Fields//Ref'):
                     require('ruleId' not in node.attrib and node.find('Key') is None, 'legacy virtual reference')
-                    references.append((node.attrib['type'], node.attrib['uuid']))
+                    references.append((node.attrib['type'], node.attrib['uuid'], node.attrib.get('destinationType','')))
+            if rules.get('objectIdentityVersion') == 2:
+                for node in data.findall('.//Ref'):
+                    require('destinationType' in node.attrib, 'missing destination in new identity')
+                    references.append((node.attrib['type'], node.attrib['uuid'], node.attrib['destinationType']))
+                for tag, identity_kind in (('IndependentRecords/Record', 'naturalKey'), ('Constants/Constant', 'constant')):
+                    for node in data.findall(tag):
+                        require(set(node.attrib) == {'type', 'ruleId', 'destinationType'}, 'non-reference assignment attributes')
+                        rule = rules_by_id[node.attrib['ruleId']]
+                        require(rule['identity']['kind'] == identity_kind and rule['sourceType'] == node.attrib['type'] and rule['targetType'] == node.attrib['destinationType'], 'non-reference assignment rule')
+                        if identity_kind == 'constant':
+                            key = node.attrib['destinationType']
+                            require(key not in constant_targets, 'duplicate destination constant')
+                            constant_targets.add(key)
+                        else:
+                            natural_key = tuple(sorted((f.attrib['name'], ET.tostring(f[0], encoding='unicode')) for f in node.findall('Key/Field')))
+                            require(natural_key, 'empty natural key')
+                            key = (node.attrib['type'], node.attrib['destinationType'], natural_key)
+                            require(key not in record_keys, 'duplicate natural key destination')
+                            record_keys.add(key)
         require(all(ref in identities for ref in references), 'unresolved exported object reference')
     return {'sha256': hashlib.sha256(path.read_bytes()).hexdigest(), 'objects': object_count, 'identities': sorted(identities)}
 

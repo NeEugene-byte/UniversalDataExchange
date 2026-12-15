@@ -13,7 +13,18 @@ def generate():
     schema['$defs']['rules']['properties']['revision']['minimum'] = 0
     schema['$defs']['manifest']['properties']['rulesRevision']['minimum'] = 0
     definitions = schema['$defs']
+    definitions['typeName']['pattern'] = definitions['typeName']['pattern'].replace('ПланСчетов', 'ПланВидовРасчета\\.[^.]+|ПланСчетов')
+    definitions['metadataObject']['properties']['kind']['enum'].append('CalculationPlan')
+    for collection in ('independentRecords', 'constants'):
+        record = definitions['data']['properties'][collection]['items']
+        record['properties']['ruleId'] = {'type':'string','pattern':'^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'}
+        record['properties']['destinationType'] = copy.deepcopy(record['properties']['type'])
+    definitions['fieldRule']['properties']['referenceRuleId'] = {'type':'string','pattern':'^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'}
+    for binding in definitions['binding']['oneOf']:
+        if 'commonName' not in binding.get('properties', {}):
+            binding['properties']['type'] = {'$ref': '#/$defs/typeDescription'}
     definitions['rules']['properties']['formatVersion']['const'] = 2
+    definitions['rules']['properties']['objectIdentityVersion'] = {'const': 2}
     definitions['fieldRule']['properties'].pop('codeNumberPolicy')
     rule = definitions['objectRule']
     for prop in ['uuidMatch', 'allowDeletionMarkChange', 'allowExchangeLoading']:
@@ -33,6 +44,10 @@ def generate():
     parameter['properties']['description'] = {'type': 'string', 'maxLength': 1000000}
     definitions['referenceIdentity']['oneOf'] = definitions['referenceIdentity']['oneOf'][:1]
     definitions['value']['oneOf'] = [variant for variant in definitions['value']['oneOf'] if 'typedKey' not in variant.get('properties', {})]
+    for variant in definitions['referenceIdentity']['oneOf'] + definitions['value']['oneOf']:
+        props = variant.get('properties', {})
+        if 'uuid' in props or props.get('kind', {}).get('const') == 'EmptyRef':
+            props['destinationType'] = copy.deepcopy(props['type'])
     filter_schema = definitions['filter']
     filter_schema['properties']['commonName'] = {'type': 'string', 'minLength': 1, 'maxLength': 250}
     filter_schema['properties']['values']['minItems'] = 0

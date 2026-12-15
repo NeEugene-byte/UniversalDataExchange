@@ -7,7 +7,7 @@
 
 Функция НезависимаяОшибкаПодготовки(Текст)
     Код = КодОшибкиПодготовки(Текст);
-    Для Каждого Начало Из СтрРазделить("enum.,query.uuid,query.column,query.value,query.orphan,query.order,query.owner,export.dependency,query.dependency", ",") Цикл
+    Для Каждого Начало Из СтрРазделить("enum.,reference.,query.uuid,query.column,query.value,query.orphan,query.order,query.owner,export.dependency,query.dependency", ",") Цикл
         Если Лев(Код, СтрДлина(Начало)) = Начало Тогда Возврат Истина; КонецЕсли;
     КонецЦикла;
     Возврат Ложь;

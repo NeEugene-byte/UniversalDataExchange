@@ -1,7 +1,7 @@
 ﻿Перем КэшСхемыКонтрактов;
 Функция ВстроеннаяСхемаКонтрактов()
 Если КэшСхемыКонтрактов = Неопределено Тогда
-КэшСхемыКонтрактов = ЗначениеИзJSON("{""$schema"":""https://json-schema.org/draft/2020-12/schema"",""$id"":""urn:ude-next:contracts:v2"",""$defs"":{""typeName"":{""type"":""string"",""minLength"":1,""maxLength"":250,""pattern"":""^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|SystemEnum\\.ВидДвиженияНакопления|Справочник\\.[^.]+|Документ\\.[^.]+|ПланВидовХарактеристик\\.[^.]+|ПланСчетов\\.[^.]+|Перечисление\\.[^.]+)$""},""typeDescription"":{""type"":""object"",""properties"":{""types"":{""type"":""array"",""items"":{""$ref"":""#/$defs/typeName""}},""number"":{""type"":""object"",""properties"":{""digits"":{""type"":""integer"",""minimum"":0,""maximum"":38},""scale"":{""type"":""integer"",""minimum"":0,""maximum"":38},""sign"":{""type"":""string"",""enum"":[""any"",""nonnegative""]}},""required"":[""digits"",""scale"",""sign""],""additionalProperties"":false},""string"":{""type"":""object"",""properties"":{""length"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""lengthKind"":{""type"":""string"",""enum"":[""variable"",""fixed""]}},""required"":[""length"",""lengthKind""],""additionalProperties"":false},""date"":{""type"":""object"",""properties"":{""part"":{""type"":""string"",""enum"":[""dateTime"",""date"",""time""]}},""required"":[""part""],""additionalProperties"":false},""binary"":{""type"":""object"",""properties"":{""length"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""lengthKind"":{""type"":""string"",""enum"":[""variable"",""fixed""]}},""required"":[""length"",""lengthKind""],""additionalProperties"":false}},""required"":[""types"",""number"",""string"",""date"",""binary""],""additionalProperties"":false},""referenceIdentity"":{""oneOf"":[{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""type"",""uuid""],""additionalProperties"":false}]},""value"":{""oneOf"":[{""type"":""object"",""properties"":{""kind"":{""const"":""Undefined""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Null""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""String""},""value"":{""type"":""string"",""maxLength"":1000000}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Boolean""},""value"":{""type"":""boolean""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Number""},""value"":{""type"":""string"",""pattern"":""^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$"",""maxLength"":1000000}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Date""},""value"":{""type"":""string"",""pattern"":""^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}$""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""UUID""},""value"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""SystemEnum""},""type"":{""const"":""SystemEnum.ВидДвиженияНакопления""},""name"":{""type"":""string"",""enum"":[""receipt"",""expense""]}},""required"":[""kind"",""type"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""EmptyRef""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Ref""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type"",""uuid""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Enum""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Type""},""name"":{""$ref"":""#/$defs/typeName""}},""required"":[""kind"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""TypeDescription""},""description"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""kind"",""description""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Binary""},""value"":{""type"":""string"",""pattern"":""^([A-Za-z0-9+/]{4})*([A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$"",""maxLength"":1400000}},""required"":[""kind"",""value""],""additionalProperties"":false}]},""profile"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""participantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""name"":{""type"":""string"",""minLength"":1,""maxLength"":150}},""required"":[""formatVersion"",""participantId"",""name""],""additionalProperties"":false},""fieldRule"":{""type"":""object"",""properties"":{""source"":{""type"":""string"",""minLength"":1,""maxLength"":250},""target"":{""type"":""string"",""minLength"":1,""maxLength"":250},""export"":{""type"":""boolean""},""search"":{""type"":""boolean""},""write"":{""type"":""boolean""},""emptyPolicy"":{""type"":""string"",""enum"":[""keep"",""clear""]}},""required"":[""source"",""target"",""export"",""write""],""additionalProperties"":false},""binding"":{""oneOf"":[{""type"":""object"",""properties"":{""commonName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""commonName""],""additionalProperties"":false},{""type"":""object"",""properties"":{""literal"":{""$ref"":""#/$defs/value""}},""required"":[""literal""],""additionalProperties"":false},{""type"":""object"",""properties"":{""literals"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}}},""required"":[""literals""],""additionalProperties"":false}]},""filter"":{""type"":""object"",""properties"":{""field"":{""type"":""string"",""minLength"":1,""maxLength"":250},""operator"":{""type"":""string"",""enum"":[""equal"",""notEqual"",""in"",""greater"",""less"",""greaterOrEqual"",""lessOrEqual""]},""values"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""},""minItems"":0},""commonName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""field"",""operator""],""additionalProperties"":false},""dataset"":{""oneOf"":[{""type"":""object"",""properties"":{""role"":{""const"":""header""},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""provider"":{""type"":""string"",""enum"":[""auto"",""query""]},""queryText"":{""type"":""string"",""maxLength"":1000000},""parameterBindings"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/binding""}},""resultIndex"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""columnMappings"":{""type"":""object"",""additionalProperties"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""ownerKeyColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""orderColumn"":{""type"":""string"",""minLength"":1,""maxLength"":250},""completeness"":{""type"":""string"",""enum"":[""complete"",""absent"",""requiresConfirmation""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""objectType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""confirmedComplete"":{""type"":""boolean""},""referenceMappings"":{""type"":""object"",""additionalProperties"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""column"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""ruleId"",""column""],""additionalProperties"":false}},""sourceName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""},""maxItems"":10000},""resultDescription"":{""type"":""object"",""properties"":{""signature"":{""type"":""string"",""pattern"":""^[a-f0-9]{64}$""},""columns"":{""type"":""array"",""maxItems"":10000,""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""name"",""type""],""additionalProperties"":false}}},""required"":[""signature"",""columns""],""additionalProperties"":false}},""required"":[""role"",""name"",""provider"",""completeness""],""additionalProperties"":false},{""type"":""object"",""properties"":{""role"":{""type"":""string"",""enum"":[""tablePart"",""registerSet"",""independentRegister"",""constant""]},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""provider"":{""type"":""string"",""enum"":[""auto"",""query""]},""queryText"":{""type"":""string"",""maxLength"":1000000},""parameterBindings"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/binding""}},""resultIndex"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""columnMappings"":{""type"":""object"",""additionalProperties"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""identityColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""ownerKeyColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""orderColumn"":{""type"":""string"",""minLength"":1,""maxLength"":250},""completeness"":{""type"":""string"",""enum"":[""complete"",""absent"",""requiresConfirmation""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""objectType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""confirmedComplete"":{""type"":""boolean""},""referenceMappings"":{""type"":""object"",""additionalProperties"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""column"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""ruleId"",""column""],""additionalProperties"":false}},""sourceName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""},""maxItems"":10000},""resultDescription"":{""type"":""object"",""properties"":{""signature"":{""type"":""string"",""pattern"":""^[a-f0-9]{64}$""},""columns"":{""type"":""array"",""maxItems"":10000,""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""name"",""type""],""additionalProperties"":false}}},""required"":[""signature"",""columns""],""additionalProperties"":false}},""required"":[""role"",""name"",""provider"",""completeness""],""additionalProperties"":false}]},""objectRule"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""sourceType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""identity"":{""oneOf"":[{""type"":""object"",""properties"":{""kind"":{""const"":""constant""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""sourceReference""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""virtual""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""naturalKey""}},""required"":[""kind""],""additionalProperties"":false}]},""selection"":{""type"":""string"",""enum"":[""explicit"",""fullDependency""]},""writeMode"":{""type"":""string"",""enum"":[""createOrUpdate"",""createOnly"",""updateOnly"",""matchOnly"",""fillEmpty"",""skip""]},""preserveSourceUuid"":{""type"":""boolean""},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""}},""matchKeys"":{""type"":""array"",""items"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250},""minItems"":1}},""datasets"":{""type"":""array"",""items"":{""$ref"":""#/$defs/dataset""},""minItems"":1},""tablePartMode"":{""type"":""string"",""enum"":[""keep"",""replace""]},""allowPartialReplacement"":{""type"":""boolean""},""documentMode"":{""type"":""string"",""enum"":[""writeOnly"",""post"",""readyRecords""]},""allowAccountStructureChange"":{""type"":""boolean""},""codeNumberPolicy"":{""type"":""string"",""enum"":[""preserve"",""generate""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""useExchangeLoading"":{""type"":""boolean""}},""required"":[""ruleId"",""targetType"",""identity"",""selection"",""writeMode"",""preserveSourceUuid"",""fields"",""matchKeys"",""datasets""],""additionalProperties"":false},""commonParameter"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""},""value"":{""$ref"":""#/$defs/value""},""values"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}},""description"":{""type"":""string"",""maxLength"":1000000}},""required"":[""name"",""type""],""additionalProperties"":false},""rules"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":2},""rulesId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""revision"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""commonParameters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/commonParameter""}},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/objectRule""}},""metadataMappings"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""source"":{""type"":""string"",""minLength"":1,""maxLength"":250},""target"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""source"",""target""],""additionalProperties"":false}},""enumMappings"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""sourceType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""sourceValue"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetValue"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""sourceType"",""sourceValue"",""targetType"",""targetValue""],""additionalProperties"":false}},""parameterSnapshot"":{""type"":""object"",""additionalProperties"":{""oneOf"":[{""$ref"":""#/$defs/value""},{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}}]}},""targetSchema"":{""$ref"":""#/$defs/metadata""}},""required"":[""formatVersion"",""rulesId"",""revision"",""sourceParticipantId"",""targetParticipantId"",""commonParameters"",""objects""],""additionalProperties"":false},""mappingEntry"":{""type"":""object"",""properties"":{""source"":{""$ref"":""#/$defs/referenceIdentity""},""target"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""type"",""uuid""],""additionalProperties"":false},""method"":{""type"":""string"",""enum"":[""manual"",""savedMapping"",""predefined"",""uuid"",""businessKey"",""created""]},""lastPackageId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""source"",""target"",""method"",""lastPackageId""],""additionalProperties"":false},""mappings"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""revision"":{""type"":""integer"",""minimum"":1,""maximum"":2147483647},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""entries"":{""type"":""array"",""items"":{""$ref"":""#/$defs/mappingEntry""}}},""required"":[""formatVersion"",""revision"",""sourceParticipantId"",""targetParticipantId"",""entries""],""additionalProperties"":false},""fieldDescription"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""},""standard"":{""type"":""boolean""},""readOnly"":{""type"":""boolean""},""required"":{""type"":""boolean""}},""required"":[""name"",""type"",""standard"",""readOnly"",""required""],""additionalProperties"":false},""metadataObject"":{""type"":""object"",""properties"":{""kind"":{""type"":""string"",""enum"":[""Catalog"",""Document"",""Constant"",""Enum"",""CharacteristicPlan"",""AccountPlan"",""InformationRegister"",""AccumulationRegister"",""AccountingRegister""]},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldDescription""}},""tableParts"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldDescription""}}},""required"":[""name"",""fields""],""additionalProperties"":false}},""ownerTypes"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""hierarchy"":{""type"":""string"",""enum"":[""none"",""items"",""groups""]},""predefined"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""enumValues"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""recorders"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""periodicity"":{""type"":""string"",""minLength"":1,""maxLength"":250},""keyFields"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""specialProperties"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""contractOrigin"":{""type"":""string"",""enum"":[""actualSource"",""importedTarget"",""manualTarget""]}},""required"":[""kind"",""name"",""fields"",""tableParts"",""ownerTypes"",""hierarchy"",""predefined"",""recorders"",""keyFields"",""specialProperties"",""contractOrigin""],""additionalProperties"":false},""metadata"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""participantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""configuration"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""maxLength"":1000000},""version"":{""type"":""string"",""maxLength"":1000000},""platform"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""name"",""version"",""platform""],""additionalProperties"":false},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/metadataObject""}}},""required"":[""formatVersion"",""participantId"",""configuration"",""objects""],""additionalProperties"":false},""references"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""entries"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""identity"":{""$ref"":""#/$defs/referenceIdentity""},""presentation"":{""type"":""string"",""maxLength"":1000000},""searchFields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""identity"",""presentation"",""searchFields""],""additionalProperties"":false}}},""required"":[""formatVersion"",""entries""],""additionalProperties"":false},""tablePart"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""complete"":{""type"":""boolean""},""rows"":{""type"":""array"",""items"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}}}},""required"":[""name"",""complete"",""rows""],""additionalProperties"":false},""typedFields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""subcontoPair"":{""type"":""object"",""properties"":{""kind"":{""$ref"":""#/$defs/value""},""value"":{""$ref"":""#/$defs/value""}},""required"":[""kind"",""value""],""additionalProperties"":false},""accountingAnalytics"":{""oneOf"":[{""type"":""object"",""properties"":{""mode"":{""const"":""correspondent""},""debit"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}},""credit"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}}},""required"":[""mode"",""debit"",""credit""],""additionalProperties"":false},{""type"":""object"",""properties"":{""mode"":{""const"":""single""},""single"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}}},""required"":[""mode"",""single""],""additionalProperties"":false}]},""registerRow"":{""type"":""object"",""properties"":{""fields"":{""$ref"":""#/$defs/typedFields""},""analytics"":{""$ref"":""#/$defs/accountingAnalytics""}},""required"":[""fields""],""additionalProperties"":false},""dataObject"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""id"":{""$ref"":""#/$defs/referenceIdentity""},""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""fields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""tableParts"":{""type"":""array"",""items"":{""$ref"":""#/$defs/tablePart""}},""specialProperties"":{""$ref"":""#/$defs/typedFields""},""subcontoKinds"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""kind"":{""$ref"":""#/$defs/value""},""properties"":{""$ref"":""#/$defs/typedFields""}},""required"":[""kind"",""properties""],""additionalProperties"":false}},""registerSetIds"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}}},""required"":[""type"",""id"",""ruleId"",""fields"",""tableParts"",""registerSetIds""],""additionalProperties"":false},""registerSet"":{""type"":""object"",""properties"":{""id"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""owner"":{""$ref"":""#/$defs/referenceIdentity""},""complete"":{""type"":""boolean""},""rows"":{""type"":""array"",""items"":{""$ref"":""#/$defs/registerRow""}}},""required"":[""id"",""type"",""owner"",""complete"",""rows""],""additionalProperties"":false},""data"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/dataObject""}},""registerSets"":{""type"":""array"",""items"":{""$ref"":""#/$defs/registerSet""}},""independentRecords"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""key"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""fields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}}},""required"":[""type"",""key"",""fields""],""additionalProperties"":false}},""constants"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""value"":{""$ref"":""#/$defs/value""}},""required"":[""type"",""value""],""additionalProperties"":false}}},""required"":[""formatVersion"",""objects"",""registerSets"",""independentRecords"",""constants""],""additionalProperties"":false},""manifest"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":2},""packageId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""createdAt"":{""type"":""string"",""pattern"":""^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$""},""configuration"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""maxLength"":1000000},""version"":{""type"":""string"",""maxLength"":1000000},""platform"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""name"",""version"",""platform""],""additionalProperties"":false},""rulesId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""rulesRevision"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""files"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""size"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""records"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""sha256"":{""type"":""string"",""pattern"":""^[0-9a-f]{64}$""}},""required"":[""name"",""size"",""records"",""sha256""],""additionalProperties"":false},""minItems"":4}},""required"":[""formatVersion"",""packageId"",""sourceParticipantId"",""targetParticipantId"",""createdAt"",""configuration"",""rulesId"",""rulesRevision"",""files""],""additionalProperties"":false}}}");
+КэшСхемыКонтрактов = ЗначениеИзJSON("{""$schema"":""https://json-schema.org/draft/2020-12/schema"",""$id"":""urn:ude-next:contracts:v2"",""$defs"":{""typeName"":{""type"":""string"",""minLength"":1,""maxLength"":250,""pattern"":""^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|SystemEnum\\.ВидДвиженияНакопления|Справочник\\.[^.]+|Документ\\.[^.]+|ПланВидовХарактеристик\\.[^.]+|ПланВидовРасчета\\.[^.]+|ПланСчетов\\.[^.]+|Перечисление\\.[^.]+)$""},""typeDescription"":{""type"":""object"",""properties"":{""types"":{""type"":""array"",""items"":{""$ref"":""#/$defs/typeName""}},""number"":{""type"":""object"",""properties"":{""digits"":{""type"":""integer"",""minimum"":0,""maximum"":38},""scale"":{""type"":""integer"",""minimum"":0,""maximum"":38},""sign"":{""type"":""string"",""enum"":[""any"",""nonnegative""]}},""required"":[""digits"",""scale"",""sign""],""additionalProperties"":false},""string"":{""type"":""object"",""properties"":{""length"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""lengthKind"":{""type"":""string"",""enum"":[""variable"",""fixed""]}},""required"":[""length"",""lengthKind""],""additionalProperties"":false},""date"":{""type"":""object"",""properties"":{""part"":{""type"":""string"",""enum"":[""dateTime"",""date"",""time""]}},""required"":[""part""],""additionalProperties"":false},""binary"":{""type"":""object"",""properties"":{""length"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""lengthKind"":{""type"":""string"",""enum"":[""variable"",""fixed""]}},""required"":[""length"",""lengthKind""],""additionalProperties"":false}},""required"":[""types"",""number"",""string"",""date"",""binary""],""additionalProperties"":false},""referenceIdentity"":{""oneOf"":[{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""type"",""uuid""],""additionalProperties"":false}]},""value"":{""oneOf"":[{""type"":""object"",""properties"":{""kind"":{""const"":""Undefined""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Null""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""String""},""value"":{""type"":""string"",""maxLength"":1000000}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Boolean""},""value"":{""type"":""boolean""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Number""},""value"":{""type"":""string"",""pattern"":""^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$"",""maxLength"":1000000}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Date""},""value"":{""type"":""string"",""pattern"":""^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}$""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""UUID""},""value"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""kind"",""value""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""SystemEnum""},""type"":{""const"":""SystemEnum.ВидДвиженияНакопления""},""name"":{""type"":""string"",""enum"":[""receipt"",""expense""]}},""required"":[""kind"",""type"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""EmptyRef""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Ref""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type"",""uuid""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Enum""},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""kind"",""type"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Type""},""name"":{""$ref"":""#/$defs/typeName""}},""required"":[""kind"",""name""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""TypeDescription""},""description"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""kind"",""description""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""Binary""},""value"":{""type"":""string"",""pattern"":""^([A-Za-z0-9+/]{4})*([A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$"",""maxLength"":1400000}},""required"":[""kind"",""value""],""additionalProperties"":false}]},""profile"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""participantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""name"":{""type"":""string"",""minLength"":1,""maxLength"":150}},""required"":[""formatVersion"",""participantId"",""name""],""additionalProperties"":false},""fieldRule"":{""type"":""object"",""properties"":{""source"":{""type"":""string"",""minLength"":1,""maxLength"":250},""target"":{""type"":""string"",""minLength"":1,""maxLength"":250},""export"":{""type"":""boolean""},""search"":{""type"":""boolean""},""write"":{""type"":""boolean""},""emptyPolicy"":{""type"":""string"",""enum"":[""keep"",""clear""]},""referenceRuleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""source"",""target"",""export"",""write""],""additionalProperties"":false},""binding"":{""oneOf"":[{""type"":""object"",""properties"":{""commonName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""commonName""],""additionalProperties"":false},{""type"":""object"",""properties"":{""literal"":{""$ref"":""#/$defs/value""},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""literal""],""additionalProperties"":false},{""type"":""object"",""properties"":{""literals"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""literals""],""additionalProperties"":false}]},""filter"":{""type"":""object"",""properties"":{""field"":{""type"":""string"",""minLength"":1,""maxLength"":250},""operator"":{""type"":""string"",""enum"":[""equal"",""notEqual"",""in"",""greater"",""less"",""greaterOrEqual"",""lessOrEqual""]},""values"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""},""minItems"":0},""commonName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""field"",""operator""],""additionalProperties"":false},""dataset"":{""oneOf"":[{""type"":""object"",""properties"":{""role"":{""const"":""header""},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""provider"":{""type"":""string"",""enum"":[""auto"",""query""]},""queryText"":{""type"":""string"",""maxLength"":1000000},""parameterBindings"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/binding""}},""resultIndex"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""columnMappings"":{""type"":""object"",""additionalProperties"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""ownerKeyColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""orderColumn"":{""type"":""string"",""minLength"":1,""maxLength"":250},""completeness"":{""type"":""string"",""enum"":[""complete"",""absent"",""requiresConfirmation""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""objectType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""confirmedComplete"":{""type"":""boolean""},""referenceMappings"":{""type"":""object"",""additionalProperties"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""column"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""ruleId"",""column""],""additionalProperties"":false}},""sourceName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""},""maxItems"":10000},""resultDescription"":{""type"":""object"",""properties"":{""signature"":{""type"":""string"",""pattern"":""^[a-f0-9]{64}$""},""columns"":{""type"":""array"",""maxItems"":10000,""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""name"",""type""],""additionalProperties"":false}}},""required"":[""signature"",""columns""],""additionalProperties"":false}},""required"":[""role"",""name"",""provider"",""completeness""],""additionalProperties"":false},{""type"":""object"",""properties"":{""role"":{""type"":""string"",""enum"":[""tablePart"",""registerSet"",""independentRegister"",""constant""]},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""provider"":{""type"":""string"",""enum"":[""auto"",""query""]},""queryText"":{""type"":""string"",""maxLength"":1000000},""parameterBindings"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/binding""}},""resultIndex"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""columnMappings"":{""type"":""object"",""additionalProperties"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""identityColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""ownerKeyColumns"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""orderColumn"":{""type"":""string"",""minLength"":1,""maxLength"":250},""completeness"":{""type"":""string"",""enum"":[""complete"",""absent"",""requiresConfirmation""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""objectType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""confirmedComplete"":{""type"":""boolean""},""referenceMappings"":{""type"":""object"",""additionalProperties"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""column"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""ruleId"",""column""],""additionalProperties"":false}},""sourceName"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""},""maxItems"":10000},""resultDescription"":{""type"":""object"",""properties"":{""signature"":{""type"":""string"",""pattern"":""^[a-f0-9]{64}$""},""columns"":{""type"":""array"",""maxItems"":10000,""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""}},""required"":[""name"",""type""],""additionalProperties"":false}}},""required"":[""signature"",""columns""],""additionalProperties"":false}},""required"":[""role"",""name"",""provider"",""completeness""],""additionalProperties"":false}]},""objectRule"":{""type"":""object"",""properties"":{""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""sourceType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""identity"":{""oneOf"":[{""type"":""object"",""properties"":{""kind"":{""const"":""constant""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""sourceReference""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""virtual""}},""required"":[""kind""],""additionalProperties"":false},{""type"":""object"",""properties"":{""kind"":{""const"":""naturalKey""}},""required"":[""kind""],""additionalProperties"":false}]},""selection"":{""type"":""string"",""enum"":[""explicit"",""fullDependency""]},""writeMode"":{""type"":""string"",""enum"":[""createOrUpdate"",""createOnly"",""updateOnly"",""matchOnly"",""fillEmpty"",""skip""]},""preserveSourceUuid"":{""type"":""boolean""},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldRule""}},""matchKeys"":{""type"":""array"",""items"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250},""minItems"":1}},""datasets"":{""type"":""array"",""items"":{""$ref"":""#/$defs/dataset""},""minItems"":1},""tablePartMode"":{""type"":""string"",""enum"":[""keep"",""replace""]},""allowPartialReplacement"":{""type"":""boolean""},""documentMode"":{""type"":""string"",""enum"":[""writeOnly"",""post"",""readyRecords""]},""allowAccountStructureChange"":{""type"":""boolean""},""codeNumberPolicy"":{""type"":""string"",""enum"":[""preserve"",""generate""]},""filters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/filter""}},""useExchangeLoading"":{""type"":""boolean""}},""required"":[""ruleId"",""targetType"",""identity"",""selection"",""writeMode"",""preserveSourceUuid"",""fields"",""matchKeys"",""datasets""],""additionalProperties"":false},""commonParameter"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""},""value"":{""$ref"":""#/$defs/value""},""values"":{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}},""description"":{""type"":""string"",""maxLength"":1000000}},""required"":[""name"",""type""],""additionalProperties"":false},""rules"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":2},""rulesId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""revision"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""commonParameters"":{""type"":""array"",""items"":{""$ref"":""#/$defs/commonParameter""}},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/objectRule""}},""metadataMappings"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""source"":{""type"":""string"",""minLength"":1,""maxLength"":250},""target"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""source"",""target""],""additionalProperties"":false}},""enumMappings"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""sourceType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""sourceValue"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetType"":{""type"":""string"",""minLength"":1,""maxLength"":250},""targetValue"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""sourceType"",""sourceValue"",""targetType"",""targetValue""],""additionalProperties"":false}},""parameterSnapshot"":{""type"":""object"",""additionalProperties"":{""oneOf"":[{""$ref"":""#/$defs/value""},{""type"":""array"",""items"":{""$ref"":""#/$defs/value""}}]}},""targetSchema"":{""$ref"":""#/$defs/metadata""},""objectIdentityVersion"":{""const"":2}},""required"":[""formatVersion"",""rulesId"",""revision"",""sourceParticipantId"",""targetParticipantId"",""commonParameters"",""objects""],""additionalProperties"":false},""mappingEntry"":{""type"":""object"",""properties"":{""source"":{""$ref"":""#/$defs/referenceIdentity""},""target"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""uuid"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""type"",""uuid""],""additionalProperties"":false},""method"":{""type"":""string"",""enum"":[""manual"",""savedMapping"",""predefined"",""uuid"",""businessKey"",""created""]},""lastPackageId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""}},""required"":[""source"",""target"",""method"",""lastPackageId""],""additionalProperties"":false},""mappings"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""revision"":{""type"":""integer"",""minimum"":1,""maximum"":2147483647},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""entries"":{""type"":""array"",""items"":{""$ref"":""#/$defs/mappingEntry""}}},""required"":[""formatVersion"",""revision"",""sourceParticipantId"",""targetParticipantId"",""entries""],""additionalProperties"":false},""fieldDescription"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""$ref"":""#/$defs/typeDescription""},""standard"":{""type"":""boolean""},""readOnly"":{""type"":""boolean""},""required"":{""type"":""boolean""}},""required"":[""name"",""type"",""standard"",""readOnly"",""required""],""additionalProperties"":false},""metadataObject"":{""type"":""object"",""properties"":{""kind"":{""type"":""string"",""enum"":[""Catalog"",""Document"",""Constant"",""Enum"",""CharacteristicPlan"",""AccountPlan"",""InformationRegister"",""AccumulationRegister"",""AccountingRegister"",""CalculationPlan""]},""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldDescription""}},""tableParts"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""fields"":{""type"":""array"",""items"":{""$ref"":""#/$defs/fieldDescription""}}},""required"":[""name"",""fields""],""additionalProperties"":false}},""ownerTypes"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""hierarchy"":{""type"":""string"",""enum"":[""none"",""items"",""groups""]},""predefined"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""enumValues"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""recorders"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""periodicity"":{""type"":""string"",""minLength"":1,""maxLength"":250},""keyFields"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""specialProperties"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""contractOrigin"":{""type"":""string"",""enum"":[""actualSource"",""importedTarget"",""manualTarget""]}},""required"":[""kind"",""name"",""fields"",""tableParts"",""ownerTypes"",""hierarchy"",""predefined"",""recorders"",""keyFields"",""specialProperties"",""contractOrigin""],""additionalProperties"":false},""metadata"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""participantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""configuration"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""maxLength"":1000000},""version"":{""type"":""string"",""maxLength"":1000000},""platform"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""name"",""version"",""platform""],""additionalProperties"":false},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/metadataObject""}}},""required"":[""formatVersion"",""participantId"",""configuration"",""objects""],""additionalProperties"":false},""references"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""entries"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""identity"":{""$ref"":""#/$defs/referenceIdentity""},""presentation"":{""type"":""string"",""maxLength"":1000000},""searchFields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""predefinedName"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""identity"",""presentation"",""searchFields""],""additionalProperties"":false}}},""required"":[""formatVersion"",""entries""],""additionalProperties"":false},""tablePart"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""complete"":{""type"":""boolean""},""rows"":{""type"":""array"",""items"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}}}},""required"":[""name"",""complete"",""rows""],""additionalProperties"":false},""typedFields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""subcontoPair"":{""type"":""object"",""properties"":{""kind"":{""$ref"":""#/$defs/value""},""value"":{""$ref"":""#/$defs/value""}},""required"":[""kind"",""value""],""additionalProperties"":false},""accountingAnalytics"":{""oneOf"":[{""type"":""object"",""properties"":{""mode"":{""const"":""correspondent""},""debit"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}},""credit"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}}},""required"":[""mode"",""debit"",""credit""],""additionalProperties"":false},{""type"":""object"",""properties"":{""mode"":{""const"":""single""},""single"":{""type"":""array"",""items"":{""$ref"":""#/$defs/subcontoPair""}}},""required"":[""mode"",""single""],""additionalProperties"":false}]},""registerRow"":{""type"":""object"",""properties"":{""fields"":{""$ref"":""#/$defs/typedFields""},""analytics"":{""$ref"":""#/$defs/accountingAnalytics""}},""required"":[""fields""],""additionalProperties"":false},""dataObject"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""id"":{""$ref"":""#/$defs/referenceIdentity""},""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""fields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""tableParts"":{""type"":""array"",""items"":{""$ref"":""#/$defs/tablePart""}},""specialProperties"":{""$ref"":""#/$defs/typedFields""},""subcontoKinds"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""kind"":{""$ref"":""#/$defs/value""},""properties"":{""$ref"":""#/$defs/typedFields""}},""required"":[""kind"",""properties""],""additionalProperties"":false}},""registerSetIds"":{""type"":""array"",""items"":{""type"":""string"",""minLength"":1,""maxLength"":250}}},""required"":[""type"",""id"",""ruleId"",""fields"",""tableParts"",""registerSetIds""],""additionalProperties"":false},""registerSet"":{""type"":""object"",""properties"":{""id"":{""type"":""string"",""minLength"":1,""maxLength"":250},""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""owner"":{""$ref"":""#/$defs/referenceIdentity""},""complete"":{""type"":""boolean""},""rows"":{""type"":""array"",""items"":{""$ref"":""#/$defs/registerRow""}}},""required"":[""id"",""type"",""owner"",""complete"",""rows""],""additionalProperties"":false},""data"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":1},""objects"":{""type"":""array"",""items"":{""$ref"":""#/$defs/dataObject""}},""registerSets"":{""type"":""array"",""items"":{""$ref"":""#/$defs/registerSet""}},""independentRecords"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""key"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""fields"":{""type"":""object"",""additionalProperties"":{""$ref"":""#/$defs/value""}},""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""type"",""key"",""fields""],""additionalProperties"":false}},""constants"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""type"":{""type"":""string"",""minLength"":1,""maxLength"":250},""value"":{""$ref"":""#/$defs/value""},""ruleId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""destinationType"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""type"",""value""],""additionalProperties"":false}}},""required"":[""formatVersion"",""objects"",""registerSets"",""independentRecords"",""constants""],""additionalProperties"":false},""manifest"":{""type"":""object"",""properties"":{""formatVersion"":{""const"":2},""packageId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""sourceParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""targetParticipantId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""createdAt"":{""type"":""string"",""pattern"":""^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$""},""configuration"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""maxLength"":1000000},""version"":{""type"":""string"",""maxLength"":1000000},""platform"":{""type"":""string"",""minLength"":1,""maxLength"":250}},""required"":[""name"",""version"",""platform""],""additionalProperties"":false},""rulesId"":{""type"":""string"",""pattern"":""^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$""},""rulesRevision"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""files"":{""type"":""array"",""items"":{""type"":""object"",""properties"":{""name"":{""type"":""string"",""minLength"":1,""maxLength"":250},""size"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""records"":{""type"":""integer"",""minimum"":0,""maximum"":2147483647},""sha256"":{""type"":""string"",""pattern"":""^[0-9a-f]{64}$""}},""required"":[""name"",""size"",""records"",""sha256""],""additionalProperties"":false},""minItems"":4}},""required"":[""formatVersion"",""packageId"",""sourceParticipantId"",""targetParticipantId"",""createdAt"",""configuration"",""rulesId"",""rulesRevision"",""files""],""additionalProperties"":false}}}");
 КонецЕсли;
 Возврат КэшСхемыКонтрактов;
 КонецФункции
@@ -19,6 +19,8 @@
             Менеджер = ПланыВидовХарактеристик[Части[1]];
         ИначеЕсли Части[0] = "ПланСчетов" Тогда
             Менеджер = ПланыСчетов[Части[1]];
+        ИначеЕсли Части[0] = "ПланВидовРасчета" Тогда
+            Менеджер = ПланыВидовРасчета[Части[1]];
         ИначеЕсли Части[0] = "Перечисление" Тогда
             Менеджер = Перечисления[Части[1]];
         КонецЕсли;
@@ -179,7 +181,7 @@
     Если ПустаяСтрока(ПутьПакета) Тогда ОшибкаКонтракта("export.path", НСтр("ru='Укажите новый файл пакета.'")); КонецЕсли;
     Выходной = Новый Файл(ПутьПакета);
     Если Выходной.Существует() Тогда ОшибкаКонтракта("export.path", НСтр("ru='Существующий файл не заменяется.'")); КонецЕсли;
-    Если ЕстьПровайдерыЗапросов(Правила) Тогда Возврат НачатьВыгрузкуЗапросами(Правила, Источник, Приемник, ПутьПакета, РазмерПорции, РазмерЧасти); КонецЕсли;
+    Если Поле(Правила, "objects").Количество() > 0 Тогда Возврат НачатьВыгрузкуЗапросами(Правила, Источник, Приемник, ПутьПакета, РазмерПорции, РазмерЧасти); КонецЕсли;
     Индекс = Новый Соответствие; Корни = Новый Массив;
     Схема = Новый Структура("formatVersion,participantId,configuration,objects", 1, Источник, СведенияОКонфигурацииВыгрузки(), Новый Массив);
     Для Каждого Правило Из Поле(Правила, "objects") Цикл
@@ -256,7 +258,6 @@
         Если ПустаяСтрока(Имя) Тогда ОшибкаКонтракта("query.rules", НСтр("ru='Нужно уникальное устойчивое исходное имя каждого правила.'")); КонецЕсли;
         Виртуальный = Поле(Поле(Правило, "identity"), "kind") = "virtual";
         Если Не Виртуальный Тогда
-            Если ЕстьПоле(Индекс, Имя) Тогда ОшибкаКонтракта("query.rules", НСтр("ru='Несколько реальных правил одного типа.'")); КонецЕсли;
             Индекс.Вставить(Имя, Правило);
         КонецЕсли;
         Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл
@@ -283,12 +284,21 @@
                 ПроверитьАвтоматическийВидКорня(Имя);
                 Если Виртуальный Тогда ОшибкаКонтракта("query.provider", НСтр("ru='Виртуальная шапка требует пользовательского запроса.'")); КонецЕсли;
                 ПоляПравилаАвтовыгрузки(Правило); Расписание.Добавить(Новый Структура("rule,dataset,after", Правило, Набор, Неопределено));
-            ИначеЕсли Поле(Набор, "role") = "constant" Тогда Корни.Добавить(Имя);
+            ИначеЕсли Поле(Набор, "role") = "constant" Тогда
+                Корни.Добавить(Поле(Правило, "ruleId")); Индекс.Вставить(Поле(Правило, "ruleId"), Правило);
             ИначеЕсли Поле(Набор, "role") = "tablePart" Тогда ОписаниеАвтоматическойТЧ(Правило, Набор);
             ИначеЕсли Поле(Набор, "role") <> "header" Тогда ОшибкаКонтракта("query.provider", НСтр("ru='Автоматический адаптер этого дочернего набора не поддержан. Для пользовательского набора выберите query.'")); КонецЕсли;
         КонецЦикла;
     КонецЦикла;
     Для Каждого Правило Из Поле(Правила, "objects") Цикл ДополнитьСхемуАвтоматическихТЧ(Схема, Правило); КонецЦикла;
+    // Сначала читаем все шапки: фактическое назначение ссылок отдельных наборов
+    // не должно зависеть от порядка правил в редакции.
+    ШапкиРасписания = Новый Массив; ОтдельныеРасписания = Новый Массив;
+    Для Каждого Задача Из Расписание Цикл
+        Если Поле(Задача.dataset, "role") = "header" Тогда ШапкиРасписания.Добавить(Задача); Иначе ОтдельныеРасписания.Добавить(Задача); КонецЕсли;
+    КонецЦикла;
+    Расписание = ШапкиРасписания;
+    Для Каждого Задача Из ОтдельныеРасписания Цикл Расписание.Добавить(Задача); КонецЦикла;
     Для Каждого Задача Из Дочерние Цикл Расписание.Добавить(Задача); КонецЦикла;
     ПодготовитьРедакциюПравил(Правила, ИсходныеПравилаJSON);
     Каталог = КаталогВременныхФайлов() + "ude-query-" + Строка(Новый УникальныйИдентификатор); СоздатьКаталог(Каталог + "/contents/Data"); СоздатьКаталог(Каталог + "/rows");
@@ -304,6 +314,7 @@
     Возврат Задание;
 КонецФункции
 Процедура ДополнитьСтандартныеПравилаПровайдера(Правило)
+    Если ЭтоМежвидовойЗапросПравила(Правило) Тогда Возврат; КонецЕсли;
     Описание = ОписаниеСсылочногоТипаВыгрузки(Поле(Правило, "sourceType"));
     Для Каждого Стандартное Из Описание.СтандартныеРеквизиты Цикл
         Имя = Стандартное.Имя; Если QueryШапкаПравила(Правило) <> Неопределено И ЕстьПоле(QueryШапкаПравила(Правило), "resultDescription") И Не СлужебноеПолеСправочника(Имя) Тогда Продолжить; КонецЕсли; Если Не ПрименимоСтандартноеПолеВыгрузки(Описание, Имя) Тогда Продолжить; КонецЕсли;
@@ -312,14 +323,16 @@
         Если Не Найдено Тогда Поле(Правило, "fields").Добавить(Новый Структура("source,target,export,search,write", Имя, Имя, Истина, Ложь, Ложь)); КонецЕсли;
     КонецЦикла;
 КонецПроцедуры
-Функция ИдентичностьСтрокиПровайдера(Выборка, Правило, Колонки)
+Функция ИдентичностьСтрокиПровайдера(Выборка, Правило, Колонки, Правила = Неопределено)
     Если Колонки.Количество() = 0 Тогда ИмяКолонки = "UUID";
     ИначеЕсли Колонки.Количество() = 1 Тогда ИмяКолонки = Колонки[0];
     Иначе ОшибкаКонтракта("query.uuid", НСтр("ru='UUID задаётся одной служебной колонкой.'")); КонецЕсли;
     Идентификатор = КаноническийUUIDОбъекта(Выборка[ИмяКолонки]);
     // Реальная шапка проверяется и читается один раз в ДополнитьСтандартныеПоляПровайдера.
     // UUID дочернего владельца затем проверяется по уже прочитанному индексу шапок.
-    Возврат Новый Структура("type,uuid", Поле(Правило, "sourceType"), Идентификатор);
+    Узел = Новый Структура("type,uuid", Поле(Правило, "sourceType"), Идентификатор);
+    Если Правила <> Неопределено Тогда Узел = ИдентичностьНазначения(Узел, Правило, Правила); КонецЕсли;
+    Возврат Узел;
 КонецФункции
 Функция ПоляСтрокиПровайдера(Выборка, РезультатПровайдера, Набор, Правило, Задание, Шапка = Ложь)
     Карта = Поле(Набор, "columnMappings", Новый Соответствие); Ссылки = Поле(Набор, "referenceMappings", Новый Соответствие); Поля = Новый Соответствие;
@@ -333,8 +346,8 @@
             Если ЕстьПоле(Ссылки, Имя) Тогда
                 Привязка = Поле(Ссылки, Имя); ПравилоСсылки = Неопределено;
                 Для Каждого Кандидат Из Поле(Задание.rules, "objects") Цикл Если Поле(Кандидат, "ruleId") = Поле(Привязка, "ruleId") Тогда ПравилоСсылки = Кандидат; КонецЕсли; КонецЦикла;
-                Если ПравилоСсылки = Неопределено Или Поле(Поле(ПравилоСсылки, "identity"), "kind") <> "virtual" Тогда ОшибкаКонтракта("query.reference", НСтр("ru='Привязка виртуальной ссылки должна указывать на виртуальное правило.'")); КонецЕсли;
-                Узел = ИдентичностьСтрокиПровайдера(Выборка, ПравилоСсылки, МассивИзОдногоЗначения(Поле(Привязка, "column"))); Узел.Вставить("kind", "Ref");
+                Если ПравилоСсылки = Неопределено Тогда ОшибкаКонтракта("query.reference", НСтр("ru='Привязка виртуальной ссылки должна указывать на виртуальное правило.'")); КонецЕсли;
+                Узел = ИдентичностьСтрокиПровайдера(Выборка, ПравилоСсылки, МассивИзОдногоЗначения(Поле(Привязка, "column")), Задание.rules); Узел.Вставить("kind", "Ref"); ЗапомнитьЯвноеНазначение(Задание, Узел, Поле(ПравилоСсылки, "ruleId"));
                 Если Обнаруживать Тогда Задание.virtualReferences.Вставить(КлючСсылкиСопоставления(Узел), Узел); КонецЕсли;
             Иначе
                 Если РезультатПровайдера.Колонки.Найти(КолонкаИсточника) = Неопределено Тогда
@@ -343,7 +356,7 @@
                     КонецЕсли;
                     ОшибкаКонтракта("query.column." + КолонкаИсточника, НСтр("ru='В результате нет колонки передаваемого поля.'"));
                 КонецЕсли;
-                Значение = Выборка[КолонкаИсточника]; Узел = НормализоватьЗначение(Значение); Если Обнаруживать Тогда ПоставитьЗависимостьАвтовыгрузки(Задание, Значение, Узел); КонецЕсли;
+                Значение = Выборка[КолонкаИсточника]; Узел = НазначитьСсылкуПоПолю(Задание, НормализоватьЗначение(Значение), Правило, Набор, Имя, Истина); Если Обнаруживать Тогда ПоставитьЗависимостьАвтовыгрузки(Задание, Значение, Узел); КонецЕсли;
             КонецЕсли;
             Поля.Вставить(Имя, Узел);
             ПроверитьЗначениеКонтрактаПровайдера(Узел, КонтрактПоляПровайдера(Задание, Правило, Набор, Имя, Истина), Задание.rules);
@@ -354,14 +367,14 @@
             Если Не АктивнаЯвнаяСвязьНабора(Правило, Набор, Пара.Значение) Тогда Продолжить; КонецЕсли;
             Если ЕстьПоле(Ссылки, Пара.Значение) Тогда Продолжить; КонецЕсли;
             Если РезультатПровайдера.Колонки.Найти(Пара.Ключ) = Неопределено Тогда ОшибкаКонтракта("query.column." + Пара.Ключ, НСтр("ru='Колонка привязки отсутствует в результате.'")); КонецЕсли;
-            Значение = Выборка[Пара.Ключ]; Узел = НормализоватьЗначение(Значение); Если Обнаруживать Тогда ПоставитьЗависимостьАвтовыгрузки(Задание, Значение, Узел); КонецЕсли; Поля.Вставить(Пара.Значение, Узел);
+            Значение = Выборка[Пара.Ключ]; Узел = НазначитьСсылкуПоПолю(Задание, НормализоватьЗначение(Значение), Правило, Набор, Пара.Значение, Ложь); Если Обнаруживать Тогда ПоставитьЗависимостьАвтовыгрузки(Задание, Значение, Узел); КонецЕсли; Поля.Вставить(Пара.Значение, Узел);
             ПроверитьЗначениеКонтрактаПровайдера(Узел, КонтрактПоляПровайдера(Задание, Правило, Набор, Пара.Значение, Ложь), Задание.rules);
         КонецЦикла;
         Для Каждого Пара Из Ссылки Цикл
             Если Не АктивнаЯвнаяСвязьНабора(Правило, Набор, Пара.Ключ) Тогда Продолжить; КонецЕсли;
             ПравилоСсылки = ПравилоПоИдентификатору(Задание.rules, Поле(Пара.Значение, "ruleId"));
-            Если Поле(Поле(ПравилоСсылки, "identity"), "kind") <> "virtual" Тогда ОшибкаКонтракта("query.reference", НСтр("ru='Явная UUID-связь дочернего набора должна указывать на виртуальное правило.'")); КонецЕсли;
-            Узел = ИдентичностьСтрокиПровайдера(Выборка, ПравилоСсылки, МассивИзОдногоЗначения(Поле(Пара.Значение, "column"))); Узел.Вставить("kind", "Ref");
+
+            Узел = ИдентичностьСтрокиПровайдера(Выборка, ПравилоСсылки, МассивИзОдногоЗначения(Поле(Пара.Значение, "column")), Задание.rules); Узел.Вставить("kind", "Ref"); ЗапомнитьЯвноеНазначение(Задание, Узел, Поле(ПравилоСсылки, "ruleId"));
             Если Обнаруживать Тогда Задание.virtualReferences.Вставить(КлючСсылкиСопоставления(Узел), Узел); КонецЕсли;
             Поля.Вставить(Пара.Ключ, Узел); ПроверитьЗначениеКонтрактаПровайдера(Узел, КонтрактПоляПровайдера(Задание, Правило, Набор, Пара.Ключ, Ложь), Задание.rules);
         КонецЦикла;
@@ -373,7 +386,7 @@
     Выборка = РезультатПровайдера.Выбрать(); Количество = 0;
     Пока Выборка.Следующий() Цикл
         Количество = Количество + 1;
-        Идентичность = ИдентичностьСтрокиПровайдера(Выборка, Правило, Колонки); Ключ = КлючСсылкиСопоставления(Идентичность);
+        Идентичность = ИдентичностьСтрокиПровайдера(Выборка, Правило, Колонки, Задание.rules); Ключ = КлючСсылкиСопоставления(Идентичность);
         ДобавитьУникальныйКлюч(Задание.querySeen, Ключ, "query.header.duplicate"); Поля = ПоляСтрокиПровайдера(Выборка, РезультатПровайдера, Набор, Правило, Задание, Истина);
         Если Поле(Поле(Правило, "identity"), "kind") = "sourceReference" И ЕстьПоле(Поля, "Ссылка") Тогда
             ИсходнаяСсылка = Поле(Поля, "Ссылка");
@@ -391,10 +404,11 @@
 Процедура ДополнитьСтандартныеПоляПровайдера(Задание, Правило, Идентичность, Поля)
     Ссылка = МенеджерСсылочногоТипа(Поле(Идентичность, "type")).ПолучитьСсылку(Новый УникальныйИдентификатор(Поле(Идентичность, "uuid")));
     Объект = Ссылка.ПолучитьОбъект(); Если Объект = Неопределено Тогда ОшибкаКонтракта("query.changed", НСтр("ru='Исходный объект исчез при чтении стандартных полей.'")); КонецЕсли;
+    Если ЭтоМежвидовойЗапросПравила(Правило) Тогда Возврат; КонецЕсли;
     Для Каждого ПолеМетаданных Из Объект.Метаданные().СтандартныеРеквизиты Цикл
         Имя = ПолеМетаданных.Имя; Если QueryШапкаПравила(Правило) <> Неопределено И ЕстьПоле(QueryШапкаПравила(Правило), "resultDescription") И Не СлужебноеПолеСправочника(Имя) Тогда Продолжить; КонецЕсли; Если Не ПрименимоСтандартноеПолеВыгрузки(Объект.Метаданные(), Имя) Тогда Продолжить; КонецЕсли;
         Если Не ЕстьПоле(Поля, Имя) Тогда
-            Значение = Объект[Имя]; Узел = НормализоватьЗначение(Значение); Поля.Вставить(Имя, Узел); Если Поле(Правило, "selection") <> "fullDependency" Тогда ПоставитьЗависимостьАвтовыгрузки(Задание, Значение, Узел); КонецЕсли;
+            Значение = Объект[Имя]; Узел = НазначитьСсылкуПоПолю(Задание, НормализоватьЗначение(Значение), Правило, QueryШапкаПравила(Правило), Имя, Истина); Поля.Вставить(Имя, Узел); Если Поле(Правило, "selection") <> "fullDependency" Тогда ПоставитьЗависимостьАвтовыгрузки(Задание, Значение, Узел); КонецЕсли;
         КонецЕсли;
         Найдено = Ложь;
         Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл Если Поле(ПолеПравила, "source") = Имя Тогда ПолеПравила.Вставить("export", Истина); Найдено = Истина; КонецЕсли; КонецЦикла;
@@ -422,6 +436,7 @@
         КонецПопытки;
         Возврат Задание;
     КонецЕсли;
+    Если Задание.queryStage = "datasets" Тогда РазрешитьФактическиеНазначения(Задание); КонецЕсли;
     Задание.queryStage = "objects";
     АктивироватьЗависимостиЗапросов(Задание);
     Для Индекс = 1 По Задание.batchSize Цикл
@@ -794,6 +809,73 @@
     Хеш = Новый ХешированиеДанных(ХешФункция.SHA256); Хеш.Добавить(КаноническийКлюч(Значение));
     Возврат НРег(ПолучитьHexСтрокуИзДвоичныхДанных(Хеш.ХешСумма));
 КонецФункции
+Функция КаталогПарыЗагрузки(Каталог, Источник, Приемник)
+    Если ПустаяСтрока(Каталог) Тогда ОшибкаКонтракта("load.store", НСтр("ru='Укажите устойчивый рабочий каталог загрузки.'")); КонецЕсли;
+    Возврат Каталог + "/" + Источник + "-" + Приемник;
+КонецФункции
+Функция ОткрытьХранилищеЗагрузки(Каталог, Источник, Приемник)
+    Путь = КаталогПарыЗагрузки(Каталог, Источник, Приемник); СоздатьКаталог(Путь);
+    ФайлБлокировки = Новый Файл(Путь + "/load.lock");
+    Поток = Новый ФайловыйПоток(ФайлБлокировки.ПолноеИмя, ?(ФайлБлокировки.Существует(), РежимОткрытияФайла.Открыть, РежимОткрытияФайла.СоздатьНовый), ДоступКФайлу.ЧтениеИЗапись);
+    Возврат Новый Структура("directory,lock", Путь, Поток);
+КонецФункции
+Функция ПрочитатьПоследнююКартуЗагрузки(Каталог, Источник, Приемник)
+    Карта = Новый Структура("formatVersion,revision,sourceParticipantId,targetParticipantId,entries", 1, 1, Источник, Приемник, Новый Массив);
+    Поколение = 0;
+    Для Каждого ФайлКарты Из НайтиФайлы(Каталог, "map-*.json") Цикл
+        Текущая = ПрочитатьФайлКонтракта("mappings", ФайлКарты.ПолноеИмя); ПроверитьНаправление(Текущая, Источник, Приемник);
+        Если Поле(Текущая, "revision") > Поколение Тогда Карта = Текущая; Поколение = Поле(Текущая, "revision"); КонецЕсли;
+    КонецЦикла;
+    Возврат Новый Структура("mapping,generation", Карта, Поколение);
+КонецФункции
+Функция ПрочитатьЗаписьЖурнала(Каталог, Вид, Идентификатор)
+    ФайлЗаписи = Новый Файл(Каталог + "/" + Вид + "-" + Идентификатор + ".json");
+    Если Не ФайлЗаписи.Существует() Тогда Возврат Неопределено; КонецЕсли;
+    Оболочка = ЗначениеИзJSON(ПрочитатьТекстФайла(ФайлЗаписи.ПолноеИмя, ЛимитыФормата().partBytes));
+    Если Поле(Оболочка, "formatVersion") <> 1 Или Поле(Оболочка, "hash") <> ХешЗначенияЗагрузки(Поле(Оболочка, "data")) Тогда
+        ОшибкаКонтракта("load.journal", НСтр("ru='Рабочая запись журнала повреждена. Автоматический повтор запрещён.'"));
+    КонецЕсли;
+    Возврат Поле(Оболочка, "data");
+КонецФункции
+Процедура ЗаписатьЗаписьЖурнала(Каталог, Вид, Идентификатор, Данные)
+    Старое = ПрочитатьЗаписьЖурнала(Каталог, Вид, Идентификатор);
+    Если Старое <> Неопределено Тогда
+        Если Не ТочноРавныПереносимыеЗначения(Старое, Данные) Тогда ОшибкаКонтракта("load.journal", НСтр("ru='Рабочая запись уже существует с другим содержимым.'")); КонецЕсли;
+        Возврат;
+    КонецЕсли;
+    Оболочка = Новый Структура("formatVersion,hash,data", 1, ХешЗначенияЗагрузки(Данные), Данные);
+    ЗаписатьНовыйТекстФайла(Каталог + "/" + Вид + "-" + Идентификатор + ".json", JSONИзЗначения(Оболочка));
+КонецПроцедуры
+Функция СнимокОбъектаЗагрузки(Ссылка, Имена)
+    Объект = Ссылка.ПолучитьОбъект();
+    Если Объект = Неопределено Тогда Возврат Новый Структура("exists,version,fields", Ложь, Новый Структура("kind", "Undefined"), Новый Соответствие); КонецЕсли;
+    Поля = Новый Соответствие;
+    Для Каждого Имя Из Имена Цикл Поля.Вставить(Имя, НормализоватьЗначение(Объект[Имя])); КонецЦикла;
+    Возврат Новый Структура("exists,version,fields", Истина, НормализоватьЗначение(Объект.ВерсияДанных), Поля);
+КонецФункции
+Функция СсылкаНазначенияЗагрузки(Назначение)
+    Возврат МенеджерСсылочногоТипа(Поле(Назначение, "type")).ПолучитьСсылку(Новый УникальныйИдентификатор(Поле(Назначение, "uuid")));
+КонецФункции
+Функция ЗаписатьКартуЗагрузки(План, Соответствия)
+    Текущее = ПрочитатьПоследнююКартуЗагрузки(План.directory, План.source, План.target);
+    Карта = Текущее.mapping; Индекс = Новый Соответствие;
+    Для Каждого Запись Из Поле(Карта, "entries") Цикл Индекс.Вставить(КлючСсылкиСопоставления(Поле(Запись, "source")), Запись); КонецЦикла;
+    Для Каждого Запись Из Соответствия Цикл
+        Ключ = КлючСсылкиСопоставления(Поле(Запись, "source")); Старое = Индекс.Получить(Ключ);
+        Если Старое <> Неопределено И Не ТочноРавныПереносимыеЗначения(Поле(Старое, "target"), Поле(Запись, "target")) Тогда
+            РучнойUUID = Поле(План.manual, Ключ, "");
+            Если ПустаяСтрока(РучнойUUID) Или НРег(РучнойUUID) <> Поле(Поле(Запись, "target"), "uuid") Тогда
+                ОшибкаКонтракта("load.mapping", НСтр("ru='Новая цель противоречит устойчивой карте и не подтверждена ручным решением.'"));
+            КонецЕсли;
+        КонецЕсли;
+        Индекс.Вставить(Ключ, Запись);
+    КонецЦикла;
+    Карта.Вставить("entries", Новый Массив);
+    Для Каждого Пара Из Индекс Цикл Карта["entries"].Добавить(Пара.Значение); КонецЦикла;
+    Карта.Вставить("revision", Текущее.generation + 1); ПроверитьКоллизииЦелейСоответствий(Карта); ПроверитьКонтракт("mappings", Карта);
+    Путь = План.directory + "/map-" + XMLСтрока(Карта["revision"]) + ".json";
+    ЗаписатьНовыйТекстФайла(Путь, JSONИзЗначения(Карта)); Возврат Путь;
+КонецФункции
 Процедура ОбнаружитьСсылкиСтрокПровайдера(Задание, Поля)
     Для Каждого Пара Из Поля Цикл
         Узел = Пара.Значение; Вид = Поле(Узел, "kind");
@@ -806,6 +888,7 @@
 Функция АктивироватьШапкуЗависимостиЗапроса(Задание, Ключ)
     Если Не ЕстьПоле(Задание.queryDeferred, Ключ) Или ЕстьПоле(Задание.visited, Ключ) Тогда Возврат Ложь; КонецЕсли;
     ЗаписьШапки = Задание.queryHeaders.Получить(Ключ); Задание.visited.Вставить(Ключ, ЗаписьШапки.identity); Задание.queryOrder.Добавить(Ключ);
+    РазрешитьНазначенияШапки(Задание, ЗаписьШапки);
     Объект = ЗначениеИзJSON(ПрочитатьТекстФайла(ЗаписьШапки.path, Задание.partLimit)); ОбнаружитьСсылкиСтрокПровайдера(Задание, Поле(Объект, "fields"));
     Для Каждого Набор Из Поле(ЗаписьШапки.rule, "datasets") Цикл
         ИндексСтрок = Задание.queryChildren.Получить(Ключ + ":" + Поле(Набор, "name"));
@@ -819,44 +902,329 @@
     Пока Истина Цикл
         Новых = 0; Ключи = Новый Массив;
         Для Каждого Пара Из Задание.virtualReferences Цикл Ключи.Добавить(Пара.Ключ); КонецЦикла;
-        Для Каждого Ссылка Из Задание.pending Цикл Ключи.Добавить(КлючСсылкиСопоставления(НормализоватьЗначение(Ссылка))); КонецЦикла;
+        Для Каждого Ссылка Из Задание.pending Цикл Ключи.Добавить(КлючСсылкиСопоставления(УзелСсылкиОчереди(Ссылка))); КонецЦикла;
         Для Каждого Ключ Из Ключи Цикл Если АктивироватьШапкуЗависимостиЗапроса(Задание, Ключ) Тогда Новых = Новых + 1; КонецЕсли; КонецЦикла;
         Если Новых = 0 Тогда Прервать; КонецЕсли;
     КонецЦикла;
 КонецПроцедуры
+Функция ПрочитатьПланЗагрузки(Путь, Источник, Приемник) Экспорт
+    ФайлПлана = Новый Файл(Путь); Имя = ФайлПлана.Имя;
+    Если Не СтрПодобнаПоРегулярномуВыражению(Имя, "^plan-[0-9a-f-]{36}\.json$") Тогда ОшибкаКонтракта("load.plan", НСтр("ru='Укажите сохранённый план загрузки.'")); КонецЕсли;
+    Данные = ПрочитатьЗаписьЖурнала(ФайлПлана.Путь, "plan", Сред(Имя, 6, 36));
+    План = Новый Структура;
+    Для Каждого Пара Из Данные Цикл План.Вставить(Пара.Ключ, Пара.Значение); КонецЦикла;
+    Если План.source <> Источник Или План.target <> Приемник Или План.planFile <> Путь Тогда ОшибкаКонтракта("load.plan", НСтр("ru='Сохранённый план имеет другую пару или путь.'")); КонецЕсли;
+    Операции = Новый Массив;
+    Для Каждого ДанныеОперации Из План.operations Цикл
+        Операция = Новый Структура; Для Каждого Пара Из ДанныеОперации Цикл Операция.Вставить(Пара.Ключ, Пара.Значение); КонецЦикла; Операции.Добавить(Операция);
+    КонецЦикла;
+    План.operations = Операции; Возврат ПланИзJSONNext(JSONИзЗначения(План));
+КонецФункции
+Функция ИндексОперацийЗагрузки(План)
+    Индекс = Новый Соответствие;
+    Для Каждого Операция Из План.operations Цикл Индекс.Вставить(Операция.key, Операция); КонецЦикла;
+    Возврат Индекс;
+КонецФункции
+Процедура ПроверитьОснованиеПланаЗагрузки(План)
+    Основание = ПрочитатьОснованиеПакета(План.path, План.source, План.target, План.mapPath, План.rulesPath, План.signature);
+    Если Не ПустаяСтрока(План.mode) Тогда Для Каждого Правило Из Поле(Основание.rules, "objects") Цикл Правило.Вставить("writeMode", План.mode); КонецЦикла; КонецЕсли;
+    Если Не ТочноРавныПереносимыеЗначения(Основание.rules, План.rules) Или СнимокМетаданныхЗагрузки(План.rules) <> План.schemaHash Тогда
+        ОшибкаКонтракта("load.changed", НСтр("ru='Правила или метаданные изменились после подготовки плана.'"));
+    КонецЕсли;
+    Источники = Новый Соответствие;
+    Для Каждого Запись Из Основание.rows Цикл Источники.Вставить(КлючСсылкиСопоставления(Запись.identity), Запись); КонецЦикла;
+    Для Каждого Запись Из Основание.constants Цикл Источники.Вставить("constant:" + Поле(Запись.rule, "ruleId"), Запись); КонецЦикла;
+    ПроверитьНезависимыеОперацииNext(План, Основание);
+    Разрешенные = НазначенияПланаЗагрузки(План);
+    Для Каждого Операция Из План.operations Цикл
+        Если Поле(Операция, "kind", "") = "independent" Тогда Продолжить; КонецЕсли;
+        Если СтрРазделить("skip,blocked,noop,create,update", ",").Найти(Операция.action) = Неопределено Тогда ОшибкаКонтракта("load.plan", НСтр("ru='Неизвестное действие плана.'")); КонецЕсли;
+        Если Операция.action <> "create" И Операция.action <> "update" Тогда Продолжить; КонецЕсли;
+        Источник = Источники.Получить(Операция.key);
+        Если Источник = Неопределено Или Не ТочноРавныПереносимыеЗначения(Источник.fields, Операция.sourceFields)
+            Или Не ТочноРавныПереносимыеЗначения(Источник.rule, Операция.rule) Тогда ОшибкаКонтракта("load.plan", НСтр("ru='Состав операции не соответствует исходному пакету и правилам.'")); КонецЕсли;
+        ПроверитьНаборыОперацииNext(Операция, Источник, План);
+        Если Поле(Операция.target, "type") <> Поле(Источник.rule, "targetType") Тогда ОшибкаКонтракта("load.plan", НСтр("ru='Целевой тип операции изменён.'")); КонецЕсли;
+        Режим = Поле(Операция.rule, "writeMode");
+        Если (Операция.action = "create" И СтрРазделить("createOrUpdate,createOnly", ",").Найти(Режим) = Неопределено)
+            Или (Операция.action = "update" И СтрРазделить("createOrUpdate,updateOnly,fillEmpty", ",").Найти(Режим) = Неопределено) Тогда ОшибкаКонтракта("load.plan", НСтр("ru='Действие не разрешено режимом правила.'")); КонецЕсли;
+        После = ПоляНазначенияЗагрузки(Операция.sourceFields, Операция.rule, План.rules, Разрешенные, Операция.before, Операция.action = "create");
+        Если Не ТочноРавныПереносимыеЗначения(После, Операция.after) Тогда ОшибкаКонтракта("load.plan", НСтр("ru='Значения операции не соответствуют подтверждаемому правилу.'")); КонецЕсли;
+    КонецЦикла;
+КонецПроцедуры
+Функция СовпадаетСнимокЗагрузки(Операция, Снимок)
+    Возврат ТочноРавныПереносимыеЗначения(СнимокОперацииЗагрузки(Операция), Снимок);
+КонецФункции
+Функция ПроверитьВосстановлениеЕдиницы(План, Единица, Идентификатор, Индекс)
+    Намерение = ПрочитатьЗаписьЖурнала(План.directory, "intent", Идентификатор);
+    Если Намерение = Неопределено Тогда Возврат "new"; КонецЕсли;
+    Если Поле(Намерение, "planId") <> План.planId Тогда ОшибкаКонтракта("load.intent", НСтр("ru='Намерение относится к другому плану.'")); КонецЕсли;
+    Завершение = ПрочитатьЗаписьЖурнала(План.directory, "done", Идентификатор);
+    Подготовленные = Новый Массив;
+    Если Завершение <> Неопределено Тогда Подготовленные.Добавить(Завершение);
+    Иначе
+        Для Каждого ФайлПодготовки Из НайтиФайлы(План.directory, "prepared-" + Идентификатор + "-*.json") Цикл
+            Подготовленные.Добавить(ПрочитатьЗаписьЖурнала(План.directory, "prepared", Сред(ФайлПодготовки.Имя, 10, СтрДлина(ФайлПодготовки.Имя) - 14)));
+        КонецЦикла;
+    КонецЕсли;
+    Для Каждого Подготовленное Из Подготовленные Цикл
+        Совпадает = Истина; Доказуемо = Истина;
+        Для Каждого Запись Из Поле(Подготовленное, "snapshots") Цикл
+            Операция = Индекс.Получить(Поле(Запись, "key")); Снимок = Поле(Запись, "snapshot");
+            Текущий = СнимокОперацииЗагрузки(Операция);
+            Если Операция.action = "create" И Завершение = Неопределено Тогда
+                Если Не Текущий.exists Или Не ТочноРавныПереносимыеЗначения(Текущий.fields, Поле(Снимок, "fields")) Тогда Совпадает = Ложь; КонецЕсли;
+            ИначеЕсли Не ТочноРавныПереносимыеЗначения(Текущий, Снимок) Тогда Совпадает = Ложь; КонецЕсли;
+            Если Завершение = Неопределено И Операция.action = "update" И ТочноРавныПереносимыеЗначения(Поле(Операция.before, "version"), Поле(Снимок, "version")) Тогда Доказуемо = Ложь; КонецЕсли;
+        КонецЦикла;
+        Если Совпадает И Доказуемо Тогда
+            Если Завершение = Неопределено Тогда
+                Актуальные = Новый Массив;
+                Для Каждого Ключ Из Единица Цикл Операция = Индекс.Получить(Ключ); Актуальные.Добавить(Новый Структура("key,snapshot", Ключ, СнимокОперацииЗагрузки(Операция))); КонецЦикла;
+                ЗаписатьЗаписьЖурнала(План.directory, "done", Идентификатор, Новый Структура("snapshots", Актуальные));
+            КонецЕсли;
+            Возврат "committed";
+        КонецЕсли;
+        Если Завершение <> Неопределено Тогда ОшибкаКонтракта("load.changed", НСтр("ru='Ранее записанная цель изменилась или исчезла. Повтор по старому результату запрещён.'")); КонецЕсли;
+    КонецЦикла;
+    Для Каждого Ключ Из Единица Цикл
+        Операция = Индекс.Получить(Ключ);
+        Если Не СовпадаетСнимокЗагрузки(Операция, Операция.before) Тогда ОшибкаКонтракта("load.ambiguous", НСтр("ru='Исход транзакции неоднозначен. Автоматический повтор заблокирован.'")); КонецЕсли;
+    КонецЦикла;
+    Возврат "retry";
+КонецФункции
+Функция ЗначениеНазначенияЗаписи(Узел, Правила)
+    Если Поле(Узел, "kind") = "Ref" Тогда Возврат СсылкаНазначенияЗагрузки(Узел); КонецЕсли;
+    // after содержит уже целевые типы и имена Enum; повторное применение карты источника не требуется.
+    ПустыеПравила = Новый Структура("objects", Новый Массив);
+    Возврат РазрешитьЗначениеПакета(Узел, Новый Соответствие, ПустыеПравила).value;
+КонецФункции
+Процедура ПроверитьСвязиЕдиницыЗагрузки(План, Единица, Индекс)
+    Для Каждого Связь Из План.bindings Цикл
+        Ключ = КлючСсылкиСопоставления(Поле(Связь, "source"));
+        Если Единица.Найти(Ключ) <> Неопределено Тогда Продолжить; КонецЕсли;
+        Нужна = Ложь;
+        Для Каждого КлючОперации Из Единица Цикл Если Индекс.Получить(КлючОперации).dependencies.Найти(Ключ) <> Неопределено Тогда Нужна = Истина; КонецЕсли; КонецЦикла;
+        Если Не Нужна Тогда Продолжить; КонецЕсли;
+        Ожидаемое = Поле(Связь, "before");
+        Для Номер = 0 По План.units.Количество() - 1 Цикл
+            Если План.units[Номер].Найти(Ключ) = Неопределено Тогда Продолжить; КонецЕсли;
+            ЗаписьРезультата = ПрочитатьЗаписьЖурнала(План.directory, "done", План.planId + "-" + XMLСтрока(Номер));
+            Если ЗаписьРезультата <> Неопределено Тогда
+                Для Каждого Запись Из Поле(ЗаписьРезультата, "snapshots") Цикл Если Поле(Запись, "key") = Ключ Тогда Ожидаемое = Поле(Запись, "snapshot"); КонецЕсли; КонецЦикла;
+            КонецЕсли;
+        КонецЦикла;
+        Если Ожидаемое = Неопределено Или Не ТочноРавныПереносимыеЗначения(СнимокОбъектаЗагрузки(СсылкаНазначенияЗагрузки(Поле(Связь, "target")), Поле(Связь, "names")), Ожидаемое) Тогда
+            ОшибкаКонтракта("load.dependency.changed", НСтр("ru='Целевая зависимость изменилась или не существует. Нужен новый анализ.'"));
+        КонецЕсли;
+    КонецЦикла;
+КонецПроцедуры
+Функция СохранитьЕдиницуЗагрузки(План, Единица, Идентификатор, Индекс, ПробнаяОшибка = "")
+    Намерение = Новый Структура("planId,planFile,keys", План.planId, План.planFile, Единица);
+    ЗаписатьЗаписьЖурнала(План.directory, "intent", Идентификатор, Намерение);
+    НачатьТранзакцию();
+    Попытка
+        // Записываемые типы блокируются исключительным образом, зависимости — разделяемым.
+        Блокировка = Новый БлокировкаДанных; Типы = Новый Соответствие;
+        Для Каждого Связь Из План.bindings Цикл
+            Имя = Поле(Поле(Связь, "target"), "type"); ОписаниеСсылочногоТипаВыгрузки(Имя); Типы.Вставить(Имя, Ложь);
+        КонецЦикла;
+        Для Каждого Ключ Из Единица Цикл
+            Типы.Вставить(Поле(Индекс.Получить(Ключ).target, "type"), Истина);
+            Для Каждого Набор Из Поле(Индекс.Получить(Ключ), "sets", Новый Массив) Цикл Если Поле(Набор, "role") = "registerSet" Тогда Типы.Вставить(Поле(Набор, "name"), Истина); КонецЕсли; КонецЦикла;
+        КонецЦикла;
+        Сортировка = Новый ТаблицаЗначений; Сортировка.Колонки.Добавить("Имя", Новый ОписаниеТипов("Строка")); Сортировка.Колонки.Добавить("Запись", Новый ОписаниеТипов("Булево"));
+        Для Каждого ПараТипа Из Типы Цикл СтрокаТипа = Сортировка.Добавить(); СтрокаТипа.Имя = ПараТипа.Ключ; СтрокаТипа.Запись = ПараТипа.Значение; КонецЦикла; Сортировка.Сортировать("Имя");
+        Для Каждого СтрокаТипа Из Сортировка Цикл Блокировка.Добавить(СтрокаТипа.Имя).Режим = ?(СтрокаТипа.Запись, РежимБлокировкиДанных.Исключительный, РежимБлокировкиДанных.Разделяемый); КонецЦикла;
+        Блокировка.Заблокировать();
+        ПроверитьСвязиЕдиницыЗагрузки(План, Единица, Индекс);
+        Для Каждого Ключ Из Единица Цикл
+            Операция = Индекс.Получить(Ключ);
+            Если Не СовпадаетСнимокЗагрузки(Операция, Операция.before) Тогда ОшибкаКонтракта("load.changed", НСтр("ru='Цель изменилась после подготовки плана.'")); КонецЕсли;
+            Если ЕстьПоле(Операция.after, "Код") Тогда
+                ИменаКода = Новый Массив; ИменаКода.Добавить("Код"); ЗначенияКода = Новый Массив; ЗначенияКода.Добавить(ЗначениеНазначенияЗаписи(Поле(Операция.after, "Код"), План.rules));
+                Для Каждого Существующая Из КандидатыПоТочномуКлючу(ОписаниеСсылочногоТипаВыгрузки(Поле(Операция.target, "type")), ИменаКода, ЗначенияКода) Цикл
+                    Если Существующая <> СсылкаНазначенияЗагрузки(Операция.target) Тогда ОшибкаКонтракта("load.code", НСтр("ru='Переданный код занят другой целью.'")); КонецЕсли;
+                КонецЦикла;
+                Для Каждого ДругойКлюч Из Единица Цикл
+                    Другая = Индекс.Получить(ДругойКлюч);
+                    Если ДругойКлюч <> Ключ И Поле(Другая.target, "type") = Поле(Операция.target, "type") И ЕстьПоле(Другая.after, "Код")
+                        И ТочноРавныПереносимыеЗначения(Поле(Другая.after, "Код"), Поле(Операция.after, "Код")) Тогда ОшибкаКонтракта("load.code", НСтр("ru='В одной единице запланированы одинаковые коды разных целей.'")); КонецЕсли;
+                КонецЦикла;
+            КонецЕсли;
+            Если Операция.action = "create" Или Операция.matchMethod = "businessKey" Или Операция.matchMethod = "uuid" Тогда
+                Тест = НоваяСтрокаПакетногоСопоставления(Операция.source, Операция.sourceFields, "object", Операция.rule);
+                ПодготовитьКлючиСтрокиПакета(Тест, НазначенияПланаЗагрузки(План), План.rules);
+                Для НомерКлюча = 0 По Тест.keyRequests.Количество() - 1 Цикл
+                    Если Не Тест.keyRequests[НомерКлюча].usable Тогда Продолжить; КонецЕсли;
+                    Массив = Новый Массив; Массив.Добавить(Тест);
+                    НайтиПорциюКлючейПакета(Массив, НомерКлюча, ОписаниеСсылочногоТипаВыгрузки(Поле(Операция.target, "type")), Новый Структура("queries,keyBatches", 0, 0));
+                    Если Операция.action = "create" И Тест.keyRequests[НомерКлюча].candidates.Количество() > 0 Тогда ОшибкаКонтракта("load.race", НСтр("ru='После анализа появился кандидат. Создание отменено, пересчитайте план.'")); КонецЕсли;
+                    Для Каждого Кандидат Из Тест.keyRequests[НомерКлюча].candidates Цикл
+                        Если Кандидат <> СсылкаНазначенияЗагрузки(Операция.target) Тогда ОшибкаКонтракта("load.race", НСтр("ru='Состав кандидатов изменился после анализа.'")); КонецЕсли;
+                    КонецЦикла;
+                КонецЦикла;
+            КонецЕсли;
+        КонецЦикла;
+        Записано = 0;
+        Для Каждого Ключ Из Единица Цикл
+            Операция = Индекс.Получить(Ключ);
+            Если Поле(Операция, "kind", "") = "independent" Тогда
+                ЗаписатьНезависимуюЗаписьNext(Операция, План); Записано = Записано + 1;
+                Если ПробнаяОшибка = "during" Тогда ВызватьИсключение НСтр("ru='Синтетический сбой независимой записи.'"); КонецЕсли;
+                Продолжить;
+            КонецЕсли;
+            Если Поле(Операция, "kind", "catalog") = "constant" Тогда
+                ОписаниеКонстанты = ОписаниеКонстантыОбмена(Поле(Операция.target, "type"));
+                НовоеЗначение = ЗначениеНазначенияЗаписи(Поле(Операция.after, "Значение"), План.rules);
+                Если ОписаниеКонстанты.ПроверкаЗаполнения = ПроверкаЗаполнения.ВыдаватьОшибку И Не ЗначениеЗаполнено(НовоеЗначение) Тогда ОшибкаКонтракта("constant.required", НСтр("ru='Не заполнено обязательное значение константы.'")); КонецЕсли;
+                Константы[ОписаниеКонстанты.Имя].Установить(НовоеЗначение); Записано = Записано + 1;
+                Если ПробнаяОшибка = "during" Тогда ВызватьИсключение НСтр("ru='Синтетический сбой внутри единицы'"); КонецЕсли;
+                Продолжить;
+            КонецЕсли;
+            Ссылка = СсылкаНазначенияЗагрузки(Операция.target);
+            Если Операция.action = "create" Тогда
+                Менеджер = МенеджерСсылочногоТипа(Поле(Операция.target, "type"));
+                Объект = НовыйОбъектЗаписиNext(Менеджер, Операция); Объект.УстановитьСсылкуНового(Ссылка);
+                Если Лев(Поле(Операция.target, "type"), 11) = "Справочник." И ПолитикаКодаЗагрузки(Операция.rule) = "generate" И Объект.Метаданные().ДлинаКода > 0 Тогда Объект.УстановитьНовыйКод(); КонецЕсли;
+            Иначе Объект = Ссылка.ПолучитьОбъект(); КонецЕсли;
+            Для Каждого Пара Из Операция.after Цикл Объект[Пара.Ключ] = ЗначениеНазначенияЗаписи(Пара.Значение, План.rules); КонецЦикла;
+            Объект.ОбменДанными.Загрузка = Поле(Операция.rule, "useExchangeLoading", Ложь);
+            Если Не Объект.ПроверитьЗаполнение() Тогда ОшибкаКонтракта("load.required", НСтр("ru='Проверка заполнения объекта не пройдена.'")); КонецЕсли;
+            ЗаписатьОбъектИНаборыNext(Объект, Операция, План); Записано = Записано + 1;
+            Если ПробнаяОшибка = "during" И Записано = 1 Тогда ВызватьИсключение НСтр("ru='Синтетический сбой внутри единицы'"); КонецЕсли;
+        КонецЦикла;
+        Снимки = Новый Массив;
+        Для Каждого Ключ Из Единица Цикл
+            Операция = Индекс.Получить(Ключ); Снимок = СнимокОперацииЗагрузки(Операция);
+            Если Не Снимок.exists Тогда ОшибкаКонтракта("load.verify", НСтр("ru='Записанный объект не существует.'")); КонецЕсли;
+            ПроверитьЗаписанныеНаборыNext(Операция, Снимок);
+            Для Каждого Пара Из Операция.after Цикл Если Не ТочноРавныПереносимыеЗначения(Пара.Значение, Поле(Снимок.fields, Пара.Ключ)) Тогда ОшибкаКонтракта("load.verify", НСтр("ru='Прикладная запись изменила ожидаемое значение. Единица отменена.'")); КонецЕсли; КонецЦикла;
+            Снимки.Добавить(Новый Структура("key,snapshot", Ключ, Снимок));
+        КонецЦикла;
+        Подготовленное = Новый Структура("snapshots", Снимки); ЗаписатьЗаписьЖурнала(План.directory, "prepared", Идентификатор + "-" + ХешЗначенияЗагрузки(Подготовленное), Подготовленное);
+        Если ПробнаяОшибка = "beforeCommit" Тогда ВызватьИсключение НСтр("ru='Синтетический сбой до commit'"); КонецЕсли;
+        ЗафиксироватьТранзакцию();
+    Исключение
+        ТекстОшибки = ОписаниеОшибки(); ОтменитьТранзакцию();
+        ЗаписатьЗаписьЖурнала(План.directory, "rollback", Идентификатор, Новый Структура("planId", План.planId)); ВызватьИсключение ТекстОшибки;
+    КонецПопытки;
+    Если ПробнаяОшибка = "afterCommit" Тогда ВызватьИсключение НСтр("ru='Синтетический сбой после commit до журнала результата'"); КонецЕсли;
+    Снимки = Новый Массив;
+    Для Каждого Ключ Из Единица Цикл Операция = Индекс.Получить(Ключ); Снимки.Добавить(Новый Структура("key,snapshot", Ключ, СнимокОперацииЗагрузки(Операция))); КонецЦикла;
+    ЗаписатьЗаписьЖурнала(План.directory, "done", Идентификатор, Новый Структура("snapshots", Снимки));
+    Возврат "committed";
+КонецФункции
+Функция ВыполнитьПланЗагрузки(План, Подтверждение, НовыйФайлКарты, ПродолжатьНезависимые = Ложь, ПробнаяОшибка = "") Экспорт
+    Если Подтверждение <> План.planId Тогда ОшибкаКонтракта("load.confirm", НСтр("ru='Нужно подтвердить конкретный подготовленный план.'")); КонецЕсли;
+    Если Не ПустаяСтрока(ПробнаяОшибка) И Не РазрешенСинтетическийСбойЗагрузкиNext() Тогда ОшибкаКонтракта("load.test", НСтр("ru='Имитация сбоя разрешена только в собственной лаборатории.'")); КонецЕсли;
+    Выходной = Новый Файл(НовыйФайлКарты); Если Выходной.Существует() Или ПустаяСтрока(НовыйФайлКарты) Тогда ОшибкаКонтракта("load.map", НСтр("ru='Укажите новый файл итоговой карты.'")); КонецЕсли;
+    КаталогПлана = Новый Файл(План.directory);
+    Хранилище = ОткрытьХранилищеЗагрузки(КаталогПлана.Путь, План.source, План.target);
+    Попытка
+        ПроверитьОснованиеПланаЗагрузки(План); Индекс = ИндексОперацийЗагрузки(План); Состояния = Новый Соответствие;
+        Для Каждого Операция Из План.operations Цикл Состояния.Вставить(Операция.key, ?(Операция.action = "blocked", "failed", ?(Операция.action = "noop" Или Операция.action = "skip", "ready", "pending"))); КонецЦикла;
+        Отчет = ТаблицаТекстаПредпросмотра("Единица,Статус,Причина"); ПоследняяКарта = "";
+        Для Номер = 0 По План.units.Количество() - 1 Цикл
+            Единица = План.units[Номер]; ID = План.planId + "-" + XMLСтрока(Номер); СтрокаОтчета = Отчет.Добавить(); СтрокаОтчета.Единица = ID;
+            Попытка
+                Для Каждого Ключ Из Единица Цикл
+                    Для Каждого Зависимость Из Индекс.Получить(Ключ).dependencies Цикл
+                        Если Единица.Найти(Зависимость) = Неопределено И Состояния.Получить(Зависимость) <> "ready" Тогда ОшибкаКонтракта("load.dependency", НСтр("ru='Зависимая единица не завершена успешно.'")); КонецЕсли;
+                    КонецЦикла;
+                КонецЦикла;
+                Состояние = ПроверитьВосстановлениеЕдиницы(План, Единица, ID, Индекс);
+                Если Состояние <> "committed" Тогда СохранитьЕдиницуЗагрузки(План, Единица, ID, Индекс, ?(Номер = 0, ПробнаяОшибка, "")); КонецЕсли;
+                Соответствия = Новый Массив;
+                Для Каждого Ключ Из Единица Цикл
+                    Операция = Индекс.Получить(Ключ); Состояния.Вставить(Ключ, "ready");
+                    Если СтрРазделить("constant,independent", ",").Найти(Поле(Операция, "kind", "catalog")) <> Неопределено Тогда Продолжить; КонецЕсли;
+                    Соответствия.Добавить(Новый Структура("source,target,method,lastPackageId", Операция.source, Операция.target, ?(Операция.action = "create", "created", Операция.matchMethod), План.packageId));
+                КонецЦикла;
+                ПоследняяКарта = ЗаписатьКартуЗагрузки(План, Соответствия); СтрокаОтчета.Статус = ?(Состояние = "committed", НСтр("ru='Восстановлено / уже выполнено'"), НСтр("ru='Записано'"));
+            Исключение
+                СтрокаОтчета.Статус = НСтр("ru='Ошибка'"); СтрокаОтчета.Причина = ОписаниеОшибки();
+                Для Каждого Ключ Из Единица Цикл Состояния.Вставить(Ключ, "failed"); КонецЦикла;
+                Если Не ПродолжатьНезависимые Тогда Прервать; КонецЕсли;
+            КонецПопытки;
+        КонецЦикла;
+        Найденные = Новый Массив;
+        Для Каждого Связь Из План.bindings Цикл
+            Если Поле(Связь, "created") Тогда Продолжить; КонецЕсли;
+            Операция = Индекс.Получить(КлючСсылкиСопоставления(Поле(Связь, "source")));
+            Если Операция.action <> "skip" И Операция.action <> "noop" Тогда Продолжить; КонецЕсли;
+            Если Не ТочноРавныПереносимыеЗначения(СнимокОбъектаЗагрузки(СсылкаНазначенияЗагрузки(Поле(Связь, "target")), Поле(Связь, "names")), Поле(Связь, "before")) Тогда
+                СтрокаОтчета = Отчет.Добавить(); СтрокаОтчета.Статус = НСтр("ru='Ошибка'"); СтрокаОтчета.Причина = НСтр("ru='Неизменяемая цель сопоставления изменилась после анализа.'"); Продолжить;
+            КонецЕсли;
+            Найденные.Добавить(Новый Структура("source,target,method,lastPackageId", Поле(Связь, "source"), Поле(Связь, "target"), Операция.matchMethod, План.packageId));
+        КонецЦикла;
+        Если Найденные.Количество() > 0 Тогда ПоследняяКарта = ЗаписатьКартуЗагрузки(План, Найденные); КонецЕсли;
+        Если План.units.Количество() = 0 Тогда Отчет.Добавить().Статус = НСтр("ru='Нет изменяющих операций'"); КонецЕсли;
+        Если Не ПустаяСтрока(ПоследняяКарта) Тогда СкопироватьОграниченныйФайл(ПоследняяКарта, НовыйФайлКарты, ЛимитыФормата().jsonBytes); КонецЕсли;
+        Хранилище.lock.Закрыть(); Возврат Новый Структура("results,mappingPath", Отчет, ?(ПустаяСтрока(ПоследняяКарта), "", НовыйФайлКарты));
+    Исключение Хранилище.lock.Закрыть(); ВызватьИсключение; КонецПопытки;
+КонецФункции
 Функция МенеджерСсылочногоТипа(Имя)
     Описание = ОписаниеСсылочногоТипаВыгрузки(Имя);
     Вид = СтрРазделить(Имя, ".")[0];
     Если Вид = "Справочник" Тогда Возврат Справочники[Описание.Имя];
     ИначеЕсли Вид = "Документ" Тогда Возврат Документы[Описание.Имя];
+    ИначеЕсли Вид = "ПланВидовРасчета" Тогда Возврат ПланыВидовРасчета[Описание.Имя];
     ИначеЕсли Вид = "ПланВидовХарактеристик" Тогда Возврат ПланыВидовХарактеристик[Описание.Имя];
     Иначе Возврат ПланыСчетов[Описание.Имя]; КонецЕсли;
 КонецФункции
 Функция ТипПриемникаПоКарте(Имя, Правила)
-    Результат = Имя; Явно = Ложь;
+    Назначения = ТипыНазначенияИсточника(Имя, Правила);
+    Если Назначения.Количество() <> 1 Тогда ОшибкаКонтракта("schema.mapping.ambiguous", НСтр("ru='Тип имеет несколько назначений. Требуется контекст целевого поля или явное правило.'")); КонецЕсли;
+    Возврат Назначения[0];
+КонецФункции
+Функция ТипыНазначенияИсточника(Имя, Правила)
+    Результат = Новый Массив;
+    Для Каждого Правило Из Поле(Правила, "objects") Цикл
+        Если Поле(Правило, "sourceType", "") = Имя И Результат.Найти(Поле(Правило, "targetType")) = Неопределено Тогда Результат.Добавить(Поле(Правило, "targetType")); КонецЕсли;
+    КонецЦикла;
+    Если Результат.Количество() > 0 Тогда Возврат Результат; КонецЕсли;
     Для Каждого Запись Из Поле(Правила, "metadataMappings", Новый Массив) Цикл
-        Если Поле(Запись, "source") = Имя Тогда
-            Если Явно И Результат <> Поле(Запись, "target") Тогда ОшибкаКонтракта("schema.mapping", НСтр("ru='Противоречащие соответствия типа.'")); КонецЕсли;
-            Результат = Поле(Запись, "target"); Явно = Истина;
-        КонецЕсли;
+        Если Поле(Запись, "source") = Имя И Результат.Найти(Поле(Запись, "target")) = Неопределено Тогда Результат.Добавить(Поле(Запись, "target")); КонецЕсли;
     КонецЦикла;
     Для Каждого Правило Из Поле(Правила, "objects") Цикл
-        Если Поле(Правило, "sourceType", "") = Имя Тогда
-            Если Явно И Результат <> Поле(Правило, "targetType") Тогда ОшибкаКонтракта("schema.mapping", НСтр("ru='Карта типа противоречит целевому типу правила.'")); КонецЕсли;
-            Результат = Поле(Правило, "targetType"); Явно = Истина;
-        КонецЕсли;
+        Если Поле(Правило, "sourceType", "") = Имя И Результат.Найти(Поле(Правило, "targetType")) = Неопределено Тогда Результат.Добавить(Поле(Правило, "targetType")); КонецЕсли;
     КонецЦикла;
-    Если СтрНайти(Имя, ".") > 0 И СтрРазделить(Имя, ".")[0] <> СтрРазделить(Результат, ".")[0] Тогда
-        ОшибкаКонтракта("schema.kind", НСтр("ru='Соответствие меняет вид объекта метаданных.'"));
-    КонецЕсли;
+    Если Результат.Количество() = 0 Тогда Результат.Добавить(Имя); КонецЕсли;
     Возврат Результат;
 КонецФункции
 Функция ПеренестиОписаниеТиповПакета(Описание, Правила)
     Результат = ЗначениеИзJSON(JSONИзЗначения(Описание));
     Типы = Новый Массив;
-    Для Каждого Имя Из Поле(Описание, "types") Цикл Типы.Добавить(ТипПриемникаПоКарте(Имя, Правила)); КонецЦикла;
+    Для Каждого Имя Из Поле(Описание, "types") Цикл
+        Для Каждого Назначение Из ТипыНазначенияИсточника(Имя, Правила) Цикл Если Типы.Найти(Назначение) = Неопределено Тогда Типы.Добавить(Назначение); КонецЕсли; КонецЦикла;
+    КонецЦикла;
     Результат.Вставить("types", Типы);
     Возврат Результат;
+КонецФункции
+Функция ПеренестиОписаниеТиповДляЦели(Описание, Цель, Правила, ЯвноеПравило = "") Экспорт
+    Результат = КопияДокументаПроекта(Описание); Типы = Новый Массив;
+    Если Не ПустаяСтрока(ЯвноеПравило) Тогда
+        Выбранное = ПравилоПоИдентификатору(Правила, ЯвноеПравило);
+        Если Поле(Описание, "types").Найти(Поле(Выбранное, "sourceType")) = Неопределено Или Поле(Цель, "types").Найти(Поле(Выбранное, "targetType")) = Неопределено Тогда ОшибкаКонтракта("reference.rule.type", НСтр("ru='Явное правило разрешения ссылки несовместимо с типом источника или целевого поля.'")); КонецЕсли;
+    КонецЕсли;
+    Для Каждого Имя Из Поле(Описание, "types") Цикл
+        Варианты = ТипыНазначенияИсточника(Имя, Правила);
+        Если Не ПустаяСтрока(ЯвноеПравило) И СтрНайти(Имя, ".") > 0 И Лев(Имя, 11) <> "SystemEnum." И Лев(Имя, 13) <> "Перечисление." Тогда
+            Правило = ПравилоПоИдентификатору(Правила, ЯвноеПравило);
+            // Составной тип описывает возможные варианты, а не фактическую ссылку.
+            // Иной фактический тип отвергается при назначении, без выбора другого правила.
+            Если Поле(Правило, "sourceType") <> Имя Тогда Продолжить; КонецЕсли;
+            Варианты = МассивИзОдногоЗначения(Поле(Правило, "targetType"));
+        КонецЕсли;
+        Добавлено = Ложь;
+        Для Каждого Вариант Из Варианты Цикл
+            Если Поле(Цель, "types").Найти(Вариант) = Неопределено Тогда Продолжить; КонецЕсли;
+            Если Типы.Найти(Вариант) = Неопределено Тогда Типы.Добавить(Вариант); КонецЕсли; Добавлено = Истина;
+        КонецЦикла;
+        Если Не Добавлено Тогда Типы.Добавить(Имя); КонецЕсли;
+    КонецЦикла;
+    Результат.Вставить("types", Типы); Возврат Результат;
 КонецФункции
 Функция ИмяТипаПлатформыПакета(Имя)
     Имена = Новый Соответствие;
@@ -876,7 +1244,7 @@
     Вид = Поле(Узел, "kind");
     Если Вид = "Ref" Тогда Возврат РазрешитьЗначениеПредпросмотра(Узел, Разрешенные); КонецЕсли;
     Если Вид = "EmptyRef" Или Вид = "Enum" Тогда
-        Имя = ТипПриемникаПоКарте(Поле(Узел, "type"), Правила);
+        Имя = ?(ЕстьПоле(Узел, "destinationType"), Поле(Узел, "destinationType"), ТипПриемникаПоКарте(Поле(Узел, "type"), Правила));
         ЗначениеПеречисления = Поле(Узел, "name", "");
         ИсходноеЗначение = ЗначениеПеречисления;
         Если Вид = "Enum" Тогда
@@ -946,7 +1314,7 @@
         ОшибкаКонтракта("value", НСтр("ru='Тип значения не поддерживается.'"));
     КонецЕсли;
     ЧастиИмени = СтрРазделить(ОписаниеМетаданных.ПолноеИмя(), ".");
-    ВидыСсылок = СтрРазделить("Справочник,Документ,ПланВидовХарактеристик,ПланСчетов,Перечисление", ",");
+    ВидыСсылок = СтрРазделить("Справочник,Документ,ПланВидовХарактеристик,ПланСчетов,ПланВидовРасчета,Перечисление", ",");
     Если ВидыСсылок.Найти(ЧастиИмени[0]) = Неопределено Тогда
         ОшибкаКонтракта("value", НСтр("ru='Вид объекта не поддерживается.'"));
     КонецЕсли;
@@ -1025,7 +1393,7 @@
             ОшибкаКонтракта("value.Date", НСтр("ru='Недопустимое календарное значение.'"));
         КонецЕсли;
     ИначеЕсли Вид = "Ref" Или Вид = "EmptyRef" Тогда
-        Если Не СтрПодобнаПоРегулярномуВыражению(Поле(Узел, "type"), "^(Справочник|Документ|ПланВидовХарактеристик|ПланСчетов|Перечисление)\.[^.]+$") Тогда
+        Если Не СтрПодобнаПоРегулярномуВыражению(Поле(Узел, "type"), "^(Справочник|Документ|ПланВидовХарактеристик|ПланСчетов|ПланВидовРасчета|Перечисление)\.[^.]+$") Тогда
             ОшибкаКонтракта("value.Ref", НСтр("ru='Неподдерживаемый вид ссылочной зависимости.'"));
         КонецЕсли;
         Если Вид = "Ref" И Поле(Узел, "uuid", "") = "00000000-0000-0000-0000-000000000000" Тогда
@@ -1170,6 +1538,7 @@
         ИначеЕсли Вид = "Enum" Или Вид = "SystemEnum" Тогда
             Запись.ЗаписатьАтрибут("name", Поле(Узел, "name"));
         КонецЕсли;
+        Если ЕстьПоле(Узел, "destinationType") Тогда Запись.ЗаписатьАтрибут("destinationType", Поле(Узел, "destinationType")); КонецЕсли;
     ИначеЕсли Вид = "Type" Тогда
         Запись.ЗаписатьАтрибут("name", Поле(Узел, "name"));
     ИначеЕсли Вид = "TypeDescription" Тогда
@@ -1198,7 +1567,7 @@
             Результат.Вставить("value", Узел.text);
         КонецЕсли;
     ИначеЕсли Вид = "Ref" Или Вид = "EmptyRef" Или Вид = "Enum" Или Вид = "SystemEnum" Или Вид = "Type" Тогда
-        ПроверитьФормуXMLУзла(Узел, "type,uuid,name,predefinedName");
+        ПроверитьФормуXMLУзла(Узел, "type,uuid,name,predefinedName,destinationType");
         Для Каждого Пара Из Узел.attributes Цикл
             Результат.Вставить(Пара.Ключ, Пара.Значение);
         КонецЦикла;
@@ -1266,8 +1635,12 @@
     КонецЕсли;
 КонецПроцедуры
 Процедура ДобавитьКонстантуАвтовыгрузки(Задание, Правило)
+    УчестьНазначениеКонстанты(Задание, Правило);
     Имя = Поле(Правило, "sourceType"); Описание = ОписаниеКонстантыОбмена(Имя);
     Значение = Константы[Описание.Имя].Получить(); Узел = НормализоватьЗначение(Значение);
+    Узел = НазначитьСсылкуПоПолю(Задание, Узел, Правило, Поле(Правило, "datasets")[0], "Значение", Истина);
+    ПоляНазначения = Новый Структура("Значение", Узел);
+    ИзмененыНазначения = РазрешитьПоляНазначений(Задание, ПоляНазначения); Узел = ПоляНазначения.Значение;
     ПоставитьЗависимостьАвтовыгрузки(Задание, Значение, Узел);
     // Учитываем схему перечисления и при пустом значении перечислимого типа.
     Для Каждого ТипЗначения Из Описание.Тип.Типы() Цикл
@@ -1278,13 +1651,63 @@
         КонецЕсли;
     КонецЦикла;
     Запись = Новый ЗаписьXML; Запись.УстановитьСтроку(); Запись.ЗаписатьНачалоЭлемента("Constant");
-    Запись.ЗаписатьАтрибут("type", Имя); ЗаписатьXMLЗначение(Запись, Узел); Запись.ЗаписатьКонецЭлемента(); Фрагмент = Запись.Закрыть();
+    Запись.ЗаписатьАтрибут("type", Имя); ЗаписатьНазначениеНабораXML(Запись, Правило); ЗаписатьXMLЗначение(Запись, Узел); Запись.ЗаписатьКонецЭлемента(); Фрагмент = Запись.Закрыть();
     Байтов = ПолучитьДвоичныеДанныеИзСтроки(Фрагмент).Размер();
     Если Байтов + 512 > Задание.partLimit Тогда ОшибкаКонтракта("constant.size", НСтр("ru='Значение константы превышает предел части пакета.'")); КонецЕсли;
     Если Задание.bufferBytes + Байтов + 512 > Задание.partLimit Тогда СохранитьЧастьАвтовыгрузки(Задание); КонецЕсли;
     Задание.constantBuffer.Добавить(Фрагмент); Задание.constantNames.Добавить(Имя);
     Задание.bufferBytes = Задание.bufferBytes + Байтов; Задание.bufferRecords = Задание.bufferRecords + 1;
     Состав = СтрокаСоставаПравила(Задание, Правило); Состав.constants = Состав.constants + 1; Состав.bytes = Состав.bytes + Байтов;
+КонецПроцедуры
+Функция СнимокКонстантыЗагрузки(Имя)
+    Описание = ОписаниеКонстантыОбмена(Имя); Поля = Новый Соответствие;
+    Поля.Вставить("Значение", НормализоватьЗначение(Константы[Описание.Имя].Получить()));
+    // У значения константы нет используемой здесь версии данных. Это ограничивает доказательство commit-gap.
+    Возврат Новый Структура("exists,version,fields", Истина, Новый Структура("kind", "Undefined"), Поля);
+КонецФункции
+Функция ПоляНазначенияКонстанты(ПоляИсточника, Правило, Правила, Разрешенные, До)
+    ПроверитьПравилоКонстанты(Правило); Результат = Новый Соответствие;
+    ПолеПравила = Поле(Правило, "fields")[0];
+    Если Не Поле(ПолеПравила, "write") Тогда Возврат Результат; КонецЕсли;
+    Новое = РазрешитьЗначениеПакета(Поле(ПоляИсточника, "Значение"), Разрешенные, Правила);
+    Если Не Новое.resolved Тогда ОшибкаКонтракта("constant.dependency", НСтр("ru='Ссылочное значение константы не разрешено.'")); КонецЕсли;
+    ПолеЦели = ПолеЗначенияКонстанты(ОписаниеКонстантыОбмена(Поле(Правило, "targetType")));
+    ПроверитьЗначениеПоляЦели(ПолеЦели, Новое.value);
+    Если Не ЗначениеЗаполнено(Новое.value) И Поле(ПолеПравила, "emptyPolicy", "keep") <> "clear" Тогда Возврат Результат; КонецЕсли;
+    Старое = Поле(Поле(До, "fields"), "Значение"); Вид = Поле(Старое, "kind");
+    Если Поле(Правило, "writeMode") = "fillEmpty" Тогда
+        Если СтрРазделить("Ref,Enum,Type,TypeDescription", ",").Найти(Вид) <> Неопределено Тогда Возврат Результат; КонецЕсли;
+        Если Вид <> "EmptyRef" И ЗначениеЗаполнено(ВосстановитьПростоеЗначение(Старое)) Тогда Возврат Результат; КонецЕсли;
+    КонецЕсли;
+    Нормальное = НормализоватьЗначение(Новое.value);
+    Если Не ТочноРавныПереносимыеЗначения(Старое, Нормальное) Тогда Результат.Вставить("Значение", Нормальное); КонецЕсли;
+    Возврат Результат;
+КонецФункции
+Функция СнимокОперацииЗагрузки(Операция)
+    Если Поле(Операция, "kind", "catalog") = "constant" Тогда Возврат СнимокКонстантыЗагрузки(Поле(Операция.target, "type")); КонецЕсли;
+    Возврат СнимокОбъектаИНаборовNext(Операция);
+КонецФункции
+Процедура ДобавитьКонстантыВПлан(План, Основание, Разрешенные)
+    Для Каждого Запись Из Основание.constants Цикл
+        Правило = Запись.rule; Имя = Поле(Правило, "sourceType"); Имена = Новый Массив; Имена.Добавить("Значение");
+        Операция = Новый Структура("kind,key,source,target,rule,sourceFields,action,reason,before,after,names,dependencies,isGroup,matchMethod",
+            "constant", "constant:" + Поле(Правило, "ruleId"), Новый Структура("type", Имя), Новый Структура("type", Поле(Правило, "targetType")), Правило, Запись.fields,
+            "skip", Запись.reason, Неопределено, Новый Соответствие, Имена, Новый Массив, Ложь, "");
+        План.operations.Добавить(Операция);
+        Если Не ПустаяСтрока(Запись.reason) Тогда Операция.action = "blocked"; Продолжить; КонецЕсли;
+        Если Поле(Правило, "selection") = "matchOnly" Или СтрРазделить("skip,matchOnly,createOnly", ",").Найти(Поле(Правило, "writeMode")) <> Неопределено Тогда Продолжить; КонецЕсли;
+        Попытка
+            Операция.before = СнимокКонстантыЗагрузки(Поле(Правило, "targetType"));
+            Операция.after = ПоляНазначенияКонстанты(Запись.fields, Правило, План.rules, Разрешенные, Операция.before);
+            Операция.action = ?(Операция.after.Количество() = 0, "noop", "update");
+            Для Каждого Пара Из Операция.after Цикл
+                Если Поле(Пара.Значение, "kind") <> "Ref" Тогда Продолжить; КонецЕсли;
+                Для Каждого Связь Из План.bindings Цикл
+                    Если ТочноРавныПереносимыеЗначения(Поле(Связь, "target"), Новый Структура("type,uuid", Поле(Пара.Значение, "type"), Поле(Пара.Значение, "uuid"))) Тогда Операция.dependencies.Добавить(КлючСсылкиСопоставления(Поле(Связь, "source"))); КонецЕсли;
+                КонецЦикла;
+            КонецЦикла;
+        Исключение Операция.action = "blocked"; Операция.reason = ОписаниеОшибки(); КонецПопытки;
+    КонецЦикла;
 КонецПроцедуры
 Функция БайтыZIP(Поток, Смещение, Количество)
     Если Смещение < 0 Или Количество < 0 Или Количество > 4194304 Тогда
@@ -1516,9 +1939,10 @@
 КонецФункции
 Процедура ПроверитьЗначениеКонтрактаПровайдера(Узел, ОписаниеТипов, Правила)
     Вид = Поле(Узел, "kind"); ИмяТипа = Вид;
+    Если Вид = "Ref" И ЕстьПоле(Узел, "candidateDestinationTypes") Тогда Возврат; КонецЕсли;
     // Явные соответствия проверяются при активации значения общим конвейером зависимостей.
     Если Вид = "SystemEnum" Тогда ИмяТипа = Поле(Узел, "type"); КонецЕсли;
-    Если Вид = "Ref" Или Вид = "EmptyRef" Или Вид = "Enum" Тогда ИмяТипа = ТипПриемникаПоКарте(Поле(Узел, "type"), Правила); КонецЕсли;
+    Если Вид = "Ref" Или Вид = "EmptyRef" Или Вид = "Enum" Тогда ИмяТипа = ?(ЕстьПоле(Узел, "destinationType"), Поле(Узел, "destinationType"), ТипПриемникаПоКарте(Поле(Узел, "type"), Правила)); КонецЕсли;
     Если Поле(ОписаниеТипов, "types").Найти(ИмяТипа) = Неопределено Тогда ОшибкаКонтракта("query.value.type", НСтр("ru='Значение результата не соответствует типу целевого поля.'")); КонецЕсли;
     Если СтрРазделить("Ref,EmptyRef,Enum", ",").Найти(Вид) <> Неопределено Тогда Возврат; КонецЕсли;
     Значение = ЗначениеПараметраИсточника(Узел); Копия = ЗначениеИзJSON(JSONИзЗначения(ОписаниеТипов));
@@ -1539,7 +1963,7 @@
     КонецЦикла;
     Порядок = Поле(Набор, "orderColumn", ""); Если Не ПустаяСтрока(Порядок) Тогда Нужные.Вставить(Порядок, Истина); КонецЕсли;
     Роль = Поле(Набор, "role");
-    Если Роль = "header" Тогда
+    Если Роль = "header" Или Роль = "tablePart" Тогда
         Нужные.Вставить("UUID", Истина);
         КолонкаUUID = РезультатПровайдера.Колонки.Найти("UUID");
         Если КолонкаUUID <> Неопределено Тогда
@@ -1563,7 +1987,7 @@
         КонецЦикла;
     КонецЕсли;
     Для Каждого Пара Из Нужные Цикл Если РезультатПровайдера.Колонки.Найти(Пара.Ключ) = Неопределено Тогда ОшибкаКонтракта("query.column." + Пара.Ключ, НСтр("ru='Обязательная колонка отсутствует в результате, в том числе в пустом наборе.'")); КонецЕсли; КонецЦикла;
-    Если Роль = "tablePart" Или Роль = "registerSet" Тогда
+    Если Роль = "registerSet" Тогда
         ДлинаКлюча = 1;
         Если Поле(Набор, "ownerKeyColumns", Новый Массив).Количество() <> ДлинаКлюча Тогда ОшибкаКонтракта("query.owner", НСтр("ru='Колонки владельца не соответствуют полному ключу шапки.'")); КонецЕсли;
     КонецЕсли;
@@ -1789,6 +2213,7 @@
 КонецФункции
 Функция ПрименимоСтандартноеПолеВыгрузки(Описание, Имя)
     Вид = СтрРазделить(Описание.ПолноеИмя(), ".")[0];
+    Если Вид = "ПланВидовРасчета" И СтрРазделить("Родитель,ЭтоГруппа,Владелец", ",").Найти(Имя) <> Неопределено Тогда Возврат Ложь; КонецЕсли;
     Если Вид = "Документ" И СтрРазделить("Родитель,ЭтоГруппа,Владелец,Код,Наименование", ",").Найти(Имя) <> Неопределено Тогда Возврат Ложь; КонецЕсли;
     Если Вид = "ПланВидовХарактеристик" И (Имя = "Родитель" Или Имя = "ЭтоГруппа") Тогда Возврат Описание.Иерархический; КонецЕсли;
     Если Вид = "ПланСчетов" И Имя = "Родитель" Тогда Возврат Истина; КонецЕсли;
@@ -1880,7 +2305,8 @@
     Запись.ЗаписатьКонецЭлемента();
 КонецПроцедуры
 Функция ПолнотаНабораПровайдера(Набор)
-    Возврат Поле(Набор, "completeness") = "complete" Или (Поле(Набор, "completeness") = "requiresConfirmation" И Поле(Набор, "confirmedComplete", Ложь));
+    Если Поле(Набор, "completeness") = "requiresConfirmation" Тогда ОшибкаКонтракта("query.complete.legacy", НСтр("ru='Прежний набор требует подтверждения полноты. Явно перенастройте либо исключите его; автоматическое преобразование запрещено.'")); КонецЕсли;
+    Возврат Поле(Набор, "completeness") = "complete";
 КонецФункции
 Функция ПрочитатьОтдельныйНаборПровайдера(Задание, Правило, Набор, РезультатПровайдера)
     Роль = Поле(Набор, "role"); Выборка = РезультатПровайдера.Выбрать(); Количество = 0;
@@ -1888,12 +2314,15 @@
         Количество = Количество + 1;
         Если Роль = "constant" Тогда
             Если Количество > 1 Тогда ОшибкаКонтракта("query.constant", НСтр("ru='Запрос значения константы должен вернуть ровно одну строку.'")); КонецЕсли;
+            УчестьНазначениеКонстанты(Задание, Правило);
             Поля = ПоляСтрокиПровайдера(Выборка, РезультатПровайдера, Набор, Правило, Задание, Истина);
+            ИзмененыНазначения = РазрешитьПоляНазначений(Задание, Поля);
             Если Не ЕстьПоле(Поля, "Значение") Тогда ОшибкаКонтракта("query.constant", НСтр("ru='Не передано единственное значение константы.'")); КонецЕсли;
-            Запись = Новый ЗаписьXML; Запись.УстановитьСтроку(); Запись.ЗаписатьНачалоЭлемента("Constant"); Запись.ЗаписатьАтрибут("type", Поле(Правило, "sourceType")); ЗаписатьXMLЗначение(Запись, Поле(Поля, "Значение")); Запись.ЗаписатьКонецЭлемента();
+            Запись = Новый ЗаписьXML; Запись.УстановитьСтроку(); Запись.ЗаписатьНачалоЭлемента("Constant"); Запись.ЗаписатьАтрибут("type", Поле(Правило, "sourceType")); ЗаписатьНазначениеНабораXML(Запись, Правило); ЗаписатьXMLЗначение(Запись, Поле(Поля, "Значение")); Запись.ЗаписатьКонецЭлемента();
             ДобавитьФрагментПровайдера(Задание, "constant", Запись.Закрыть()); Задание.constantNames.Добавить(Поле(Правило, "sourceType"));
         ИначеЕсли Роль = "independentRegister" Тогда
             Поля = ПоляСтрокиПровайдера(Выборка, РезультатПровайдера, Набор, Правило, Задание); Ключ = Новый Соответствие;
+            ИзмененыНазначения = РазрешитьПоляНазначений(Задание, Поля);
             СхемаРегистра = Неопределено;
             Для Каждого Описание Из Задание.schema.objects Цикл Если Поле(Описание, "name") = Поле(Правило, "sourceType") Тогда СхемаРегистра = Описание; КонецЕсли; КонецЦикла;
             Если СхемаРегистра = Неопределено Тогда ОшибкаКонтракта("query.register.schema", НСтр("ru='Не описана схема независимого регистра.'")); КонецЕсли;
@@ -1905,16 +2334,18 @@
                 Если Не ЕстьПоле(Поля, Имя) Тогда ОшибкаКонтракта("query.register.key", НСтр("ru='Не передано поле полного ключа независимого регистра.'")); КонецЕсли; Ключ.Вставить(Имя, Поле(Поля, Имя));
             КонецЦикла;
             Если Ключ.Количество() = 0 Тогда ОшибкаКонтракта("query.register.key", НСтр("ru='Нужен полный ключ независимого регистра.'")); КонецЕсли;
-            ДобавитьУникальныйКлюч(Задание.querySeen, Поле(Правило, "sourceType") + КаноническийКлюч(Ключ), "query.register.duplicate");
+            ДобавитьУникальныйКлюч(Задание.querySeen, КлючНазначенияЗаписи(Правило, Ключ), "query.register.duplicate");
             Запись = Новый ЗаписьXML; Запись.УстановитьСтроку(); Запись.ЗаписатьНачалоЭлемента("Record"); Запись.ЗаписатьАтрибут("type", Поле(Правило, "sourceType"));
+            ЗаписатьНазначениеНабораXML(Запись, Правило);
             Запись.ЗаписатьНачалоЭлемента("Key"); ЗаписатьПоляВыгрузкиXML(Запись, Ключ); Запись.ЗаписатьКонецЭлемента(); Запись.ЗаписатьНачалоЭлемента("Fields"); ЗаписатьПоляВыгрузкиXML(Запись, Поля); Запись.ЗаписатьКонецЭлемента(); Запись.ЗаписатьКонецЭлемента();
             ДобавитьФрагментПровайдера(Задание, "independent", Запись.Закрыть());
         ИначеЕсли Роль = "tablePart" Или Роль = "registerSet" Тогда
-            Владелец = ИдентичностьСтрокиПровайдера(Выборка, Правило, Поле(Набор, "ownerKeyColumns", Новый Массив)); КлючВладельца = КлючСсылкиСопоставления(Владелец);
+            КолонкиВладельца = ?(Роль = "tablePart", МассивИзОдногоЗначения("UUID"), Поле(Набор, "ownerKeyColumns", Новый Массив));
+            Владелец = ИдентичностьСтрокиПровайдера(Выборка, Правило, КолонкиВладельца, Задание.rules); КлючВладельца = КлючСсылкиСопоставления(Владелец);
             Если Не ЕстьПоле(Задание.queryHeaders, КлючВладельца) Тогда ОшибкаКонтракта("query.orphan", НСтр("ru='Строка дочернего набора не имеет единственной передаваемой шапки.'")); КонецЕсли;
             КлючНабора = КлючВладельца + ":" + Поле(Набор, "name"); Строки = Задание.queryChildren.Получить(КлючНабора);
             Если Строки = Неопределено Тогда Строки = Новый ТаблицаЗначений; Строки.Колонки.Добавить("Порядок"); Строки.Колонки.Добавить("Путь"); Задание.queryChildren.Вставить(КлючНабора, Строки); КонецЕсли;
-            ИмяПорядка = Поле(Набор, "orderColumn", ""); Порядок = ?(ПустаяСтрока(ИмяПорядка), Строки.Количество() + 1, Выборка[ИмяПорядка]);
+            ИмяПорядка = ?(Роль = "tablePart", "", Поле(Набор, "orderColumn", "")); Порядок = ?(ПустаяСтрока(ИмяПорядка), Строки.Количество() + 1, Выборка[ИмяПорядка]);
             Если ТипЗнч(Порядок) <> Тип("Число") Или Порядок < 1 Или Порядок <> Цел(Порядок) Тогда ОшибкаКонтракта("query.order", НСтр("ru='Порядок строки должен быть положительным целым числом.'")); КонецЕсли;
             Если Строки.Найти(Порядок, "Порядок") <> Неопределено Тогда ОшибкаКонтракта("query.order", НСтр("ru='Номера строк одного владельца повторяются.'")); КонецЕсли;
             Поля = ПоляСтрокиПровайдера(Выборка, РезультатПровайдера, Набор, Правило, Задание);
@@ -1933,7 +2364,7 @@
     ЗаписатьНовыйТекстФайла(Путь, Текст);
 КонецПроцедуры
 Процедура ПроверитьПривязкиКолонокПровайдера(Набор)
-    Если Поле(Набор, "role") = "header" И ЕстьПоле(Поле(Набор, "columnMappings", Новый Соответствие), "UUID") Тогда ОшибкаКонтракта("query.uuid.mapping", НСтр("ru='Служебную колонку UUID нельзя привязывать к обычному записываемому реквизиту.'")); КонецЕсли;
+    Если (Поле(Набор, "role") = "header" Или Поле(Набор, "role") = "tablePart") И ЕстьПоле(Поле(Набор, "columnMappings", Новый Соответствие), "UUID") Тогда ОшибкаКонтракта("query.uuid.mapping", НСтр("ru='Служебную колонку UUID нельзя привязывать к обычному записываемому реквизиту.'")); КонецЕсли;
     Цели = Новый Соответствие;
     Для Каждого Пара Из Поле(Набор, "columnMappings", Новый Соответствие) Цикл ДобавитьУникальныйКлюч(Цели, Пара.Значение, "query.columns.duplicate"); КонецЦикла;
     Для Каждого Пара Из Поле(Набор, "referenceMappings", Новый Соответствие) Цикл
@@ -2392,20 +2823,26 @@
     ПроверитьФормуXMLУзла(Независимые, "");
     ПроверитьДочерниеXML(Независимые, "Record");
     Для Каждого Запись Из Независимые.children Цикл
-        ПроверитьФормуXMLУзла(Запись, "type");
+        ПроверитьФормуXMLУзла(Запись, "type,ruleId,destinationType");
         ПроверитьДочерниеXML(Запись, "Key,Fields");
         Результат.independentRecords.Добавить(Новый Структура("type,key,fields", Поле(Запись.attributes, "type"),
             ПрочитатьПоляXML(ЕдинственныйXML(Запись, "Key")), ПрочитатьПоляXML(ЕдинственныйXML(Запись, "Fields"))));
+        Для Каждого Атрибут Из СтрРазделить("ruleId,destinationType", ",") Цикл
+            Если ЕстьПоле(Запись.attributes, Атрибут) Тогда Результат.independentRecords[Результат.independentRecords.Количество() - 1].Вставить(Атрибут, Поле(Запись.attributes, Атрибут)); КонецЕсли;
+        КонецЦикла;
     КонецЦикла;
     КонстантыДанных = ЕдинственныйXML(Корень, "Constants");
     ПроверитьФормуXMLУзла(КонстантыДанных, "");
     ПроверитьДочерниеXML(КонстантыДанных, "Constant");
     Для Каждого Константа Из КонстантыДанных.children Цикл
-        ПроверитьФормуXMLУзла(Константа, "type");
+        ПроверитьФормуXMLУзла(Константа, "type,ruleId,destinationType");
         Если Константа.children.Количество() <> 1 Тогда
             ОшибкаКонтракта("data.constant", НСтр("ru='Нет единственного значения константы.'"));
         КонецЕсли;
         Результат.constants.Добавить(Новый Структура("type,value", Поле(Константа.attributes, "type"), ПрочитатьXMLЗначение(Константа.children[0])));
+        Для Каждого Атрибут Из СтрРазделить("ruleId,destinationType", ",") Цикл
+            Если ЕстьПоле(Константа.attributes, Атрибут) Тогда Результат.constants[Результат.constants.Количество() - 1].Вставить(Атрибут, Поле(Константа.attributes, Атрибут)); КонецЕсли;
+        КонецЦикла;
     КонецЦикла;
     ПроверитьКонтракт("data", Результат);
     Возврат Результат;
@@ -2478,16 +2915,28 @@
         КонецЦикла;
         КлючиОбъектов = Новый Соответствие;
         КлючиНаборов = Новый Соответствие;
+        КлючиЗаписей = Новый Соответствие; ЦелиКонстант = Новый Соответствие;
         ЧислоОбъектов = 0;
         ЧислоНаборов = 0;
         Для Каждого Пара Из Пути Цикл
             Если ДопустимоеИмяЧасти(Пара.Ключ) Тогда
                 Часть = ПрочитатьЧастьДанных(Пара.Значение);
                 Для Каждого Объект Из Часть.objects Цикл
-                    ДобавитьУникальныйКлюч(КлючиОбъектов, КаноническийКлюч(Поле(Объект, "id")), "data.objects");
+                    ПравилоОбъекта = ПравилоПоИдентификатору(Правила, Поле(Объект, "ruleId"));
+                    ИдентичностьОбъекта = НормализоватьНазначениеСсылкиПакета(Поле(Объект, "id"), Правила);
+                    Если Поле(ИдентичностьОбъекта, "type") <> Поле(ПравилоОбъекта, "sourceType") Или Поле(ИдентичностьОбъекта, "destinationType") <> Поле(ПравилоОбъекта, "targetType") Тогда ОшибкаКонтракта("data.destination", НСтр("ru='Идентичность объекта не соответствует назначению его правила.'")); КонецЕсли;
+                    ДобавитьУникальныйКлюч(КлючиОбъектов, КлючСсылкиСопоставления(ИдентичностьОбъекта), "data.objects");
                 КонецЦикла;
                 Для Каждого Набор Из Часть.registerSets Цикл
                     ДобавитьУникальныйКлюч(КлючиНаборов, Поле(Набор, "id"), "data.registerSets");
+                КонецЦикла;
+                Для Каждого Запись Из Часть.independentRecords Цикл
+                    ПравилоЗаписи = ПравилоНессылочнойЗаписиПакета(Запись, Правила, "naturalKey");
+                    ДобавитьУникальныйКлюч(КлючиЗаписей, КлючНазначенияЗаписи(ПравилоЗаписи, Поле(Запись, "key")), "data.independentRecords");
+                КонецЦикла;
+                Для Каждого Запись Из Часть.constants Цикл
+                    ПравилоЗаписи = ПравилоНессылочнойЗаписиПакета(Запись, Правила, "constant");
+                    ДобавитьУникальныйКлюч(ЦелиКонстант, Поле(ПравилоЗаписи, "targetType"), "constant.destination.collision");
                 КонецЦикла;
                 ЗаписейВЧасти = Часть.objects.Количество() + Часть.registerSets.Количество() + Часть.independentRecords.Количество() + Часть.constants.Количество();
                 Если ЗаписейВЧасти <> Поле(Проверенные, Пара.Ключ)["records"] Тогда
@@ -2504,6 +2953,217 @@
         ВызватьИсключение СтрШаблон(НСтр("ru='%1 Рабочие файлы сохранены: %2'"), ОписаниеОшибки(), РабочийКаталог);
     КонецПопытки;
     Возврат Новый Структура("packageId,objects,registerSets,workDirectory", Поле(Манифест, "packageId"), ЧислоОбъектов, ЧислоНаборов, РабочийКаталог);
+КонецФункции
+Функция НоваяСтрокаПакетногоСопоставления(Идентичность, Поля, Роль, Правило, ПредопределенноеИмя = "")
+    Возврат Новый Структура("identity,fields,role,rule,targetType,predefinedName,status,reason,target,method,candidates,manual,keyDependencies,uuidTarget,keyRequests,keyEvidence,uuidTraits",
+        Идентичность, Поля, Роль, Правило, Поле(Правило, "targetType"), ПредопределенноеИмя,
+        "pending", "", Неопределено, "", Новый Массив, "", Новый Массив, Неопределено, Новый Массив, Новый Массив, Неопределено);
+КонецФункции
+Процедура ПринятьЦельПакета(СтрокаДанных, Признаки, Метод)
+    Если ЕстьПоле(СтрокаДанных["fields"], "ЭтоГруппа") И Признаки["group"] <> Неопределено Тогда
+        Если Не ТочноРавныПереносимыеЗначения(Поле(СтрокаДанных["fields"], "ЭтоГруппа"), НормализоватьЗначение(Признаки["group"])) Тогда
+            ОшибкаКонтракта("match.group", НСтр("ru='Признаки группы источника и приёмника различаются.'"));
+        КонецЕсли;
+    КонецЕсли;
+    СтрокаДанных["target"] = Признаки["reference"]; СтрокаДанных["method"] = Метод; СтрокаДанных["status"] = "matched"; СтрокаДанных["reason"] = "";
+    Если Метод = "uuid" Тогда СтрокаДанных["uuidTarget"] = Признаки["reference"]; СтрокаДанных["uuidTraits"] = Признаки; КонецЕсли;
+КонецПроцедуры
+Функция ПрочитатьЦелиНачальногоСопоставления(ТипЦели, Строки, Ручные, Карта, Метрика)
+    Описание = ОписаниеСсылочногоТипаВыгрузки(ТипЦели); Менеджер = МенеджерСсылочногоТипа(ТипЦели);
+    Ссылки = Новый Массив; Имена = Новый Массив; Назначения = Новый Соответствие;
+    Для Каждого СтрокаДанных Из Строки Цикл
+        Если СтрокаДанных["targetType"] <> ТипЦели Или СтрокаДанных["status"] = "blocked" Тогда Продолжить; КонецЕсли;
+        Ключ = КлючСсылкиСопоставления(СтрокаДанных["identity"]); UUID = Ручные.Получить(Ключ); Метод = "manual";
+        Попытка
+            Если UUID <> Неопределено Тогда СтрокаДанных["manual"] = UUID;
+            ИначеЕсли ЕстьПоле(Карта, Ключ) Тогда
+                Сохраненная = Карта.Получить(Ключ);
+                Если Поле(Сохраненная, "type") <> ТипЦели Тогда ОшибкаКонтракта("match.mapping", НСтр("ru='Сохранённая связь имеет другой целевой тип.'")); КонецЕсли;
+                UUID = Поле(Сохраненная, "uuid"); Метод = "savedMapping";
+            Иначе UUID = Поле(СтрокаДанных["identity"], "uuid"); Метод = "uuid";
+            КонецЕсли;
+            Если UUID <> Неопределено Тогда
+                Ссылка = Менеджер.ПолучитьСсылку(Новый УникальныйИдентификатор(UUID)); Ссылки.Добавить(Ссылка);
+                Назначения.Вставить(Ключ, Новый Структура("reference,method", Ссылка, Метод));
+            КонецЕсли;
+        Исключение СтрокаДанных["status"] = "blocked"; СтрокаДанных["reason"] = ОписаниеОшибки(); КонецПопытки;
+    КонецЦикла;
+    Найденные = Новый Соответствие; Предопределенные = Новый Соответствие;
+    ЕстьПредопределенные = НайтиСтандартноеПолеВыгрузки(Описание, "ИмяПредопределенныхДанных") <> Неопределено;
+    ЕстьГруппы = ПрименимоСтандартноеПолеВыгрузки(Описание, "ЭтоГруппа");
+    Для Начало = 0 По Цел((Ссылки.Количество() + Имена.Количество()) / 200) Цикл
+        ПорцияСсылок = Новый Массив; ПорцияИмен = Новый Массив;
+        Для Индекс = Начало * 200 По Мин((Начало + 1) * 200 - 1, Ссылки.Количество() + Имена.Количество() - 1) Цикл
+            Если Индекс < Ссылки.Количество() Тогда ПорцияСсылок.Добавить(Ссылки[Индекс]); Иначе ПорцияИмен.Добавить(Имена[Индекс - Ссылки.Количество()]); КонецЕсли;
+        КонецЦикла;
+        Если ПорцияСсылок.Количество() + ПорцияИмен.Количество() = 0 Тогда Продолжить; КонецЕсли;
+        Запрос = Новый Запрос("ВЫБРАТЬ Данные.Ссылка КАК Ссылка, " + ?(ЕстьПредопределенные, "Данные.ИмяПредопределенныхДанных", """""")
+            + " КАК Предопределенное, " + ?(ЕстьГруппы, "Данные.ЭтоГруппа", "NULL") + " КАК Группа ИЗ " + Описание.ПолноеИмя()
+            + " КАК Данные ГДЕ Данные.Ссылка В (&Ссылки)" + ?(ЕстьПредопределенные, " ИЛИ Данные.ИмяПредопределенныхДанных В (&Имена)", ""));
+        Запрос.УстановитьПараметр("Ссылки", ПорцияСсылок); Запрос.УстановитьПараметр("Имена", ПорцияИмен);
+        Метрика["queries"] = Метрика["queries"] + 1; Выборка = Запрос.Выполнить().Выбрать();
+        Пока Выборка.Следующий() Цикл
+            Признаки = Новый Структура("reference,predefined,group", Выборка.Ссылка, Выборка.Предопределенное, ?(ЕстьГруппы, Выборка.Группа, Неопределено));
+            Найденные.Вставить(Выборка.Ссылка, Признаки);
+            Если Не ПустаяСтрока(Выборка.Предопределенное) Тогда
+                КлючИмени = КаноническийКлюч(НормализоватьЗначение(Выборка.Предопределенное));
+                Массив = Предопределенные.Получить(КлючИмени);
+                Если Массив = Неопределено Тогда Массив = Новый Массив; Предопределенные.Вставить(КлючИмени, Массив); КонецЕсли;
+                Если Массив.Найти(Выборка.Ссылка) = Неопределено Тогда Массив.Добавить(Выборка.Ссылка); КонецЕсли;
+            КонецЕсли;
+        КонецЦикла;
+    КонецЦикла;
+    Для Каждого СтрокаДанных Из Строки Цикл
+        Если СтрокаДанных["targetType"] <> ТипЦели Или СтрокаДанных["status"] = "blocked" Тогда Продолжить; КонецЕсли;
+        Назначение = Назначения.Получить(КлючСсылкиСопоставления(СтрокаДанных["identity"]));
+        Попытка
+            Если Назначение <> Неопределено Тогда
+                Признаки = Найденные.Получить(Назначение["reference"]);
+                Если Признаки <> Неопределено Тогда ПринятьЦельПакета(СтрокаДанных, Признаки, Назначение["method"]);
+                ИначеЕсли Назначение["method"] <> "uuid" Тогда СтрокаДанных["status"] = "stale"; СтрокаДанных["reason"] = НСтр("ru='Ручная или сохранённая цель не существует.'"); КонецЕсли;
+            КонецЕсли;
+        Исключение СтрокаДанных["status"] = "blocked"; СтрокаДанных["reason"] = ОписаниеОшибки(); КонецПопытки;
+    КонецЦикла;
+КонецФункции
+Функция ПодготовитьКлючиСтрокиПакета(СтрокаДанных, Разрешенные, Правила)
+    СтрокаДанных["keyRequests"] = Новый Массив; СтрокаДанных["keyDependencies"] = Новый Массив; СтрокаДанных["keyEvidence"] = Новый Массив;
+    Ожидает = Ложь;
+    Для Каждого Ключ Из Поле(СтрокаДанных["rule"], "matchKeys") Цикл
+        Значения = Новый Массив; Имена = Новый Массив; Достаточен = Истина;
+        Для Каждого Имя Из Ключ Цикл
+            Если Не ЕстьПоле(СтрокаДанных["fields"], Имя) Тогда ОшибкаКонтракта("match.key", НСтр("ru='Компонент ключа отсутствует в пакете.'")); КонецЕсли;
+            Узел = Поле(СтрокаДанных["fields"], Имя); Разрешение = РазрешитьЗначениеПакета(Узел, Разрешенные, Правила);
+            Если Не Разрешение["resolved"] Тогда Ожидает = Истина; Достаточен = Ложь; Продолжить; КонецЕсли;
+            Если Не ЗначениеЗаполнено(Разрешение["value"]) Тогда Достаточен = Ложь; КонецЕсли;
+            Если Поле(Узел, "kind") = "Ref" Тогда СтрокаДанных["keyDependencies"].Добавить(КлючСсылкиСопоставления(Узел)); КонецЕсли;
+            ИмяЦели = ПолеЦелиПравила(СтрокаДанных["rule"], Имя);
+            ПроверитьЗначениеПоляЦели(МетаданныеПоляЦели(ОписаниеСсылочногоТипаВыгрузки(СтрокаДанных["targetType"]), ИмяЦели), Разрешение["value"]);
+            Имена.Добавить(ИмяЦели); Значения.Добавить(Разрешение["value"]);
+        КонецЦикла;
+        СтрокаДанных["keyRequests"].Добавить(Новый Структура("usable,names,values,candidates,traits", Достаточен, Имена, Значения, Новый Массив, Новый Соответствие));
+    КонецЦикла;
+    Возврат Ожидает;
+КонецФункции
+Процедура НайтиПорциюКлючейПакета(Строки, НомерКлюча, Описание, Метрика)
+    Если Строки.Количество() = 0 Тогда Возврат; КонецЕсли;
+    Имена = Строки[0]["keyRequests"][НомерКлюча]["names"];
+    Таблица = Новый ТаблицаЗначений; Таблица.Колонки.Добавить("Номер", Новый ОписаниеТипов("Число"));
+    ВыборПолей = Новый Массив; Соединение = Новый Массив; ПоляРезультата = Новый Массив;
+    Для Индекс = 0 По Имена.Количество() - 1 Цикл
+        Имя = "К" + XMLСтрока(Индекс);
+        Таблица.Колонки.Добавить(Имя, МетаданныеПоляЦели(Описание, Имена[Индекс]).Тип);
+        ВыборПолей.Добавить("Вход." + Имя + " КАК " + Имя);
+        Соединение.Добавить("Ключи." + Имя + " = Данные." + Имена[Индекс]);
+        ПоляРезультата.Добавить("Данные." + Имена[Индекс] + " КАК " + Имя);
+    КонецЦикла;
+    Для Индекс = 0 По Строки.Количество() - 1 Цикл
+        СтрокаКлюча = Таблица.Добавить(); СтрокаКлюча.Номер = Индекс;
+        Для НомерПоля = 0 По Имена.Количество() - 1 Цикл СтрокаКлюча["К" + XMLСтрока(НомерПоля)] = Строки[Индекс]["keyRequests"][НомерКлюча]["values"][НомерПоля]; КонецЦикла;
+    КонецЦикла;
+    ЕстьПредопределенные = НайтиСтандартноеПолеВыгрузки(Описание, "ИмяПредопределенныхДанных") <> Неопределено;
+    ЕстьГруппы = ПрименимоСтандартноеПолеВыгрузки(Описание, "ЭтоГруппа");
+    Запрос = Новый Запрос("ВЫБРАТЬ Вход.Номер КАК Номер, " + СтрСоединить(ВыборПолей, ", ") + " ПОМЕСТИТЬ Ключи ИЗ &Вход КАК Вход; "
+        + "ВЫБРАТЬ Ключи.Номер КАК Номер, Данные.Ссылка КАК Ссылка, " + ?(ЕстьПредопределенные, "Данные.ИмяПредопределенныхДанных", """""")
+        + " КАК Предопределенное, " + ?(ЕстьГруппы, "Данные.ЭтоГруппа", "NULL") + " КАК Группа, " + СтрСоединить(ПоляРезультата, ", ")
+        + " ИЗ Ключи КАК Ключи ВНУТРЕННЕЕ СОЕДИНЕНИЕ " + Описание.ПолноеИмя() + " КАК Данные ПО " + СтрСоединить(Соединение, " И "));
+    Запрос.УстановитьПараметр("Вход", Таблица); Метрика["queries"] = Метрика["queries"] + 1; Метрика["keyBatches"] = Метрика["keyBatches"] + 1;
+    Выборка = Запрос.Выполнить().Выбрать();
+    Пока Выборка.Следующий() Цикл
+        ЗапросКлюча = Строки[Выборка.Номер]["keyRequests"][НомерКлюча]; Совпадает = Истина;
+        Для Индекс = 0 По Имена.Количество() - 1 Цикл
+            Если Не ТочноРавныПереносимыеЗначения(НормализоватьЗначение(Выборка["К" + XMLСтрока(Индекс)]), НормализоватьЗначение(ЗапросКлюча["values"][Индекс])) Тогда Совпадает = Ложь; Прервать; КонецЕсли;
+        КонецЦикла;
+        Если Совпадает И ЗапросКлюча["candidates"].Количество() < 2 И ЗапросКлюча["candidates"].Найти(Выборка.Ссылка) = Неопределено Тогда
+            ЗапросКлюча["candidates"].Добавить(Выборка.Ссылка);
+            ЗапросКлюча["traits"].Вставить(Выборка.Ссылка, Новый Структура("reference,predefined,group", Выборка.Ссылка, Выборка.Предопределенное, ?(ЕстьГруппы, Выборка.Группа, Неопределено)));
+        КонецЕсли;
+    КонецЦикла;
+КонецПроцедуры
+Процедура ЗавершитьКлючиСтрокиПакета(СтрокаДанных, Ожидает)
+    Кандидаты = Новый Массив; Достаточных = 0; Признаки = Новый Соответствие;
+    Для Каждого ЗапросКлюча Из СтрокаДанных["keyRequests"] Цикл
+        Если ЗапросКлюча["usable"] Тогда Достаточных = Достаточных + 1; КонецЕсли;
+        СтрокаДанных["keyEvidence"].Добавить(Новый Структура("fields,usable,count", ЗапросКлюча["names"], ЗапросКлюча["usable"], ЗапросКлюча["candidates"].Количество()));
+        Для Каждого Ссылка Из ЗапросКлюча["candidates"] Цикл Если Кандидаты.Найти(Ссылка) = Неопределено Тогда Кандидаты.Добавить(Ссылка); КонецЕсли; КонецЦикла;
+        Для Каждого Пара Из ЗапросКлюча["traits"] Цикл Признаки.Вставить(Пара.Ключ, Пара.Значение); КонецЦикла;
+    КонецЦикла;
+    СтрокаДанных["candidates"] = Кандидаты;
+    Если Кандидаты.Количество() > 1 Тогда СтрокаДанных["status"] = "conflict"; СтрокаДанных["reason"] = НСтр("ru='Несколько кандидатов или противоречие альтернативных ключей.'");
+    ИначеЕсли Ожидает Тогда СтрокаДанных["status"] = "waiting"; СтрокаДанных["reason"] = НСтр("ru='Ключ ожидает разрешения ссылочной зависимости.'");
+    ИначеЕсли Кандидаты.Количество() = 1 Тогда
+        Если СтрокаДанных["uuidTarget"] <> Неопределено И СтрокаДанных["uuidTarget"] <> Кандидаты[0] Тогда
+            СтрокаДанных["status"] = "conflict"; СтрокаДанных["reason"] = НСтр("ru='UUID и ключ поиска указывают на разные объекты.'");
+        Иначе ПринятьЦельПакета(СтрокаДанных, Признаки.Получить(Кандидаты[0]), ?(СтрокаДанных["uuidTarget"] = Неопределено, "businessKey", "uuid")); КонецЕсли;
+    ИначеЕсли СтрокаДанных["uuidTarget"] <> Неопределено Тогда
+        ПринятьЦельПакета(СтрокаДанных, СтрокаДанных["uuidTraits"], "uuid");
+    ИначеЕсли Достаточных = 0 Тогда СтрокаДанных["status"] = "blocked"; СтрокаДанных["reason"] = НСтр("ru='Нет достаточного непустого ключа; отсутствие объекта не доказано.'");
+    Иначе СтрокаДанных["status"] = "notFound"; СтрокаДанных["reason"] = НСтр("ru='По достаточным точным ключам объект не найден.'"); КонецЕсли;
+    Если СтрокаДанных["status"] <> "matched" Тогда СтрокаДанных["target"] = Неопределено; КонецЕсли;
+КонецПроцедуры
+Функция ВыполнитьПакетноеСопоставление(Основание, Ручные)
+    Строки = Основание["rows"]; Метрика = Основание["metrics"]; Типы = Новый Соответствие;
+    Для Каждого СтрокаДанных Из Строки Цикл Типы.Вставить(СтрокаДанных["targetType"], Истина); КонецЦикла;
+    Для Каждого ТипЦели Из Типы Цикл
+        Попытка ПрочитатьЦелиНачальногоСопоставления(ТипЦели.Ключ, Строки, Ручные, Основание["mappings"], Метрика);
+        Исключение
+            Для Каждого СтрокаДанных Из Строки Цикл Если СтрокаДанных["targetType"] = ТипЦели.Ключ Тогда СтрокаДанных["status"] = "blocked"; СтрокаДанных["reason"] = ОписаниеОшибки(); КонецЕсли; КонецЦикла;
+        КонецПопытки;
+    КонецЦикла;
+    Для Проход = 1 По Строки.Количество() + 1 Цикл
+        Разрешенные = РазрешенныеСсылкиСопоставления(Строки); Рабочие = Новый Массив; Ожидания = Новый Соответствие; Новых = 0;
+        Для Каждого СтрокаДанных Из Строки Цикл
+            Если СтрокаДанных["status"] <> "pending" И СтрокаДанных["status"] <> "waiting" И Не (Проход = 1 И СтрокаДанных["method"] = "uuid") Тогда Продолжить; КонецЕсли;
+            Попытка
+                Ожидания.Вставить(КлючСсылкиСопоставления(СтрокаДанных["identity"]), ПодготовитьКлючиСтрокиПакета(СтрокаДанных, Разрешенные, Основание["rules"]));
+                Рабочие.Добавить(СтрокаДанных);
+            Исключение СтрокаДанных["status"] = "blocked"; СтрокаДанных["reason"] = ОписаниеОшибки(); КонецПопытки;
+        КонецЦикла;
+        Для Каждого Правило Из Поле(Основание["rules"], "objects") Цикл
+            Для НомерКлюча = 0 По Поле(Правило, "matchKeys").Количество() - 1 Цикл
+                Порция = Новый Массив;
+                Для Каждого СтрокаДанных Из Рабочие Цикл
+                    Если СтрокаДанных["rule"]["ruleId"] <> Правило["ruleId"] Или Не СтрокаДанных["keyRequests"][НомерКлюча]["usable"] Тогда Продолжить; КонецЕсли;
+                    Порция.Добавить(СтрокаДанных);
+                    Если Порция.Количество() = 200 Тогда НайтиПорциюКлючейПакета(Порция, НомерКлюча, ОписаниеСсылочногоТипаВыгрузки(Правило["targetType"]), Метрика); Порция = Новый Массив; КонецЕсли;
+                КонецЦикла;
+                Если Порция.Количество() > 0 Тогда НайтиПорциюКлючейПакета(Порция, НомерКлюча, ОписаниеСсылочногоТипаВыгрузки(Правило["targetType"]), Метрика); КонецЕсли;
+            КонецЦикла;
+        КонецЦикла;
+        Для Каждого СтрокаДанных Из Рабочие Цикл
+            Попытка
+                ЗавершитьКлючиСтрокиПакета(СтрокаДанных, Ожидания.Получить(КлючСсылкиСопоставления(СтрокаДанных["identity"])));
+                Если СтрокаДанных["status"] = "matched" Тогда Новых = Новых + 1; КонецЕсли;
+            Исключение СтрокаДанных["status"] = "blocked"; СтрокаДанных["reason"] = ОписаниеОшибки(); КонецПопытки;
+        КонецЦикла;
+        Метрика["passes"] = Проход;
+        Если Новых = 0 Тогда Прервать; КонецЕсли;
+    КонецЦикла;
+    Использованные = Новый Соответствие;
+    Для Каждого СтрокаДанных Из Строки Цикл
+        Если СтрокаДанных["status"] <> "matched" Тогда Продолжить; КонецЕсли;
+        Ключ = КлючСсылкиСопоставления(НормализоватьЗначение(СтрокаДанных["target"])); Группа = Использованные.Получить(Ключ);
+        Если Группа = Неопределено Тогда Группа = Новый Массив; Использованные.Вставить(Ключ, Группа); КонецЕсли;
+        Группа.Добавить(СтрокаДанных);
+    КонецЦикла;
+    Для Каждого Пара Из Использованные Цикл
+        Если Пара.Значение.Количество() < 2 Тогда Продолжить; КонецЕсли;
+        Допустимо = Истина;
+        Для Каждого СтрокаДанных Из Пара.Значение Цикл
+            Если СтрокаДанных["method"] <> "manual" Или Поле(СтрокаДанных["rule"], "writeMode") <> "matchOnly" Тогда Допустимо = Ложь; КонецЕсли;
+        КонецЦикла;
+        Если Не Допустимо Тогда Для Каждого СтрокаДанных Из Пара.Значение Цикл СтрокаДанных["status"] = "conflict"; СтрокаДанных["reason"] = НСтр("ru='Несколько источников указывают на одну цель.'"); КонецЦикла; КонецЕсли;
+    КонецЦикла;
+    Для Проход = 1 По Строки.Количество() Цикл
+        Разрешенные = РазрешенныеСсылкиСопоставления(Строки); Изменено = Ложь;
+        Для Каждого СтрокаДанных Из Строки Цикл
+            Если СтрокаДанных["status"] <> "matched" Или (СтрокаДанных["method"] <> "businessKey" И СтрокаДанных["method"] <> "uuid") Тогда Продолжить; КонецЕсли;
+            Для Каждого Зависимость Из СтрокаДанных["keyDependencies"] Цикл
+                Если Не ЕстьПоле(Разрешенные, Зависимость) Тогда СтрокаДанных["status"] = "waiting"; СтрокаДанных["reason"] = НСтр("ru='Зависимость ключа утратила однозначное соответствие.'"); Изменено = Истина; Прервать; КонецЕсли;
+            КонецЦикла;
+        КонецЦикла;
+        Если Не Изменено Тогда Прервать; КонецЕсли;
+    КонецЦикла;
+    Возврат Строки;
 КонецФункции
 Функция ЗначениеПараметраИсточника(Узел, ПроверятьСуществованиеСсылок = Истина)
     Если ТипЗнч(Узел) = Тип("Массив") Тогда
@@ -2544,7 +3204,13 @@
             Если Не ЕстьПоле(Общие, ОбщееИмя) Тогда ОшибкаКонтракта("query.binding." + Имя, НСтр("ru='Общий параметр не определён.'")); КонецЕсли;
             Узел = Поле(Общие, ОбщееИмя);
         Иначе Узел = Поле(Привязка, ?(ЕстьПоле(Привязка, "literal"), "literal", "literals")); КонецЕсли;
-        ЗапросДанных.УстановитьПараметр(Имя, ЗначениеПараметраИсточника(Узел, ПроверятьСуществованиеСсылок)); Найденные.Вставить(Имя, Истина);
+        Значение = ЗначениеПараметраИсточника(Узел, ПроверятьСуществованиеСсылок);
+        Если ЕстьПоле(Привязка, "type") Тогда
+            ТипПараметра = ОписаниеТипаРедактораПроекта(JSONИзЗначения(Поле(Привязка, "type")));
+            Значения = ?(ТипЗнч(Значение) = Тип("Массив"), Значение, МассивИзОдногоЗначения(Значение));
+            Для Каждого Элемент Из Значения Цикл ПроверитьЗначениеПоляЦели(Новый Структура("Тип", ТипПараметра), Элемент); КонецЦикла;
+        КонецЕсли;
+        ЗапросДанных.УстановитьПараметр(Имя, Значение); Найденные.Вставить(Имя, Истина);
     КонецЦикла;
     Для Каждого Пара Из Привязки Цикл
         Если Не ЕстьПоле(Найденные, Пара.Ключ) Тогда ОшибкаКонтракта("query.binding." + Пара.Ключ, НСтр("ru='Привязка указывает на отсутствующий параметр запроса.'")); КонецЕсли;
@@ -2552,12 +3218,31 @@
     Возврат ЗапросДанных;
 КонецФункции
 Функция ПолучитьРезультатПровайдера(Набор, Общие)
+    ПроверитьНовыеНастройкиНабора(Набор);
+    Индекс = ИндексЕдинственногоРезультатаЗапроса(Набор);
     ЗапросДанных = СвязатьПараметрыЗапроса(Набор, Общие); Результаты = ЗапросДанных.ВыполнитьПакет();
-    Индекс = Поле(Набор, "resultIndex");
     Если Индекс >= Результаты.Количество() Или ТипЗнч(Результаты[Индекс]) <> Тип("РезультатЗапроса") Тогда
         ОшибкаКонтракта("query.result", НСтр("ru='Выбранный результат пакетного запроса отсутствует или не является таблицей.'"));
     КонецЕсли;
     Возврат Результаты[Индекс];
+КонецФункции
+Функция ИндексЕдинственногоРезультатаЗапроса(Набор) Экспорт
+    Схема = Новый СхемаЗапроса;
+    Схема.УстановитьТекстЗапроса(Поле(Набор, "queryText"));
+    Индекс = -1; Количество = 0; Номер = 0;
+    Для Каждого Оператор Из Схема.ПакетЗапросов Цикл
+        Если ТипЗнч(Оператор) = Тип("ЗапросВыбораСхемыЗапроса") Тогда
+            Если ПустаяСтрока(Оператор.ТаблицаДляПомещения) И ПустаяСтрока(Оператор.ТаблицаДляДобавления) Тогда
+                Количество = Количество + 1; Индекс = Номер;
+            КонецЕсли;
+        КонецЕсли;
+        Номер = Номер + 1;
+    КонецЦикла;
+    Если Количество <> 1 Тогда ОшибкаКонтракта("query.result.count", НСтр("ru='Запрос должен возвращать ровно один табличный результат. Временные таблицы не считаются результатом.'")); КонецЕсли;
+    Если ЕстьПоле(Набор, "resultIndex") И Поле(Набор, "resultIndex") <> Индекс Тогда
+        ОшибкаКонтракта("query.result.legacy", НСтр("ru='Прежний индекс выбирает другой результат. Исправьте запрос и явно перенастройте набор.'"));
+    КонецЕсли;
+    Возврат Индекс;
 КонецФункции
 Функция ПредпросмотрЗапроса(JSONПравил, ИдентификаторПравила, ИмяНабора, Предел = 20) Экспорт
     Если Предел < 1 Или Предел > 200 Тогда ОшибкаКонтракта("query.preview", НСтр("ru='Предел предпросмотра должен быть от 1 до 200 строк.'")); КонецЕсли;
@@ -2588,13 +3273,218 @@
     Возврат Имена;
 КонецФункции
 Функция ПравилаПубликацииЗапросов(Правила, Общие)
-    Копия = КопияДокументаПроекта(Правила); Копия.Вставить("parameterSnapshot", КопияДокументаПроекта(Общие)); Возврат Копия;
+    Копия = КопияДокументаПроекта(Правила); Копия.Вставить("objectIdentityVersion", 2); Копия.Вставить("parameterSnapshot", КопияДокументаПроекта(Общие)); Возврат Копия;
+КонецФункции
+Функция ТаблицаПланаЗагрузки(План) Экспорт
+    Таблица = ТаблицаТекстаПредпросмотра("ТипИсточника,UUIDИсточника,ТипПриемника,UUIDПриемника,Действие,Было,Будет,Причина");
+    Названия = Новый Соответствие; Названия.Вставить("create", НСтр("ru='Создать'")); Названия.Вставить("update", НСтр("ru='Обновить'"));
+    Названия.Вставить("skip", НСтр("ru='Пропустить'")); Названия.Вставить("noop", НСтр("ru='Без изменений'")); Названия.Вставить("blocked", НСтр("ru='Заблокировано'"));
+    Для Каждого Операция Из План.operations Цикл
+        СтрокаДанных = Таблица.Добавить(); СтрокаДанных.ТипИсточника = Поле(Операция.source, "type"); СтрокаДанных.UUIDИсточника = Поле(Операция.source, "uuid");
+        СтрокаДанных.ТипПриемника = Поле(Операция.target, "type", ""); СтрокаДанных.UUIDПриемника = Поле(Операция.target, "uuid", "");
+        СтрокаДанных.Действие = Названия.Получить(Операция.action); СтрокаДанных.Причина = Операция.reason;
+        СтрокаДанных.Было = JSONИзЗначения(Поле(Операция.before, "fields", Новый Соответствие)); СтрокаДанных.Будет = JSONИзЗначения(Операция.after);
+        Если Операция.action = "create" И ПолитикаКодаЗагрузки(Операция.rule) = "generate" Тогда СтрокаДанных.Причина = НСтр("ru='Код будет назначен штатной генерацией.'"); КонецЕсли;
+    КонецЦикла;
+    Возврат Таблица;
+КонецФункции
+Функция СнимокМетаданныхЗагрузки(Правила)
+    Схемы = Новый Массив;
+    Для Каждого Правило Из Поле(Правила, "objects") Цикл
+        Если ЭтоИмяКонстанты(Поле(Правило, "targetType")) Тогда Схемы.Добавить(СхемаКонстантыОбмена(Поле(Правило, "targetType"))); Продолжить; КонецЕсли;
+        Схемы.Добавить(ОписаниеОбъектаСхемыЦели(Поле(Правило, "targetType")));
+        Для Каждого Набор Из Поле(Правило, "datasets") Цикл
+            Если Поле(Набор, "role") = "registerSet" Тогда Схемы.Добавить(ОписаниеОбъектаСхемыЦели(ТипПриемникаПоКарте(Поле(Набор, "objectType", Поле(Набор, "name")), Правила))); КонецЕсли;
+        КонецЦикла;
+    КонецЦикла;
+    Возврат ХешЗначенияЗагрузки(Схемы);
+КонецФункции
+Функция ИменаСнимкаЗагрузки(Правило, Описание)
+    Имена = Новый Массив;
+    Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл
+        Если АктивноПолеПравилаПакета(ПолеПравила, Правило) И Поле(ПолеПравила, "target") <> "ВерсияДанных" Тогда Имена.Добавить(Поле(ПолеПравила, "target")); КонецЕсли;
+    КонецЦикла;
+    Для Каждого Имя Из СтрРазделить("Предопределенный,ИмяПредопределенныхДанных,ЭтоГруппа,Родитель,Владелец,ПометкаУдаления,Код", ",") Цикл
+        Если НайтиСтандартноеПолеВыгрузки(Описание, Имя) <> Неопределено И Имена.Найти(Имя) = Неопределено Тогда Имена.Добавить(Имя); КонецЕсли;
+    КонецЦикла;
+    Возврат Имена;
+КонецФункции
+Функция НазначенияПланаЗагрузки(План)
+    Разрешенные = Новый Соответствие;
+    Для Каждого Связь Из План.bindings Цикл Разрешенные.Вставить(КлючСсылкиСопоставления(Поле(Связь, "source")), СсылкаНазначенияЗагрузки(Поле(Связь, "target"))); КонецЦикла;
+    Возврат Разрешенные;
+КонецФункции
+Функция ПолитикаКодаЗагрузки(Правило)
+    Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл
+        Если Поле(ПолеПравила, "target") = "Код" И ЕстьПоле(ПолеПравила, "codeNumberPolicy") Тогда Возврат Поле(ПолеПравила, "codeNumberPolicy"); КонецЕсли;
+    КонецЦикла;
+    Возврат Поле(Правило, "codeNumberPolicy", "");
+КонецФункции
+Функция ПоляНазначенияЗагрузки(ПоляИсточника, Правило, Правила, Разрешенные, До, Создание)
+    Если ЭтоИмяКонстанты(Поле(Правило, "targetType")) Тогда Возврат ПоляНазначенияКонстанты(ПоляИсточника, Правило, Правила, Разрешенные, До); КонецЕсли;
+    Результат = Новый Соответствие;
+    Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл
+        Имя = Поле(ПолеПравила, "target"); ИмяИсточника = Поле(ПолеПравила, "source");
+        Если Не Поле(ПолеПравила, "write") Тогда Продолжить; КонецЕсли;
+        Если Не ЕстьПоле(ПоляИсточника, ИмяИсточника) Тогда ОшибкаКонтракта("load.field.missing", СтрШаблон(НСтр("ru='В пакете отсутствует записываемое поле: %1.'"), ИмяИсточника)); КонецЕсли;
+        ОписаниеПоля = МетаданныеПоляЦели(ОписаниеСсылочногоТипаВыгрузки(Поле(Правило, "targetType")), Имя);
+        Если ОписаниеПоляВыгрузки(ОписаниеПоля, Ложь).readOnly Тогда ОшибкаКонтракта("load.readonly", НСтр("ru='Обычная запись служебного поля или разделителя запрещена.'")); КонецЕсли;
+
+        Если Имя = "Код" Или Имя = "Номер" Тогда
+            Политика = Поле(ПолеПравила, "codeNumberPolicy", Поле(Правило, "codeNumberPolicy", ""));
+            Если ПустаяСтрока(Политика) Тогда ОшибкаКонтракта("load.code", НСтр("ru='Для кода нужна явная политика сохранения или генерации.'")); КонецЕсли;
+            Если Политика = "generate" Тогда Продолжить; КонецЕсли;
+        КонецЕсли;
+        Новое = РазрешитьЗначениеПакета(Поле(ПоляИсточника, ИмяИсточника), Разрешенные, Правила);
+        Если Не Новое.resolved Тогда ОшибкаКонтракта("load.dependency", НСтр("ru='Записываемое значение не разрешено. Подстановка пустой ссылки запрещена.'")); КонецЕсли;
+        ПроверитьЗначениеПоляЦели(ОписаниеПоля, Новое.value);
+        Если Не ЗначениеЗаполнено(Новое.value) И Поле(ПолеПравила, "emptyPolicy", "keep") <> "clear" Тогда Продолжить; КонецЕсли;
+        Если Не Создание И Поле(Правило, "writeMode") = "fillEmpty" Тогда
+            Старое = Поле(Поле(До, "fields"), Имя); ВидСтарого = Поле(Старое, "kind");
+            // Снимок уже содержит целевые типы: повторно применять карту источника к нему нельзя.
+            Если СтрРазделить("Ref,Enum,Type,TypeDescription", ",").Найти(ВидСтарого) <> Неопределено Тогда Продолжить; КонецЕсли;
+            Если ВидСтарого <> "EmptyRef" И ЗначениеЗаполнено(ВосстановитьПростоеЗначение(Старое)) Тогда Продолжить; КонецЕсли;
+        КонецЕсли;
+        Нормальное = НормализоватьЗначение(Новое.value);
+        Если Создание Или Не ТочноРавныПереносимыеЗначения(Поле(Поле(До, "fields"), Имя), Нормальное) Тогда Результат.Вставить(Имя, Нормальное); КонецЕсли;
+    КонецЦикла;
+    Возврат Результат;
+КонецФункции
+Процедура ПосетитьГрафЗагрузки(Ключ, Граф)
+    Узел = Граф.nodes.Получить(Ключ); Узел.Вставить("index", Граф.next); Узел.Вставить("low", Граф.next); Граф.next = Граф.next + 1;
+    Граф.stack.Добавить(Ключ); Узел.Вставить("stack", Истина);
+    Для Каждого Зависимость Из Узел.operation.dependencies Цикл
+        Сосед = Граф.nodes.Получить(Зависимость);
+        Если Сосед = Неопределено Тогда Продолжить; КонецЕсли;
+        Если Не ЕстьПоле(Сосед, "index") Тогда ПосетитьГрафЗагрузки(Зависимость, Граф); Узел.low = Мин(Узел.low, Сосед.low);
+        ИначеЕсли Сосед.stack Тогда Узел.low = Мин(Узел.low, Сосед.index); КонецЕсли;
+    КонецЦикла;
+    Если Узел.low <> Узел.index Тогда Возврат; КонецЕсли;
+    Компонента = Новый Массив;
+    Пока Истина Цикл
+        Верхний = Граф.stack[Граф.stack.Количество() - 1]; Граф.stack.Удалить(Граф.stack.Количество() - 1);
+        Граф.nodes.Получить(Верхний).stack = Ложь; Компонента.Добавить(Верхний);
+        Если Верхний = Ключ Тогда Прервать; КонецЕсли;
+    КонецЦикла;
+    Граф.components.Добавить(Компонента);
+КонецПроцедуры
+Функция КомпонентыПланаЗагрузки(Операции)
+    Граф = Новый Структура("nodes,next,stack,components", Новый Соответствие, 0, Новый Массив, Новый Массив);
+    Для Каждого Операция Из Операции Цикл
+        Если Операция.action = "create" Или Операция.action = "update" Тогда Граф.nodes.Вставить(Операция.key, Новый Структура("operation", Операция)); КонецЕсли;
+    КонецЦикла;
+    Для Каждого Операция Из Операции Цикл
+        Узел = Граф.nodes.Получить(Операция.key);
+        Если Узел <> Неопределено И Не ЕстьПоле(Узел, "index") Тогда ПосетитьГрафЗагрузки(Операция.key, Граф); КонецЕсли;
+    КонецЦикла;
+    Возврат Граф.components;
+КонецФункции
+Функция ПодготовитьПланЗагрузки(Путь, Источник, Приемник, ПутьКарты, ТаблицаРучных, ПутьПравил, Каталог, Режим = "") Экспорт
+    Хранилище = ОткрытьХранилищеЗагрузки(Каталог, Источник, Приемник);
+    Попытка
+        // Незавершённое намерение восстанавливается по прежнему плану, а не новым UUID.
+        Для Каждого ФайлНамерения Из НайтиФайлы(Хранилище.directory, "intent-*.json") Цикл
+            Идентификатор = Сред(ФайлНамерения.Имя, 8, СтрДлина(ФайлНамерения.Имя) - 12);
+            Если ПрочитатьЗаписьЖурнала(Хранилище.directory, "done", Идентификатор) = Неопределено
+                И ПрочитатьЗаписьЖурнала(Хранилище.directory, "rollback", Идентификатор) = Неопределено Тогда
+                Намерение = ПрочитатьЗаписьЖурнала(Хранилище.directory, "intent", Идентификатор);
+                ОшибкаКонтракта("load.recovery", НСтр("ru='Есть незавершённое намерение. Откройте прежний сохранённый план: '") + Поле(Намерение, "planFile"));
+            КонецЕсли;
+        КонецЦикла;
+        Основание = ПрочитатьОснованиеПакета(Путь, Источник, Приемник, ПутьКарты, ПутьПравил);
+
+        Если Не ПустаяСтрока(Режим) Тогда
+            Если СтрРазделить("matchOnly,createOrUpdate,createOnly,updateOnly,fillEmpty,skip", ",").Найти(Режим) = Неопределено Тогда ОшибкаКонтракта("load.mode", НСтр("ru='Неизвестный режим записи.'")); КонецЕсли;
+            Для Каждого Правило Из Поле(Основание.rules, "objects") Цикл Правило.Вставить("writeMode", Режим); КонецЦикла;
+        КонецЕсли;
+        Устойчивая = ПрочитатьПоследнююКартуЗагрузки(Хранилище.directory, Источник, Приемник);
+        Для Каждого Запись Из Поле(Устойчивая.mapping, "entries") Цикл
+            Ключ = КлючСсылкиСопоставления(Поле(Запись, "source"));
+            Если ЕстьПоле(Основание.mappings, Ключ) И Не ТочноРавныПереносимыеЗначения(Основание.mappings.Получить(Ключ), Поле(Запись, "target")) Тогда ОшибкаКонтракта("load.mapping", НСтр("ru='Входная карта противоречит устойчивой карте загрузок.'")); КонецЕсли;
+            Основание.mappings.Вставить(Ключ, Поле(Запись, "target"));
+        КонецЦикла;
+        Ручные = РучныеЦелиИзТаблицы(ТаблицаРучных); Строки = ВыполнитьПакетноеСопоставление(Основание, Ручные);
+        Создаваемые = Новый Соответствие;
+        Для Проход = 1 По Строки.Количество() + 1 Цикл
+            Новых = 0;
+            Для Каждого Запись Из Строки Цикл
+                Если Запись.status <> "notFound" Или Запись.role <> "object" Или СтрРазделить("createOrUpdate,createOnly", ",").Найти(Поле(Запись.rule, "writeMode")) = Неопределено Тогда Продолжить; КонецЕсли;
+
+                UUID = ?(Поле(Запись.rule, "preserveSourceUuid"), Поле(Запись.identity, "uuid"), НРег(Строка(Новый УникальныйИдентификатор)));
+                Ссылка = МенеджерСсылочногоТипа(Запись.targetType).ПолучитьСсылку(Новый УникальныйИдентификатор(UUID));
+                Если Ссылка.ПолучитьОбъект() <> Неопределено Тогда ОшибкаКонтракта("load.uuid", НСтр("ru='UUID новой цели уже занят.'")); КонецЕсли;
+                Запись.target = Ссылка; Запись.status = "matched"; Запись.method = "plannedCreate";
+                Создаваемые.Вставить(КлючСсылкиСопоставления(Запись.identity), Истина); Новых = Новых + 1;
+            КонецЦикла;
+            Если Новых = 0 Тогда Прервать; КонецЕсли;
+            Строки = ВыполнитьПакетноеСопоставление(Основание, Ручные);
+        КонецЦикла;
+        План = Новый Структура("formatVersion,planId,source,target,packageId,signature,path,mapPath,rulesPath,mode,directory,planFile,rules,schemaHash,generation,operations,bindings,units,manual",
+            1, НРег(Строка(Новый УникальныйИдентификатор)), Источник, Приемник, Основание.packageId, Основание.signature, Путь, ПутьКарты, ПутьПравил, Режим,
+            Хранилище.directory, "", Основание.rules, СнимокМетаданныхЗагрузки(Основание.rules), Устойчивая.generation, Новый Массив, Новый Массив, Новый Массив, Ручные);
+        План.planFile = План.directory + "/plan-" + План.planId + ".json";
+        Для Каждого Запись Из Строки Цикл
+            Если Запись.status = "matched" Тогда
+                Создание = ЕстьПоле(Создаваемые, КлючСсылкиСопоставления(Запись.identity));
+                ИменаСвязи = ИменаСнимкаЗагрузки(Запись.rule, ОписаниеСсылочногоТипаВыгрузки(Запись.targetType));
+                План.bindings.Добавить(Новый Структура("source,target,created,names,before", Запись.identity,
+                    Новый Структура("type,uuid", Запись.targetType, НРег(Строка(Запись.target.УникальныйИдентификатор()))), Создание,
+                    ИменаСвязи, ?(Создание, Неопределено, СнимокОбъектаЗагрузки(Запись.target, ИменаСвязи))));
+            КонецЕсли;
+        КонецЦикла;
+        Разрешенные = НазначенияПланаЗагрузки(План);
+        Для Каждого Запись Из Строки Цикл
+            Ключ = КлючСсылкиСопоставления(Запись.identity); РежимЗаписи = Поле(Запись.rule, "writeMode"); Создание = ЕстьПоле(Создаваемые, Ключ);
+            Операция = Новый Структура("key,source,target,rule,sourceFields,action,reason,before,after,names,dependencies,isGroup,matchMethod", Ключ, Запись.identity,
+                ?(Запись.status = "matched", Новый Структура("type,uuid", Запись.targetType, НРег(Строка(Запись.target.УникальныйИдентификатор()))), Неопределено),
+                Запись.rule, Запись.fields, "skip", "", Неопределено, Новый Соответствие, Новый Массив, Новый Массив,
+                Поле(Поле(Запись.fields, "ЭтоГруппа"), "value", Ложь), Запись.method);
+            План.operations.Добавить(Операция);
+            Если РежимЗаписи = "matchOnly" И Запись.status <> "matched" Тогда Операция.action = "blocked"; Операция.reason = Запись.reason; Продолжить; КонецЕсли;
+            Если Запись.role <> "object" Или РежимЗаписи = "matchOnly" Или РежимЗаписи = "skip" Или (РежимЗаписи = "createOnly" И Не Создание)
+                Или ((РежимЗаписи = "updateOnly" Или РежимЗаписи = "fillEmpty") И Запись.status = "notFound") Тогда Продолжить; КонецЕсли;
+            Если Запись.status <> "matched" Тогда Операция.action = "blocked"; Операция.reason = Запись.reason; Продолжить; КонецЕсли;
+            Попытка
+                Описание = ОписаниеСсылочногоТипаВыгрузки(Запись.targetType); Операция.names = ИменаСнимкаЗагрузки(Запись.rule, Описание);
+                Операция.before = СнимокОбъектаЗагрузки(Запись.target, Операция.names);
+                Операция.after = ПоляНазначенияЗагрузки(Запись.fields, Запись.rule, План.rules, Разрешенные, Операция.before, Создание);
+                Если Создание И Лев(Запись.targetType, 11) = "Справочник." И Описание.ДлинаКода > 0 И ПустаяСтрока(Поле(Запись.rule, "codeNumberPolicy", "")) Тогда
+                    ЕстьПолитика = Ложь;
+                    Для Каждого ПолеПравила Из Поле(Запись.rule, "fields") Цикл Если Поле(ПолеПравила, "target") = "Код" И ЕстьПоле(ПолеПравила, "codeNumberPolicy") Тогда ЕстьПолитика = Истина; КонецЕсли; КонецЦикла;
+                    Если Не ЕстьПолитика Тогда ОшибкаКонтракта("load.code", НСтр("ru='Для создания нужна явная политика кода.'")); КонецЕсли;
+                КонецЕсли;
+
+                Если Создание И Лев(Запись.targetType, 11) = "Справочник." И Описание.ДлинаКода > 0 И ПолитикаКодаЗагрузки(Запись.rule) = "preserve" И Не ЕстьПоле(Операция.after, "Код") Тогда
+                    ОшибкаКонтракта("load.code", НСтр("ru='Политика сохранения кода требует явного записываемого значения кода.'"));
+                КонецЕсли;
+                Для Каждого Имя Из СтрРазделить("Родитель,Владелец", ",") Цикл
+                    Если Создание И ЕстьПоле(Запись.fields, Имя) И Поле(Поле(Запись.fields, Имя), "kind") = "Ref" И Не ЕстьПоле(Операция.after, Имя) Тогда
+                        ОшибкаКонтракта("load.structure", НСтр("ru='При создании необходимо явно перенести непустого родителя или владельца.'"));
+                    КонецЕсли;
+                КонецЦикла;
+                Операция.action = ?(Создание, "create", ?(Операция.after.Количество() > 0, "update", "noop"));
+                Для Каждого ЗависимостьКлюча Из Запись.keyDependencies Цикл Операция.dependencies.Добавить(ЗависимостьКлюча); КонецЦикла;
+                Для Каждого Пара Из Операция.after Цикл
+                    Если Поле(Пара.Значение, "kind") <> "Ref" Тогда Продолжить; КонецЕсли;
+                    Для Каждого Связь Из План.bindings Цикл
+                        Если ТочноРавныПереносимыеЗначения(Поле(Связь, "target"), Новый Структура("type,uuid", Поле(Пара.Значение, "type"), Поле(Пара.Значение, "uuid"))) Тогда Операция.dependencies.Добавить(КлючСсылкиСопоставления(Поле(Связь, "source"))); КонецЕсли;
+                    КонецЦикла;
+                КонецЦикла;
+            Исключение Операция.action = "blocked"; Операция.reason = ОписаниеОшибки(); КонецПопытки;
+        КонецЦикла;
+        ДополнитьНаборамиПланNext(План, Основание, Разрешенные);
+        ДобавитьКонстантыВПлан(План, Основание, Разрешенные);
+        План.units = КомпонентыПланаЗагрузки(План.operations);
+        ЗаписатьЗаписьЖурнала(План.directory, "plan", План.planId, План);
+        Хранилище.lock.Закрыть(); Возврат План;
+    Исключение Хранилище.lock.Закрыть(); ВызватьИсключение; КонецПопытки;
 КонецФункции
 Функция ИмяПредопределенногоИсточника(Ссылка)
     // Next: предопределённость не участвует в идентичности или сопоставлении.
     Возврат "";
 КонецФункции
 Процедура ПоставитьЗависимостьАвтовыгрузки(Задание, Значение, Узел)
+    Если ЕстьПоле(Узел, "candidateDestinationTypes") Тогда Возврат; КонецЕсли;
     Вид = Поле(Узел, "kind");
     Если Вид = "Enum" Или (Вид = "EmptyRef" И Лев(Поле(Узел, "type"), 13) = "Перечисление.") Тогда
         ПроверитьПеречислениеПодготовки(Задание, Узел);
@@ -2634,13 +3524,17 @@
     Задание.refs.Вставить(Ключ, Ложь); // Метка очереди, не подтверждённая запись References.
     Если Не ЕстьПоле(Задание, "dependencyOrigins") Тогда Задание.Вставить("dependencyOrigins", Новый Соответствие); КонецЕсли;
     Задание.dependencyOrigins.Вставить(Ключ, Новый Структура("rule,path", Поле(Задание, "currentRule", ""), Поле(Задание, "currentPath", "")));
-    Задание.pending.Добавить(Значение);
+    Задание.pending.Добавить(Узел);
 КонецПроцедуры
 Функция НормализоватьПоляАвтовыгрузки(Задание, Нативные)
     Поля = Новый Соответствие;
     Для Каждого Пара Из Нативные Цикл
         Задание.Вставить("currentPath", "header." + Пара.Ключ);
         Узел = НормализоватьЗначение(Пара.Значение);
+        Если Поле(Узел, "kind") = "Ref" Или Поле(Узел, "kind") = "EmptyRef" Тогда
+            Правило = ПравилоПоИдентификатору(Задание.rules, Задание.currentRule);
+            Узел = НазначитьСсылкуПоПолю(Задание, Узел, Правило, Поле(Правило, "datasets")[0], Пара.Ключ, Истина);
+        КонецЕсли;
         Поля.Вставить(Пара.Ключ, Узел);
         ПоставитьЗависимостьАвтовыгрузки(Задание, Пара.Значение, Узел);
     КонецЦикла;
@@ -2667,10 +3561,10 @@
 КонецПроцедуры
 Процедура ДобавитьОбъектАвтовыгрузки(Задание, Ссылка, Нативные, Правило)
     Задание.Вставить("currentRule", Поле(Правило, "ruleId"));
-    Идентичность = НормализоватьЗначение(Ссылка); Ключ = КлючСсылкиСопоставления(Идентичность);
+    Идентичность = ИдентичностьНазначения(НормализоватьЗначение(Ссылка), Правило, Задание.rules); Ключ = КлючСсылкиСопоставления(Идентичность);
     Если ЕстьПоле(Задание, "queryHeaders") И ЕстьПоле(Задание.queryHeaders, Ключ) Тогда ОшибкаКонтракта("export.identity.collision", НСтр("ru='Один UUID одного типа получен автоматическим правилом и запросом. Устраните пересечение состава.'")); КонецЕсли;
     Если Задание.visited.Получить(Ключ) <> Неопределено Тогда Возврат; КонецЕсли;
-    Задание.visited.Вставить(Ключ, Новый Структура("type,uuid", Поле(Идентичность, "type"), Поле(Идентичность, "uuid")));
+    ИдентичностьОбъекта = КопияДокументаПроекта(Идентичность); ИдентичностьОбъекта.Удалить("kind"); Задание.visited.Вставить(Ключ, ИдентичностьОбъекта);
     Поля = НормализоватьПоляАвтовыгрузки(Задание, Нативные);
     Предопределенное = ИмяПредопределенногоИсточника(Ссылка);
     Если Не ПустаяСтрока(Предопределенное) Тогда Идентичность.Вставить("predefinedName", Предопределенное); КонецЕсли;
@@ -2701,12 +3595,22 @@
         КонецЦикла;
     КонецЕсли;
 КонецПроцедуры
-Процедура ПрочитатьЗависимостьАвтовыгрузки(Задание, Ссылка)
+Процедура ПрочитатьЗависимостьАвтовыгрузки(Задание, Знач Ссылка)
+    УзелОчереди = УзелСсылкиОчереди(Ссылка);
+    Если ЭтоОбъектJSON(Ссылка) Тогда Ссылка = ЗначениеПараметраИсточника(Ссылка); КонецЕсли;
     ТипИсточника = Ссылка.Метаданные().ПолноеИмя();
-    Узел = НормализоватьЗначение(Ссылка); Ключ = КлючСсылкиСопоставления(Узел);
+    Узел = УзелОчереди; Ключ = КлючСсылкиСопоставления(Узел);
     Если Задание.visited.Получить(Ключ) <> Неопределено Тогда Возврат; КонецЕсли;
     Предопределенное = ИмяПредопределенногоИсточника(Ссылка);
     Правило = Задание.index.Получить(ТипИсточника);
+    Если ЕстьПоле(Узел, "destinationType") Тогда
+        Если ЕстьПоле(Задание.queryHeaders, Ключ) Тогда
+            АктивироватьШапкуЗависимостиЗапроса(Задание, Ключ); Возврат;
+        КонецЕсли;
+        Кандидаты = КандидатыНазначенияСсылки(Узел, Задание.rules, МассивИзОдногоЗначения(Поле(Узел, "destinationType")));
+        Если Кандидаты.Количество() <> 1 Тогда ОшибкаКонтракта("reference.ambiguous", НСтр("ru='Фактический состав правил не дал единственного объекта ссылки. Автоматический выбор первого правила запрещён.'")); КонецЕсли;
+        Правило = Кандидаты[0];
+    КонецЕсли;
     Если Правило <> Неопределено И ЕстьПровайдерыЗапросов(Новый Структура("objects", МассивИзОдногоЗначения(Правило))) Тогда
         Если ЕстьПоле(Задание, "queryDeferred") И АктивироватьШапкуЗависимостиЗапроса(Задание, Ключ) Тогда Возврат; КонецЕсли;
         Если Задание.refs.Получить(Ключ) <> Неопределено И ТипЗнч(Задание.refs.Получить(Ключ)) <> Тип("Булево") Тогда Возврат; КонецЕсли;
@@ -2725,7 +3629,7 @@
         ПоляПоиска.Вставить(Пара.Ключ, УзелПоля); ПоставитьЗависимостьАвтовыгрузки(Задание, Пара.Значение, УзелПоля);
     КонецЦикла;
     ДополнитьСхемуАвтовыгрузки(Задание.schema, ОписаниеСсылочногоТипаВыгрузки(ТипИсточника), Запрос.fields);
-    Идентичность = Новый Структура("type,uuid", ТипИсточника, Поле(Узел, "uuid"));
+    Идентичность = ИдентичностьНазначения(Новый Структура("type,uuid", ТипИсточника, Поле(Узел, "uuid")), Правило, Задание.rules);
     ЗаписьСсылки = Новый Структура("identity,presentation,searchFields", Идентичность, Строка(Ссылка), ПоляПоиска);
     Если Не ПустаяСтрока(Предопределенное) Тогда
         ЗаписьСсылки.Вставить("predefinedName", Предопределенное);
@@ -2754,12 +3658,13 @@
                 Попытка ПрочитатьЗависимостьАвтовыгрузки(Задание, Ссылка);
                 Исключение
                     Если Не НезависимаяОшибкаПодготовки(ОписаниеОшибки()) Тогда ВызватьИсключение; КонецЕсли;
-                    Происхождение = Поле(Поле(Задание, "dependencyOrigins", Новый Соответствие), КлючСсылкиСопоставления(НормализоватьЗначение(Ссылка)), Новый Структура("rule,path", "", "dependencies"));
-                    ЗарегистрироватьОшибкуПодготовки(Задание, ОписаниеОшибки(), Происхождение.rule, Происхождение.path, Ссылка.Метаданные().ПолноеИмя());
+                    Происхождение = Поле(Поле(Задание, "dependencyOrigins", Новый Соответствие), КлючСсылкиСопоставления(УзелСсылкиОчереди(Ссылка)), Новый Структура("rule,path", "", "dependencies"));
+                    ЗарегистрироватьОшибкуПодготовки(Задание, ОписаниеОшибки(), Происхождение.rule, Происхождение.path, Поле(УзелСсылкиОчереди(Ссылка), "type"));
                 КонецПопытки;
             КонецЦикла;
         ИначеЕсли Задание.rootIndex < Задание.roots.Количество() Тогда
             ТипИсточника = Задание.roots[Задание.rootIndex]; Правило = Задание.index.Получить(ТипИсточника);
+            ТипИсточника = Поле(Правило, "sourceType");
             Если ЭтоИмяКонстанты(ТипИсточника) Тогда
                 ДобавитьКонстантуАвтовыгрузки(Задание, Правило); Задание.rootIndex = Задание.rootIndex + 1;
                 Возврат Задание;
@@ -2777,6 +3682,7 @@
         Иначе
             Если Задание.pendingIndex = Задание.pending.Количество() Тогда
                 СохранитьЧастьАвтовыгрузки(Задание); ПроверитьКонтракт("metadata", Задание.schema);
+                Если ЕстьПоле(Задание, "queryHeaders") Тогда ПроверитьВыбранныеНазначения(Задание); КонецЕсли;
                 Задание.phase = ?(Поле(Задание, "errorCount", 0) > 0, "failed", "ready");
             КонецЕсли;
         КонецЕсли;
@@ -2830,6 +3736,42 @@
     Возврат Новый Структура("packageId,objects,references,parts,path,workDirectory,constants", Манифест.packageId, Задание.objects,
         Реестр.entries.Количество(), Задание.parts.Количество(), Задание.output, Задание.directory, Задание.constantNames.Количество());
 КонецФункции
+Функция ПрочитатьОснованиеПакета(Путь, Источник, Приемник, ПутьКарты, ПутьПравил = "", ОжидаемаяПодпись = "")
+    Подпись = ХешФайла(Путь) + ":" + Источник + ":" + Приемник;
+    Если Не ПустаяСтрока(ПутьКарты) Тогда Подпись = Подпись + ":" + ХешФайла(ПутьКарты); КонецЕсли;
+    Если Не ПустаяСтрока(ПутьПравил) Тогда Подпись = Подпись + ":" + ХешФайла(ПутьПравил); КонецЕсли;
+    Если Не ПустаяСтрока(ОжидаемаяПодпись) И ОжидаемаяПодпись <> Подпись Тогда ОшибкаКонтракта("preview.changed", НСтр("ru='Пакет, участники, карта или правила приёмника изменились. Сбросьте прежний результат.'")); КонецЕсли;
+    Проверка = ПроверитьПакет(Путь, Источник, Приемник); Каталог = Проверка["workDirectory"];
+    Если Лев(Подпись, 64) <> ХешФайла(Каталог + "/container.exchange.zip") Тогда ОшибкаКонтракта("preview.changed", НСтр("ru='Пакет изменился во время проверки.'")); КонецЕсли;
+    ИсходныеПравила = ПрочитатьФайлКонтракта("rules", Каталог + "/Rules.json"); Правила = ИсходныеПравила;
+    Если Не ПустаяСтрока(ПутьПравил) Тогда
+        Правила = ПрочитатьФайлКонтракта("rules", ПутьПравил); ПроверитьНаправление(Правила, Источник, Приемник);
+        Если Правила["rulesId"] <> ИсходныеПравила["rulesId"] Или Правила["objects"].Количество() <> ИсходныеПравила["objects"].Количество() Тогда ОшибкаКонтракта("preview.rules", НСтр("ru='Правила приёмника должны быть редакцией правил данного пакета.'")); КонецЕсли;
+        Для Каждого Правило Из Правила["objects"] Цикл
+            Найдено = Ложь;
+            Для Каждого Исходное Из ИсходныеПравила["objects"] Цикл
+                Если Исходное["ruleId"] = Правило["ruleId"] И Поле(Исходное, "sourceType", "") = Поле(Правило, "sourceType", "") Тогда
+                    Найдено = Истина;
+                    Если Правило["fields"].Количество() <> Исходное["fields"].Количество() Тогда ОшибкаКонтракта("preview.rules", НСтр("ru='Поля нельзя молча убрать из редакции приёмника. Для пропуска выключите флаги поля.'")); КонецЕсли;
+                    Для Каждого ИсходноеПоле Из Исходное["fields"] Цикл
+                        Совпадений = 0;
+                        Для Каждого НовоеПоле Из Правило["fields"] Цикл Если Поле(ИсходноеПоле, "source") = Поле(НовоеПоле, "source") Тогда Совпадений = Совпадений + 1; КонецЕсли; КонецЦикла;
+                        Если Совпадений <> 1 Тогда ОшибкаКонтракта("preview.rules", НСтр("ru='Исходные поля должны однозначно сохраняться в редакции приёмника.'")); КонецЕсли;
+                    КонецЦикла;
+                КонецЕсли;
+            КонецЦикла;
+            Если Не Найдено Тогда ОшибкаКонтракта("preview.rules", НСтр("ru='Изменён исходный тип или идентификатор правила пакета.'")); КонецЕсли;
+        КонецЦикла;
+    КонецЕсли;
+    Данные = ОснованиеДанныхNext(Каталог, Правила, Источник, Приемник, ПутьКарты);
+    // Проверяем повторно входные файлы после чтения, не связываем подпись с разными редакциями.
+    ПовторнаяПодпись = ХешФайла(Путь) + ":" + Источник + ":" + Приемник;
+    Если Не ПустаяСтрока(ПутьКарты) Тогда ПовторнаяПодпись = ПовторнаяПодпись + ":" + ХешФайла(ПутьКарты); КонецЕсли;
+    Если Не ПустаяСтрока(ПутьПравил) Тогда ПовторнаяПодпись = ПовторнаяПодпись + ":" + ХешФайла(ПутьПравил); КонецЕсли;
+    Если Подпись <> ПовторнаяПодпись Тогда ОшибкаКонтракта("preview.changed", НСтр("ru='Входные файлы изменились во время анализа.'")); КонецЕсли;
+    Данные.Вставить("signature", Подпись); Данные.Вставить("packageId", Поле(Данные.manifest, "packageId"));
+    Возврат Данные;
+КонецФункции
 Функция ОписаниеПоляСхемы(СхемаОбъекта, Имя)
     Для Каждого Описание Из Поле(СхемаОбъекта, "fields") Цикл
         Если Поле(Описание, "name") = Имя Тогда
@@ -2844,6 +3786,22 @@
         Таблица.Колонки.Добавить(Имя, Новый ОписаниеТипов("Строка"));
     КонецЦикла;
     Возврат Таблица;
+КонецФункции
+Функция РучныеЦелиИзТаблицы(Таблица)
+    Ручные = Новый Соответствие;
+    Для Каждого СтрокаДанных Из Таблица Цикл
+        Если Не ПустаяСтрока(СтрокаДанных.РучнойUUID) Тогда
+            Идентичность = ИдентичностьСтрокиПредпросмотра(СтрокаДанных);
+            Ручные.Вставить(КлючСсылкиСопоставления(Идентичность), СокрЛП(СтрокаДанных.РучнойUUID));
+        КонецЕсли;
+    КонецЦикла;
+    Возврат Ручные;
+КонецФункции
+Функция ИдентичностьСтрокиПредпросмотра(СтрокаДанных)
+    Если СтрокаДанных.Владелец().Колонки.Найти("ИдентичностьИсточника") <> Неопределено И Не ПустаяСтрока(СтрокаДанных.ИдентичностьИсточника) Тогда
+        Возврат ЗначениеИзJSON(СтрокаДанных.ИдентичностьИсточника);
+    КонецЕсли;
+    Возврат Новый Структура("type,uuid", СтрокаДанных.ТипИсточника, СтрокаДанных.UUIDИсточника);
 КонецФункции
 Процедура ПроверитьСовместимостьТиповПредпросмотра(Исходное, Целевое)
     Для Каждого ИмяТипа Из Поле(Исходное, "types") Цикл
@@ -3038,11 +3996,12 @@
             ПроверитьУникальныеИмена(Поле(Объект, "tableParts"), "name", "metadata.tableParts");
         КонецЦикла;
     ИначеЕсли Вид = "references" Или Вид = "mappings" Тогда
+        Если Вид = "mappings" Тогда ПроверитьКоллизииЦелейСоответствий(Данные); КонецЕсли;
         Ключи = Новый Соответствие;
         Для Каждого Запись Из Поле(Данные, "entries") Цикл
             Идентичность = Поле(Запись, ?(Вид = "references", "identity", "source"));
             ПроверитьИдентичность(Идентичность);
-            ДобавитьУникальныйКлюч(Ключи, КаноническийКлюч(Идентичность), Вид);
+            ДобавитьУникальныйКлюч(Ключи, КлючСсылкиСопоставления(Идентичность), Вид);
             Если Вид = "mappings" Тогда
                 ПроверитьИдентичность(Поле(Запись, "target"));
             КонецЕсли;
@@ -3090,8 +4049,10 @@
     Возврат ПолучитьHexСтрокуИзДвоичныхДанных(ПолучитьДвоичныеДанныеИзСтроки(КаноническийКлюч(Первое)))
         = ПолучитьHexСтрокуИзДвоичныхДанных(ПолучитьДвоичныеДанныеИзСтроки(КаноническийКлюч(Второе)));
 КонецФункции
-Функция КлючСсылкиСопоставления(Идентичность)
-    Возврат КаноническийКлюч(Новый Структура("type,uuid", Поле(Идентичность, "type"), Поле(Идентичность, "uuid")));
+Функция КлючСсылкиСопоставления(Идентичность) Экспорт
+    Ключ = Новый Структура("type,uuid", Поле(Идентичность, "type"), Поле(Идентичность, "uuid"));
+    Если ЕстьПоле(Идентичность, "destinationType") Тогда Ключ.Вставить("destinationType", Поле(Идентичность, "destinationType")); КонецЕсли;
+    Возврат КаноническийКлюч(Ключ);
 КонецФункции
 Функция РазрешитьЗначениеПредпросмотра(Узел, Разрешенные)
     Вид = Поле(Узел, "kind");
@@ -3134,6 +4095,68 @@
         ОшибкаКонтракта("match.value", НСтр("ru='Целевые квалификаторы потребовали бы потери данных.'"));
     КонецЕсли;
 КонецПроцедуры
+Функция ПолеЦелиПравила(Правило, ИмяИсточника)
+    Для Каждого Описание Из Поле(Правило, "fields") Цикл
+        Если Поле(Описание, "source") = ИмяИсточника Тогда
+            Возврат Поле(Описание, "target");
+        КонецЕсли;
+    КонецЦикла;
+    ОшибкаКонтракта("match.key", НСтр("ru='Поле ключа не описано в правиле полей.'"));
+КонецФункции
+Функция МетаданныеПоляЦели(Описание, Имя)
+    ПолеМетаданных = НайтиСтандартноеПолеВыгрузки(Описание, Имя);
+    Если ПолеМетаданных = Неопределено Тогда
+        ПолеМетаданных = Описание.Реквизиты.Найти(Имя);
+    КонецЕсли;
+    Если ПолеМетаданных = Неопределено Тогда ПолеМетаданных = НайтиОбщееПолеВыгрузки(Описание, Имя); КонецЕсли;
+    Если ПолеМетаданных = Неопределено Тогда
+        ОшибкаКонтракта("match.schema", НСтр("ru='Поле отсутствует в приёмнике. Нужно явное соответствие или исключение поля.'"));
+    КонецЕсли;
+    Возврат ПолеМетаданных;
+КонецФункции
+Функция КандидатыПоТочномуКлючу(Описание, Имена, Значения)
+    Запрос = Новый Запрос;
+    Условия = Новый Массив;
+    Для Индекс = 0 По Имена.Количество() - 1 Цикл
+        ПолеМетаданных = МетаданныеПоляЦели(Описание, Имена[Индекс]);
+        ПроверитьЗначениеПоляЦели(ПолеМетаданных, Значения[Индекс]);
+        Параметр = "Ключ" + Формат(Индекс, "ЧГ=0");
+        Условия.Добавить("Данные." + ПолеМетаданных.Имя + " = &" + Параметр);
+        Запрос.УстановитьПараметр(Параметр, Значения[Индекс]);
+    КонецЦикла;
+    Запрос.Текст = "ВЫБРАТЬ Данные.Ссылка ИЗ " + Описание.ПолноеИмя() + " КАК Данные ГДЕ " + СтрСоединить(Условия, " И ");
+    Выборка = Запрос.Выполнить().Выбрать();
+    Результат = Новый Массив;
+    Пока Выборка.Следующий() Цикл
+        Данные = Выборка.Ссылка.ПолучитьОбъект();
+        Если Данные = Неопределено Тогда
+            ОшибкаКонтракта("match.changed", НСтр("ru='Кандидат исчез во время анализа. Повторите поиск.'"));
+        КонецЕсли;
+        Совпадает = Истина;
+        Для Индекс = 0 По Имена.Количество() - 1 Цикл
+            Если Не ТочноРавныПереносимыеЗначения(НормализоватьЗначение(Данные[Имена[Индекс]]), НормализоватьЗначение(Значения[Индекс])) Тогда
+                Совпадает = Ложь;
+                Прервать;
+            КонецЕсли;
+        КонецЦикла;
+        Если Совпадает Тогда
+            Результат.Добавить(Выборка.Ссылка);
+            Если Результат.Количество() = 2 Тогда
+                Прервать; // Для неоднозначности достаточно двух точно проверенных кандидатов.
+            КонецЕсли;
+        КонецЕсли;
+    КонецЦикла;
+    Возврат Результат;
+КонецФункции
+Функция РазрешенныеСсылкиСопоставления(Строки)
+    Результат = Новый Соответствие;
+    Для Каждого СтрокаДанных Из Строки Цикл
+        Если СтрокаДанных.status = "matched" Тогда
+            Результат.Вставить(КлючСсылкиСопоставления(СтрокаДанных.identity), СтрокаДанных.target);
+        КонецЕсли;
+    КонецЦикла;
+    Возврат Результат;
+КонецФункции
 Функция ОбщиеПоляВыгрузки(Описание)
     Результат = Новый Массив;
     Для Каждого Общий Из Метаданные.ОбщиеРеквизиты Цикл
@@ -3162,7 +4185,7 @@
     Части = СтрРазделить(Имя, ".");
     Если Части.Количество() <> 2 Тогда ОшибкаКонтракта("export.type", НСтр("ru='Нужно полное имя ссылочного объекта метаданных.'")); КонецЕсли;
     Вид = Части[0];
-    Если СтрРазделить("Справочник,Документ,ПланВидовХарактеристик,ПланСчетов", ",").Найти(Вид) = Неопределено Тогда
+    Если СтрРазделить("Справочник,Документ,ПланВидовХарактеристик,ПланСчетов,ПланВидовРасчета", ",").Найти(Вид) = Неопределено Тогда
         ОшибкаКонтракта("export.type", НСтр("ru='Неподдерживаемый вид ссылочной зависимости.'"));
     КонецЕсли;
     Описание = Метаданные.НайтиПоПолномуИмени(Имя);
@@ -3194,7 +4217,7 @@
     Виды = Новый Соответствие;
     Виды.Вставить("Документ", "Document");
     Виды.Вставить("ПланВидовХарактеристик", "CharacteristicPlan");
-    Виды.Вставить("ПланСчетов", "AccountPlan");
+    Виды.Вставить("ПланСчетов", "AccountPlan"); Виды.Вставить("ПланВидовРасчета", "CalculationPlan");
     Объект = Новый Структура("kind,name,fields,tableParts,ownerTypes,hierarchy,predefined,recorders,keyFields,specialProperties,contractOrigin",
         Виды.Получить(Вид), Описание.ПолноеИмя(), Новый Массив, Новый Массив, Новый Массив, "none", Новый Массив, Новый Массив,
         Новый Массив, Новый Соответствие, "actualSource");
@@ -3260,7 +4283,7 @@
     Описание = Метаданные.НайтиПоПолномуИмени(Имя);
     Если Описание = Неопределено Тогда ОшибкаКонтракта("query.schema", НСтр("ru='Объект схемы отсутствует в текущей конфигурации.'")); КонецЕсли;
     Вид = СтрРазделить(Имя, ".")[0];
-    Если СтрРазделить("Справочник,Документ,ПланВидовХарактеристик,ПланСчетов", ",").Найти(Вид) <> Неопределено Тогда
+    Если СтрРазделить("Справочник,Документ,ПланВидовХарактеристик,ПланСчетов,ПланВидовРасчета", ",").Найти(Вид) <> Неопределено Тогда
         Поля = Новый Массив;
         Для Каждого ПолеВыбора Из ПоляТипаАвтовыгрузки(Описание) Цикл Поля.Добавить(ПолеАвтовыгрузки(Описание, ПолеВыбора.Имя)); КонецЦикла;
         Схема = СхемаСсылочногоТипа(Описание, Поля);
@@ -3307,6 +4330,19 @@
     Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл
         ОписаниеПоля = ЗначениеИзJSON(JSONИзЗначения(ОписаниеПоляСхемы(Схема, Поле(ПолеПравила, "target"))));
         ОписаниеПоля.Вставить("name", Поле(ПолеПравила, "source")); Поля.Добавить(ОписаниеПоля);
+        Набор = QueryШапкаПравила(Правило);
+        Если Набор <> Неопределено Тогда
+            ИмяКолонки = Поле(ПолеПравила, "source");
+            Для Каждого Пара Из Поле(Набор, "columnMappings", Новый Соответствие) Цикл Если Пара.Значение = ИмяКолонки Тогда ИмяКолонки = Пара.Ключ; Прервать; КонецЕсли; КонецЦикла;
+            Для Каждого Колонка Из Поле(Поле(Набор, "resultDescription"), "columns", Новый Массив) Цикл
+                Если Поле(Колонка, "name") = ИмяКолонки Тогда ОписаниеПоля.Вставить("type", ОписаниеТиповКолонкиДляПривязки(Поле(Колонка, "type"))); КонецЕсли;
+            КонецЦикла;
+            Связь = Поле(Поле(Набор, "referenceMappings", Новый Соответствие), Поле(ПолеПравила, "source"));
+            Если Связь <> Неопределено Тогда
+                ТипСвязи = КодироватьОписаниеТипов(Новый ОписаниеТипов("УникальныйИдентификатор"));
+                ТипСвязи.Вставить("types", МассивИзОдногоЗначения(Поле(ПравилоПоИдентификатору(Правила, Поле(Связь, "ruleId")), "sourceType"))); ОписаниеПоля.Вставить("type", ТипСвязи);
+            КонецЕсли;
+        КонецЕсли;
     КонецЦикла;
     Схема.Вставить("fields", Поля); Возврат Схема;
 КонецФункции
@@ -3320,8 +4356,8 @@
         Если Поле(ПолеСхемы, "readOnly") Тогда Продолжить; КонецЕсли;
         Имя = Поле(ПолеСхемы, "name"); Правило.fields.Добавить(Новый Структура("source,target,export,search,write", Имя, Имя, Ложь, Ложь, Ложь));
     КонецЦикла;
-    Правило.datasets.Добавить(Новый Структура("role,name,provider,completeness,queryText,resultIndex,columnMappings,parameterBindings",
-        "header", "header", "query", "complete", "", 0, Новый Соответствие, Новый Соответствие));
+    Правило.datasets.Добавить(Новый Структура("role,name,provider,completeness,queryText,columnMappings,parameterBindings",
+        "header", "header", "query", "complete", "", Новый Соответствие, Новый Соответствие));
     Поле(Правила, "objects").Добавить(Правило); ПроверитьКонтракт("rules", Правила); Возврат Правила;
 КонецФункции
 Функция ОписаниеАвтоматическойТЧ(Правило, Набор)
@@ -3351,11 +4387,11 @@
     Выборка = Запрос.query.Выполнить().Выбрать(); Количество = 0;
     Пока Выборка.Следующий() Цикл
         Ссылка = Выборка.Идентификатор; Задача.after = Ссылка; Количество = Количество + 1;
-        Идентичность = НормализоватьЗначение(Ссылка); Идентичность.Удалить("kind"); Ключ = КлючСсылкиСопоставления(Идентичность);
+        Идентичность = ИдентичностьНазначения(НормализоватьЗначение(Ссылка), Правило, Задание.rules); Идентичность.Удалить("kind"); Ключ = КлючСсылкиСопоставления(Идентичность);
         Если ЕстьПоле(Задание.queryHeaders, Ключ) Тогда ОшибкаКонтракта("export.identity.collision", НСтр("ru='Шапка одного типа и UUID получена несколькими провайдерами.'")); КонецЕсли;
         Поля = Новый Соответствие;
         Для Каждого Пара Из ПоляСтрокиАвтовыгрузки(Выборка, Запрос.fields) Цикл
-            Узел = НормализоватьЗначение(Пара.Значение); Поля.Вставить(Пара.Ключ, Узел);
+            Узел = НазначитьСсылкуПоПолю(Задание, НормализоватьЗначение(Пара.Значение), Правило, Задача.dataset, Пара.Ключ, Истина); Поля.Вставить(Пара.Ключ, Узел);
             Если Поле(Правило, "selection") = "explicit" Тогда ПоставитьЗависимостьАвтовыгрузки(Задание, Пара.Значение, Узел); КонецЕсли;
         КонецЦикла;
         Объект = Новый Структура("type,id,ruleId,fields,tableParts,registerSetIds", Поле(Правило, "sourceType"), Идентичность, Поле(Правило, "ruleId"), Поля, Новый Массив, Новый Массив);
@@ -3383,7 +4419,7 @@
         Если Поле(Набор, "role") <> "tablePart" Или Поле(Набор, "provider") <> "auto" Или Поле(Набор, "completeness") = "absent" Тогда Продолжить; КонецЕсли;
         Часть = ОписаниеАвтоматическойТЧ(Правило, Набор); Карта = КартаПолейАвтоматическойТЧ(Правило, Набор);
         Для Каждого Владелец Из Владельцы Цикл
-            Задание.autoChildren.Вставить(КлючСсылкиСопоставления(НормализоватьЗначение(Владелец)) + ":" + Поле(Набор, "name"), Новый Массив);
+            Задание.autoChildren.Вставить(КлючСсылкиСопоставления(ИдентичностьНазначения(НормализоватьЗначение(Владелец), Правило, Задание.rules)) + ":" + Поле(Набор, "name"), Новый Массив);
         КонецЦикла;
         Если Владельцы.Количество() = 0 Тогда Продолжить; КонецЕсли;
         ПоляЗапроса = Новый Массив; ПоляЗапроса.Добавить("Строки.Ссылка КАК ВладелецТЧ"); ПоляЗапроса.Добавить("Строки.НомерСтроки КАК ПорядокТЧ");
@@ -3398,10 +4434,11 @@
             Для Каждого Пара Из Карта Цикл
                 Задание.Вставить("currentPath", Поле(Набор, "name") + "." + Пара.Ключ);
                 Значение = Выборка["ПолеТЧ" + Формат(Индекс, "ЧГ=0")]; Узел = НормализоватьЗначение(Значение);
+                Узел = НазначитьСсылкуПоПолю(Задание, Узел, Правило, Набор, Пара.Значение, Ложь);
                 ПроверитьЗначениеКонтрактаПровайдера(Узел, КонтрактПоляПровайдера(Задание, Правило, Набор, Пара.Значение, Ложь), Задание.rules);
                 ПоставитьЗависимостьАвтовыгрузки(Задание, Значение, Узел); Поля.Вставить(Пара.Значение, Узел); Индекс = Индекс + 1;
             КонецЦикла;
-            Ключ = КлючСсылкиСопоставления(НормализоватьЗначение(Выборка.ВладелецТЧ)) + ":" + Поле(Набор, "name");
+            Ключ = КлючСсылкиСопоставления(ИдентичностьНазначения(НормализоватьЗначение(Выборка.ВладелецТЧ), Правило, Задание.rules)) + ":" + Поле(Набор, "name");
             Строки = Задание.autoChildren.Получить(Ключ); Если Строки = Неопределено Тогда ОшибкаКонтракта("tablepart.owner", НСтр("ru='Строка не принадлежит порции владельцев.'")); КонецЕсли;
             РазмерСтроки = ПолучитьДвоичныеДанныеИзСтроки(JSONИзЗначения(Поля)).Размер(); БайтыПорции = БайтыПорции + РазмерСтроки;
             РазмерВладельца = Поле(РазмерыВладельцев, Ключ, 0) + РазмерСтроки; РазмерыВладельцев.Вставить(Ключ, РазмерВладельца);
@@ -3411,7 +4448,7 @@
     КонецЦикла;
 КонецПроцедуры
 Функция АвтоТЧОбъекта(Задание, Правило, Ссылка)
-    Части = Новый Массив; Ключ = КлючСсылкиСопоставления(НормализоватьЗначение(Ссылка));
+    Части = Новый Массив; Ключ = КлючСсылкиСопоставления(ИдентичностьНазначения(НормализоватьЗначение(Ссылка), Правило, Задание.rules));
     Для Каждого Набор Из Поле(Правило, "datasets") Цикл
         Если Поле(Набор, "role") <> "tablePart" Или Поле(Набор, "provider") <> "auto" Или Поле(Набор, "completeness") = "absent" Тогда Продолжить; КонецЕсли;
         Строки = Поле(Поле(Задание, "autoChildren", Новый Соответствие), Ключ + ":" + Поле(Набор, "name"));
@@ -3511,6 +4548,48 @@
 Функция МассивИзДвухЗначенийПроекта(Первое, Второе)
     Результат = МассивИзОдногоЗначения(Первое); Результат.Добавить(Второе); Возврат Результат;
 КонецФункции
+Функция ВариантыПравилаСсылкиПоля(ПравилаJSON, Идентификатор, ДокументJSON, ИмяНабора, ИмяИсточника, ИмяЦели, Корень = "") Экспорт
+    Результат = Новый Структура("Доступно,Варианты", Ложь, Новый СписокЗначений);
+    Результат.Варианты.Добавить("", "Автоматически");
+    Если ПустаяСтрока(ИмяЦели) Тогда Возврат Результат; КонецЕсли;
+    Правила = ЗначениеИзJSON(ПравилаJSON); Правило = ПравилоПоИдентификатору(Правила, Идентификатор);
+    Набор = НаборПравилаЗапроса(Правила, Идентификатор, ИмяНабора);
+    Цель = КонтрактОбъектаПроекта(ЗначениеИзJSON(ДокументJSON), Поле(Правило, "targetType"));
+    Если Поле(Набор, "role") = "tablePart" Тогда
+        Части = Поле(Цель, "tableParts"); Цель = Неопределено;
+        Для Каждого Часть Из Части Цикл Если Поле(Часть, "name") = ИмяНабора Тогда Цель = Часть; КонецЕсли; КонецЦикла;
+    КонецЕсли;
+    Если Цель = Неопределено Тогда Возврат Результат; КонецЕсли;
+    ОписаниеЦели = ОписаниеПоляСхемы(Цель, ИмяЦели); ТипыЦели = Поле(Поле(ОписаниеЦели, "type"), "types");
+    Если Поле(Набор, "provider") = "query" Тогда Описания = Поле(Поле(Набор, "resultDescription"), "columns", Новый Массив);
+    Иначе
+        Источник = ОписаниеОбъектаСхемыЦели(Поле(Правило, "sourceType")); Описания = Поле(Источник, "fields");
+        Если Поле(Набор, "role") = "tablePart" Тогда
+            Описания = Новый Массив;
+            Для Каждого Часть Из Поле(Источник, "tableParts") Цикл Если Поле(Часть, "name") = Поле(Набор, "sourceName", ИмяНабора) Тогда Описания = Поле(Часть, "fields"); КонецЕсли; КонецЦикла;
+        КонецЕсли;
+    КонецЕсли;
+    ТипыИсточника = Новый Массив;
+    Для Каждого Описание Из Описания Цикл Если Поле(Описание, "name") = ИмяИсточника Тогда ТипыИсточника = Поле(Поле(Описание, "type"), "types"); КонецЕсли; КонецЦикла;
+    Для Каждого Связь Из Поле(Набор, "referenceMappings", Новый Соответствие) Цикл
+        Если Поле(Связь.Значение, "column") = ИмяИсточника Тогда ТипыИсточника = МассивИзОдногоЗначения(Поле(ПравилоПоИдентификатору(Правила, Поле(Связь.Значение, "ruleId")), "sourceType")); КонецЕсли;
+    КонецЦикла;
+    Для Каждого ТипИсточника Из ТипыИсточника Цикл
+        Если СтрНайти(ТипИсточника, ".") > 0 И Лев(ТипИсточника, 11) <> "SystemEnum." И Лев(ТипИсточника, 13) <> "Перечисление." Тогда Результат.Доступно = Истина; КонецЕсли;
+    КонецЦикла;
+    Для Каждого Кандидат Из Поле(Правила, "objects") Цикл
+        Если ТипыИсточника.Найти(Поле(Кандидат, "sourceType")) = Неопределено Или ТипыЦели.Найти(Поле(Кандидат, "targetType")) = Неопределено Тогда Продолжить; КонецЕсли;
+        Результат.Доступно = Истина;
+        Представление = Поле(Кандидат, "sourceType") + " → " + Поле(Кандидат, "targetType") + " [" + Лев(Поле(Кандидат, "ruleId"), 8) + "]";
+        Если Не ПустаяСтрока(Корень) Тогда
+            Имя = ИмяПравилаПроекта(Корень, Поле(Правила, "rulesId"), Поле(Кандидат, "ruleId"));
+            Если Не ПустаяСтрока(Имя) Тогда Представление = Имя + " — " + Представление; КонецЕсли;
+        КонецЕсли;
+        Результат.Варианты.Добавить(Поле(Кандидат, "ruleId"), Представление);
+    КонецЦикла;
+    // Удалённое правило не исчезает из самой настройки: его диагностирует проверка.
+    Возврат Результат;
+КонецФункции
 Функция КодОшибкиПодготовки(Текст)
     Начало = СтрНайти(Текст, "UDE_CONTRACT: "); Если Начало = 0 Тогда Возврат ""; КонецЕсли;
     Остаток = Сред(Текст, Начало + СтрДлина("UDE_CONTRACT: ")); КонецКода = СтрНайти(Остаток, ":");
@@ -3519,7 +4598,7 @@
 КонецФункции
 Функция НезависимаяОшибкаПодготовки(Текст)
     Код = КодОшибкиПодготовки(Текст);
-    Для Каждого Начало Из СтрРазделить("enum.,query.uuid,query.column,query.value,query.orphan,query.order,query.owner,export.dependency,query.dependency", ",") Цикл
+    Для Каждого Начало Из СтрРазделить("enum.,reference.,query.uuid,query.column,query.value,query.orphan,query.order,query.owner,export.dependency,query.dependency", ",") Цикл
         Если Лев(Код, СтрДлина(Начало)) = Начало Тогда Возврат Истина; КонецЕсли;
     КонецЦикла;
     Возврат Ложь;
@@ -3541,6 +4620,221 @@
         Если Не НезависимаяОшибкаПодготовки(ОписаниеОшибки()) Тогда ВызватьИсключение; КонецЕсли;
         ЗарегистрироватьОшибкуПодготовки(Задание, ОписаниеОшибки(), Поле(Задание, "currentRule", ""), Поле(Задание, "currentPath", ""), Поле(Узел, "type", "") + "." + Поле(Узел, "name", ""));
     КонецПопытки;
+КонецПроцедуры
+Функция ПодготовитьЗагрузкуNext(Путь, Источник, Приемник, Каталог, РучныеJSON = "{}", ПутьКарты = "") Экспорт
+    ПроверенныйUUIDПроекта(Источник); ПроверенныйUUIDПроекта(Приемник);
+    Ручные = ЗначениеИзJSON(РучныеJSON); Таблица = ТаблицаТекстаПредпросмотра("ИдентичностьИсточника,РучнойUUID");
+    Если Ручные.Количество() > 0 Тогда
+        Основание = ПрочитатьОснованиеПакета(Путь, Источник, Приемник, ПутьКарты);
+        Для Каждого Пара Из Ручные Цикл
+            Найдено = Ложь;
+            Для Каждого Запись Из Основание.rows Цикл
+                Если КлючСсылкиСопоставления(Запись.identity) <> Пара.Ключ Тогда Продолжить; КонецЕсли;
+                Строка = Таблица.Добавить(); Строка.ИдентичностьИсточника = JSONИзЗначения(Запись.identity); Строка.РучнойUUID = Пара.Значение; Найдено = Истина;
+            КонецЦикла;
+            Если Не Найдено Тогда ОшибкаКонтракта("load.manual", НСтр("ru='Ручное соответствие не относится к объекту этого пакета.'")); КонецЕсли;
+        КонецЦикла;
+    КонецЕсли;
+    Возврат ПодготовитьПланЗагрузки(Путь, Источник, Приемник, ПутьКарты, Таблица, "", Каталог);
+КонецФункции
+Функция ПланИзJSONNext(Текст) Экспорт
+    Данные = ЗначениеИзJSON(Текст); План = Новый Структура;
+    Для Каждого Пара Из Данные Цикл План.Вставить(Пара.Ключ, Пара.Значение); КонецЦикла;
+    Операции = Новый Массив;
+    Для Каждого ДанныеОперации Из План.operations Цикл
+        Операция = Новый Структура; Для Каждого Пара Из ДанныеОперации Цикл Операция.Вставить(Пара.Ключ, Пара.Значение); КонецЦикла;
+        Если Поле(Операция, "before") <> Неопределено Тогда
+            Снимок = Новый Структура; Для Каждого Пара Из Операция.before Цикл Снимок.Вставить(Пара.Ключ, Пара.Значение); КонецЦикла; Операция.before = Снимок;
+        КонецЕсли;
+        Операции.Добавить(Операция);
+    КонецЦикла;
+    План.operations = Операции; Возврат План;
+КонецФункции
+Функция РазрешенСинтетическийСбойЗагрузкиNext()
+    Соединение = СтрЗаменить(НРег(СтрокаСоединенияИнформационнойБазы()), "\", "/");
+    Возврат СтрНайти(Соединение, "d:/work/codex/universaldataexchange/experiments/lab-loading-") > 0 Или СтрНайти(Соединение, "d:/work/codex/universaldataexchange/experiments/lab-stage4") > 0;
+КонецФункции
+Функция ПодготовитьЗагрузкуПроектаNext(Корень, Приемник, Путь, РучныеJSON = "{}") Экспорт
+    ОткрытьПроектОбмена(Корень); Найден = Ложь;
+    Для Каждого Профиль Из ПрофилиПроекта(Корень) Цикл Если Поле(Профиль, "participantId") = Приемник Тогда Найден = Истина; КонецЕсли; КонецЦикла;
+    Если Не Найден Тогда ОшибкаКонтракта("load.profile", НСтр("ru='Выбранный приёмник отсутствует в проекте.'")); КонецЕсли;
+    Источник = ИсточникПроекта(Корень); Если Источник = Неопределено Тогда ОшибкаКонтракта("load.profile", НСтр("ru='Не определён профиль источника проекта.'")); КонецЕсли;
+    Возврат ПодготовитьЗагрузкуNext(Путь, Поле(Источник, "participantId"), Приемник, Корень + "/Loading", РучныеJSON);
+КонецФункции
+Функция ВыполнитьЗагрузкуNext(План, Подтверждение) Экспорт
+    Для Каждого Операция Из План.operations Цикл Если Операция.action = "blocked" Тогда ОшибкаКонтракта("load.blocked", НСтр("ru='План содержит заблокированные операции. Исправьте диагностику и повторите подготовку.'")); КонецЕсли; КонецЦикла;
+    Если НайтиФайлы(План.directory, "intent-" + План.planId + "-*.json").Количество() = 0 Тогда
+        Для Каждого Операция Из План.operations Цикл
+            Если Операция.action <> "create" И Операция.action <> "update" Тогда Продолжить; КонецЕсли;
+            Если Не СовпадаетСнимокЗагрузки(Операция, Операция.before) Тогда ОшибкаКонтракта("load.changed", НСтр("ru='Цель изменилась после подготовки. Нужен новый план.'")); КонецЕсли;
+        КонецЦикла;
+        Для Каждого Связь Из План.bindings Цикл
+            Если Поле(Связь, "created") Тогда Продолжить; КонецЕсли;
+            Если Не ТочноРавныПереносимыеЗначения(СнимокОбъектаЗагрузки(СсылкаНазначенияЗагрузки(Поле(Связь, "target")), Поле(Связь, "names")), Поле(Связь, "before")) Тогда ОшибкаКонтракта("load.changed", НСтр("ru='Цель сопоставления изменилась после подготовки.'")); КонецЕсли;
+        КонецЦикла;
+    КонецЕсли;
+    Возврат ВыполнитьПланЗагрузки(План, Подтверждение, План.directory + "/mapping-export-" + Строка(Новый УникальныйИдентификатор) + ".json");
+КонецФункции
+Функция ОснованиеДанныхNext(Каталог, Правила, Источник, Приемник, ПутьКарты)
+    Результат = Новый Структура("rules,rows,mappings,schemaMap,metrics,constants,records,manifest", Правила, Новый Массив, Новый Соответствие,
+        ТаблицаТекстаПредпросмотра("ТипИсточника,ТипПриемника,Статус,Причина"), Новый Структура("queries,keyBatches,passes", 0, 0, 0), Новый Массив, Новый Массив, ПрочитатьМанифест(Каталог + "/Manifest.xml"));
+    Если Не ПустаяСтрока(ПутьКарты) Тогда
+        Карта = НормализоватьКартуНазначений(ПрочитатьФайлКонтракта("mappings", ПутьКарты), Правила);
+        Для Каждого Запись Из Поле(Карта, "entries") Цикл Результат.mappings.Вставить(КлючСсылкиСопоставления(Поле(Запись, "source")), Поле(Запись, "target")); КонецЦикла;
+    КонецЕсли;
+    ПроверитьЦелевуюСхемуЗагрузкиNext(Правила);
+    Наборы = Новый Соответствие; Индекс = Новый Соответствие;
+    Для Каждого ФайлЧасти Из Поле(Результат.manifest, "files") Цикл
+        Если Не ДопустимоеИмяЧасти(Поле(ФайлЧасти, "name")) Тогда Продолжить; КонецЕсли;
+        Часть = ПрочитатьЧастьДанных(Каталог + "/" + СтрРазделить(Поле(ФайлЧасти, "name"), "/")[1]);
+        Для Каждого Набор Из Часть.registerSets Цикл ДобавитьУникальныйКлюч(Наборы, Поле(Набор, "id"), "load.set.duplicate"); Наборы.Вставить(Поле(Набор, "id"), Набор); КонецЦикла;
+        Для Каждого Запись Из Часть.constants Цикл
+            Правило = ПравилоНессылочнойЗаписиПакета(Запись, Правила, "constant"); ПроверитьПравилоКонстанты(Правило);
+            Результат.constants.Добавить(Новый Структура("rule,fields,reason", Правило, Новый Структура("Значение", Поле(Запись, "value")), ""));
+        КонецЦикла;
+        Для Каждого Запись Из Часть.independentRecords Цикл Результат.records.Добавить(Запись); КонецЦикла;
+        Для Каждого Объект Из Часть.objects Цикл
+            Правило = ПравилоПоИдентификатору(Правила, Поле(Объект, "ruleId")); Цель = Поле(Правило, "targetType");
+            Если Лев(Цель, 11) <> "Справочник." И Лев(Цель, 9) <> "Документ." И Поле(Правило, "writeMode") <> "matchOnly" Тогда ОшибкаКонтракта("load.adapter", НСтр("ru='Для этого ссылочного вида разрешено только сопоставление существующих объектов.'")); КонецЕсли;
+            Идентичность = НормализоватьНазначениеСсылкиПакета(Поле(Объект, "id"), Правила); Ключ = КлючСсылкиСопоставления(Идентичность);
+            ДобавитьУникальныйКлюч(Индекс, Ключ, "load.object.duplicate");
+            Строка = НоваяСтрокаПакетногоСопоставления(Идентичность, Поле(Объект, "fields"), "object", Правило);
+            Строка.Вставить("payload", Объект); Индекс.Вставить(Ключ, Строка); Результат.rows.Добавить(Строка);
+        КонецЦикла;
+    КонецЦикла;
+    ИспользованныеНаборы = Новый Соответствие;
+    Для Каждого Строка Из Результат.rows Цикл
+        Движения = Новый Массив;
+        Для Каждого ID Из Поле(Строка.payload, "registerSetIds") Цикл
+            Набор = Наборы.Получить(ID); Если Набор = Неопределено Тогда ОшибкаКонтракта("load.set.missing", НСтр("ru='Нет набора движений, указанного у объекта.'")); КонецЕсли;
+            Владелец = НормализоватьНазначениеСсылкиПакета(Поле(Набор, "owner"), Правила);
+            Если КлючСсылкиСопоставления(Владелец) <> КлючСсылкиСопоставления(Строка.identity) Тогда ОшибкаКонтракта("load.set.owner", НСтр("ru='Набор движений принадлежит другому назначению владельца.'")); КонецЕсли;
+            ДобавитьУникальныйКлюч(ИспользованныеНаборы, ID, "load.set.owner"); Движения.Добавить(Набор);
+        КонецЦикла;
+        Строка.payload.Вставить("registerSets", Движения);
+    КонецЦикла;
+    Если ИспользованныеНаборы.Количество() <> Наборы.Количество() Тогда ОшибкаКонтракта("load.set.orphan", НСтр("ru='Есть набор движений без передаваемого регистратора.'")); КонецЕсли;
+    Возврат Результат;
+КонецФункции
+Процедура ПроверитьЦелевуюСхемуЗагрузкиNext(Правила)
+    Для Каждого Сохраненная Из Поле(Поле(Правила, "targetSchema", Новый Структура), "objects", Новый Массив) Цикл
+        Фактическая = ОписаниеОбъектаСхемыЦели(Поле(Сохраненная, "name"));
+        Для Каждого ОписаниеПоля Из Поле(Сохраненная, "fields") Цикл
+            Имя = Поле(ОписаниеПоля, "name"); Факт = ОписаниеПоляСхемы(Фактическая, Имя);
+            Если Не РавныЗначенияКонтракта(Поле(ОписаниеПоля, "type"), Поле(Факт, "type")) Тогда ОшибкаКонтракта("load.schema.changed", НСтр("ru='Тип или квалификаторы целевого поля изменились после настройки.'")); КонецЕсли;
+        КонецЦикла;
+    КонецЦикла;
+КонецПроцедуры
+Функция НовыйОбъектЗаписиNext(Менеджер, Операция)
+    Если Лев(Поле(Операция.target, "type"), 9) = "Документ." Тогда Возврат Менеджер.СоздатьДокумент(); КонецЕсли;
+    Возврат ?(Операция.isGroup, Менеджер.СоздатьГруппу(), Менеджер.СоздатьЭлемент());
+КонецФункции
+Функция ПоляСтрокНабораNext(Строки, Настройки, МетаданныеНабора, Правила, Разрешенные)
+    Результат = Новый Массив;
+    Для Каждого Строка Из Строки Цикл
+        ДанныеСтроки = Поле(Строка, "fields", Строка);
+        Поля = Новый Соответствие;
+        Для Каждого Настройка Из Настройки Цикл
+            Если Не Поле(Настройка, "write") Тогда Продолжить; КонецЕсли;
+            Имя = Поле(Настройка, "target"); Если Имя = "НомерСтроки" Или Имя = "Регистратор" Тогда Продолжить; КонецЕсли;
+            Если Не ЕстьПоле(ДанныеСтроки, Имя) Тогда ОшибкаКонтракта("load.row.field", СтрШаблон(НСтр("ru='Отсутствует записываемое поле строки набора: %1.'"), Имя)); КонецЕсли;
+            Описание = МетаданныеПоляНабораNext(МетаданныеНабора, Имя); Узел = Поле(ДанныеСтроки, Имя);
+            Значение = РазрешитьЗначениеПакета(Узел, Разрешенные, Правила);
+            Если Не Значение.resolved Тогда ОшибкаКонтракта("load.row.reference", НСтр("ru='Ссылка в строке набора не разрешена.'")); КонецЕсли;
+            ПроверитьЗначениеПоляЦели(Описание, Значение.value); Поля.Вставить(Имя, НормализоватьЗначение(Значение.value));
+        КонецЦикла;
+        Если Поля.Количество() = 0 Тогда ОшибкаКонтракта("load.row.intent", НСтр("ru='Для непустого переносимого набора не разрешена запись ни одного поля.'")); КонецЕсли;
+        Результат.Добавить(Поля);
+    КонецЦикла;
+    Возврат Результат;
+КонецФункции
+Процедура ДополнитьНаборамиПланNext(План, Основание, Разрешенные)
+    Для Каждого Операция Из План.operations Цикл
+        Если Операция.action <> "create" И Операция.action <> "update" И Операция.action <> "noop" Тогда Продолжить; КонецЕсли;
+        Для Каждого Строка Из Основание.rows Цикл
+            Если КлючСсылкиСопоставления(Строка.identity) <> Операция.key Тогда Продолжить; КонецЕсли;
+            Операция.Вставить("sourcePayload", Строка.payload);
+            Попытка
+                Наборы = ПодготовитьНаборыОперацииNext(Операция, План.rules, Разрешенные);
+                Операция.Вставить("sets", Наборы); Операция.before = СнимокОбъектаИНаборовNext(Операция);
+                Если Наборы.Количество() > 0 И Операция.action = "noop" Тогда Операция.action = "update"; КонецЕсли;
+            Исключение Операция.action = "blocked"; Операция.reason = ОписаниеОшибки(); КонецПопытки;
+        КонецЦикла;
+    КонецЦикла;
+    ДобавитьЗаписиНезависимыхNext(План, Основание, Разрешенные);
+    Для Каждого Операция Из План.operations Цикл ДобавитьЗависимостиНаборовNext(План, Операция, Поле(Операция, "sets", Новый Массив)); КонецЦикла;
+КонецПроцедуры
+Функция ПодготовитьНаборыОперацииNext(Операция, Правила, Разрешенные)
+    Результат = Новый Массив; ОбъектМД = ОписаниеСсылочногоТипаВыгрузки(Поле(Операция.target, "type"));
+    Для Каждого Набор Из Поле(Операция.rule, "datasets") Цикл
+        Роль = Поле(Набор, "role"); Если Роль <> "tablePart" И Роль <> "registerSet" Тогда Продолжить; КонецЕсли;
+        Если Поле(Набор, "completeness") = "absent" Тогда Продолжить; КонецЕсли;
+        Если Поле(Набор, "completeness") <> "complete" Тогда ОшибкаКонтракта("load.set.complete", НСтр("ru='Для замены нужен полный переносимый набор.'")); КонецЕсли;
+        Имя = Поле(Набор, "name"); Данные = Неопределено;
+        Для Каждого Кандидат Из Поле(Операция.sourcePayload, ?(Роль = "tablePart", "tableParts", "registerSets")) Цикл
+            Если Поле(Кандидат, ?(Роль = "tablePart", "name", "type")) = ?(Роль = "tablePart", Имя, Поле(Набор, "objectType", Имя)) Тогда
+                Если Данные <> Неопределено Тогда ОшибкаКонтракта("load.set.duplicate", НСтр("ru='Повтор переносимого набора.'")); КонецЕсли; Данные = Кандидат;
+            КонецЕсли;
+        КонецЦикла;
+        Если Данные = Неопределено Или Не Поле(Данные, "complete") Тогда ОшибкаКонтракта("load.set.missing", НСтр("ru='Обязательный полный набор отсутствует в пакете.'")); КонецЕсли;
+        Если Роль = "tablePart" Тогда МД = ОбъектМД.ТабличныеЧасти.Найти(Имя); ТипЦели = Имя;
+        Иначе
+            ТипЦели = ТипПриемникаПоКарте(Поле(Набор, "objectType", Имя), Правила); МД = Метаданные.НайтиПоПолномуИмени(ТипЦели);
+            Если СтрНайти(ТипЦели, "РегистрНакопления.") <> 1 И СтрНайти(ТипЦели, "РегистрСведений.") <> 1 Тогда ОшибкаКонтракта("load.set.adapter", НСтр("ru='Запись движений этого вида регистра не входит в текущий адаптер.'")); КонецЕсли;
+            Если Лев(Поле(Операция.target, "type"), 9) <> "Документ." Или МД = Неопределено Тогда ОшибкаКонтракта("load.set.type", НСтр("ru='Движения требуют поддерживаемого целевого документа и регистра.'")); КонецЕсли;
+            Допустим = Ложь;
+            Для Каждого ДвижениеМД Из ОбъектМД.Движения Цикл Если ДвижениеМД.ПолноеИмя() = ТипЦели Тогда Допустим = Истина; КонецЕсли; КонецЦикла;
+            Если Не Допустим Тогда ОшибкаКонтракта("load.set.recorder", НСтр("ru='Документ не является регистратором целевого регистра.'")); КонецЕсли;
+        КонецЕсли;
+        Если МД = Неопределено Тогда ОшибкаКонтракта("load.set.metadata", НСтр("ru='Не найден целевой набор.'")); КонецЕсли;
+        Строки = ПоляСтрокНабораNext(Поле(Данные, "rows"), Поле(Набор, "fields", Новый Массив), МД, Правила, Разрешенные);
+        Результат.Добавить(Новый Структура("role,name,rows", Роль, ТипЦели, Строки));
+    КонецЦикла;
+    Возврат Результат;
+КонецФункции
+Функция СнимокОбъектаИНаборовNext(Операция)
+    Если Поле(Операция, "kind", "") = "independent" Тогда Возврат СнимокНезависимойЗаписиNext(Операция); КонецЕсли;
+    Ссылка = СсылкаНазначенияЗагрузки(Операция.target); Снимок = СнимокОбъектаЗагрузки(Ссылка, Операция.names); Наборы = Новый Массив;
+    Если Снимок.exists Тогда
+        Объект = Ссылка.ПолучитьОбъект();
+        Для Каждого Настройка Из Поле(Операция, "sets", Новый Массив) Цикл
+            Если Поле(Настройка, "role") = "tablePart" Тогда Данные = Объект[Поле(Настройка, "name")];
+            Иначе Данные = Объект.Движения[СтрРазделить(Поле(Настройка, "name"), ".")[1]]; Данные.Прочитать(); КонецЕсли;
+            Строки = Новый Массив;
+            Для Каждого Строка Из Данные Цикл
+                Поля = Новый Соответствие;
+                // Снимок включает все поля изменяемого набора, включая измерения/ресурсы.
+                Для Каждого Колонка Из Данные.Выгрузить().Колонки Цикл Если СтрРазделить("Регистратор,НомерСтроки,МоментВремени", ",").Найти(Колонка.Имя) = Неопределено Тогда Поля.Вставить(Колонка.Имя, НормализоватьЗначение(Строка[Колонка.Имя])); КонецЕсли; КонецЦикла;
+                Строки.Добавить(Поля);
+            КонецЦикла;
+            Наборы.Добавить(Новый Структура("role,name,rows", Поле(Настройка, "role"), Поле(Настройка, "name"), Строки));
+        КонецЦикла;
+    КонецЕсли;
+    Снимок.Вставить("sets", Наборы); Возврат Снимок;
+КонецФункции
+Процедура ПроверитьНаборыОперацииNext(Операция, Источник, План)
+    Если ЕстьПоле(Операция, "sourcePayload") Тогда
+        Если Не РавныЗначенияКонтракта(Операция.sourcePayload, Источник.payload) Тогда ОшибкаКонтракта("load.plan.set", НСтр("ru='Исходные наборы операции изменены.'")); КонецЕсли;
+        Пересчет = ПодготовитьНаборыОперацииNext(Операция, План.rules, НазначенияПланаЗагрузки(План));
+        Если Не РавныЗначенияКонтракта(Пересчет, Операция.sets) Тогда ОшибкаКонтракта("load.plan.set", НСтр("ru='Состав замены наборов изменён.'")); КонецЕсли;
+    КонецЕсли;
+КонецПроцедуры
+Процедура ЗаписатьОбъектИНаборыNext(Объект, Операция, План)
+    Если Лев(Поле(Операция.target, "type"), 9) = "Документ." И Объект.Проведен Тогда ОшибкаКонтракта("load.posted", НСтр("ru='Изменение проведённого документа требует отдельного согласованного режима.'")); КонецЕсли;
+    Для Каждого Набор Из Поле(Операция, "sets", Новый Массив) Цикл
+        Если Поле(Набор, "role") = "tablePart" Тогда Данные = Объект[Поле(Набор, "name")];
+        Иначе Данные = Объект.Движения[СтрРазделить(Поле(Набор, "name"), ".")[1]]; Данные.Записывать = Истина; КонецЕсли;
+        Данные.Очистить();
+        Для Каждого Поля Из Поле(Набор, "rows") Цикл
+            Строка = Данные.Добавить(); Для Каждого Пара Из Поля Цикл Строка[Пара.Ключ] = ЗначениеНазначенияЗаписи(Пара.Значение, План.rules); КонецЦикла;
+        КонецЦикла;
+    КонецЦикла;
+    Объект.Записать();
+    Если Лев(Поле(Операция.target, "type"), 9) = "Документ." Тогда
+        Для Каждого Набор Из Поле(Операция, "sets", Новый Массив) Цикл
+            Если Поле(Набор, "role") = "registerSet" Тогда Объект.Движения[СтрРазделить(Поле(Набор, "name"), ".")[1]].Записать(); КонецЕсли;
+        КонецЦикла;
+    КонецЕсли;
 КонецПроцедуры
 Функция ОписаниеТипаРедактораПроекта(ОписаниеJSON) Экспорт
     Узел = Новый Структура("kind,description", "TypeDescription", ЗначениеИзJSON(ОписаниеJSON));
@@ -3608,7 +4902,7 @@
             Для Каждого ПолеСохраненного Из Поле(Сохраненное, "fields") Цикл
                 Если Поле(ПолеСохраненного, "name") <> Поле(ПолеОписания, "name") Тогда Продолжить; КонецЕсли;
                 Найдено = Истина;
-                Если Не РавныЗначенияКонтракта(Поле(ПолеСохраненного, "type"), Поле(ПолеОписания, "type")) Тогда ОшибкаКонтракта("query.namespace", НСтр("ru='У полей одного пространства идентичности несовместимые типы.'")); КонецЕсли;
+                Если Не РавныЗначенияКонтракта(Поле(ПолеСохраненного, "type"), Поле(ПолеОписания, "type")) Тогда ПолеСохраненного.Вставить("type", ОбъединитьОписанияТиповНазначений(Поле(ПолеСохраненного, "type"), Поле(ПолеОписания, "type"))); КонецЕсли;
             КонецЦикла;
             Если Не Найдено Тогда Поле(Сохраненное, "fields").Добавить(КопияДокументаПроекта(ПолеОписания)); КонецЕсли;
         КонецЦикла;
@@ -3713,7 +5007,13 @@
         Для Каждого Правило Из Поле(Правила, "objects") Цикл Идентификаторы.Вставить(Поле(Правило, "ruleId"), НРег(Строка(Новый УникальныйИдентификатор))); КонецЦикла;
         Для Каждого Правило Из Поле(Правила, "objects") Цикл
             Правило.Вставить("ruleId", Идентификаторы.Получить(Поле(Правило, "ruleId")));
+            Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл
+                Если ЕстьПоле(ПолеПравила, "referenceRuleId") И ЕстьПоле(Идентификаторы, Поле(ПолеПравила, "referenceRuleId")) Тогда ПолеПравила.Вставить("referenceRuleId", Идентификаторы.Получить(Поле(ПолеПравила, "referenceRuleId"))); КонецЕсли;
+            КонецЦикла;
             Для Каждого Набор Из Поле(Правило, "datasets") Цикл
+                Для Каждого ПолеНабора Из Поле(Набор, "fields", Новый Массив) Цикл
+                    Если ЕстьПоле(ПолеНабора, "referenceRuleId") И ЕстьПоле(Идентификаторы, Поле(ПолеНабора, "referenceRuleId")) Тогда ПолеНабора.Вставить("referenceRuleId", Идентификаторы.Получить(Поле(ПолеНабора, "referenceRuleId"))); КонецЕсли;
+                КонецЦикла;
                 Для Каждого Связь Из Поле(Набор, "referenceMappings", Новый Соответствие) Цикл
                     НовыйИдентификатор = Идентификаторы.Получить(Поле(Связь.Значение, "ruleId"));
                     Если НовыйИдентификатор <> Неопределено Тогда Связь.Значение.Вставить("ruleId", НовыйИдентификатор); КонецЕсли;
@@ -3761,6 +5061,7 @@
     Коллекции = Новый Массив;
     Коллекции.Добавить(Метаданные.Константы); Коллекции.Добавить(Метаданные.Справочники); Коллекции.Добавить(Метаданные.Документы);
     Коллекции.Добавить(Метаданные.ПланыВидовХарактеристик); Коллекции.Добавить(Метаданные.ПланыСчетов);
+    Коллекции.Добавить(Метаданные.ПланыВидовРасчета);
     Коллекции.Добавить(Метаданные.РегистрыСведений); Коллекции.Добавить(Метаданные.РегистрыНакопления); Коллекции.Добавить(Метаданные.РегистрыБухгалтерии);
     Коллекции.Добавить(Метаданные.Перечисления); Возврат Коллекции;
 КонецФункции
@@ -3779,7 +5080,7 @@
     Имя = Описание.ПолноеИмя(); Вид = СтрРазделить(Имя, ".")[0];
     Виды = Новый Соответствие;
     Виды.Вставить("Справочник", "Catalog"); Виды.Вставить("Документ", "Document");
-    Виды.Вставить("ПланВидовХарактеристик", "CharacteristicPlan"); Виды.Вставить("ПланСчетов", "AccountPlan");
+    Виды.Вставить("ПланВидовХарактеристик", "CharacteristicPlan"); Виды.Вставить("ПланСчетов", "AccountPlan"); Виды.Вставить("ПланВидовРасчета", "CalculationPlan");
     Виды.Вставить("РегистрСведений", "InformationRegister"); Виды.Вставить("РегистрНакопления", "AccumulationRegister");
     Виды.Вставить("РегистрБухгалтерии", "AccountingRegister");
     Виды.Вставить("Константа", "Constant");
@@ -3797,7 +5098,7 @@
     Для Каждого ОписаниеПоля Из Описание.Реквизиты Цикл ДобавитьПоддержанноеПолеПроекта(Схема.fields, ОписаниеПоля, Ложь, Имя, Диагностика); КонецЦикла;
     Для Каждого ОписаниеПоля Из ОбщиеПоляВыгрузки(Описание) Цикл ДобавитьПоддержанноеПолеПроекта(Схема.fields, ОписаниеПоля, Ложь, Имя, Диагностика); КонецЦикла;
     Если Вид = "ПланСчетов" Тогда Схема.hierarchy = "items"; КонецЕсли;
-    Если СтрРазделить("Справочник,Документ,ПланВидовХарактеристик,ПланСчетов", ",").Найти(Вид) <> Неопределено Тогда
+    Если СтрРазделить("Справочник,Документ,ПланВидовХарактеристик,ПланСчетов,ПланВидовРасчета", ",").Найти(Вид) <> Неопределено Тогда
         Для Каждого Часть Из Описание.ТабличныеЧасти Цикл
             Поля = Новый Массив;
             Для Каждого ОписаниеПоля Из Часть.Реквизиты Цикл ДобавитьПоддержанноеПолеПроекта(Поля, ОписаниеПоля, Ложь, Имя + "." + Часть.Имя, Диагностика); КонецЦикла;
@@ -3878,12 +5179,14 @@
 Функция СовместимыТипыПроекта(Источник, Приемник, Правила) Экспорт
     Возврат ПустаяСтрока(ДиагностикаТиповПроекта(Источник, Приемник, Правила));
 КонецФункции
-Функция ДиагностикаТиповПроекта(Источник, Приемник, Правила) Экспорт
-    Попытка ПроверитьСовместимостьТиповПредпросмотра(ПеренестиОписаниеТиповПакета(Источник, Правила), Приемник); Возврат "";
+Функция ДиагностикаТиповПроекта(Источник, Приемник, Правила, ЯвноеПравило = "") Экспорт
+    Попытка ПроверитьСовместимостьТиповПредпросмотра(ПеренестиОписаниеТиповДляЦели(Источник, Приемник, Правила, ЯвноеПравило), Приемник); Возврат "";
     Исключение Возврат ОписаниеОшибки(); КонецПопытки;
 КонецФункции
 Функция СоздатьПравилоМастера(ПравилаJSON, ДокументJSON, Источник, Приемник, Способ) Экспорт
     Правила = ЗначениеИзJSON(ПравилаJSON); Документ = ЗначениеИзJSON(ДокументJSON); ПроверитьКонтракт("rules", Правила);
+    Если ПустаяСтрока(Приемник) Тогда ОшибкаКонтракта("project.target", НСтр("ru='Для начала настройки выберите объект приёмника.'")); КонецЕсли;
+    Если Способ <> "query" И Способ <> "virtual" И ПустаяСтрока(Источник) Тогда ОшибкаКонтракта("project.source", НСтр("ru='Для автоматического правила выберите объект источника.'")); КонецЕсли;
     Цель = КонтрактОбъектаПроекта(Документ, Приемник); ВключитьЦельВПравилаПроекта(Правила, Документ, Приемник);
     Если Лев(Источник, 13) = "Перечисление." Тогда
         Если Способ <> "auto" Тогда ОшибкаКонтракта("enum.query", НСтр("ru='Перечисление настраивается только специализированным правилом соответствия значений.'")); КонецЕсли;
@@ -3896,15 +5199,11 @@
         Возврат Правила;
     КонецЕсли;
     Если Способ = "auto" И Не ЭтоИмяКонстанты(Источник) Тогда ПроверитьАвтоматическийВидКорня(Источник); КонецЕсли;
-    Для Каждого Существующее Из Поле(Правила, "objects") Цикл
-        Если Поле(Существующее, "sourceType") = Источник И Поле(Поле(Существующее, "identity"), "kind") <> "virtual" Тогда
-            ОшибкаКонтракта("project.duplicate", НСтр("ru='Реальный тип уже имеет правило. Измените существующее правило или добавьте независимый набор.'"));
-        КонецЕсли;
-    КонецЦикла;
-    Если СтрРазделить(Источник, ".")[0] <> СтрРазделить(Приемник, ".")[0] Тогда ОшибкаКонтракта("project.kind", НСтр("ru='Виды исходного и целевого объекта должны совпадать.'")); КонецЕсли;
+    Если Способ = "auto" И СтрРазделить(Источник, ".")[0] <> СтрРазделить(Приемник, ".")[0] Тогда ОшибкаКонтракта("project.kind", НСтр("ru='Для автоматического правила виды исходного и целевого объекта должны совпадать.'")); КонецЕсли;
     Если ЭтоИмяКонстанты(Источник) Тогда
         Правило = ПравилоКонстантыОбмена(Источник); Правило.targetType = Приемник;
     ИначеЕсли СтрРазделить(Источник, ".")[0] = "РегистрСведений" Тогда
+        Если СтрРазделить(Приемник, ".")[0] <> "РегистрСведений" Тогда ОшибкаКонтракта("project.identity.kind", НСтр("ru='Натуральный ключ независимого регистра нельзя автоматически заменить ссылочным UUID. Для такой проекции создайте виртуальное правило с явным UUID.'")); КонецЕсли;
         Описание = Метаданные.НайтиПоПолномуИмени(Источник);
         Если Способ <> "query" Или Описание.РежимЗаписи <> Метаданные.СвойстваОбъектов.РежимЗаписиРегистра.Независимый Тогда ОшибкаКонтракта("project.register", НСтр("ru='Независимый регистр сведений настраивается запросом; подчинённый набор добавляется к правилу владельца.'")); КонецЕсли;
         СхемаИсточника = ОписаниеОбъектаСхемыЦели(Источник);
@@ -3927,12 +5226,16 @@
     КонецЕсли;
     Если Источник <> Приемник Тогда
         Карты = Поле(Правила, "metadataMappings", Новый Массив);
-        Для Каждого Карта Из Карты Цикл Если Поле(Карта, "source") = Источник И Поле(Карта, "target") <> Приемник Тогда ОшибкаКонтракта("project.mapping", НСтр("ru='Тип уже сопоставлен другому целевому типу.'")); КонецЕсли; КонецЦикла;
-        Карты.Добавить(Новый Структура("source,target", Источник, Приемник)); Правила.Вставить("metadataMappings", Карты);
+        ЕстьПара = Ложь;
+        Для Каждого Карта Из Карты Цикл Если Поле(Карта, "source") = Источник И Поле(Карта, "target") = Приемник Тогда ЕстьПара = Истина; КонецЕсли; КонецЦикла;
+        Если Не ЕстьПара Тогда Карты.Добавить(Новый Структура("source,target", Источник, Приемник)); КонецЕсли; Правила.Вставить("metadataMappings", Карты);
     КонецЕсли;
     Если Способ = "query" Тогда
-        Набор = Правило.datasets[0]; Набор.provider = "query"; Набор.Вставить("queryText", ""); Набор.Вставить("resultIndex", 0);
+        Набор = Правило.datasets[0]; Набор.provider = "query"; Набор.Вставить("queryText", "");
         Набор.Вставить("columnMappings", Новый Соответствие); Набор.Вставить("parameterBindings", Новый Соответствие);
+        Если ЭтоМежвидовойЗапросПравила(Правило) Тогда
+            Для Каждого ПолеПравила Из Правило.fields Цикл ПолеПравила.Вставить("export", Ложь); КонецЦикла;
+        КонецЕсли;
     КонецЕсли;
     Поле(Правила, "objects").Добавить(Правило);
     // Пустой текст нового запроса — видимый черновик, не готовое к исполнению правило.
@@ -3950,15 +5253,15 @@
         Исключение Если СтрНайти(ОписаниеОшибки(), "UDE_CONTRACT:") = 0 Тогда ВызватьИсключение; КонецЕсли; КонецПопытки;
     КонецЕсли;
     Таблица = Новый ТаблицаЗначений;
-    Для Каждого Имя Из СтрРазделить("Имя,ПолеКонтракта,ТипИсточника,ЦелевоеПоле,ТипПриемника,Диагностика,ПустоеЗначение", ",") Цикл Таблица.Колонки.Добавить(Имя, Новый ОписаниеТипов("Строка")); КонецЦикла;
+    Для Каждого Имя Из СтрРазделить("Имя,ПолеКонтракта,ТипИсточника,ЦелевоеПоле,ТипПриемника,Диагностика,ПустоеЗначение,ПравилоСсылки", ",") Цикл Таблица.Колонки.Добавить(Имя, Новый ОписаниеТипов("Строка")); КонецЦикла;
     Для Каждого Имя Из СтрРазделить("Выгружать,Искать,Записывать,Стандартное", ",") Цикл Таблица.Колонки.Добавить(Имя, Новый ОписаниеТипов("Булево")); КонецЦикла;
     Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл
-        СтрокаПоля = Таблица.Добавить(); СтрокаПоля.Имя = Поле(ПолеПравила, "source"); СтрокаПоля.ПолеКонтракта = СтрокаПоля.Имя; СтрокаПоля.ЦелевоеПоле = Поле(ПолеПравила, "target");
+        СтрокаПоля = Таблица.Добавить(); СтрокаПоля.ПравилоСсылки = Поле(ПолеПравила, "referenceRuleId", ""); СтрокаПоля.Имя = Поле(ПолеПравила, "source"); СтрокаПоля.ПолеКонтракта = СтрокаПоля.Имя; СтрокаПоля.ЦелевоеПоле = Поле(ПолеПравила, "target");
         СтрокаПоля.ПустоеЗначение = Поле(ПолеПравила, "emptyPolicy", "");
         СтрокаПоля.Выгружать = Поле(ПолеПравила, "export"); СтрокаПоля.Записывать = Поле(ПолеПравила, "write"); СтрокаПоля.Искать = ПолеУчаствуетВКлючах(Правило, СтрокаПоля.Имя);
         Для Каждого Описание Из Поле(СхемаИсточника, "fields", Новый Массив) Цикл
             Если Поле(Описание, "name") = ?(Виртуальное, СтрокаПоля.ЦелевоеПоле, СтрокаПоля.Имя) Тогда
-                СтрокаПоля.ТипИсточника = JSONИзЗначения(Поле(Описание, "type")); СтрокаПоля.Стандартное = Поле(Описание, "standard") И Не Виртуальное;
+                СтрокаПоля.ТипИсточника = JSONИзЗначения(Поле(Описание, "type")); СтрокаПоля.Стандартное = Поле(Описание, "standard") И Не Виртуальное И Не ЭтоМежвидовойЗапросПравила(Правило);
             КонецЕсли;
         КонецЦикла;
         Для Каждого Описание Из Поле(Цель, "fields", Новый Массив) Цикл
@@ -3981,14 +5284,9 @@
 КонецФункции
 Функция ИзменитьЦельПравилаПроекта(ПравилаJSON, Идентификатор, Цель, ДокументJSON) Экспорт
     Правила = ЗначениеИзJSON(ПравилаJSON); Правило = ПравилоПоИдентификатору(Правила, Идентификатор);
-    Если СтрРазделить(Поле(Правило, "sourceType"), ".")[0] <> СтрРазделить(Цель, ".")[0] Тогда ОшибкаКонтракта("project.target.kind", НСтр("ru='Вид целевого объекта должен совпадать с исходным.'")); КонецЕсли;
+    Если QueryШапкаПравила(Правило) = Неопределено И СтрРазделить(Поле(Правило, "sourceType"), ".")[0] <> СтрРазделить(Цель, ".")[0] Тогда ОшибкаКонтракта("project.target.kind", НСтр("ru='Для автоматического правила вид целевого объекта должен совпадать с исходным.'")); КонецЕсли;
     Правило.Вставить("targetType", Цель);
-    Карты = Новый Массив;
-    Для Каждого Карта Из Поле(Правила, "metadataMappings", Новый Массив) Цикл
-        Если Поле(Карта, "source") <> Поле(Правило, "sourceType") Тогда Карты.Добавить(Карта); КонецЕсли;
-    КонецЦикла;
-    Если Цель <> Поле(Правило, "sourceType") Тогда Карты.Добавить(Новый Структура("source,target", Поле(Правило, "sourceType"), Цель)); КонецЕсли;
-    Если Карты.Количество() > 0 Тогда Правила.Вставить("metadataMappings", Карты); Иначе Правила.Удалить("metadataMappings"); КонецЕсли;
+    АктуализироватьКартыНазначений(Правила, Поле(Правило, "sourceType"));
     АктуализироватьСхемуПравилПроекта(Правила, ЗначениеИзJSON(ДокументJSON));
     ПроверитьКонтракт("rules", Правила); Возврат JSONИзЗначения(Правила);
 КонецФункции
@@ -4006,6 +5304,9 @@
             Если Поле(ПолеПравила, "source") <> СтрокаПоля.Имя Тогда Продолжить; КонецЕсли;
             Если СтрокаПоля.Стандартное И Не СтрокаПоля.Выгружать Тогда ОшибкаКонтракта("project.standard", НСтр("ru='Обязательное стандартное поле нельзя отключить.'")); КонецЕсли;
             ПолеПравила.Вставить("target", СтрокаПоля.ЦелевоеПоле); ПолеПравила.Вставить("export", СтрокаПоля.Выгружать); ПолеПравила.Вставить("write", СтрокаПоля.Записывать);
+            Если Таблица.Колонки.Найти("ПравилоСсылки") <> Неопределено Тогда
+                Если ПустаяСтрока(СтрокаПоля.ПравилоСсылки) Тогда ПолеПравила.Удалить("referenceRuleId"); Иначе ПолеПравила.Вставить("referenceRuleId", СтрокаПоля.ПравилоСсылки); КонецЕсли;
+            КонецЕсли;
             Если ПустаяСтрока(СтрокаПоля.ПустоеЗначение) Тогда ПолеПравила.Удалить("emptyPolicy"); Иначе ПолеПравила.Вставить("emptyPolicy", СтрокаПоля.ПустоеЗначение); КонецЕсли;
         КонецЦикла;
     КонецЦикла;
@@ -4043,10 +5344,10 @@
 КонецФункции
 Функция ОткрытьНаборРедактора(ПравилаJSON, Идентификатор, Имя) Экспорт
     Если Не ПустаяСтрока(Имя) Тогда Возврат КопияДокументаПроекта(НаборПравилаЗапроса(ЗначениеИзJSON(ПравилаJSON), Идентификатор, Имя)); КонецЕсли;
-    Возврат Новый Структура("role,name,provider,completeness,queryText,resultIndex,columnMappings,parameterBindings", "tablePart", "", "query", "requiresConfirmation", "ВЫБРАТЬ 1 КАК Ид", 0, Новый Соответствие, Новый Соответствие);
+    Возврат Новый Структура("role,name,provider,completeness,queryText,columnMappings,parameterBindings", "tablePart", "", "query", "complete", "ВЫБРАТЬ 1 КАК Ид", Новый Соответствие, Новый Соответствие);
 КонецФункции
 Функция ПривязкиПараметровРедактора(НаборJSON) Экспорт
-    Набор = ЗначениеИзJSON(НаборJSON); Таблица = ТаблицаТекстаПредпросмотра("Имя,Режим,Общий,Представление,Данные");
+    Набор = ЗначениеИзJSON(НаборJSON); Таблица = ТаблицаТекстаПредпросмотра("Имя,Режим,Общий,Представление,Данные,Тип");
     Для Каждого Пара Из Поле(Набор, "parameterBindings", Новый Соответствие) Цикл
         СтрокаПривязки = Таблица.Добавить(); СтрокаПривязки.Имя = Пара.Ключ;
         Если ЕстьПоле(Пара.Значение, "commonName") Тогда СтрокаПривязки.Режим = "common"; СтрокаПривязки.Общий = Поле(Пара.Значение, "commonName");
@@ -4054,60 +5355,81 @@
             ЭтоСписок = ЕстьПоле(Пара.Значение, "literals"); СтрокаПривязки.Режим = ?(ЭтоСписок, "literals", "literal");
             СтрокаПривязки.Данные = JSONИзЗначения(?(ЭтоСписок, Поле(Пара.Значение, "literals"), МассивИзОдногоЗначения(Поле(Пара.Значение, "literal"))));
             СтрокаПривязки.Представление = ПредставлениеСпискаРедактора(СтрокаПривязки.Данные);
+            Если ЕстьПоле(Пара.Значение, "type") Тогда СтрокаПривязки.Тип = JSONИзЗначения(Поле(Пара.Значение, "type")); КонецЕсли;
         КонецЕсли;
     КонецЦикла;
     Возврат Таблица;
 КонецФункции
-Функция ПараметрЛокальнойПривязкиПроекта(Имя, ДанныеJSON, Режим) Экспорт
+Функция ПараметрЛокальнойПривязкиПроекта(Имя, ДанныеJSON, Режим, ТипJSON = "") Экспорт
     Параметр = НовыйПараметрРедактора(Имя);
     Если Не ПустаяСтрока(ДанныеJSON) Тогда
         Данные = ЗначениеИзJSON(ДанныеJSON);
         Если Режим = "literals" Тогда Параметр.Вставить("values", Данные); ИначеЕсли Данные.Количество() > 0 Тогда Параметр.Вставить("value", Данные[0]); КонецЕсли;
-        Если Данные.Количество() > 0 Тогда
-            Параметр.type = КодироватьОписаниеТипов(Новый ОписаниеТипов(ТипЗнч(ЗначениеПараметраИсточника(Данные[0]))));
+        Если Не ПустаяСтрока(ТипJSON) Тогда Параметр.type = ЗначениеИзJSON(ТипJSON);
+        Иначе
+            Если Данные.Количество() = 0 Тогда ОшибкаКонтракта("query.parameter.type", НСтр("ru='В прежнем пустом списке не сохранён тип. Задайте описание типа локального параметра заново.'")); КонецЕсли;
+            Типы = Новый Массив;
+            Для Каждого ЗначениеДанных Из Данные Цикл
+                ТипЗначения = ТипЗнч(ЗначениеПараметраИсточника(ЗначениеДанных, Ложь));
+                Если Типы.Найти(ТипЗначения) = Неопределено Тогда Типы.Добавить(ТипЗначения); КонецЕсли;
+            КонецЦикла;
+            Параметр.type = КодироватьОписаниеТипов(Новый ОписаниеТипов(Типы));
         КонецЕсли;
+    ИначеЕсли Не ПустаяСтрока(ТипJSON) Тогда
+        Параметр.type = ЗначениеИзJSON(ТипJSON);
     КонецЕсли;
     Возврат JSONИзЗначения(Параметр);
 КонецФункции
 Функция ИзменитьНаборИзФормыПроекта(ПравилаJSON, Идентификатор, ИсходныйНаборJSON, Настройки, ТаблицаПараметров, ТаблицаСвязей, Колонки) Экспорт
     Набор = ЗначениеИзJSON(ИсходныйНаборJSON);
-    Если Не СтрПодобнаПоРегулярномуВыражению(Настройки.Индекс, "^[0-9]{1,6}$") Тогда ОшибкаКонтракта("project.query", НСтр("ru='Индекс табличного результата задаётся целым числом с нуля.'")); КонецЕсли;
-    Для Каждого Пара Из Новый Структура("name,role,provider,completeness", Настройки.Имя, Настройки.Роль, Настройки.Провайдер, Настройки.Полнота) Цикл Набор.Вставить(Пара.Ключ, Пара.Значение); КонецЦикла;
+    Для Каждого Пара Из Новый Структура("name,role,provider", Настройки.Имя, Настройки.Роль, Настройки.Провайдер) Цикл Набор.Вставить(Пара.Ключ, Пара.Значение); КонецЦикла;
     Если Настройки.Свойство("ИсточникТЧ") И Настройки.Роль = "tablePart" Тогда
         Если ПустаяСтрока(Настройки.ИсточникТЧ) Тогда Набор.Удалить("sourceName"); Иначе Набор.Вставить("sourceName", Настройки.ИсточникТЧ); КонецЕсли;
     КонецЕсли;
     Если Настройки.Провайдер = "query" Или ЕстьПоле(Набор, "queryText") Тогда
-        Набор.Вставить("queryText", Настройки.Текст); Набор.Вставить("resultIndex", Число(Настройки.Индекс));
+        Набор.Вставить("queryText", Настройки.Текст);
     КонецЕсли;
-    Если Настройки.Подтверждена Или ЕстьПоле(Набор, "confirmedComplete") Тогда Набор.Вставить("confirmedComplete", Настройки.Подтверждена); КонецЕсли;
-    Для Каждого Пара Из Новый Структура("identityColumns,ownerKeyColumns", Настройки.Идентичность, Настройки.Владелец) Цикл
+    Для Каждого Пара Из Новый Структура("identityColumns", Настройки.Идентичность) Цикл
         Если Не ПустаяСтрока(Пара.Значение) Или ЕстьПоле(Набор, Пара.Ключ) Тогда Набор.Вставить(Пара.Ключ, СтрРазделить(Пара.Значение, ",", Ложь)); КонецЕсли;
     КонецЦикла;
-    Если Не ПустаяСтрока(Настройки.Порядок) Тогда Набор.Вставить("orderColumn", Настройки.Порядок); Иначе Набор.Удалить("orderColumn"); КонецЕсли;
+    // Прежние полнота, индекс и ключи сохраняются для адресной диагностики;
+    // открытие/сохранение редактора не переинтерпретирует старую редакцию.
+    Если Настройки.Провайдер = "auto" Тогда
+        Для Каждого ИмяНастройки Из СтрРазделить("queryText,parameterBindings,resultDescription,resultIndex,referenceMappings", ",") Цикл Набор.Удалить(ИмяНастройки); КонецЦикла;
+    ИначеЕсли Настройки.Роль = "tablePart" Тогда Набор.Удалить("sourceName"); КонецЕсли;
     Если Не ПустаяСтрока(Настройки.Тип) Тогда Набор.Вставить("objectType", Настройки.Тип); Иначе Набор.Удалить("objectType"); КонецЕсли;
     Привязки = Новый Соответствие;
+    Если Настройки.Провайдер = "query" Тогда
     Для Каждого СтрокаПривязки Из ТаблицаПараметров Цикл
         Если ЕстьПоле(Привязки, СтрокаПривязки.Имя) Тогда ОшибкаКонтракта("project.parameter", НСтр("ru='Повтор привязки параметра.'")); КонецЕсли;
         Если СтрокаПривязки.Режим = "common" Тогда Привязки.Вставить(СтрокаПривязки.Имя, Новый Структура("commonName", СтрокаПривязки.Общий));
         Иначе
             Значения = ЗначениеИзJSON(СтрокаПривязки.Данные);
             Если СтрокаПривязки.Режим <> "literals" И Значения.Количество() <> 1 Тогда ОшибкаКонтракта("project.parameter", НСтр("ru='Для скалярной локальной привязки требуется одно значение.'")); КонецЕсли;
-            Привязки.Вставить(СтрокаПривязки.Имя, Новый Структура(?(СтрокаПривязки.Режим = "literals", "literals", "literal"), ?(СтрокаПривязки.Режим = "literals", Значения, Значения[0])));
+            Привязка = Новый Структура(?(СтрокаПривязки.Режим = "literals", "literals", "literal"), ?(СтрокаПривязки.Режим = "literals", Значения, Значения[0]));
+            Если ТаблицаПараметров.Колонки.Найти("Тип") <> Неопределено И Не ПустаяСтрока(СтрокаПривязки.Тип) Тогда Привязка.Вставить("type", ЗначениеИзJSON(СтрокаПривязки.Тип)); КонецЕсли;
+            Привязки.Вставить(СтрокаПривязки.Имя, Привязка);
         КонецЕсли;
     КонецЦикла;
     Если Привязки.Количество() > 0 Или ЕстьПоле(Набор, "parameterBindings") Тогда Набор.Вставить("parameterBindings", Привязки); КонецЕсли;
+    КонецЕсли;
     Связи = Новый Соответствие;
+    Если Настройки.Провайдер = "query" Тогда
     Для Каждого СтрокаСвязи Из ТаблицаСвязей Цикл
         Если ЕстьПоле(Связи, СтрокаСвязи.Поле) Тогда ОшибкаКонтракта("project.reference", НСтр("ru='Повтор поля виртуальной связи.'")); КонецЕсли;
         Связи.Вставить(СтрокаСвязи.Поле, Новый Структура("ruleId,column", СтрокаСвязи.Правило, СтрокаСвязи.Колонки));
     КонецЦикла;
     Если Связи.Количество() > 0 Или ЕстьПоле(Набор, "referenceMappings") Тогда Набор.Вставить("referenceMappings", Связи); КонецЕсли;
+    КонецЕсли;
     Если Поле(Набор, "role") = "header" Тогда Набор.Удалить("identityColumns"); КонецЕсли;
     Возврат JSONИзЗначения(НастроитьНаборЗапроса(ПравилаJSON, Идентификатор, JSONИзЗначения(Набор), Колонки));
 КонецФункции
 Функция ПодписьЗапросаРедактора(Текст, Индекс, Параметры) Экспорт
     Строки = Новый Массив;
-    Для Каждого СтрокаПараметра Из Параметры Цикл Строки.Добавить(Новый Структура("name,mode,common,data", СтрокаПараметра.Имя, СтрокаПараметра.Режим, СтрокаПараметра.Общий, СтрокаПараметра.Данные)); КонецЦикла;
+    Для Каждого СтрокаПараметра Из Параметры Цикл
+        ТипJSON = ?(Параметры.Колонки.Найти("Тип") = Неопределено, "", СтрокаПараметра.Тип);
+        Строки.Добавить(Новый Структура("name,mode,common,data,type", СтрокаПараметра.Имя, СтрокаПараметра.Режим, СтрокаПараметра.Общий, СтрокаПараметра.Данные, ТипJSON));
+    КонецЦикла;
     Возврат ХешЗначенияЗагрузки(Новый Структура("text,index,bindings", Текст, Индекс, Строки));
 КонецФункции
 Функция ПредложитьКолонкиНабораПроекта(ПравилаJSON, Идентификатор, Имя, КолонкиJSON) Экспорт
@@ -4134,6 +5456,318 @@
     КонецЦикла;
     Возврат СтрСоединить(Результат, Символы.ПС);
 КонецФункции
+Функция ЕстьПовторныеИсходныеТипы(Правила) Экспорт
+    Типы = Новый Соответствие;
+    Для Каждого Правило Из Поле(Правила, "objects") Цикл
+        ТипИсточника = Поле(Правило, "sourceType", "");
+        Если ЕстьПоле(Типы, ТипИсточника) Тогда Возврат Истина; КонецЕсли;
+        Типы.Вставить(ТипИсточника, Истина);
+    КонецЦикла;
+    Возврат Ложь;
+КонецФункции
+Функция ЭтоМежвидовойЗапросПравила(Правило)
+    Возврат QueryШапкаПравила(Правило) <> Неопределено И СтрРазделить(Поле(Правило, "sourceType"), ".")[0] <> СтрРазделить(Поле(Правило, "targetType"), ".")[0];
+КонецФункции
+Функция ИдентичностьНазначения(Узел, Правило, Правила) Экспорт
+    Результат = КопияДокументаПроекта(Узел);
+    Результат.Вставить("destinationType", Поле(Правило, "targetType"));
+    Возврат Результат;
+КонецФункции
+Функция УзелСсылкиОчереди(Значение)
+    Если ЭтоОбъектJSON(Значение) Тогда Возврат Значение; КонецЕсли;
+    Возврат НормализоватьЗначение(Значение);
+КонецФункции
+Функция КандидатыНазначенияСсылки(Узел, Правила, ТипыЦели, ЯвноеПравило = "") Экспорт
+    Результат = Новый Массив;
+    Для Каждого Правило Из Поле(Правила, "objects") Цикл
+        Если Не ПустаяСтрока(ЯвноеПравило) И Поле(Правило, "ruleId") <> ЯвноеПравило Тогда Продолжить; КонецЕсли;
+        Если Поле(Правило, "sourceType") <> Поле(Узел, "type") Тогда Продолжить; КонецЕсли;
+        Если ТипыЦели.Найти(Поле(Правило, "targetType")) = Неопределено Тогда Продолжить; КонецЕсли;
+        Результат.Добавить(Правило);
+    КонецЦикла;
+    Если Не ПустаяСтрока(ЯвноеПравило) И Результат.Количество() <> 1 Тогда ОшибкаКонтракта("reference.rule", НСтр("ru='Выбранное правило разрешения ссылки удалено или несовместимо с исходным типом и целевым полем.'")); КонецЕсли;
+    Возврат Результат;
+КонецФункции
+Функция НазначитьСсылкуПоПолю(Задание, Узел, Правило, Набор, Имя, Шапка)
+    Вид = Поле(Узел, "kind");
+    Если Вид <> "Ref" И Вид <> "EmptyRef" Тогда Возврат Узел; КонецЕсли;
+    Если Вид = "EmptyRef" И Лев(Поле(Узел, "type"), 13) = "Перечисление." Тогда Возврат Узел; КонецЕсли;
+    ОписаниеТипов = КонтрактПоляПровайдера(Задание, Правило, Набор, Имя, Шапка);
+    ПоляПравила = Поле(Набор, "fields", Новый Массив); Если Шапка Тогда ПоляПравила = Поле(Правило, "fields"); КонецЕсли;
+    ЯвноеПравило = "";
+    Для Каждого Настройка Из ПоляПравила Цикл
+        Если Поле(Настройка, ?(Шапка, "source", "target")) = Имя Тогда ЯвноеПравило = Поле(Настройка, "referenceRuleId", ""); КонецЕсли;
+    КонецЦикла;
+    Кандидаты = КандидатыНазначенияСсылки(Узел, Задание.rules, Поле(ОписаниеТипов, "types"), ЯвноеПравило);
+    Если Вид = "EmptyRef" И Кандидаты.Количество() = 0 И ПустаяСтрока(ЯвноеПравило) Тогда
+        Типы = Новый Массив;
+        Для Каждого ТипЦели Из ТипыНазначенияИсточника(Поле(Узел, "type"), Задание.rules) Цикл Если Поле(ОписаниеТипов, "types").Найти(ТипЦели) <> Неопределено Тогда Типы.Добавить(ТипЦели); КонецЕсли; КонецЦикла;
+        Если Типы.Количество() <> 1 Тогда ОшибкаКонтракта("reference.empty.ambiguous", НСтр("ru='Не удалось однозначно определить тип пустой ссылки в приёмнике.'")); КонецЕсли;
+        Результат = КопияДокументаПроекта(Узел); Результат.Вставить("destinationType", Типы[0]); Возврат Результат;
+    КонецЕсли;
+    Если Кандидаты.Количество() = 0 Тогда ОшибкаКонтракта("reference.missing", НСтр("ru='Для фактически встреченной ссылки нет совместимого назначения.'")); КонецЕсли;
+    Назначения = Новый Соответствие;
+    Для Каждого Кандидат Из Кандидаты Цикл Назначения.Вставить(Поле(Кандидат, "targetType"), Истина); КонецЦикла;
+    Если Назначения.Количество() <> 1 Тогда
+        Если Вид = "EmptyRef" Тогда ОшибкаКонтракта("reference.empty.ambiguous", НСтр("ru='Пустая типизированная ссылка имеет несколько назначений. Выберите правило явно.'")); КонецЕсли;
+        Результат = КопияДокументаПроекта(Узел); Варианты = Новый Массив;
+        Для Каждого Назначение Из Назначения Цикл Варианты.Добавить(Назначение.Ключ); КонецЦикла;
+        Результат.Вставить("candidateDestinationTypes", Варианты); Возврат Результат;
+    КонецЕсли;
+    Результат = ИдентичностьНазначения(Узел, Кандидаты[0], Задание.rules);
+    Если Вид = "Ref" И Не ПустаяСтрока(ЯвноеПравило) Тогда ЗапомнитьЯвноеНазначение(Задание, Результат, ЯвноеПравило); КонецЕсли;
+    Возврат Результат;
+КонецФункции
+Процедура ЗапомнитьЯвноеНазначение(Задание, Узел, ЯвноеПравило)
+    Если Не ЕстьПоле(Задание, "referenceSelections") Тогда Задание.Вставить("referenceSelections", Новый Соответствие); КонецЕсли;
+        Ключ = КлючСсылкиСопоставления(Узел);
+        Выборы = Задание.referenceSelections.Получить(Ключ);
+        Если Выборы = Неопределено Тогда Выборы = Новый Массив; Задание.referenceSelections.Вставить(Ключ, Выборы); КонецЕсли;
+        Если Выборы.Найти(ЯвноеПравило) = Неопределено Тогда Выборы.Добавить(ЯвноеПравило); КонецЕсли;
+КонецПроцедуры
+Функция РазрешитьПоляНазначений(Задание, Поля)
+    Изменены = Ложь;
+    Для Каждого Пара Из Поля Цикл
+        Узел = Пара.Значение;
+        Если Не ЕстьПоле(Узел, "candidateDestinationTypes") Тогда Продолжить; КонецЕсли;
+        Задание.Вставить("currentPath", Поле(Задание, "resolutionDataset", "header") + "." + Пара.Ключ);
+        Найденные = Новый Массив;
+        Для Каждого ТипЦели Из Поле(Узел, "candidateDestinationTypes") Цикл
+            Кандидат = КопияДокументаПроекта(Узел); Кандидат.Удалить("candidateDestinationTypes"); Кандидат.Вставить("destinationType", ТипЦели);
+            Если ЕстьПоле(Задание.queryHeaders, КлючСсылкиСопоставления(Кандидат)) Тогда Найденные.Добавить(Кандидат); КонецЕсли;
+        КонецЦикла;
+        Если Найденные.Количество() = 0 Тогда ОшибкаКонтракта("reference.missing", НСтр("ru='Ни одно совместимое правило не передало фактический объект ссылки.'")); КонецЕсли;
+        Если Найденные.Количество() <> 1 Тогда ОшибкаКонтракта("reference.ambiguous", НСтр("ru='Фактический объект присутствует в нескольких допустимых назначениях. Выберите правило разрешения ссылки явно.'")); КонецЕсли;
+        Поля.Вставить(Пара.Ключ, Найденные[0]); Изменены = Истина;
+        Задание.virtualReferences.Вставить(КлючСсылкиСопоставления(Найденные[0]), Найденные[0]);
+    КонецЦикла;
+    Возврат Изменены;
+КонецФункции
+Процедура РазрешитьНазначенияШапки(Задание, ЗаписьШапки)
+    Объект = ЗначениеИзJSON(ПрочитатьТекстФайла(ЗаписьШапки.path, Задание.partLimit));
+    Задание.Вставить("resolutionDataset", "header");
+    Если РазрешитьПоляНазначений(Задание, Поле(Объект, "fields")) Тогда
+        Путь = Задание.directory + "/rows/resolved-" + Строка(Новый УникальныйИдентификатор) + ".json";
+        ЗаписатьСтрокуПровайдераВХранилище(Задание, Путь, Объект); ЗаписьШапки.path = Путь;
+    КонецЕсли;
+    Ключ = КлючСсылкиСопоставления(ЗаписьШапки.identity);
+    Для Каждого Набор Из Поле(ЗаписьШапки.rule, "datasets") Цикл
+        Строки = Задание.queryChildren.Получить(Ключ + ":" + Поле(Набор, "name"));
+        Если Строки = Неопределено Тогда Продолжить; КонецЕсли;
+        Для Каждого СтрокаИндекса Из Строки Цикл
+            Задание.Вставить("resolutionDataset", Поле(Набор, "name"));
+            Поля = ЗначениеИзJSON(ПрочитатьТекстФайла(СтрокаИндекса.Путь, Задание.partLimit));
+            Если РазрешитьПоляНазначений(Задание, Поля) Тогда
+                Путь = Задание.directory + "/rows/resolved-" + Строка(Новый УникальныйИдентификатор) + ".json";
+                ЗаписатьСтрокуПровайдераВХранилище(Задание, Путь, Поля); СтрокаИндекса.Путь = Путь;
+            КонецЕсли;
+        КонецЦикла;
+    КонецЦикла;
+КонецПроцедуры
+Процедура РазрешитьФактическиеНазначения(Задание)
+    Для Каждого Пара Из Задание.queryHeaders Цикл
+        Если Не ЕстьПоле(Задание.visited, Пара.Ключ) Тогда Продолжить; КонецЕсли;
+        Задание.Вставить("currentRule", Поле(Пара.Значение.rule, "ruleId"));
+        Попытка РазрешитьНазначенияШапки(Задание, Пара.Значение);
+        Исключение
+            Если Не НезависимаяОшибкаПодготовки(ОписаниеОшибки()) Тогда ВызватьИсключение; КонецЕсли;
+            ЗарегистрироватьОшибкуПодготовки(Задание, ОписаниеОшибки(), Задание.currentRule, Задание.currentPath);
+        КонецПопытки;
+    КонецЦикла;
+КонецПроцедуры
+Процедура ПроверитьВыбранныеНазначения(Задание)
+    Для Каждого Пара Из Поле(Задание, "referenceSelections", Новый Соответствие) Цикл
+        Шапка = Задание.queryHeaders.Получить(Пара.Ключ);
+        Если Шапка = Неопределено Тогда ОшибкаКонтракта("reference.selected.absent", НСтр("ru='Выбранное правило не передало объект ссылки.'")); КонецЕсли;
+        Для Каждого Выбранное Из Пара.Значение Цикл
+            Если Поле(Шапка.rule, "ruleId") <> Выбранное Тогда ОшибкаКонтракта("reference.selected.absent", НСтр("ru='Объект ссылки передан другим правилом. Автоматическая замена явно выбранного правила запрещена.'")); КонецЕсли;
+        КонецЦикла;
+    КонецЦикла;
+КонецПроцедуры
+Процедура ПроверитьКоллизииЦелейСоответствий(Карта) Экспорт
+    Цели = Новый Соответствие;
+    Для Каждого Запись Из Поле(Карта, "entries") Цикл
+        Источник = Поле(Запись, "source"); Цель = Поле(Запись, "target");
+        Если ЕстьПоле(Источник, "destinationType") И Поле(Источник, "destinationType") <> Поле(Цель, "type") Тогда ОшибкаКонтракта("mapping.destination", НСтр("ru='Цель соответствия не совпадает с назначением исходного объекта.'")); КонецЕсли;
+        КлючЦели = КаноническийКлюч(Новый Структура("type,uuid", Поле(Цель, "type"), Поле(Цель, "uuid"))); КлючИсточника = КлючСсылкиСопоставления(Источник);
+        Если ЕстьПоле(Цели, КлючЦели) И Цели.Получить(КлючЦели) <> КлючИсточника Тогда ОшибкаКонтракта("mapping.target.collision", НСтр("ru='Разные исходные объекты сопоставлены одной цели. Неявное слияние запрещено.'")); КонецЕсли;
+        Цели.Вставить(КлючЦели, КлючИсточника);
+    КонецЦикла;
+КонецПроцедуры
+Процедура АктуализироватьКартыНазначений(Правила, ТипИсточника)
+    Карты = Новый Массив;
+    Для Каждого Карта Из Поле(Правила, "metadataMappings", Новый Массив) Цикл Если Поле(Карта, "source") <> ТипИсточника Тогда Карты.Добавить(Карта); КонецЕсли; КонецЦикла;
+    Цели = Новый Соответствие;
+    Для Каждого Правило Из Поле(Правила, "objects") Цикл
+        Если Поле(Правило, "sourceType") <> ТипИсточника Тогда Продолжить; КонецЕсли;
+        Цель = Поле(Правило, "targetType");
+        Если Цель = ТипИсточника Или ЕстьПоле(Цели, Цель) Тогда Продолжить; КонецЕсли;
+        Карты.Добавить(Новый Структура("source,target", ТипИсточника, Цель)); Цели.Вставить(Цель, Истина);
+    КонецЦикла;
+    Если Карты.Количество() = 0 Тогда Правила.Удалить("metadataMappings"); Иначе Правила.Вставить("metadataMappings", Карты); КонецЕсли;
+КонецПроцедуры
+Функция НормализоватьНазначениеСсылкиПакета(Узел, Правила) Экспорт
+    Результат = КопияДокументаПроекта(Узел); Назначения = ТипыНазначенияИсточника(Поле(Узел, "type"), Правила);
+    Если ЕстьПоле(Узел, "destinationType") Тогда
+        Если Назначения.Найти(Поле(Узел, "destinationType")) = Неопределено Тогда ОшибкаКонтракта("reference.destination", НСтр("ru='Ссылка содержит отсутствующее или несовместимое назначение.'")); КонецЕсли;
+    Иначе
+        Если Назначения.Количество() <> 1 Тогда ОшибкаКонтракта("reference.legacy.ambiguous", НСтр("ru='Прежняя идентичность не различает несколько назначений. Требуется новая выгрузка или явное перенастраивание.'")); КонецЕсли;
+        Результат.Вставить("destinationType", Назначения[0]);
+    КонецЕсли;
+    Возврат Результат;
+КонецФункции
+Функция НормализоватьКартуНазначений(Карта, Правила) Экспорт
+    Результат = КопияДокументаПроекта(Карта);
+    ПроверитьНаправление(Результат, Поле(Правила, "sourceParticipantId"), Поле(Правила, "targetParticipantId"));
+    Для Каждого Запись Из Поле(Результат, "entries") Цикл Запись.Вставить("source", НормализоватьНазначениеСсылкиПакета(Поле(Запись, "source"), Правила)); КонецЦикла;
+    ПроверитьКоллизииЦелейСоответствий(Результат); Возврат Результат;
+КонецФункции
+Процедура ЗаписатьНазначениеНабораXML(Запись, Правило)
+    Запись.ЗаписатьАтрибут("ruleId", Поле(Правило, "ruleId"));
+    Запись.ЗаписатьАтрибут("destinationType", Поле(Правило, "targetType"));
+КонецПроцедуры
+Функция КлючНазначенияЗаписи(Правило, Ключ)
+    Возврат КаноническийКлюч(Новый Структура("sourceType,destinationType,key", Поле(Правило, "sourceType"), Поле(Правило, "targetType"), Ключ));
+КонецФункции
+Процедура УчестьНазначениеКонстанты(Задание, Правило)
+    Если Не ЕстьПоле(Задание, "constantDestinations") Тогда Задание.Вставить("constantDestinations", Новый Соответствие); КонецЕсли;
+    ДобавитьУникальныйКлюч(Задание.constantDestinations, Поле(Правило, "targetType"), "constant.destination.collision");
+КонецПроцедуры
+Функция ПравилоНессылочнойЗаписиПакета(Запись, Правила, Вид)
+    Если ЕстьПоле(Запись, "ruleId") Тогда
+        Правило = ПравилоПоИдентификатору(Правила, Поле(Запись, "ruleId"));
+    Иначе
+        Кандидаты = Новый Массив;
+        Для Каждого Кандидат Из Поле(Правила, "objects") Цикл
+            Если Поле(Кандидат, "sourceType") = Поле(Запись, "type") Тогда Кандидаты.Добавить(Кандидат); КонецЕсли;
+        КонецЦикла;
+        Если Кандидаты.Количество() <> 1 Тогда ОшибкаКонтракта("data.legacy.ambiguous", НСтр("ru='Прежняя запись не различает несколько правил назначения. Требуется новая выгрузка.'")); КонецЕсли;
+        Правило = Кандидаты[0];
+    КонецЕсли;
+    Если Поле(Правило, "sourceType") <> Поле(Запись, "type") Или Поле(Поле(Правило, "identity"), "kind") <> Вид
+        Или Поле(Запись, "destinationType", Поле(Правило, "targetType")) <> Поле(Правило, "targetType") Тогда
+        ОшибкаКонтракта("data.destination", НСтр("ru='Запись не соответствует виду идентичности и назначению правила.'"));
+    КонецЕсли;
+    Возврат Правило;
+КонецФункции
+Функция ОбъединитьОписанияТиповНазначений(Первое, Второе)
+    Результат = КопияДокументаПроекта(Первое); Типы = Поле(Результат, "types");
+    Для Каждого ИмяТипа Из Поле(Второе, "types") Цикл Если Типы.Найти(ИмяТипа) = Неопределено Тогда Типы.Добавить(ИмяТипа); КонецЕсли; КонецЦикла;
+    Число1 = Поле(Результат, "number"); Число2 = Поле(Второе, "number");
+    Точность = Макс(Поле(Число1, "scale"), Поле(Число2, "scale"));
+    Разрядность = Макс(Поле(Число1, "digits") - Поле(Число1, "scale"), Поле(Число2, "digits") - Поле(Число2, "scale")) + Точность;
+    Если Поле(Число1, "digits") = 0 Или Поле(Число2, "digits") = 0 Или Разрядность > 38 Тогда Разрядность = 0; КонецЕсли;
+    Число1.Вставить("digits", Разрядность); Число1.Вставить("scale", Точность);
+    Если Поле(Число2, "sign") = "any" Тогда Число1.Вставить("sign", "any"); КонецЕсли;
+    Для Каждого ИмяКвалификатора Из СтрРазделить("string,binary", ",") Цикл
+        Первый = Поле(Результат, ИмяКвалификатора); Другой = Поле(Второе, ИмяКвалификатора);
+        Длина = Макс(Поле(Первый, "length"), Поле(Другой, "length"));
+        Если Поле(Первый, "length") = 0 Или Поле(Другой, "length") = 0 Тогда Длина = 0; КонецЕсли;
+        Если Поле(Первый, "length") <> Поле(Другой, "length") Или Поле(Первый, "lengthKind") <> Поле(Другой, "lengthKind") Тогда Первый.Вставить("lengthKind", "variable"); КонецЕсли;
+        Первый.Вставить("length", Длина);
+    КонецЦикла;
+    Если Поле(Поле(Результат, "date"), "part") <> Поле(Поле(Второе, "date"), "part") Тогда Поле(Результат, "date").Вставить("part", "dateTime"); КонецЕсли;
+    Возврат Результат;
+КонецФункции
+Функция МетаданныеПоляНабораNext(Описание, Имя)
+    Если Лев(Описание.ПолноеИмя(), 7) = "Регистр" Тогда
+        ПолеМД = Описание.Измерения.Найти(Имя); Если ПолеМД <> Неопределено Тогда Возврат ПолеМД; КонецЕсли;
+        ПолеМД = Описание.Ресурсы.Найти(Имя); Если ПолеМД <> Неопределено Тогда Возврат ПолеМД; КонецЕсли;
+    КонецЕсли;
+    Возврат МетаданныеПоляЦели(Описание, Имя);
+КонецФункции
+Процедура ПроверитьНезависимыеОперацииNext(План, Основание)
+    Пересчет = Новый Структура("rules,operations,bindings", План.rules, Новый Массив, План.bindings);
+    ДобавитьЗаписиНезависимыхNext(Пересчет, Основание, НазначенияПланаЗагрузки(План), ИндексОперацийЗагрузки(План)); Индекс = ИндексОперацийЗагрузки(Пересчет); Количество = 0;
+    Для Каждого Операция Из План.operations Цикл
+        Если Поле(Операция, "kind", "") <> "independent" Тогда Продолжить; КонецЕсли;
+        Количество = Количество + 1; Факт = Индекс.Получить(Операция.key);
+        Если Факт = Неопределено Тогда ОшибкаКонтракта("load.record.plan", НСтр("ru='Независимая запись отсутствует в пакете.'")); КонецЕсли;
+        Для Каждого Имя Из СтрРазделить("sourceRecord,target,rule,sourceFields,after,action", ",") Цикл
+            Если Не РавныЗначенияКонтракта(Поле(Операция, Имя), Поле(Факт, Имя)) Тогда ОшибкаКонтракта("load.record.plan", НСтр("ru='Независимая операция не соответствует пакету и правилам.'")); КонецЕсли;
+        КонецЦикла;
+    КонецЦикла;
+    Если Количество <> Пересчет.operations.Количество() Тогда ОшибкаКонтракта("load.record.plan", НСтр("ru='Состав независимых операций изменён.'")); КонецЕсли;
+КонецПроцедуры
+Процедура ПроверитьЗаписанныеНаборыNext(Операция, Снимок)
+    Если Не ЕстьПоле(Операция, "sets") Тогда Возврат; КонецЕсли;
+    Для Номер = 0 По Операция.sets.Количество() - 1 Цикл
+        Ожидание = Поле(Операция.sets[Номер], "rows"); Факт = Поле(Снимок.sets[Номер], "rows");
+        Если Ожидание.Количество() <> Факт.Количество() Тогда ОшибкаКонтракта("load.set.verify", НСтр("ru='Число записанных строк набора отличается от плана.'")); КонецЕсли;
+        Для Индекс = 0 По Ожидание.Количество() - 1 Цикл
+            Для Каждого Пара Из Ожидание[Индекс] Цикл
+                Если Не ТочноРавныПереносимыеЗначения(Пара.Значение, Поле(Факт[Индекс], Пара.Ключ)) Тогда ОшибкаКонтракта("load.set.verify", НСтр("ru='Записанные значения или порядок строк отличаются от плана.'")); КонецЕсли;
+            КонецЦикла;
+        КонецЦикла;
+    КонецЦикла;
+КонецПроцедуры
+Функция МенеджерЗаписиНезависимогоNext(Операция)
+    Имя = СтрРазделить(Поле(Операция.target, "type"), ".")[1]; Запись = РегистрыСведений[Имя].СоздатьМенеджерЗаписи();
+    Для Каждого Пара Из Поле(Операция.target, "key") Цикл Запись[Пара.Ключ] = ЗначениеНазначенияЗаписи(Пара.Значение, Новый Структура); КонецЦикла;
+    Запись.Прочитать(); Возврат Запись;
+КонецФункции
+Функция СнимокНезависимойЗаписиNext(Операция)
+    Запись = МенеджерЗаписиНезависимогоNext(Операция); Поля = Новый Соответствие;
+    Если Запись.Выбран() Тогда Для Каждого Имя Из Операция.names Цикл Поля.Вставить(Имя, НормализоватьЗначение(Запись[Имя])); КонецЦикла; КонецЕсли;
+    Возврат Новый Структура("exists,version,fields", Запись.Выбран(), НормализоватьЗначение(ХешЗначенияЗагрузки(Поля)), Поля);
+КонецФункции
+Процедура ДобавитьЗаписиНезависимыхNext(План, Основание, Разрешенные, Снимки = Неопределено)
+    Ключи = Новый Соответствие;
+    Для Каждого Запись Из Основание.records Цикл
+        Правило = ПравилоНессылочнойЗаписиПакета(Запись, План.rules, "naturalKey"); Цель = Поле(Правило, "targetType");
+        Если Поле(Правило, "useExchangeLoading", Ложь) Тогда ОшибкаКонтракта("load.record.loading", НСтр("ru='Менеджер независимой записи не поддерживает ОбменДанными.Загрузка. Отключите этот флаг правила для записи по полному ключу.'")); КонецЕсли;
+        МД = Метаданные.НайтиПоПолномуИмени(Цель); Схема = ОписаниеОбъектаСхемыЦели(Цель);
+        Если Поле(Схема, "kind") <> "InformationRegister" Или Поле(Схема, "recorders").Количество() <> 0 Тогда ОшибкаКонтракта("load.record.kind", НСтр("ru='Нужен независимый регистр сведений.'")); КонецЕсли;
+        Ключ = Новый Соответствие;
+        Для Каждого Имя Из Поле(Схема, "keyFields") Цикл
+            Если Не ЕстьПоле(Поле(Запись, "key"), Имя) Тогда ОшибкаКонтракта("load.record.key", НСтр("ru='Не передан полный целевой ключ независимого регистра, включая период.'")); КонецЕсли;
+            Значение = РазрешитьЗначениеПакета(Поле(Поле(Запись, "key"), Имя), Разрешенные, План.rules);
+            Если Не Значение.resolved Тогда ОшибкаКонтракта("load.record.reference", НСтр("ru='Ссылка полного ключа независимого регистра не разрешена.'")); КонецЕсли;
+            ПроверитьЗначениеПоляЦели(МетаданныеПоляНабораNext(МД, Имя), Значение.value); Ключ.Вставить(Имя, НормализоватьЗначение(Значение.value));
+        КонецЦикла;
+        Идентификатор = "record:" + ХешЗначенияЗагрузки(Новый Структура("type,key", Цель, Ключ)); ДобавитьУникальныйКлюч(Ключи, Идентификатор, "load.record.collision");
+        Имена = Новый Массив; Для Каждого ОписаниеПоля Из Поле(Схема, "fields") Цикл Если Поле(ОписаниеПоля, "name") <> "Активность" И Поле(ОписаниеПоля, "name") <> "НомерСтроки" Тогда Имена.Добавить(Поле(ОписаниеПоля, "name")); КонецЕсли; КонецЦикла;
+        Операция = Новый Структура("kind,key,source,target,rule,sourceFields,action,reason,before,after,names,dependencies,isGroup,matchMethod",
+            "independent", Идентификатор, Новый Структура("type,key", Поле(Запись, "type"), Поле(Запись, "key")), Новый Структура("type,key", Цель, Ключ), Правило, Поле(Запись, "fields"), "skip", "", Неопределено, Новый Соответствие, Имена, Новый Массив, Ложь, "naturalKey");
+        Операция.Вставить("sourceRecord", Запись);
+        Если Снимки = Неопределено Тогда Операция.before = СнимокНезависимойЗаписиNext(Операция);
+        Иначе
+            Прежняя = Снимки.Получить(Идентификатор); Если Прежняя = Неопределено Тогда ОшибкаКонтракта("load.record.plan", НСтр("ru='В плане отсутствует независимая запись.'")); КонецЕсли;
+            Операция.before = Прежняя.before;
+        КонецЕсли;
+        Режим = Поле(Правило, "writeMode");
+        Если Режим = "matchOnly" Или Режим = "skip" Или (Режим = "createOnly" И Операция.before.exists) Или ((Режим = "updateOnly" Или Режим = "fillEmpty") И Не Операция.before.exists) Тогда План.operations.Добавить(Операция); Продолжить; КонецЕсли;
+        Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл
+            Имя = Поле(ПолеПравила, "target"); Если Не Поле(ПолеПравила, "write") Или ЕстьПоле(Ключ, Имя) Тогда Продолжить; КонецЕсли;
+            Если Не ЕстьПоле(Операция.sourceFields, Имя) Тогда ОшибкаКонтракта("load.record.field", НСтр("ru='Не передано записываемое поле независимой записи.'")); КонецЕсли;
+            Значение = РазрешитьЗначениеПакета(Поле(Операция.sourceFields, Имя), Разрешенные, План.rules);
+            Если Не Значение.resolved Тогда ОшибкаКонтракта("load.record.reference", НСтр("ru='Ссылка поля независимого регистра не разрешена.'")); КонецЕсли;
+            ПроверитьЗначениеПоляЦели(МетаданныеПоляНабораNext(МД, Имя), Значение.value);
+            Если Не ЗначениеЗаполнено(Значение.value) И Поле(ПолеПравила, "emptyPolicy", "keep") <> "clear" Тогда Продолжить; КонецЕсли;
+            Если Режим = "fillEmpty" И Операция.before.exists И ЗначениеЗаполнено(ЗначениеНазначенияЗаписи(Поле(Операция.before.fields, Имя), План.rules)) Тогда Продолжить; КонецЕсли;
+            Операция.after.Вставить(Имя, НормализоватьЗначение(Значение.value));
+        КонецЦикла;
+        Для Каждого Пара Из Ключ Цикл Операция.after.Вставить(Пара.Ключ, Пара.Значение); КонецЦикла;
+        Операция.action = ?(Операция.before.exists, "update", "create"); План.operations.Добавить(Операция);
+        ДобавитьЗависимостиНаборовNext(План, Операция, Операция.after);
+    КонецЦикла;
+КонецПроцедуры
+Процедура ЗаписатьНезависимуюЗаписьNext(Операция, План)
+    Запись = МенеджерЗаписиНезависимогоNext(Операция);
+    Для Каждого Пара Из Операция.after Цикл Запись[Пара.Ключ] = ЗначениеНазначенияЗаписи(Пара.Значение, План.rules); КонецЦикла;
+    Запись.Записать(Истина);
+КонецПроцедуры
+Процедура ДобавитьЗависимостиНаборовNext(План, Операция, Данные)
+    Если ЭтоОбъектJSON(Данные) Тогда
+        Если Поле(Данные, "kind", "") = "Ref" Тогда
+            Для Каждого Связь Из План.bindings Цикл
+                Если Поле(Поле(Связь, "target"), "type") = Поле(Данные, "type") И Поле(Поле(Связь, "target"), "uuid") = Поле(Данные, "uuid") Тогда
+                    Ключ = КлючСсылкиСопоставления(Поле(Связь, "source")); Если Операция.dependencies.Найти(Ключ) = Неопределено Тогда Операция.dependencies.Добавить(Ключ); КонецЕсли;
+                КонецЕсли;
+            КонецЦикла;
+        Иначе Для Каждого Пара Из Данные Цикл ДобавитьЗависимостиНаборовNext(План, Операция, Пара.Значение); КонецЦикла; КонецЕсли;
+    ИначеЕсли ТипЗнч(Данные) = Тип("Массив") Тогда Для Каждого Узел Из Данные Цикл ДобавитьЗависимостиНаборовNext(План, Операция, Узел); КонецЦикла; КонецЕсли;
+КонецПроцедуры
 Функция ПоляОтборовМастера(ПравилаJSON, Идентификатор) Экспорт
     Правило = ПравилоПоИдентификатору(ЗначениеИзJSON(ПравилаJSON), Идентификатор);
     Таблица = ТаблицаТекстаПредпросмотра("Имя,Тип");
@@ -4195,7 +5829,9 @@
 Функция ЗависимостиПравилаИзДокумента(Правила, Правило, СхемаЦели = Неопределено)
     Таблица = ТаблицаТекстаПредпросмотра("Поле,Тип,Правило,ИмяПравила,Состояние,Диагностика"); Индекс = Новый Соответствие;
     Для Каждого Объект Из Поле(Правила, "objects") Цикл
-        Если Поле(Поле(Объект, "identity"), "kind") <> "virtual" Тогда Индекс.Вставить(Поле(Объект, "sourceType"), Поле(Объект, "ruleId")); КонецЕсли;
+        Если Поле(Поле(Объект, "identity"), "kind") <> "virtual" Тогда
+            ИмяИсточника = Поле(Объект, "sourceType"); Индекс.Вставить(ИмяИсточника, ?(ЕстьПоле(Индекс, ИмяИсточника), "", Поле(Объект, "ruleId")));
+        КонецЕсли;
     КонецЦикла;
     Виртуальное = Поле(Поле(Правило, "identity"), "kind") = "virtual";
     Если Виртуальное Тогда
@@ -4214,7 +5850,7 @@
             Для Каждого ИмяТипа Из Поле(Поле(Описание, "type"), "types") Цикл
                 Если СтрНайти(ИмяТипа, ".") = 0 Или Лев(ИмяТипа, 11) = "SystemEnum." Тогда Продолжить; КонецЕсли;
                 СтрокаЗависимости = Таблица.Добавить(); СтрокаЗависимости.Поле = Поле(ПолеПравила, "source"); СтрокаЗависимости.Тип = ИмяТипа;
-                СтрокаЗависимости.Правило = ?(Индекс.Получить(ИмяТипа) = Неопределено, "", Индекс.Получить(ИмяТипа));
+                СтрокаЗависимости.Правило = Поле(ПолеПравила, "referenceRuleId", ?(Индекс.Получить(ИмяТипа) = Неопределено, "", Индекс.Получить(ИмяТипа)));
                 СтрокаЗависимости.Диагностика = ?(Лев(ИмяТипа, 13) = "Перечисление.", НСтр("ru='Автоматическое сопоставление по машинному имени; отдельное правило не требуется.'"),
                     ?(ПустаяСтрока(СтрокаЗависимости.Правило), НСтр("ru='Потенциальная зависимость. Можно добавить правило По зависимостям.'"), НСтр("ru='Используется существующее правило; политика не изменяется.'")));
             КонецЦикла;
@@ -4498,7 +6134,6 @@
     Для Каждого Проверяемое Из Поле(Правила, "objects") Цикл
         Если Поле(Поле(Проверяемое, "identity"), "kind") = "virtual" Тогда Продолжить; КонецЕсли;
         ИмяТипа = Поле(Проверяемое, "sourceType");
-        Если ЕстьПоле(ИндексРеальных, ИмяТипа) Тогда ДобавитьДиагностикуПравил(Диагностика, "", "objects", "rules.ambiguous", НСтр("ru='Несколько реальных правил одного типа.'")); КонецЕсли;
         ИндексРеальных.Вставить(ИмяТипа, Истина);
     КонецЦикла;
     Для Каждого Правило Из Поле(Правила, "objects") Цикл
@@ -4536,16 +6171,18 @@
                         Если Поле(ПолеПравила, "source") = ИмяСтандартного И Поле(ПолеПравила, "export") Тогда НайденоСтандартное = Истина; КонецЕсли;
                     КонецЦикла;
                     QueryШапка = QueryШапкаПравила(Правило);
-                    Если QueryШапка <> Неопределено И ЕстьПоле(QueryШапка, "resultDescription") Тогда Продолжить; КонецЕсли;
+                    Если QueryШапка <> Неопределено И (ЕстьПоле(QueryШапка, "resultDescription") Или ЭтоМежвидовойЗапросПравила(Правило)) Тогда Продолжить; КонецЕсли;
                     Если Не НайденоСтандартное Тогда ДобавитьДиагностикуПравил(Диагностика, Идентификатор, "fields." + ИмяСтандартного, "standard.required", НСтр("ru='Передача обязательного стандартного поля отключена или поле исключено.'")); КонецЕсли;
                 КонецЦикла;
             КонецЕсли;
             Попытка
-                Если Поле(СхемаИсточника, "kind") <> Поле(Цель, "kind") Или Поле(СхемаИсточника, "hierarchy") <> Поле(Цель, "hierarchy") Тогда ОшибкаКонтракта("rules.kind", НСтр("ru='Вид объекта или иерархия несовместимы.'")); КонецЕсли;
+                Если QueryШапкаПравила(Правило) = Неопределено И (Поле(СхемаИсточника, "kind") <> Поле(Цель, "kind") Или Поле(СхемаИсточника, "hierarchy") <> Поле(Цель, "hierarchy")) Тогда ОшибкаКонтракта("rules.kind", НСтр("ru='Вид объекта или иерархия несовместимы.'")); КонецЕсли;
+                Если QueryШапкаПравила(Правило) = Неопределено Тогда
                 Если Поле(СхемаИсточника, "ownerTypes").Количество() <> Поле(Цель, "ownerTypes").Количество() Тогда ОшибкаКонтракта("rules.owner", НСтр("ru='Состав владельцев несовместим.'")); КонецЕсли;
                 Для Каждого Владелец Из Поле(СхемаИсточника, "ownerTypes") Цикл
                     Если Поле(Цель, "ownerTypes").Найти(ТипПриемникаПоКарте(Владелец, Правила)) = Неопределено Тогда ОшибкаКонтракта("rules.owner", НСтр("ru='Тип владельца отсутствует у приёмника.'")); КонецЕсли;
                 КонецЦикла;
+                КонецЕсли;
             Исключение ДобавитьДиагностикуПравил(Диагностика, Идентификатор, "targetType", "type.incompatible", ОписаниеОшибки()); КонецПопытки;
             Для Каждого ПолеПравила Из Поле(Правило, "fields") Цикл
                 Если Не АктивноПолеПравилаПакета(ПолеПравила, Правило) Тогда Продолжить; КонецЕсли;
@@ -4556,7 +6193,7 @@
                     Если Поле(ПолеПравила, "write") И Поле(Целевое, "readOnly") Тогда ОшибкаКонтракта("rules.readonly", НСтр("ru='Служебное поле нельзя записывать обычным назначением.'")); КонецЕсли;
                     Если Не Виртуальное Тогда
                         Исходное = ИсходноеОписаниеПоляПравила(Правило, Имя, СхемаИсточника, Правила);
-                        ПроверитьСовместимостьТиповПредпросмотра(ПеренестиОписаниеТиповПакета(Поле(Исходное, "type"), Правила), Поле(Целевое, "type"));
+                        ПроверитьСовместимостьТиповПредпросмотра(ПеренестиОписаниеТиповДляЦели(Поле(Исходное, "type"), Поле(Целевое, "type"), Правила, Поле(ПолеПравила, "referenceRuleId", "")), Поле(Целевое, "type"));
                     КонецЕсли;
                 Исключение ДобавитьДиагностикуПравил(Диагностика, Идентификатор, "fields." + Имя, "field.invalid", ОписаниеОшибки()); КонецПопытки;
             КонецЦикла;
@@ -4582,9 +6219,11 @@
         Для Каждого Набор Из Поле(Правило, "datasets") Цикл
             Попытка
                 Если Поле(Набор, "completeness") = "absent" Тогда Продолжить; КонецЕсли;
+                ПроверитьНовыеНастройкиНабора(Набор);
                 ПроверитьСтатикуПолейНабора(Правила, Правило, Набор);
                 Если Поле(Набор, "provider") = "query" Тогда
-                    Если ПустаяСтрока(Поле(Набор, "queryText", "")) Или Не ЕстьПоле(Набор, "resultIndex") Тогда ОшибкаКонтракта("rules.query", НСтр("ru='Задайте текст запроса и индекс результата.'")); КонецЕсли;
+                    Если ПустаяСтрока(Поле(Набор, "queryText", "")) Тогда ОшибкаКонтракта("rules.query", НСтр("ru='Задайте текст запроса.'")); КонецЕсли;
+                    ИндексЕдинственногоРезультатаЗапроса(Набор);
                     ПроверитьПривязкиКолонокПровайдера(Набор);
                     СвязатьПараметрыЗапроса(Набор, ПодготовитьПараметрыЗапросов(Правила, Ложь), Ложь);
                     Если Поле(Правило, "filters", Новый Массив).Количество() > 0 И Поле(Набор, "role") = "header" Тогда ОшибкаКонтракта("rules.filters", НСтр("ru='Обычные отборы не накладываются поверх запроса. Используйте параметры запроса.'")); КонецЕсли;
@@ -4793,7 +6432,7 @@
     КонецПопытки;
 КонецФункции
 Функция СлужебнаяКолонкаНабора(Набор, Имя)
-    Если Поле(Набор, "role") = "header" И Имя = "UUID" Тогда Возврат Истина; КонецЕсли;
+    Если (Поле(Набор, "role") = "header" Или Поле(Набор, "role") = "tablePart") И Имя = "UUID" Тогда Возврат Истина; КонецЕсли;
     Если Поле(Набор, "ownerKeyColumns", Новый Массив).Найти(Имя) <> Неопределено Тогда Возврат Истина; КонецЕсли;
     Возврат Поле(Набор, "orderColumn", "") = Имя;
 КонецФункции
@@ -4811,7 +6450,7 @@
     КорневойНабор = Шапка Или Поле(Набор, "role") = "independentRegister";
     Если Шапка И Поле(Набор, "provider") = "auto" Тогда Возврат ПоляМастераПравила(ПравилаJSON, Идентификатор, ДокументJSON); КонецЕсли;
     Таблица = Новый ТаблицаЗначений;
-    Для Каждого Имя Из СтрРазделить("Имя,ПолеКонтракта,ТипИсточника,ЦелевоеПоле,ТипПриемника,Диагностика,ПустоеЗначение", ",") Цикл Таблица.Колонки.Добавить(Имя, Новый ОписаниеТипов("Строка")); КонецЦикла;
+    Для Каждого Имя Из СтрРазделить("Имя,ПолеКонтракта,ТипИсточника,ЦелевоеПоле,ТипПриемника,Диагностика,ПустоеЗначение,ПравилоСсылки", ",") Цикл Таблица.Колонки.Добавить(Имя, Новый ОписаниеТипов("Строка")); КонецЦикла;
     Для Каждого Имя Из СтрРазделить("Выгружать,Искать,Записывать,Стандартное", ",") Цикл Таблица.Колонки.Добавить(Имя, Новый ОписаниеТипов("Булево")); КонецЦикла;
     Цель = ДоступныйКонтрактОбъектаПроекта(ЗначениеИзJSON(ДокументJSON), Поле(Правило, "targetType"));
     ПоляЦели = Поле(Цель, "fields", Новый Массив);
@@ -4842,12 +6481,13 @@
         СтрокаПоля.ТипИсточника = ПредставлениеТипаПроекта(JSONИзЗначения(Поле(Колонка, "type")));
         ЛогическоеИмя = Поле(Карта, Имя, Имя); ЕстьНастройка = Ложь;
         Для Каждого Связь Из Поле(Набор, "referenceMappings", Новый Соответствие) Цикл
-            Если Поле(Связь.Значение, "column") = Имя Тогда ЛогическоеИмя = Связь.Ключ; КонецЕсли;
+            Если Поле(Связь.Значение, "column") = Имя Тогда ЛогическоеИмя = Связь.Ключ; СтрокаПоля.ПравилоСсылки = Поле(Связь.Значение, "ruleId"); КонецЕсли;
         КонецЦикла;
         СтрокаПоля.ПолеКонтракта = ЛогическоеИмя;
         Для Каждого ПолеПравила Из НастройкиПолей Цикл
             Если Поле(ПолеПравила, "source") <> ЛогическоеИмя Тогда Продолжить; КонецЕсли;
             ЕстьНастройка = Истина; СтрокаПоля.ЦелевоеПоле = Поле(ПолеПравила, "target");
+            СтрокаПоля.ПравилоСсылки = Поле(ПолеПравила, "referenceRuleId", СтрокаПоля.ПравилоСсылки);
             СтрокаПоля.Выгружать = Поле(ПолеПравила, "export"); СтрокаПоля.Записывать = Поле(ПолеПравила, "write");
             СтрокаПоля.ПустоеЗначение = Поле(ПолеПравила, "emptyPolicy", ""); СтрокаПоля.Искать = Шапка И ПолеУчаствуетВКлючах(Правило, ЛогическоеИмя);
         КонецЦикла;
@@ -4892,6 +6532,14 @@
         ЛогическоеИмя = ?(ПустаяСтрока(СтрокаПоля.ПолеКонтракта), СтрокаПоля.Имя, СтрокаПоля.ПолеКонтракта);
         Если СтрокаПоля.Выгружать И (Не Шапка Или ЕстьПоле(Набор, "resultDescription") Или ЕстьПоле(ПрежняяКарта, СтрокаПоля.Имя)) Тогда Карта.Вставить(СтрокаПоля.Имя, ?(Шапка, ЛогическоеИмя, СтрокаПоля.ЦелевоеПоле)); КонецЕсли;
         Настройка = Новый Структура("source,target,export,search,write", ЛогическоеИмя, СтрокаПоля.ЦелевоеПоле, СтрокаПоля.Выгружать, Ложь, СтрокаПоля.Записывать);
+        Для Каждого Связь Из НовыеСвязи Цикл
+            Если Поле(Связь.Значение, "column") <> СтрокаПоля.Имя Тогда Продолжить; КонецЕсли;
+            Если Таблица.Колонки.Найти("ПравилоСсылки") <> Неопределено Тогда
+                Если ПустаяСтрока(СтрокаПоля.ПравилоСсылки) Тогда ОшибкаКонтракта("reference.uuid.rule", НСтр("ru='Для явной связи по колонке UUID выберите правило, определяющее исходное пространство UUID. Автоматический выбор доступен для типизированных ссылок.'")); КонецЕсли;
+                Связь.Значение.Вставить("ruleId", СтрокаПоля.ПравилоСсылки);
+            КонецЕсли;
+        КонецЦикла;
+        Если Таблица.Колонки.Найти("ПравилоСсылки") <> Неопределено И Не ПустаяСтрока(СтрокаПоля.ПравилоСсылки) Тогда Настройка.Вставить("referenceRuleId", СтрокаПоля.ПравилоСсылки); КонецЕсли;
         Если Не Шапка Тогда
             Для Каждого Связь Из Поле(Набор, "referenceMappings", Новый Соответствие) Цикл
                 Если Поле(Связь.Значение, "column") <> СтрокаПоля.Имя Или ПустаяСтрока(СтрокаПоля.ЦелевоеПоле) Тогда Продолжить; КонецЕсли;
@@ -4939,7 +6587,7 @@
     Найденный = -1;
     Для Индекс = 0 По Объекты.Количество() - 1 Цикл Если Поле(Объекты[Индекс], "ruleId") = Идентификатор Тогда Найденный = Индекс; КонецЕсли; КонецЦикла;
     Если Найденный < 0 Тогда ОшибкаКонтракта("project.rule", НСтр("ru='Правило уже отсутствует в наборе.'")); КонецЕсли;
-    Объекты.Удалить(Найденный); Возврат JSONИзЗначения(Правила);
+    ТипИсточника = Поле(Объекты[Найденный], "sourceType"); Объекты.Удалить(Найденный); АктуализироватьКартыНазначений(Правила, ТипИсточника); Возврат JSONИзЗначения(Правила);
 КонецФункции
 Процедура ПроверитьИмяНабораПроекта(Имя) Экспорт
     ПроверенноеИмяПроекта(Имя);
@@ -4964,6 +6612,7 @@
     Виды = Новый Соответствие;
     Виды.Вставить("Константа", "Константы"); Виды.Вставить("Справочник", "Справочники"); Виды.Вставить("Документ", "Документы"); Виды.Вставить("Перечисление", "Перечисления");
     Виды.Вставить("ПланВидовХарактеристик", "Планы видов характеристик"); Виды.Вставить("ПланСчетов", "Планы счетов");
+    Виды.Вставить("ПланВидовРасчета", "Планы видов расчёта");
     Виды.Вставить("РегистрСведений", "Регистры сведений"); Виды.Вставить("РегистрНакопления", "Регистры накопления"); Виды.Вставить("РегистрБухгалтерии", "Регистры бухгалтерии");
     Группы = Новый Соответствие;
     Для Каждого Пара Из Виды Цикл СтрокаГруппы = Дерево.Строки.Добавить(); СтрокаГруппы.Имя = Пара.Значение; Группы.Вставить(Пара.Ключ, СтрокаГруппы); КонецЦикла;
@@ -5065,6 +6714,21 @@
     КонецЦикла;
     Возврат Результат;
 КонецФункции
+Функция ПредставлениеНастройкиНабора53(Значение) Экспорт
+    Представления = Новый Структура("auto,query,header,tablePart,registerSet,independentRegister,constant,complete,absent,requiresConfirmation",
+        "Автоматически", "Запрос", "Шапка объекта", "Табличная часть", "Набор регистра", "Независимый регистр", "Значение константы", "Полный", "Отсутствует", "Требует перенастраивания");
+    Возврат Поле(Представления, Значение, Значение);
+КонецФункции
+Процедура ПроверитьНовыеНастройкиНабора(Набор) Экспорт
+    Если Поле(Набор, "completeness") = "requiresConfirmation" Тогда
+        ОшибкаКонтракта("query.complete.legacy", НСтр("ru='Полнота прежнего набора требует явного перенастраивания или исключения. Созданные заново наборы всегда полные.'"));
+    КонецЕсли;
+    Если Поле(Набор, "role") <> "tablePart" Или Поле(Набор, "provider") <> "query" Тогда Возврат; КонецЕсли;
+    Ключи = Поле(Набор, "ownerKeyColumns", Новый Массив);
+    Если (Ключи.Количество() > 0 И (Ключи.Количество() <> 1 Или Ключи[0] <> "UUID")) Или Не ПустаяСтрока(Поле(Набор, "orderColumn", "")) Тогда
+        ОшибкаКонтракта("query.owner.legacy", НСтр("ru='Прежние колонки владельца или порядка требуют перенастраивания. Верните UUID владельца как UUID и задайте порядок через УПОРЯДОЧИТЬ ПО; создайте новый набор.'"));
+    КонецЕсли;
+КонецПроцедуры
 Функция СтрокаСоставаПравила(Задание, Правило)
     Если Не ЕстьПоле(Задание, "composition") Тогда Задание.Вставить("composition", Новый Соответствие); КонецЕсли;
     Идентификатор = Поле(Правило, "ruleId"); СтрокаСостава = Задание.composition.Получить(Идентификатор);
@@ -5273,6 +6937,47 @@
     Если Документ = Неопределено Тогда Возврат НСтр("ru='Схема отсутствует. Сначала выгрузите её в базе приёмника.'"); КонецЕсли;
     Возврат СтрШаблон(НСтр("ru='Схема № %1 от %2. Объектов: %3. Диагностик ограничений: %4.'"),
         Поле(Документ, "revision"), Поле(Документ, "createdAt"), Поле(Документ, "objectsCount", Поле(Поле(Документ, "schema"), "objects").Количество()), Поле(Документ, "diagnosticCount", 0));
+КонецФункции
+Функция ТипВыбранногоПоляПриемника(ПравилаJSON, Идентификатор, ДокументJSON, ИмяНабора, ИмяИсточника, ИмяЦели, ЯвноеПравило = "") Экспорт
+    Результат = Новый Структура("Тип,Диагностика", "", "");
+    Если ПустаяСтрока(ИмяЦели) Тогда Возврат Результат; КонецЕсли;
+    Правила = ЗначениеИзJSON(ПравилаJSON); Правило = ПравилоПоИдентификатору(Правила, Идентификатор);
+    Набор = НаборПравилаЗапроса(Правила, Идентификатор, ИмяНабора);
+    Цель = ДоступныйКонтрактОбъектаПроекта(ЗначениеИзJSON(ДокументJSON), Поле(Правило, "targetType"));
+    ПоляЦели = Поле(Цель, "fields", Новый Массив);
+    Если Поле(Набор, "role") = "tablePart" Тогда
+        ПоляЦели = Новый Массив;
+        Для Каждого Часть Из Поле(Цель, "tableParts", Новый Массив) Цикл
+            Если Поле(Часть, "name") = ИмяНабора Тогда ПоляЦели = Поле(Часть, "fields"); КонецЕсли;
+        КонецЦикла;
+    КонецЕсли;
+    ОписаниеЦели = Неопределено;
+    Для Каждого ПолеЦели Из ПоляЦели Цикл Если Поле(ПолеЦели, "name") = ИмяЦели Тогда ОписаниеЦели = ПолеЦели; КонецЕсли; КонецЦикла;
+    Если ОписаниеЦели = Неопределено Тогда Результат.Диагностика = НСтр("ru='Поле отсутствует в текущем наборе схемы приёмника.'"); Возврат Результат; КонецЕсли;
+    Результат.Тип = ПредставлениеТипаПроекта(JSONИзЗначения(Поле(ОписаниеЦели, "type")));
+    Если Поле(Набор, "provider") = "query" Тогда
+        Описания = Поле(Поле(Набор, "resultDescription"), "columns", Новый Массив);
+    Иначе
+        Схема = ОписаниеОбъектаСхемыЦели(Поле(Правило, "sourceType")); Описания = Поле(Схема, "fields");
+        Если Поле(Набор, "role") = "tablePart" Тогда
+            Описания = Новый Массив;
+            Для Каждого Часть Из Поле(Схема, "tableParts") Цикл
+                Если Поле(Часть, "name") = Поле(Набор, "sourceName", ИмяНабора) Тогда Описания = Поле(Часть, "fields"); КонецЕсли;
+            КонецЦикла;
+        КонецЕсли;
+    КонецЕсли;
+    Найдено = Ложь;
+    Для Каждого Описание Из Описания Цикл
+        Если Поле(Описание, "name") <> ИмяИсточника Тогда Продолжить; КонецЕсли;
+        Найдено = Истина;
+        ТипИсточника = ОписаниеТиповКолонкиДляПривязки(Поле(Описание, "type"));
+        Для Каждого Связь Из Поле(Набор, "referenceMappings", Новый Соответствие) Цикл
+            Если Поле(Связь.Значение, "column") = ИмяИсточника Тогда ТипИсточника.Вставить("types", МассивИзОдногоЗначения(Поле(ПравилоПоИдентификатору(Правила, Поле(Связь.Значение, "ruleId")), "sourceType"))); КонецЕсли;
+        КонецЦикла;
+        Результат.Диагностика = ДиагностикаТиповПроекта(ТипИсточника, Поле(ОписаниеЦели, "type"), Правила, ЯвноеПравило);
+    КонецЦикла;
+    Если Не Найдено Тогда Результат.Диагностика = НСтр("ru='Описание типа источника отсутствует; выполните предпросмотр запроса.'"); КонецЕсли;
+    Возврат Результат;
 КонецФункции
 Функция ПроверенноеИмяПроекта(Имя) Экспорт
     Если ТипЗнч(Имя) <> Тип("Строка") Или ПустаяСтрока(Имя) Или СтрДлина(Имя) > 80

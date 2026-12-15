@@ -1,0 +1,29 @@
+{
+  "id": "loading-20261215-01",
+  "status": "approved loading scope implemented and verified on synthetic paired databases; application/user acceptance pending",
+  "baseHead": "fe1a4b1d7ad66b679262b619466b244043a95925",
+  "product": "UDE-Next.epf",
+  "userAcceptance": "pending",
+  "summary": "evidence/loading-final-20261215-01/summary.json",
+  "report": "docs/LOADING-IMPLEMENTATION-REPORT.md",
+  "userCheck": "docs/LOADING-USER-CHECK.md",
+  "archiveCrc": "PASS",
+  "artifacts": {
+    "README.md": {
+      "bytes": 1231,
+      "sha256": "6e98b7b07c6870f4c7b62c495c8546d85952e790e55d959abdf02d8d761b5006"
+    },
+    "UDE-Next-evidence.zip": {
+      "bytes": 1417663,
+      "sha256": "97bc42d1f242212e1cc2adc998a0e740ea03bd17990bb0c6f277e56648cbba55"
+    },
+    "UDE-Next-source.zip": {
+      "bytes": 1469421,
+      "sha256": "b4a395c8b8ae10a16430d2ac2c4692dc6af47f6339c50bf50ce8e7becee044a4"
+    },
+    "UDE-Next.epf": {
+      "bytes": 186692,
+      "sha256": "f90a919a4688e70997447a90b343adde5c65493e96938b9c43fdec5f3a389d4b"
+    }
+  }
+}
