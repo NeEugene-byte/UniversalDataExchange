@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "localBaseline": "current workspace after 047, not a checkout of the audit commit",
+  "onlyChangedExistingFiles": [
+    "src_next/core-manifest.json",
+    "src_next/dependency-manifest.json",
+    "src_next/modules/ИмпортНастроекПроекта.bsl",
+    "src_next/modules/ПодготовкаПроекта.bsl",
+    "src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl"
+  ],
+  "onlyChangedProductFunctions": [
+    "ИмпортироватьПравилаПроекта",
+    "ПроверитьПравилаПроекта"
+  ],
+  "unchangedBaselineFiles": 1943,
+  "formatsUnchanged": true,
+  "previous047Preserved": true,
+  "realBsp": "NOT RUN",
+  "productSha256": "a0d9671213dc75658aadf75a0a1a159d8db7d902bb1ed2849450d1006d9d6886"
+}

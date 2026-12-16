@@ -1,0 +1,13 @@
+src_next/core\ВыгрузкаЗапросами.bsl:15:    Схема = Новый Структура("formatVersion,participantId,configuration,objects", 1, Источник, СведенияОКонфигурацииВыгрузки(), Новый Массив);
+src_next/core\ВыгрузкаСправочника.bsl:13:        Для Каждого Пара Из Манифест.configuration Цикл
+src_next/core\АвтоматическаяВыгрузка.bsl:184:    Схема = Новый Структура("formatVersion,participantId,configuration,objects", 1, Источник, СведенияОКонфигурацииВыгрузки(), Новый Массив);
+src_next/core\МетаданныеВыгрузки.bsl:159:    Схема = Новый Структура("formatVersion,participantId,configuration,objects", 1, Участник, СведенияОКонфигурацииВыгрузки(), Новый Массив);
+src_next/core\Пакет.bsl:53:    Результат.Вставить("configuration", Конфигурация.attributes);
+src_next/core\Пакет.bsl:343:            Если Поле(Поле(СхемаМетаданных, "configuration"), Имя) <> Поле(Поле(Манифест, "configuration"), Имя) Тогда
+src_next/core\Пакет.bsl:344:                ОшибкаКонтракта("metadata.configuration", НСтр("ru='Описание конфигурации отличается от манифеста.'"));
+src_next/modules\МастерПравила.bsl:46:        Правила.Вставить("targetSchema", Новый Структура("formatVersion,participantId,configuration,objects", 1, Поле(Правила, "targetParticipantId"), Поле(Поле(Документ, "schema"), "configuration"), Новый Массив));
+src_next/modules\ИсследованиеСхемы.bsl:3:    Схема = Новый Структура("formatVersion,participantId,configuration,objects", 1, Участник, СведенияОКонфигурацииВыгрузки(), Новый Массив);
+src_next/core\ПорцииАвтовыгрузки.bsl:264:    Манифест = Новый Структура("formatVersion,packageId,sourceParticipantId,targetParticipantId,createdAt,configuration,rulesId,rulesRevision,files",
+src_next/core\ПорцииАвтовыгрузки.bsl:266:        XMLСтрока(ТекущаяУниверсальнаяДата()) + "Z", Задание.schema.configuration, Поле(Задание.rules, "rulesId"), Поле(Задание.rules, "revision"), Файлы);
+src_next/modules\СхемыПроекта.bsl:39:                ПроверитьКонтракт("metadata", Новый Структура("formatVersion,participantId,configuration,objects", 1, Приемник, СведенияОКонфигурацииВыгрузки(), МассивИзОдногоЗначения(Объект)));
+src_next/modules\СхемыПроекта.bsl:62:        Заголовок = Новый Структура("formatVersion,participantId,configuration,objects", 1, Приемник, СведенияОКонфигурацииВыгрузки(), Новый Массив);

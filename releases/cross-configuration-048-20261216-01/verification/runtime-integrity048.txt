@@ -1,0 +1,3 @@
+﻿CONFIG|Арт_Приемник048|3.0.0.0
+METADATA_MANIFEST_CONFIGURATION|PASS|{ВнешняяОбработка.Арт_ПроектОбменаДанными.МодульОбъекта(3062)}: {ВнешняяОбработка.Арт_ПроектОбменаДанными.МодульОбъекта(2487)}: UDE_CONTRACT: metadata.configuration: Описание конфигурации отличается от манифеста. Рабочие файлы сохранены: C:\Users\jason\AppData\Local\Temp\ude-check-37052185-f8a0-49b9-b36a-d0054a9f00ed
+END|PASS|integrity048

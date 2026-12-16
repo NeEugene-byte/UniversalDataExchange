@@ -1,0 +1,16 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "started": "2026-12-16T11:33:12.9781837+07:00",
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-loading047-delivery-20261216",
+    "/CheckConfig",
+    "-ThinClient",
+    "-Server",
+    "-HandlersExistence",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-modules-57a0976dee4e490db624b683bb1fdaf0\\platform.log"
+  ]
+}

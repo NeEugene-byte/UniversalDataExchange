@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": {
+    "no_full_plan_attribute": true,
+    "generated_project_exact": true,
+    "generated_master_exact": true,
+    "summary_and_page_attributes": true,
+    "navigation_client_only": true,
+    "navigation_data_before_step": true,
+    "page_bound_and_indexed": true,
+    "page_no_plan_parse": true,
+    "batch_presentations": true,
+    "manual_full_key_and_dirty": true,
+    "execution_reads_saved_revision": true,
+    "selection_read_only": true,
+    "bsp_binary_and_forced_background": true,
+    "worker_requires_separate_session": true,
+    "worker_uses_existing_executor": true,
+    "no_forced_cancellation_or_cleanup": true,
+    "stop_before_unit_transaction": true,
+    "no_stop_inside_transaction": true,
+    "persistent_reconnect": true,
+    "no_global_safety_changes": true
+  },
+  "formsOpened": false,
+  "realBsp": "NOT RUN",
+  "realZup": "NOT RUN",
+  "productSha256": "76f0e2b945d8a4fe57e7128c764b8cbfe4999e765a6065267f5337828df7a8e3"
+}

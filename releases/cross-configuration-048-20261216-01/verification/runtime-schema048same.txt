@@ -1,0 +1,7 @@
+﻿CONFIG|Арт_Источник048|1.0.0.0
+TARGET_SCHEMA|PASS|{
+"name": "Арт_Источник048",
+"version": "1.0.0.0",
+"platform": "8.3.27.2490"
+}
+END|PASS|schema048same

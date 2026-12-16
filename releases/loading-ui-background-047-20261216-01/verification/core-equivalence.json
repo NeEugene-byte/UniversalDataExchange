@@ -1,0 +1,8 @@
+{
+  "previousBinary": "a1b3ddfe71f402759b6b8680198f392daa4a2f15259363885e28a07b3f3696b7",
+  "finalBinary": "76f0e2b945d8a4fe57e7128c764b8cbfe4999e765a6065267f5337828df7a8e3",
+  "previousCore": "11c7ce2085e1de949ae81124cde4a5b03264926f14771d1f75fdffa73a973a96",
+  "changes": "Form availability, unavailable-background reason; global GetForm signature verified against installed platform help",
+  "finalCore": "11c7ce2085e1de949ae81124cde4a5b03264926f14771d1f75fdffa73a973a96",
+  "identicalCore": true
+}

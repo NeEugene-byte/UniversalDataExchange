@@ -1,0 +1,4 @@
+﻿MEASURE|objects=10000|sets=0|rows=0|oldJSONChars=5 008 090|pageJSONChars=91 639
+MEASURE|oldTableAndJSONMs=789|projectionMs=916|pageMs=3
+PROJECTION|PASS|summary,page,empty,manual,dirty,conflict,noop-without-target,batch-presentation
+END|PASS|projection047

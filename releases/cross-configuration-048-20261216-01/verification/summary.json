@@ -1,0 +1,94 @@
+{
+  "status": "SYNTHETIC_CROSS_CONFIGURATION_PASS; REAL_CONFIGURATIONS_AND_BSP_PENDING",
+  "productSha256": "a0d9671213dc75658aadf75a0a1a159d8db7d902bb1ed2849450d1006d9d6886",
+  "compilation": "PASS",
+  "static": {
+    "passed": true,
+    "localBaseline": "current workspace after 047, not a checkout of the audit commit",
+    "onlyChangedExistingFiles": [
+      "src_next/core-manifest.json",
+      "src_next/dependency-manifest.json",
+      "src_next/modules/ИмпортНастроекПроекта.bsl",
+      "src_next/modules/ПодготовкаПроекта.bsl",
+      "src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl"
+    ],
+    "onlyChangedProductFunctions": [
+      "ИмпортироватьПравилаПроекта",
+      "ПроверитьПравилаПроекта"
+    ],
+    "unchangedBaselineFiles": 1943,
+    "formatsUnchanged": true,
+    "previous047Preserved": true,
+    "realBsp": "NOT RUN",
+    "productSha256": "a0d9671213dc75658aadf75a0a1a159d8db7d902bb1ed2849450d1006d9d6886"
+  },
+  "matrix": {
+    "import048same2": {
+      "status": "PASS",
+      "source": {
+        "name": "Арт_Источник048",
+        "version": "1.0.0.0"
+      },
+      "target": {
+        "name": "Арт_Источник048",
+        "version": "1.0.0.0",
+        "platform": "8.3.27.2490"
+      }
+    },
+    "import048v2": {
+      "status": "PASS",
+      "source": {
+        "name": "Арт_Источник048",
+        "version": "1.0.0.0"
+      },
+      "target": {
+        "name": "Арт_Источник048",
+        "version": "2.0.0.0",
+        "platform": "8.3.27.2490"
+      }
+    },
+    "import048v3": {
+      "status": "PASS",
+      "source": {
+        "name": "Арт_Источник048",
+        "version": "1.0.0.0"
+      },
+      "target": {
+        "name": "Арт_Приемник048",
+        "version": "3.0.0.0",
+        "platform": "8.3.27.2490"
+      }
+    },
+    "transfer2": {
+      "status": "PASS",
+      "target": {
+        "platform": "8.3.27.2490",
+        "version": "2.0.0.0",
+        "name": "Арт_Источник048"
+      },
+      "packetSha256": "4bb820ead832a083d37c9447d2666e5417f6244b9cdc41fe0bea8caa006632a3"
+    },
+    "transfer3": {
+      "status": "PASS",
+      "target": {
+        "platform": "8.3.27.2490",
+        "version": "3.0.0.0",
+        "name": "Арт_Приемник048"
+      },
+      "packetSha256": "ee7049f9e7e101818c3d554b8a6cec3f9c22f57e6d666615dea256740c9c62eb"
+    }
+  },
+  "fullPairedRun": "PASS: 8 routes, 9 packages, 8 persistent mappings, 28 map generations, 70 journal files",
+  "packageInternalConfigurationIntegrity": "PASS: metadata.configuration",
+  "realConfigurations": "NOT RUN",
+  "realBsp": "NOT RUN",
+  "clientServer": "NOT RUN",
+  "windows": "NOT RUN",
+  "developmentIssues": [
+    "Initial synthetic duplicate Version tag corrected; first transfer had equal empty versions",
+    "runtime-import048same failed due to JSON text comparison in the test; corrected comparison and repeat passed"
+  ],
+  "noCommit": true,
+  "noPush": true,
+  "local047Preserved": true
+}

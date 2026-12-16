@@ -1,0 +1,200 @@
+{
+  "status": "PRELIMINARY; NON_WINDOW_CHECKS_PASS; REAL_BSP_AND_USER_ACCEPTANCE_PENDING",
+  "deliveredBinary": "76f0e2b945d8a4fe57e7128c764b8cbfe4999e765a6065267f5337828df7a8e3",
+  "objectModuleSha256": "11c7ce2085e1de949ae81124cde4a5b03264926f14771d1f75fdffa73a973a96",
+  "native": {
+    "projection047": {
+      "status": "PASS",
+      "testedBinary": "76f0e2b945d8a4fe57e7128c764b8cbfe4999e765a6065267f5337828df7a8e3",
+      "exactDeliveredBinary": true,
+      "identicalObjectModule": true,
+      "protocol": "runtime-projection047-f0754ca2-05b4-4d11-a02a-91ca2034207e.txt"
+    },
+    "prepare047": {
+      "status": "PASS",
+      "testedBinary": "76f0e2b945d8a4fe57e7128c764b8cbfe4999e765a6065267f5337828df7a8e3",
+      "exactDeliveredBinary": true,
+      "identicalObjectModule": true,
+      "protocol": "runtime-prepare047-fa1b5773-b12c-4580-99d6-53fe4dc8d2d0.txt"
+    },
+    "stop047": {
+      "status": "PASS",
+      "testedBinary": "76f0e2b945d8a4fe57e7128c764b8cbfe4999e765a6065267f5337828df7a8e3",
+      "exactDeliveredBinary": true,
+      "identicalObjectModule": true,
+      "protocol": "runtime-stop047-a3d04f4d-b118-4f6a-b21e-2eb95863e36a.txt"
+    },
+    "product1": {
+      "status": "PASS",
+      "testedBinary": "a1b3ddfe71f402759b6b8680198f392daa4a2f15259363885e28a07b3f3696b7",
+      "exactDeliveredBinary": false,
+      "identicalObjectModule": true,
+      "protocol": "runtime-product1-412f4827-8422-4eef-927a-e6f72fcf986a.txt"
+    },
+    "product2": {
+      "status": "PASS",
+      "testedBinary": "a1b3ddfe71f402759b6b8680198f392daa4a2f15259363885e28a07b3f3696b7",
+      "exactDeliveredBinary": false,
+      "identicalObjectModule": true,
+      "protocol": "runtime-product2-1fd8dae0-cad4-450f-b5eb-ea375d9b13b9.txt"
+    },
+    "product15": {
+      "status": "PASS",
+      "testedBinary": "a1b3ddfe71f402759b6b8680198f392daa4a2f15259363885e28a07b3f3696b7",
+      "exactDeliveredBinary": false,
+      "identicalObjectModule": true,
+      "protocol": "runtime-product15-83bfe6ce-0d13-4011-8db7-9a0fe3accf61.txt"
+    },
+    "product16": {
+      "status": "PASS",
+      "testedBinary": "a1b3ddfe71f402759b6b8680198f392daa4a2f15259363885e28a07b3f3696b7",
+      "exactDeliveredBinary": false,
+      "identicalObjectModule": true,
+      "protocol": "runtime-product16-5877713f-db55-4fea-acd9-c27126fcc868.txt"
+    },
+    "product17": {
+      "status": "PASS",
+      "testedBinary": "a1b3ddfe71f402759b6b8680198f392daa4a2f15259363885e28a07b3f3696b7",
+      "exactDeliveredBinary": false,
+      "identicalObjectModule": true,
+      "protocol": "runtime-product17-a7d24b29-8165-4ea8-9750-6dce879b7b6e.txt"
+    },
+    "product18": {
+      "status": "PASS",
+      "testedBinary": "a1b3ddfe71f402759b6b8680198f392daa4a2f15259363885e28a07b3f3696b7",
+      "exactDeliveredBinary": false,
+      "identicalObjectModule": true,
+      "protocol": "runtime-product18-8accbb8a-cb40-4e20-8543-7354128a906e.txt"
+    },
+    "product19": {
+      "status": "PASS",
+      "testedBinary": "a1b3ddfe71f402759b6b8680198f392daa4a2f15259363885e28a07b3f3696b7",
+      "exactDeliveredBinary": false,
+      "identicalObjectModule": true,
+      "protocol": "runtime-product19-c7a4d880-ee5a-4aa1-895d-814bb8a2d5fc.txt"
+    },
+    "product21": {
+      "status": "PASS",
+      "testedBinary": "a1b3ddfe71f402759b6b8680198f392daa4a2f15259363885e28a07b3f3696b7",
+      "exactDeliveredBinary": false,
+      "identicalObjectModule": true,
+      "protocol": "runtime-product21-6331eb1f-7f64-4193-b9ec-fe9618e50374.txt"
+    },
+    "product22": {
+      "status": "PASS",
+      "testedBinary": "a1b3ddfe71f402759b6b8680198f392daa4a2f15259363885e28a07b3f3696b7",
+      "exactDeliveredBinary": false,
+      "identicalObjectModule": true,
+      "protocol": "runtime-product22-6c4740b0-1f6b-4b3c-a36f-b9aa2c5d0df2.txt"
+    },
+    "product44": {
+      "status": "PASS",
+      "testedBinary": "a1b3ddfe71f402759b6b8680198f392daa4a2f15259363885e28a07b3f3696b7",
+      "exactDeliveredBinary": false,
+      "identicalObjectModule": true,
+      "protocol": "runtime-product44-3b3a6157-7b24-4cde-ac00-dfb19954217b.txt"
+    }
+  },
+  "pairedRuntime": {
+    "status": "PASS",
+    "exactDeliveredBinary": true,
+    "independentVerification": "paired-runtime/independent-verification.json"
+  },
+  "compilation": "PASS: thin client, server, handlers; no forms opened",
+  "staticChecks": {
+    "passed": true,
+    "checks": {
+      "no_full_plan_attribute": true,
+      "generated_project_exact": true,
+      "generated_master_exact": true,
+      "summary_and_page_attributes": true,
+      "navigation_client_only": true,
+      "navigation_data_before_step": true,
+      "page_bound_and_indexed": true,
+      "page_no_plan_parse": true,
+      "batch_presentations": true,
+      "manual_full_key_and_dirty": true,
+      "execution_reads_saved_revision": true,
+      "selection_read_only": true,
+      "bsp_binary_and_forced_background": true,
+      "worker_requires_separate_session": true,
+      "worker_uses_existing_executor": true,
+      "no_forced_cancellation_or_cleanup": true,
+      "stop_before_unit_transaction": true,
+      "no_stop_inside_transaction": true,
+      "persistent_reconnect": true,
+      "no_global_safety_changes": true
+    },
+    "formsOpened": false,
+    "realBsp": "NOT RUN",
+    "realZup": "NOT RUN",
+    "productSha256": "76f0e2b945d8a4fe57e7128c764b8cbfe4999e765a6065267f5337828df7a8e3"
+  },
+  "audit": {
+    "generatorIdempotent": true,
+    "criticalFunctionsUnchangedFromHead": {
+      "СохранитьЕдиницуЗагрузки": true,
+      "ПроверитьВосстановлениеЕдиницы": true,
+      "ПроверитьСвязиЕдиницыЗагрузки": true,
+      "ПроверитьОснованиеПланаЗагрузки": true,
+      "КомпонентыПланаЗагрузки": true,
+      "ПосетитьГрафЗагрузки": true
+    },
+    "objectModuleSha256": "11c7ce2085e1de949ae81124cde4a5b03264926f14771d1f75fdffa73a973a96",
+    "baseHead": "0ae5ba4a45c6a01b7f02824925a2ead7d72a9dbc"
+  },
+  "failedDevelopmentAttempts": [
+    {
+      "protocol": "verification/failed-attempts/runtime-product15-2a2515ef-7ff0-452d-a80e-9cf7348d6dbf.txt",
+      "classification": "KNOWN_COMPOUND_DIMENSION_GUARD"
+    },
+    {
+      "protocol": "verification/failed-attempts/runtime-product16-d3311dbf-5250-429e-ac4f-669bde937fd4.txt",
+      "classification": "KNOWN_COMPOUND_DIMENSION_GUARD"
+    },
+    {
+      "protocol": "verification/failed-attempts/runtime-product19-0b3efd0c-3074-4681-b317-8c8e96bc1813.txt",
+      "classification": "CORRECTED_DEVELOPMENT_ATTEMPT"
+    },
+    {
+      "protocol": "verification/failed-attempts/runtime-product21-a668a9bd-9230-46e5-b8fd-3f7c7deb164b.txt",
+      "classification": "KNOWN_COMPOUND_DIMENSION_GUARD"
+    },
+    {
+      "protocol": "verification/failed-attempts/runtime-product22-0e620ad2-5ac9-45e9-869b-97ab043c712f.txt",
+      "classification": "KNOWN_COMPOUND_DIMENSION_GUARD"
+    },
+    {
+      "protocol": "verification/failed-attempts/runtime-product44-ac4fa5db-5443-4e93-9657-3d48a16122b9.txt",
+      "classification": "KNOWN_COMPOUND_DIMENSION_GUARD"
+    },
+    {
+      "protocol": "verification/failed-attempts/runtime-projection047-3e0a67f4-1603-4e1f-ae0a-a34d3f0ccf28.txt",
+      "classification": "CORRECTED_DEVELOPMENT_ATTEMPT"
+    }
+  ],
+  "realBsp": "NOT RUN",
+  "realZup": "NOT RUN",
+  "managedForms": "NOT RUN",
+  "clientServer": "NOT RUN",
+  "realConnectionLoss": "NOT RUN",
+  "measurements": {
+    "projectionProtocol": "runtime-projection047-f0754ca2-05b4-4d11-a02a-91ca2034207e.txt",
+    "preparationProtocol": "runtime-prepare047-fa1b5773-b12c-4580-99d6-53fe4dc8d2d0.txt",
+    "fullExecutionComparison": "NOT RUN",
+    "packetNetworkBytes": "NOT RUN",
+    "note": "JSON characters are payload proxies, not measured network bytes. 10000-operation projection is in-memory, not a persisted plan."
+  },
+  "preservedLimits": {
+    "journalJsonCharacters": 4194304,
+    "journalUtf8Bytes": 16777216
+  },
+  "excluded": [
+    "Automated window tests",
+    "Real databases",
+    "A05 race",
+    "Test=40 crash",
+    "commit",
+    "push"
+  ]
+}

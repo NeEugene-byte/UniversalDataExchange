@@ -1,0 +1,7 @@
+﻿CONFIG|Арт_Приемник048|3.0.0.0
+TARGET_SCHEMA|PASS|{
+"name": "Арт_Приемник048",
+"version": "3.0.0.0",
+"platform": "8.3.27.2490"
+}
+END|PASS|schema048v3

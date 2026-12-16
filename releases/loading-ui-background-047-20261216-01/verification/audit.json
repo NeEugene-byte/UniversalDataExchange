@@ -1,0 +1,13 @@
+{
+  "generatorIdempotent": true,
+  "criticalFunctionsUnchangedFromHead": {
+    "СохранитьЕдиницуЗагрузки": true,
+    "ПроверитьВосстановлениеЕдиницы": true,
+    "ПроверитьСвязиЕдиницыЗагрузки": true,
+    "ПроверитьОснованиеПланаЗагрузки": true,
+    "КомпонентыПланаЗагрузки": true,
+    "ПосетитьГрафЗагрузки": true
+  },
+  "objectModuleSha256": "11c7ce2085e1de949ae81124cde4a5b03264926f14771d1f75fdffa73a973a96",
+  "baseHead": "0ae5ba4a45c6a01b7f02824925a2ead7d72a9dbc"
+}
