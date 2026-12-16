@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": {
+    "formAPIsExported": true,
+    "deterministicGeneration": true,
+    "noTimerRegression": true,
+    "noInternalPathParserCall": true,
+    "exactCanonicalAlgorithm": true,
+    "sha256Retained": true,
+    "noGlobalMapCache": true
+  },
+  "missingFormMethods": [],
+  "productSha256": "7b7c8abc292bc4ccbdeea4781d88238e80267a3ec4d1b56ef694d69a1c352a6a",
+  "coreSha256": "5ed0693bd1ce9ae714383468f8c2c2e9204b9994cdffda0234e8b048ed492209"
+}

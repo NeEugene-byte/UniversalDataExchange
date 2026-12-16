@@ -1,0 +1,10 @@
+﻿A|PASS|aggregation,bounds,counters,isolation,persistence
+B|scalarValidation|10|ms=68
+B|scalarValidation|100|ms=721
+B|scalarValidation|1000|ms=7 171
+B|PASS|mapping equivalence,no-op revisions,corrupt history,scalar constraints
+V|PASS|enum automatic,empty,missing; atomic immutable/corrupt; pair plan API
+G|paging|second=5|more=Нет
+G-BG|PASS|real native background worker; schema revision; final telemetry; NOT BSP adapter
+G|PASS|14 manual groups,dirty,clear,kind,paging; plans blocked/zero; source/target schema,cancellation
+END|PASS|improvement054

@@ -1,0 +1,278 @@
+{
+  "HANDOFF.md": {
+    "sha256": "a795781bb65b6a586d089de5193c7d18e746c152baae0a8033841dfbb2cc4a60",
+    "bytes": 106160
+  },
+  "README.md": {
+    "sha256": "b0b6c8c9b83e65b28ce6ff974b0470fe4d344e03983306be8d95da3c568b81cf",
+    "bytes": 50945
+  },
+  "docs/IMPROVEMENT-054-ACCEPTANCE.md": {
+    "sha256": "ef76e08261b4f9d941dae5de80de8412c2ec3e219fb201cfc65241b4073e9a47",
+    "bytes": 13074
+  },
+  "docs/IMPROVEMENT-054-ARCHITECTURE.md": {
+    "sha256": "bbccb829986525b6a43b3f3a5d9d8dd6946d217306c59dd09f68f068648ad394",
+    "bytes": 13980
+  },
+  "docs/IMPROVEMENT-054-CHECKPOINTS.md": {
+    "sha256": "799d3c3a4ca6ce08d8240ebd001dc2b48c7128d48d8a75e5d794ff02f426e1ab",
+    "bytes": 8370
+  },
+  "docs/IMPROVEMENT-054-METRICS.md": {
+    "sha256": "47e507e7a2072accce8067837be0644243d2617efef3cf9c5a6784f5264a6f30",
+    "bytes": 12175
+  },
+  "docs/IMPROVEMENT-054-PERFORMANCE.md": {
+    "sha256": "2e87bc3b77850051d150a1014b056acffa3dbd50dcbf3d4dd86ea75ba4be9750",
+    "bytes": 13572
+  },
+  "docs/IMPROVEMENT-054-REPORT.md": {
+    "sha256": "eee06f6b865fc00c68602d7271d5a9799bb6c7984a5c86c43806e212d241fd42",
+    "bytes": 21867
+  },
+  "docs/UDE_full_improvement_plan_053.md": {
+    "sha256": "6c46739cb7e7273add7ebfb5c52eedadc28d9554f4eff37842772dde45e14bcc",
+    "bytes": 110585
+  },
+  "src_next/core-manifest.json": {
+    "sha256": "24cc2ba8ebb43168cc8b9ba48d2017fbcaf31b86d9b7e2950504eecaf3299179",
+    "bytes": 59200
+  },
+  "src_next/core/ЖурналЗагрузки.bsl": {
+    "sha256": "432f91bacbd3b9efbe28936942678ae5b471ff571eb4df2a278bed46066d4e8c",
+    "bytes": 20021
+  },
+  "src_next/core/ИсполнениеЗагрузки.bsl": {
+    "sha256": "e672ab2dfe1fd1af4ae91529645c568fbe0c11b1cb3458d314b34067d79344d8",
+    "bytes": 51040
+  },
+  "src_next/core/Кодек.bsl": {
+    "sha256": "cba853171d1b9822ef44cc96249586bbb86ff2064a8009d1aff6b32f2dc015da",
+    "bytes": 25731
+  },
+  "src_next/core/КонстантыОбмена.bsl": {
+    "sha256": "ea457aa7e58a8e56b289e0a31dc55d18b61b111e5f06b3cab8daf7d4efb525a8",
+    "bytes": 21152
+  },
+  "src_next/core/КонтрактПровайдеров.bsl": {
+    "sha256": "d57f24b4d30694bb2ebb15888b11c12404f3bc89bae1e62a148bb689986f4ed5",
+    "bytes": 9160
+  },
+  "src_next/core/Контракты.bsl": {
+    "sha256": "656994c2cffaec5797bf201a5e35cedb022477a0bcb96d92cb952bcd5678588a",
+    "bytes": 15939
+  },
+  "src_next/core/Основа.bsl": {
+    "sha256": "2efb042016f9d15259d1d59101a794e0136ad9f6213e77e06a374aada06efa20",
+    "bytes": 16658
+  },
+  "src_next/core/Пакет.bsl": {
+    "sha256": "a5c6c07bf16808c4a94dfbf395f9d228dffd35d03d87e3fc790b114b4424d2b9",
+    "bytes": 32964
+  },
+  "src_next/core/ПакетноеСопоставление.bsl": {
+    "sha256": "db24641401f335132b7c8454a2be5c4c2bd6b74f78bc5e6105b40152e5adfa7d",
+    "bytes": 36187
+  },
+  "src_next/core/ПланЗаписиСправочников.bsl": {
+    "sha256": "c22287cb2fb14a56da279c251a0a197bbd6e7f657656310a4df49627e0dcdda9",
+    "bytes": 33773
+  },
+  "src_next/core/ПредпросмотрПакета.bsl": {
+    "sha256": "90296a6a6120c22a0763c5d7b587c404cd63b2cf79f125e298430e302a6dccf7",
+    "bytes": 19784
+  },
+  "src_next/core/Семантика.bsl": {
+    "sha256": "c3b0805982045f94c871bac2b38b3f5944f5542153308dab6056f10d81a460bf",
+    "bytes": 14236
+  },
+  "src_next/core/СхемаЦелиЗапросов.bsl": {
+    "sha256": "df91b76012f09f796a230a0f6f612e8c9a088cf43f0c7e0565e97dd2b08a5753",
+    "bytes": 14862
+  },
+  "src_next/dependency-manifest.json": {
+    "sha256": "2b15dbd73234f9e435e427ea80ad347c57cffe29671f7b38ab28e1d699213d36",
+    "bytes": 236584
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными.xml": {
+    "sha256": "b485bb8b1215f61aa32b68029f9cea0cc0fb07f3ce17a2448e48b448ae4c2fc4",
+    "bytes": 1434
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl": {
+    "sha256": "ef65fe1191d3272d6346473c720da1b9e9cc567ada47bd0d71f21d7ab664277f",
+    "bytes": 1180436
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_ВыборСтроки.xml": {
+    "sha256": "abcf8587ab1238523054fc308d9068fa2dbfe85ee5e18c4cf3a498188210377a",
+    "bytes": 364
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_ВыборСтроки/Ext/Form.xml": {
+    "sha256": "663cae8b7964bac5f06c3856c1d6739c82828e9e4946a8e58865e7b705b39af5",
+    "bytes": 5495
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_ВыборСтроки/Ext/Form/Module.bsl": {
+    "sha256": "e08ef26c5be5e69a29d42212fadb88df009e38914408d7b3ea2f53cf69e5f8a3",
+    "bytes": 3978
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form/Module.bsl": {
+    "sha256": "2c286956361165280c9bb402c947acd580baf6f2c345e5b44888adb7234df0bd",
+    "bytes": 87639
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form.xml": {
+    "sha256": "9f1312a7698ad9e5797d51b08532c4f0a1ce996ab3c4d4ced751c77e2962c5f9",
+    "bytes": 63943
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl": {
+    "sha256": "7ca68bc09e427b8ea658ba2cbe9f0b524f70f61b64b2493d22b2149c97f95beb",
+    "bytes": 157738
+  },
+  "src_next/forms/ВыборСтроки.bsl": {
+    "sha256": "796372dcf4ae219752ea25c4f3363be2bd93eb763766a6b2302e13dc5a12c4a8",
+    "bytes": 3922
+  },
+  "src_next/forms/МастерПравила.bsl": {
+    "sha256": "2c286956361165280c9bb402c947acd580baf6f2c345e5b44888adb7234df0bd",
+    "bytes": 87639
+  },
+  "src_next/forms/Проект.bsl": {
+    "sha256": "7ca68bc09e427b8ea658ba2cbe9f0b524f70f61b64b2493d22b2149c97f95beb",
+    "bytes": 157738
+  },
+  "src_next/modules/ВзаимодействиеЗагрузки.bsl": {
+    "sha256": "11009480754ba2a03ee076cdfe77f711b161057f4988c8dd4c824952eaad3e82",
+    "bytes": 8122
+  },
+  "src_next/modules/ЗагрузкаNext.bsl": {
+    "sha256": "8b617fbccf90be4b39cd33168d256d142465de6a959f3358270988817782c451",
+    "bytes": 57263
+  },
+  "src_next/modules/ЗамерыЗагрузки.bsl": {
+    "sha256": "e32862422bce040e8efbe49f8460c7c4825087c81c539c065dceff6f4cfec3dc",
+    "bytes": 13404
+  },
+  "src_next/modules/ЗамерыПодготовки.bsl": {
+    "sha256": "706971735153efa42f70dbd9203d38c0f1ec215aecf5bc6d55a6a94e43d6df64",
+    "bytes": 7936
+  },
+  "src_next/modules/ИмпортНастроекПроекта.bsl": {
+    "sha256": "e7bdebd54194c148ac0d3db6cd3b286488a3b212d599d0a3271647ab445fcb53",
+    "bytes": 8856
+  },
+  "src_next/modules/НезависимыеЗаписиNext.bsl": {
+    "sha256": "2cda5e2bcd3fa545aab993908abf1624a8b294c145b198a1e7c51c2dd0ad0eab",
+    "bytes": 15858
+  },
+  "src_next/modules/ПеречисленияПроекта.bsl": {
+    "sha256": "994662ebd40fa6ac2824e72be3ee112325e8eb1ff36f6ac6f545d6c1596bc858",
+    "bytes": 19610
+  },
+  "src_next/modules/ПроекцияЗагрузки.bsl": {
+    "sha256": "cae90c57bb755db10a9a674d89d9a8655ea7543a1fc0335cd7a8bdc30a39e9ae",
+    "bytes": 17388
+  },
+  "src_next/modules/РедакцииПроекта.bsl": {
+    "sha256": "d8b6b81faad67b4b4ecd6e4aa937859de7d07435dba992e8cc277a1d67913648",
+    "bytes": 9494
+  },
+  "src_next/modules/СохраненныеПланыЗагрузки.bsl": {
+    "sha256": "2b40d911d34fbdc8ec7b7b7bafa68b06bf8de32e0a159b34f3636ac20dc4a25c",
+    "bytes": 11284
+  },
+  "src_next/modules/СхемыПроекта.bsl": {
+    "sha256": "8f0efa697c2878e8198f35cc00dcdb76e3b01e972b051bd7e281194a1dac9320",
+    "bytes": 33077
+  },
+  "src_next/modules/ФайлыПроекта.bsl": {
+    "sha256": "32f57efb2109e71fbb486d0284ce4a11782b4581a2a96c7718f5046326b24cb4",
+    "bytes": 14206
+  },
+  "src_next/modules/ФоноваяЗагрузкаБСП.bsl": {
+    "sha256": "53a3b312a28fdb93d4671a0e33d14e81c2f80728227419631bb57551a186728f",
+    "bytes": 27755
+  },
+  "tests/improvement054/Замеры.bsl": {
+    "sha256": "9047dab184ac50b3836e1ecf1b49518f256ebbca475b99c675eeea18f2903c01",
+    "bytes": 3305
+  },
+  "tests/improvement054/Проверки.bsl": {
+    "sha256": "87ac70cbb559a085a44a35cd1eec9e1a5c60114637e2d3881ba03b9c6b39c9bb",
+    "bytes": 23632
+  },
+  "tests/uuid_timer053/Перенос.bsl": {
+    "sha256": "49b28bebeb58368183d8f55b486b51780cf6f72f735f34438bdfc37ef301c0b3",
+    "bytes": 15762
+  },
+  "tests/uuid_timer053/Проверки.bsl": {
+    "sha256": "9c8be3623b0709bc5deae209c6b8721fec477239f81bbc39f3b08ad628a5b2d5",
+    "bytes": 17616
+  },
+  "tools/complete_improvement054_coverage.py": {
+    "sha256": "b709ef091d72f92148e513b55384f34a08854a78a36c6f3ba620e3cb56a6497f",
+    "bytes": 991
+  },
+  "tools/complete_improvement054_metrics.py": {
+    "sha256": "a910f8ff5b7f39a02a7fae2845e88afd18f98d6c877e62cddff3291116a49b83",
+    "bytes": 2697
+  },
+  "tools/finalize_improvement054_sources.py": {
+    "sha256": "08bf06ad3ae277474c069e961f7ec86f045d1cb86e435a82d3688f64da0bf218",
+    "bytes": 1629
+  },
+  "tools/finish_improvement054_v.py": {
+    "sha256": "f5ae6ec05bc1e644d4064d5256ad4e42a94fb261a5448374aba9e5afe77c26ed",
+    "bytes": 666
+  },
+  "tools/generate_next.py": {
+    "sha256": "6427281edecd6db9908a5dde544cfe06bc1dbae06517d2e88945eecb620d1d53",
+    "bytes": 49208
+  },
+  "tools/implement_improvement054.py": {
+    "sha256": "e454b5442ad4f609b72c0b951846f23acedca1156802bf4c5a980b987d23a9c6",
+    "bytes": 15242
+  },
+  "tools/implement_improvement054_b.py": {
+    "sha256": "1eee985a12127326bc4516f538e39aec3295dc46e028b38b38374d653b946188",
+    "bytes": 5763
+  },
+  "tools/implement_improvement054_g.py": {
+    "sha256": "4e49fedec68bb5c20b854de543bc31f8651cab070357613fb6dfac7cd84f0f35",
+    "bytes": 10511
+  },
+  "tools/implement_improvement054_v.py": {
+    "sha256": "530030b20745f03ddbdfcb74d3a3443082c4c559af0af29d79b9f6f03e152733",
+    "bytes": 11522
+  },
+  "tools/improvement054.ps1": {
+    "sha256": "c9ba7e64a27db15c6b8b74341991f2708bc96f49cb19cd30b91681c6f3c80f3b",
+    "bytes": 1423
+  },
+  "tools/package_improvement054.py": {
+    "sha256": "496d4fd62342fbb897f356c487735d684b7a0b4b44611a3ef46b49ed278660f1",
+    "bytes": 15628
+  },
+  "tools/prepare_improvement054.py": {
+    "sha256": "45f14d5f1ddb393ca2fb086dfe9de7d29b03bb0e4f4bfd66f57381fc43d68d7e",
+    "bytes": 4409
+  },
+  "tools/regress_improvement054.ps1": {
+    "sha256": "5ab3a92de3e9fcce3db8a859a43d790cca2a05cfe63dff095cc900bef8ff9b73",
+    "bytes": 1936
+  },
+  "tools/report_improvement054_metrics.py": {
+    "sha256": "5bae715617488d895df08bfb9cf5b3cad6717c7bba63867f569f209c60130485",
+    "bytes": 7977
+  },
+  "tools/uuid_timer053_transfer.ps1": {
+    "sha256": "6a8fe451f6d395a13e5de12fd1719e788215a93a70e86fc3e496960b1b030a35",
+    "bytes": 1339
+  },
+  "tools/verify_improvement054.py": {
+    "sha256": "cb1a3967f06a12b51707d54b5ead1a022c4d7cca6677751dc7589601fc26f6dc",
+    "bytes": 2522
+  },
+  "tools/verify_improvement054_reports.py": {
+    "sha256": "bccd678d3508ed54f7ca3971d2781fdd03eaa2aa038d76257d08af1e814f009d",
+    "bytes": 1795
+  }
+}

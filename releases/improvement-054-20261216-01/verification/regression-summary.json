@@ -1,0 +1,50 @@
+{
+  "productSha256": "7b7c8abc292bc4ccbdeea4781d88238e80267a3ec4d1b56ef694d69a1c352a6a",
+  "formsOpened": false,
+  "started": "2026-12-16T21:00:28.1429275+07:00",
+  "checks": [
+    {
+      "name": "native054",
+      "started": "2026-12-16T21:00:28.1460678+07:00",
+      "status": "PASS",
+      "finished": "2026-12-16T21:00:44.9416984+07:00"
+    },
+    {
+      "name": "uuid-timer",
+      "started": "2026-12-16T21:00:44.9454759+07:00",
+      "status": "PASS",
+      "finished": "2026-12-16T21:00:48.5588420+07:00"
+    },
+    {
+      "name": "compile",
+      "started": "2026-12-16T21:00:48.5596591+07:00",
+      "status": "PASS",
+      "finished": "2026-12-16T21:00:52.0567446+07:00"
+    },
+    {
+      "name": "roundtrip",
+      "started": "2026-12-16T21:00:52.0576653+07:00",
+      "status": "PASS",
+      "finished": "2026-12-16T21:00:55.4977333+07:00"
+    },
+    {
+      "name": "query-single",
+      "started": "2026-12-16T21:00:55.4995563+07:00",
+      "status": "PASS",
+      "finished": "2026-12-16T21:01:02.1962906+07:00"
+    },
+    {
+      "name": "lifecycle052",
+      "started": "2026-12-16T21:01:02.1970117+07:00",
+      "status": "PASS",
+      "finished": "2026-12-16T21:01:11.2919571+07:00"
+    },
+    {
+      "name": "historical-non-window",
+      "started": "2026-12-16T21:01:11.2927225+07:00",
+      "status": "PASS",
+      "finished": "2026-12-16T21:13:40.3454277+07:00"
+    }
+  ],
+  "finished": "2026-12-16T21:13:40.3463577+07:00"
+}

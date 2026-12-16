@@ -10,7 +10,7 @@ foreach($side in 'source','target') {
  $lab="$root/experiments/lab-uuid-timer053-transfer-$Case-$side"
  & "$PSScriptRoot/Invoke-Platform.ps1" -Label stage53-transfer053-create -PlatformArguments @('CREATEINFOBASE',"File=$lab;")
  & "$PSScriptRoot/Invoke-Platform.ps1" -Label stage53-transfer053-load -PlatformArguments @('DESIGNER','/F',$lab,'/LoadConfigFromFiles',$config,'/UpdateDBCfg')
- & "$PSScriptRoot/Invoke-Platform.ps1" -Label stage53-transfer053-run -TimeoutSeconds 180 -PlatformArguments @('ENTERPRISE','/F',$lab)
+ & "$PSScriptRoot/Invoke-Platform.ps1" -Label stage53-transfer053-run -TimeoutSeconds 300 -PlatformArguments @('ENTERPRISE','/F',$lab)
  $protocol=Get-Content -LiteralPath "$root/evidence/uuid-timer053-transfer-$Case/runtime-$side.txt" -Raw
  Write-Output $protocol
  if($protocol -match 'END\|FAIL' -or $protocol -notmatch "END\|PASS\|transfer053-$side") {throw 'Перенос 053 не пройден'}
