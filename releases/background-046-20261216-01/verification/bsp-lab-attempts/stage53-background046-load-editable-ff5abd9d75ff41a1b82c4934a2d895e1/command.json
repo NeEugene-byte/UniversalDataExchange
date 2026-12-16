@@ -1,0 +1,21 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-background046-zup-01",
+    "/N",
+    "<скрыто>",
+    "/LoadConfigFromFiles",
+    "D:\\Work\\Codex\\UniversalDataExchange\\build\\background046-zup-config",
+    "-Files",
+    "D:\\Work\\Codex\\UniversalDataExchange\\build\\background046-zup-config\\Configuration.xml,D:\\Work\\Codex\\UniversalDataExchange\\build\\background046-zup-config\\Ext\\ManagedApplicationModule.bsl,D:\\Work\\Codex\\UniversalDataExchange\\build\\background046-zup-config\\CommonModules\\Арт_ПроверкаФона046.xml,D:\\Work\\Codex\\UniversalDataExchange\\build\\background046-zup-config\\CommonModules\\Арт_ПроверкаФона046\\Ext\\Module.bsl",
+    "-Format",
+    "Hierarchical",
+    "/UpdateDBCfg",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-background046-load-editable-ff5abd9d75ff41a1b82c4934a2d895e1\\platform.log"
+  ],
+  "started": "2026-12-16T09:49:38.4481051+07:00"
+}

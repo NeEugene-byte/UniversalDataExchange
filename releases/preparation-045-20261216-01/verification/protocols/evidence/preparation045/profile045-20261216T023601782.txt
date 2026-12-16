@@ -1,0 +1,580 @@
+﻿BENCH045|200|50|1|1196|17246|201
+METRICS045|{
+"formatVersion": 1,
+"phase": "ready",
+"metrics": [
+{
+"phase": "partWrite",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5.Арт_Текст",
+"calls": 1,
+"ms": 10,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5.Арт_Текст",
+"calls": 199,
+"ms": 101,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "objectXML",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "",
+"calls": 200,
+"ms": 2186,
+"rows": 200,
+"bytes": 294800
+},
+{
+"phase": "fieldContract",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5",
+"calls": 800,
+"ms": 89,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "autoTableQuery",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5",
+"calls": 200,
+"ms": 90,
+"rows": 200,
+"bytes": 0
+},
+{
+"phase": "batch",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "header",
+"calls": 5,
+"ms": 2061,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fieldContract",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "header",
+"calls": 200,
+"ms": 21,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "dependencyRead",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5.Арт_Текст",
+"calls": 200,
+"ms": 1454,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "queryExecute",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header",
+"calls": 1,
+"ms": 8,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "header",
+"calls": 200,
+"ms": 63,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5.Арт_Текст",
+"calls": 3200,
+"ms": 1142,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "initialization",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 141,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "batch",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header.Номер",
+"calls": 1,
+"ms": 37,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 9206,
+"ms": 214,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "queryRows",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header",
+"calls": 1,
+"ms": 29,
+"rows": 1,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header.Номер",
+"calls": 2,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header.Номер",
+"calls": 17,
+"ms": 2,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "",
+"calls": 28,
+"ms": 13,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "autoHeaderQuery",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "header",
+"calls": 5,
+"ms": 6,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header.Дата",
+"calls": 2,
+"ms": 1,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "spoolWrite",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header.Номер",
+"calls": 1,
+"ms": 2,
+"rows": 1,
+"bytes": 552
+},
+{
+"phase": "fieldContract",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header",
+"calls": 3,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header",
+"calls": 14,
+"ms": 1,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 110,
+"ms": 263,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 538,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "sourceMetadata",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 2,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 117,
+"ms": 426,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "staticDataset",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "header",
+"calls": 1,
+"ms": 12,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "staticRule",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "",
+"calls": 1,
+"ms": 31,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "",
+"calls": 28,
+"ms": 43,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "",
+"calls": 7,
+"ms": 4,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "startTotal",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 1196,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "sourceMetadata",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5",
+"calls": 2,
+"ms": 4,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header.Дата",
+"calls": 10,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "",
+"dataset": "",
+"calls": 92,
+"ms": 33,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "staticDataset",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5",
+"calls": 1,
+"ms": 2,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "batch",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5.Арт_Текст",
+"calls": 10,
+"ms": 13951,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 2,
+"ms": 100,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "objectXML",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "",
+"calls": 1,
+"ms": 5,
+"rows": 1,
+"bytes": 583
+},
+{
+"phase": "autoHeaderRows",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "header",
+"calls": 5,
+"ms": 2035,
+"rows": 200,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header",
+"calls": 4,
+"ms": 1,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "context",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 83,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5",
+"calls": 2,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header.Проведен",
+"calls": 10,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header",
+"calls": 2,
+"ms": 1,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "",
+"calls": 1,
+"ms": 98,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "savedRevision",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 63,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "staticDataset",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header",
+"calls": 1,
+"ms": 9,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "header",
+"calls": 6656,
+"ms": 171,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "",
+"calls": 15,
+"ms": 2,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "header",
+"calls": 201,
+"ms": 64,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5",
+"calls": 2,
+"ms": 1,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "autoTableRows",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5",
+"calls": 200,
+"ms": 8462,
+"rows": 800,
+"bytes": 67200
+},
+{
+"phase": "jsonRead",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header.Проведен",
+"calls": 2,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "sourceMetadata",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "",
+"calls": 1,
+"ms": 2,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "staticRule",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "",
+"calls": 1,
+"ms": 108,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "header",
+"calls": 603,
+"ms": 262,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "",
+"calls": 824,
+"ms": 17,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "Арт_СтрокиЭтап5.Арт_Текст",
+"calls": 23395,
+"ms": 655,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "spoolWrite",
+"rule": "dce5870a-4e25-4636-905f-eb7a72241501",
+"dataset": "header",
+"calls": 200,
+"ms": 276,
+"rows": 200,
+"bytes": 169400
+},
+{
+"phase": "jsonRead",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "",
+"calls": 28,
+"ms": 16,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "staticValidation",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 746,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "13da393e-6095-4079-9160-79864f3d07c7",
+"dataset": "header.Номер",
+"calls": 1,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 201,
+"spoolBytes": 195680,
+"stateRepresentationBytes": 1253454,
+"pending": 200,
+"references": 200
+}
+END|PASS|profile045

@@ -3,6 +3,7 @@ param(
     [Parameter(Mandatory)][string]$Label,
     [string]$Platform = 'C:\Program Files (x86)\1cv8t\8.3.27.2490\bin\1cv8t.exe',
     [switch]$Interactive,
+    [switch]$MeasureMemory,
     [string]$CrashReadyFile,
     [ValidateRange(1,300)][int]$TimeoutSeconds=120
 )
@@ -73,7 +74,17 @@ if ($Interactive) {
     return
 }
 $waitTimer=[Diagnostics.Stopwatch]::StartNew()
-while (-not $process.WaitForExit(1000) -and $waitTimer.Elapsed.TotalSeconds -lt $TimeoutSeconds) {}
+$peakWorkingSet = 0L; $peakPrivateBytes = 0L; $memorySamples = 0
+while (-not $process.WaitForExit(1000) -and $waitTimer.Elapsed.TotalSeconds -lt $TimeoutSeconds) {
+    if ($MeasureMemory) {
+        $process.Refresh()
+        if (-not $process.HasExited) {
+            $peakWorkingSet = [Math]::Max($peakWorkingSet, $process.PeakWorkingSet64)
+            $peakPrivateBytes = [Math]::Max($peakPrivateBytes, $process.PrivateMemorySize64)
+            $memorySamples++
+        }
+    }
+}
 if (-not $process.HasExited) {
     # Kill only the process tree rooted at the process created above.
     try {
@@ -87,7 +98,7 @@ if (-not $process.HasExited) {
     throw "Ожидание превышено; завершение собственного дерева процесса $($process.Id): $($process.HasExited). Журнал: $run"
 }
 $process.Refresh()
-@{pid=$process.Id;exitCode=$process.ExitCode;elapsedSeconds=$waitTimer.Elapsed.TotalSeconds; finished=(Get-Date).ToString('o')} | ConvertTo-Json | Set-Content -LiteralPath "$run\result.json" -Encoding utf8
+@{pid=$process.Id;exitCode=$process.ExitCode;elapsedSeconds=$waitTimer.Elapsed.TotalSeconds; finished=(Get-Date).ToString('o');memoryMeasured=[bool]$MeasureMemory;peakWorkingSetBytes=$peakWorkingSet;sampledPeakPrivateBytes=$peakPrivateBytes;memorySamples=$memorySamples;memoryScope='launched platform process; 1-second sampling; not server-cluster RSS'} | ConvertTo-Json | Set-Content -LiteralPath "$run\result.json" -Encoding utf8
 if (Test-Path -LiteralPath "$run\platform.log") { Get-Content -LiteralPath "$run\platform.log" }
 Write-Output "exit=$($process.ExitCode); evidence=$run"
 if ($process.ExitCode -ne 0) { throw 'Ошибка запуска платформы; см. протокол' }

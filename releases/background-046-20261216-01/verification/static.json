@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": {
+    "no_back_next_commands": true,
+    "navigation_no_field_apply": true,
+    "navigation_finishes_edit": true,
+    "navigation_discard_confirmation": true,
+    "apply_rollback": true,
+    "finish_explicit_apply": true,
+    "no_empty_mass_dirty": true,
+    "delete_child_only": true,
+    "shared_static_contract": true,
+    "early_saved_gate": true,
+    "all_static_diagnostics": true,
+    "stop_blocking_data_errors": true,
+    "publication_guard": true,
+    "no_full_refresh_per_batch": true,
+    "compact_diagnostics_refresh": true,
+    "diagnostic_code_form_column": true,
+    "no_false_background_claim": true,
+    "no_historical_source_changes": true,
+    "diff_whitespace": true,
+    "generated_xml_parsed": true,
+    "generation_reproducible": true
+  },
+  "xmlFiles": 17,
+  "formsOpened": false,
+  "note": "Source safety gates and XML/generation integrity; not runtime UI tests."
+}

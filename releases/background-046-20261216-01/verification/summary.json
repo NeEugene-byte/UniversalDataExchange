@@ -1,0 +1,110 @@
+{
+  "status": "AUTOMATED_CHECKS_PASS; REAL_BSP_AND_USER_ACCEPTANCE_PENDING",
+  "deliveredBinary": "542369cc7b4fc37c0454c3107b432205f9b87aadb330185047e0887527174062",
+  "objectModuleSha256": "878977eef05fdfb2fbb3ecbb680bae90254cdcbd1ad7c9880971c7605c9bab1c",
+  "runtimeCoreSuite": {
+    "status": "PASS",
+    "testedBinary": "8879dce54be1590172e9e9bd4b089bdbfc98da9efc9699e423655cb16e4c37e1",
+    "byteIdenticalObjectModule": true,
+    "note": "Runtime evidence applies to the identical object module. Final form has separate compilation and exact EPF roundtrip; no forms instantiated."
+  },
+  "native046": "PASS: optional BSP, actual-background guard, shared reserve, rules lock, long-operation mutex, expired/stale ownership, stop, owned cleanup, ready-data retention",
+  "native045": "PASS on delivered binary",
+  "compilation": "PASS: server and thin client; final authored modules",
+  "roundtrip": "PASS on delivered EPF",
+  "sourceGates": 36,
+  "realBsp": "NOT_RUN: user will test on licensed workstation; local x64 launch failed for missing license",
+  "clientServerRuntime": "NOT_RUN",
+  "managedForms": "NOT_RUN",
+  "excluded": [
+    "Test=40 crash reproduction",
+    "A05"
+  ],
+  "benchmark": {
+    "scope": "synchronous preparation only; no forms or BSP execution",
+    "documents": 200,
+    "tablePartRows": 800,
+    "virtualQueryRows": 1,
+    "batchSize": 50,
+    "partLimitBytes": 2097152,
+    "runs": {
+      "045": {
+        "runs": [
+          {
+            "trial": 1,
+            "initializationMs": 1177,
+            "totalMs": 16772,
+            "objects": 201,
+            "protocol": "baselineprofile045-trial1.txt",
+            "peakWorkingSetBytes": 108617728,
+            "sampledPeakPrivateBytes": 150007808,
+            "memorySamples": 22
+          },
+          {
+            "trial": 2,
+            "initializationMs": 1180,
+            "totalMs": 16554,
+            "objects": 201,
+            "protocol": "baselineprofile045-trial2.txt",
+            "peakWorkingSetBytes": 105275392,
+            "sampledPeakPrivateBytes": 138465280,
+            "memorySamples": 18
+          },
+          {
+            "trial": 3,
+            "initializationMs": 1174,
+            "totalMs": 16617,
+            "objects": 201,
+            "protocol": "baselineprofile045-trial3.txt",
+            "peakWorkingSetBytes": 105091072,
+            "sampledPeakPrivateBytes": 136183808,
+            "memorySamples": 18
+          }
+        ],
+        "medianTotalMs": 16617,
+        "medianInitializationMs": 1177,
+        "medianPeakWorkingSetBytes": 105275392
+      },
+      "046": {
+        "runs": [
+          {
+            "trial": 1,
+            "initializationMs": 1335,
+            "totalMs": 17869,
+            "objects": 201,
+            "protocol": "profile045-trial1.txt",
+            "peakWorkingSetBytes": 105181184,
+            "sampledPeakPrivateBytes": 132067328,
+            "memorySamples": 19
+          },
+          {
+            "trial": 2,
+            "initializationMs": 1333,
+            "totalMs": 17732,
+            "objects": 201,
+            "protocol": "profile045-trial2.txt",
+            "peakWorkingSetBytes": 105324544,
+            "sampledPeakPrivateBytes": 135512064,
+            "memorySamples": 19
+          },
+          {
+            "trial": 3,
+            "initializationMs": 1324,
+            "totalMs": 17503,
+            "objects": 201,
+            "protocol": "profile045-trial3.txt",
+            "peakWorkingSetBytes": 105295872,
+            "sampledPeakPrivateBytes": 139419648,
+            "memorySamples": 19
+          }
+        ],
+        "medianTotalMs": 17732,
+        "medianInitializationMs": 1333,
+        "medianPeakWorkingSetBytes": 105295872
+      }
+    },
+    "changePercent": 6.71,
+    "limitations": "Three trials each; alternating order; OS cache not reset; schema warmed by project creation. Timings exclude fixture/project creation, form, temporary job storage between calls and report serialization. New reserve/workspace overhead included. Memory is process-wide peak including fixture/project creation, sampled once a second; not isolated phase or cluster memory. Not a real ZUP or background performance claim."
+  },
+  "benchmarkOtherPlatformProcessesAtStart": 0
+}

@@ -1,0 +1,6 @@
+{
+  "bspSha256": "e7594c9ba991f9d3ee4f591a9dff8b9e5abc092911c860b4d8bb32b226c17ccf",
+  "source": "isolated copy of user-designated demo; application entry replaced only in own lab; actual BSP unmodified",
+  "windowsTestsRun": false,
+  "sourceDatabaseChanged": false
+}

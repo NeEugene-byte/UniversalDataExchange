@@ -1,0 +1,8 @@
+{
+  "otherPlatformProcessesAtStart": 0,
+  "scope": "synchronous native core; 200 documents x 4 rows + literal virtual query; batch 50; no UI; not BSP timing",
+  "formsOpened": false,
+  "baseline": "a3824350f5e06125c8a2c54398e2199b4be3999e7e1890e01e57ef321ada392a",
+  "current": "542369cc7b4fc37c0454c3107b432205f9b87aadb330185047e0887527174062",
+  "driver": "b9b86ddad6389f9e4e4bd37eea9a3a04fc56da4183643e4ebb8cfbb6b0b337f6"
+}

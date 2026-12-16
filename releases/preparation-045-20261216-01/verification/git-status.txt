@@ -1,0 +1,49 @@
+ M AGENTS.md
+ M HANDOFF.md
+ M README.md
+ M src_next/core-manifest.json
+ M src_next/core/ВыгрузкаЗапросами.bsl
+ M src_next/core/ЖурналЗагрузки.bsl
+ M src_next/core/КонтрактПровайдеров.bsl
+ M src_next/core/Контракты.bsl
+ M src_next/core/НаборыПровайдеров.bsl
+ M src_next/core/ПорцииАвтовыгрузки.bsl
+ M src_next/core/СхемаЦелиЗапросов.bsl
+ M src_next/dependency-manifest.json
+ M src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl
+ M src_next/forms/МастерПравила.bsl
+ M src_next/forms/Проект.bsl
+ M src_next/modules/АвтоматическиеТабличныеЧасти.bsl
+ M src_next/modules/МастерПравила.bsl
+ M src_next/modules/ПодготовкаПроекта.bsl
+ M src_next/modules/СоставПодготовки.bsl
+ M src_next/modules/СхемыПроекта.bsl
+ M tests/feedback/Проверки.bsl
+ M tests/feedback/ПроверкиЭтап52.bsl
+ M tools/Invoke-Platform.ps1
+ M tools/generate_next.py
+ M tools/prepare_feedback040.py
+?? docs/PREPARATION-045-AUDIT.md
+?? docs/PREPARATION-045-REPORT.md
+?? docs/PREPARATION-045-USER-CHECK.md
+?? releases/preparation-045-20261216-01/
+?? src_next/core/Основа.bsl
+?? src_next/modules/ЗамерыПодготовки.bsl
+?? src_next/modules/ИсключениеНаборов.bsl
+?? src_next/modules/СтатическийКонтрактНабора.bsl
+?? tests/feedback/Подготовка045.bsl
+?? tools/complete_preparation045_metrics.py
+?? tools/implement_preparation045.py
+?? tools/implement_preparation045_core.py
+?? tools/implement_preparation045_form.py
+?? tools/instrument_preparation045.py
+?? tools/instrument_preparation045_operations.py
+?? tools/measure_preparation045.py
+?? tools/package_preparation045.py
+?? tools/preparation045.ps1
+?? tools/prepare_preparation045.py
+?? tools/verify_preparation045.py

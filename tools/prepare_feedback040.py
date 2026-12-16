@@ -33,6 +33,9 @@ source += '\n' + (ROOT / 'tests/registrar/ПродуктовыеПроверки
 source += '\n' + (ROOT / 'tests/feedback/Коррекция040.bsl').read_text(encoding='utf-8-sig')
 master = (ROOT / 'src_next/forms/МастерПравила.bsl').read_text(encoding='utf-8-sig')
 handler = re.search(r'(?ms)^Процедура ФлажокПоляПриИзменении\([^\n]*\n.*?^КонецПроцедуры', master)[0]
+# This native extraction checks flag invariants only. Form dirty-state behavior is
+# covered by the current source gates and manual acceptance, without opening forms.
+handler = handler.replace('    ПоляПриИзменении(Элемент);\n', '')
 handler = handler.replace('Процедура ФлажокПоляПриИзменении(Элемент)', 'Процедура КлиентскийФлажок041(Данные, ИмяЭлемента)')
 handler = handler.replace('    Данные = Элементы.Поля.ТекущиеДанные; Если Данные = Неопределено Тогда Возврат; КонецЕсли;', '    Если Данные = Неопределено Тогда Возврат; КонецЕсли;')
 handler = handler.replace('Элемент.Имя', 'ИмяЭлемента')

@@ -1,0 +1,12 @@
+[
+  {
+    "errors": [],
+    "passed": true,
+    "file": "tools/preparation045.ps1"
+  },
+  {
+    "errors": [],
+    "passed": true,
+    "file": "tools/Invoke-Platform.ps1"
+  }
+]

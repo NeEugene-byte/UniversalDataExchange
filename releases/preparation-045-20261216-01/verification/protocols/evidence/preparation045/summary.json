@@ -1,0 +1,131 @@
+{
+  "status": "executed non-window checks passed; background blocked; UI acceptance pending",
+  "productSha256": "a3824350f5e06125c8a2c54398e2199b4be3999e7e1890e01e57ef321ada392a",
+  "objectModuleSha256": "30263cba6b3d2cf626259f9425575a432a9f905878e3ac1e2a7ac34778365271",
+  "testProcessorSha256": "aad87f215f604e663e738be91d3531da6aaa9faf5c5e289ed7e7f3b22c3d403b",
+  "baseCommit": "c066aa0113036e968468dbee05954f6364b20db0",
+  "checks": {
+    "045-native": {
+      "status": "PASS",
+      "scope": "delivered binary",
+      "protocol": "evidence/preparation045/regress045-20261216T025441670.txt",
+      "sha256": "2f8743b79fa37812204184f012a3ac79f3b15ef0635cd84687f8886d61ce158d"
+    },
+    "040-matrix": {
+      "status": "PASS",
+      "scope": "delivered binary",
+      "protocol": "evidence/stage6-7-registrar-feedback040-matrix-01/current040-20261216T025511064.txt",
+      "sha256": "03e3fb5394beaff660407962ad96b2782cd85771c9c3c1670bd4a5bf67dbbf83"
+    },
+    "server-thin-client-compilation": {
+      "status": "PASS",
+      "scope": "final authored modules and form XML; no forms instantiated",
+      "protocol": "evidence/preparation045/compile-delivery.log",
+      "sha256": "c3218779f38284585872a22fdbd82e105f93223584f45e487914a163a30b2277"
+    },
+    "feedback-regression": {
+      "status": "PASS",
+      "scope": "current compiled test core plus direct delivered product checks",
+      "protocol": "evidence/preparation045/regression-delivery-final.log",
+      "sha256": "72b905423a24e5ca44afe8eb4f5cdc312cc19620b78140d2d3a0a823279b4206"
+    },
+    "feedback-independent": {
+      "status": "PASS",
+      "scope": "independent inspection of actual native-generated packets",
+      "protocol": "evidence/preparation045/feedback-independent.log",
+      "sha256": "739166296267626cb3882839e461aea1d5be58eb15c669ac012e26a65b2fc0cb"
+    },
+    "stage53-independent": {
+      "status": "PASS",
+      "scope": "independent inspection of actual native-generated packets",
+      "protocol": "evidence/preparation045/stage53-independent.log",
+      "sha256": "7c1a708e70a0fdc39c89a246fd4795618dd7bfc9663e62ee617d93863cac4acf"
+    },
+    "destinations-independent": {
+      "status": "PASS",
+      "scope": "independent inspection of actual native-generated packets",
+      "protocol": "evidence/preparation045/destinations-independent.log",
+      "sha256": "69a79f99e31be1f2de25377d0c5573a96e4655c81a90080289cd3c71501bef1c"
+    },
+    "loading": {
+      "status": "PASS",
+      "scope": "delivered binary",
+      "protocol": "evidence/preparation045/loading-delivery.log",
+      "sha256": "f26836af39ec359f3e3d4f7899db4b8cd9a8567b03fad97c50c0d85ac02f441a"
+    },
+    "registrars": {
+      "status": "PASS",
+      "scope": "delivered binary",
+      "protocol": "evidence/preparation045/registrar-delivery.log",
+      "sha256": "76c9ded0cf6b38e65ed20a9b3de254143d550ab47ae371b94d44788b323d458d"
+    },
+    "027": {
+      "status": "PASS",
+      "scope": "same byte-identical object module, earlier measured product binary; not a claim of UI acceptance on delivered binary",
+      "protocol": "evidence/feedback040/regressions-preparation045-01/027.log",
+      "sha256": "d751142d5eb04b5a7c90e196f885d124dd8acadd07b8469c3f0f96f7e455fb52"
+    },
+    "007": {
+      "status": "PASS",
+      "scope": "same byte-identical object module, earlier measured product binary; not a claim of UI acceptance on delivered binary",
+      "protocol": "evidence/feedback040/regressions-preparation045-01/007.log",
+      "sha256": "e0914210a46f51d502c7e71b5eab457d216770b9064f18d0f75de2fcc322e207"
+    },
+    "stage53": {
+      "status": "PASS",
+      "scope": "same byte-identical object module, earlier measured product binary; not a claim of UI acceptance on delivered binary",
+      "protocol": "evidence/feedback040/regressions-preparation045-01/stage53-Test.log",
+      "sha256": "bce93a9bd1a1f69657c2978ec555563390927a217930fd5b35c34884409f772c"
+    },
+    "destinations": {
+      "status": "PASS",
+      "scope": "same byte-identical object module, earlier measured product binary; not a claim of UI acceptance on delivered binary",
+      "protocol": "evidence/feedback040/regressions-preparation045-01/stage53-Destinations.log",
+      "sha256": "665c5e14fa015ec734d67edea985e3076ec6fd0472b287e931315e6185fa4124"
+    },
+    "roundtrip": {
+      "status": "PASS",
+      "protocol": "build/next/stage53-roundtrip-84ac75dad47e4cf2a0275bf7542ae262/verification.json",
+      "sha256": "6c483bac460342c97a90233d247eb86a29d717ac8268bcbff876ded0a3b41514"
+    }
+  },
+  "static": {
+    "passed": true,
+    "checks": {
+      "no_back_next_commands": true,
+      "navigation_no_field_apply": true,
+      "navigation_finishes_edit": true,
+      "navigation_discard_confirmation": true,
+      "apply_rollback": true,
+      "finish_explicit_apply": true,
+      "no_empty_mass_dirty": true,
+      "delete_child_only": true,
+      "shared_static_contract": true,
+      "early_saved_gate": true,
+      "all_static_diagnostics": true,
+      "stop_blocking_data_errors": true,
+      "publication_guard": true,
+      "no_full_refresh_per_batch": true,
+      "compact_diagnostics_refresh": true,
+      "diagnostic_code_form_column": true,
+      "no_false_background_claim": true,
+      "no_historical_source_changes": true,
+      "diff_whitespace": true,
+      "generated_xml_parsed": true,
+      "generation_reproducible": true
+    },
+    "xmlFiles": 17,
+    "formsOpened": false,
+    "note": "Source safety gates and XML/generation integrity; not runtime UI tests."
+  },
+  "background": "BLOCKED: direct EPF entry rejected; universal supported adapter unconfirmed",
+  "windowsTestsRun": false,
+  "clientServerTested": false,
+  "realZUPTested": false,
+  "globalSecurityChanged": false,
+  "Test40Run": false,
+  "A05Run": false,
+  "commitPush": false,
+  "stable": false,
+  "note": "Measured and delivered product binaries differ; their object modules match exactly. Earlier native suites are explicitly scoped to that identical module. Final 045 and 040 fingerprints match the delivered EPF."
+}

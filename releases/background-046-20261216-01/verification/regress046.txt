@@ -1,0 +1,6 @@
+﻿OPTIONAL046|PASS|no BSP; no synchronous fallback
+LOCK046|PASS|parallel start denied; rules save denied; shared project workspace
+EXECUTION046|PASS|expired owner does not bypass a running server operation
+LEASE046|PASS|expired owner reclaimed; stale runner denied; stop; ownership checked; only own resources cleaned
+READY046|PASS|renewed owner retains prepared data while another form starts
+END|PASS|regress046

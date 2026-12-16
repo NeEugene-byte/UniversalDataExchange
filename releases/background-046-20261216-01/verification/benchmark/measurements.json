@@ -1,0 +1,86 @@
+{
+  "scope": "synchronous preparation only; no forms or BSP execution",
+  "documents": 200,
+  "tablePartRows": 800,
+  "virtualQueryRows": 1,
+  "batchSize": 50,
+  "partLimitBytes": 2097152,
+  "runs": {
+    "045": {
+      "runs": [
+        {
+          "trial": 1,
+          "initializationMs": 1177,
+          "totalMs": 16772,
+          "objects": 201,
+          "protocol": "baselineprofile045-trial1.txt",
+          "peakWorkingSetBytes": 108617728,
+          "sampledPeakPrivateBytes": 150007808,
+          "memorySamples": 22
+        },
+        {
+          "trial": 2,
+          "initializationMs": 1180,
+          "totalMs": 16554,
+          "objects": 201,
+          "protocol": "baselineprofile045-trial2.txt",
+          "peakWorkingSetBytes": 105275392,
+          "sampledPeakPrivateBytes": 138465280,
+          "memorySamples": 18
+        },
+        {
+          "trial": 3,
+          "initializationMs": 1174,
+          "totalMs": 16617,
+          "objects": 201,
+          "protocol": "baselineprofile045-trial3.txt",
+          "peakWorkingSetBytes": 105091072,
+          "sampledPeakPrivateBytes": 136183808,
+          "memorySamples": 18
+        }
+      ],
+      "medianTotalMs": 16617,
+      "medianInitializationMs": 1177,
+      "medianPeakWorkingSetBytes": 105275392
+    },
+    "046": {
+      "runs": [
+        {
+          "trial": 1,
+          "initializationMs": 1335,
+          "totalMs": 17869,
+          "objects": 201,
+          "protocol": "profile045-trial1.txt",
+          "peakWorkingSetBytes": 105181184,
+          "sampledPeakPrivateBytes": 132067328,
+          "memorySamples": 19
+        },
+        {
+          "trial": 2,
+          "initializationMs": 1333,
+          "totalMs": 17732,
+          "objects": 201,
+          "protocol": "profile045-trial2.txt",
+          "peakWorkingSetBytes": 105324544,
+          "sampledPeakPrivateBytes": 135512064,
+          "memorySamples": 19
+        },
+        {
+          "trial": 3,
+          "initializationMs": 1324,
+          "totalMs": 17503,
+          "objects": 201,
+          "protocol": "profile045-trial3.txt",
+          "peakWorkingSetBytes": 105295872,
+          "sampledPeakPrivateBytes": 139419648,
+          "memorySamples": 19
+        }
+      ],
+      "medianTotalMs": 17732,
+      "medianInitializationMs": 1333,
+      "medianPeakWorkingSetBytes": 105295872
+    }
+  },
+  "changePercent": 6.71,
+  "limitations": "Three trials each; alternating order; OS cache not reset; schema warmed by project creation. Timings exclude fixture/project creation, form, temporary job storage between calls and report serialization. New reserve/workspace overhead included. Memory is process-wide peak including fixture/project creation, sampled once a second; not isolated phase or cluster memory. Not a real ZUP or background performance claim."
+}

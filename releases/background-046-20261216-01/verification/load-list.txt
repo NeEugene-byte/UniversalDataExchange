@@ -1,0 +1,4 @@
+﻿D:\Work\Codex\UniversalDataExchange\build\background046-zup-config\Configuration.xml
+D:\Work\Codex\UniversalDataExchange\build\background046-zup-config\Ext\ManagedApplicationModule.bsl
+D:\Work\Codex\UniversalDataExchange\build\background046-zup-config\CommonModules\Арт_ПроверкаФона046.xml
+D:\Work\Codex\UniversalDataExchange\build\background046-zup-config\CommonModules\Арт_ПроверкаФона046\Ext\Module.bsl

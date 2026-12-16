@@ -1,0 +1,21 @@
+{
+  "name": "UDE-Next background 046",
+  "status": "TEST_DELIVERY; REAL_BSP_AND_USER_ACCEPTANCE_PENDING",
+  "artifact": "UDE-Next.epf",
+  "sha256": "542369cc7b4fc37c0454c3107b432205f9b87aadb330185047e0887527174062",
+  "bytes": 222443,
+  "source": "UDE-Next-source.zip",
+  "sourceSha256": "3d6156e0be801bf5df845854b55c228de96840bf10edc3e7be5c90cd4423b9f3",
+  "objectModuleSha256": "878977eef05fdfb2fbb3ecbb680bae90254cdcbd1ad7c9880971c7605c9bab1c",
+  "baseCommit": "c066aa0113036e968468dbee05954f6364b20db0",
+  "bspSourceVersion": "3.1.12.381",
+  "platformTested": "8.3.27.2490 teaching; synthetic only",
+  "requiresExtension": false,
+  "requiresEpfRegistration": false,
+  "bspOptionalForSync": true,
+  "realBspRuntimeTested": false,
+  "clientServerRuntimeTested": false,
+  "managedFormsTested": false,
+  "verification": "verification/summary.json",
+  "createdAt": "2026-12-16T10:24:55.406943+07:00"
+}

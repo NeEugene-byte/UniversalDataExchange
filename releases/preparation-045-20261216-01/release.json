@@ -1,0 +1,16 @@
+{
+  "name": "UDE-Next preparation 045",
+  "status": "provisional; background blocked; user acceptance pending",
+  "artifact": "UDE-Next.epf",
+  "sha256": "a3824350f5e06125c8a2c54398e2199b4be3999e7e1890e01e57ef321ada392a",
+  "bytes": 211866,
+  "source": "UDE-Next-source.zip",
+  "sourceSha256": "dc2b1cfd67f4ab512086e6953aac0dfcad0dbf8914455bbd7a3622d71fb71f96",
+  "baseCommit": "c066aa0113036e968468dbee05954f6364b20db0",
+  "objectModuleSha256": "30263cba6b3d2cf626259f9425575a432a9f905878e3ac1e2a7ac34778365271",
+  "platform": "8.3.27.2490",
+  "oldSettingsMigration": false,
+  "windowsTestsRun": false,
+  "verification": "verification/summary.json",
+  "createdAt": "2026-12-16T02:55:56.552498+07:00"
+}

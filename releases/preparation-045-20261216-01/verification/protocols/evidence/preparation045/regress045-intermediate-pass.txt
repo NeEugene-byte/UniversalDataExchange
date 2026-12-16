@@ -1,0 +1,9 @@
+﻿VALUEBENCH045|baseline|2834
+VALUEBENCH045|current|1572
+CONTRACT045|PASS|15 valid; 7 invalid; baseline=current
+MIXED045|PASS|auto+query; empty auto map; matchOnly children retained
+DATASETS045|PASS|tablePart/registerSet exclusion; required root denied; readd; rules retained
+DIAGNOSTICS045|PASS|all errors; rule/path/phase; early unsaved
+BACKGROUND045|REJECTED|Арт_ПроектОбменаДанными.НачатьПодготовкуПроекта|{ОбщийМодуль.Арт_ПрограммныеПроверки.Модуль(669)}: Ошибка при вызове метода контекста (Выполнить): Метод задания не найден:  Арт_ПроектОбменаДанными:НачатьПодготовкуПроекта
+BACKGROUND045|REJECTED|ВнешняяОбработка.Арт_ПроектОбменаДанными.НачатьПодготовкуПроекта|{ОбщийМодуль.Арт_ПрограммныеПроверки.Модуль(669)}: Ошибка при вызове метода контекста (Выполнить): Метод задания не найден:  ВнешняяОбработка:Арт_ПроектОбменаДанными.НачатьПодготовкуПроекта
+END|PASS|regress045
