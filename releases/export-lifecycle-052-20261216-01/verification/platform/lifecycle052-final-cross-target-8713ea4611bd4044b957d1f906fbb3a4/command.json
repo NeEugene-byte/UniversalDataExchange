@@ -1,0 +1,15 @@
+{
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-loading-lifecycle052-final02-target",
+    "/LoadConfigFromFiles",
+    "D:\\Work\\Codex\\UniversalDataExchange\\build\\loading-config-lifecycle052-final02-target",
+    "/UpdateDBCfg",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-final-cross-target-8713ea4611bd4044b957d1f906fbb3a4\\platform.log"
+  ],
+  "started": "2026-12-16T14:48:51.8451371+07:00",
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+}

@@ -1,0 +1,11 @@
+{
+  "elapsedSeconds": 3.3709247,
+  "peakWorkingSetBytes": 0,
+  "exitCode": 0,
+  "finished": "2026-12-16T14:52:23.2927783+07:00",
+  "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+  "pid": 11028,
+  "memoryMeasured": false,
+  "sampledPeakPrivateBytes": 0,
+  "memorySamples": 0
+}

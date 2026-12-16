@@ -1,0 +1,15 @@
+{
+  "started": "2026-12-16T14:46:43.0132386+07:00",
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-final02",
+    "/LoadConfigFromFiles",
+    "D:\\Work\\Codex\\UniversalDataExchange/build/query-single-lifecycle052-final02",
+    "/UpdateDBCfg",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-load-6a3982a68a3643c4a235195c891dfabc\\platform.log"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "passed": false,
+  "checks": {
+    "baseline_head": false,
+    "no_server_current_table_properties": true,
+    "form_elements_exist": true,
+    "zero_server_edges_МастерПравила": true,
+    "zero_server_edges_Набор": true,
+    "uuid_not_form_property": true,
+    "lazy_master_open": true,
+    "lazy_unloaded_not_applied": false,
+    "one_new_dataset_targets": true,
+    "header_no_register_scan": true,
+    "effective_name_all_preview_paths": true,
+    "recorders_use_reverse_index": true,
+    "no_selection_contract_reads": true,
+    "full_gate_preserved": true,
+    "P12_preserved": true,
+    "no_private_cache_in_rules_schema": true,
+    "generated_manifest_current": true,
+    "history_unchanged": true
+  },
+  "illegalServerProperties": [],
+  "missingElements": {
+    "ВыборОбъекта.bsl": [],
+    "Значение.bsl": [],
+    "МастерПравила.bsl": [],
+    "Набор.bsl": [],
+    "ОбщиеПараметры.bsl": [],
+    "Параметр.bsl": [],
+    "Проект.bsl": [],
+    "СписокЗначений.bsl": []
+  },
+  "hotRoutes": {
+    "МастерПравила": {
+      "roots": [
+        "ПоляПриАктивизацииСтроки",
+        "ВыполнитьМассовоеДействие",
+        "ВыгружатьУстановитьВсем",
+        "ВыгружатьСнятьВсем",
+        "ВыгружатьУстановитьВыделенным",
+        "ВыгружатьСнятьВыделенным",
+        "ЗаписыватьУстановитьВсем",
+        "ЗаписыватьСнятьВсем",
+        "ЗаписыватьУстановитьВыделенным",
+        "ЗаписыватьСнятьВыделенным"
+      ],
+      "reachable": [
+        "ВыгружатьСнятьВсем",
+        "ВыгружатьСнятьВыделенным",
+        "ВыгружатьУстановитьВсем",
+        "ВыгружатьУстановитьВыделенным",
+        "ВыполнитьМассовоеДействие",
+        "ЗаписыватьСнятьВсем",
+        "ЗаписыватьСнятьВыделенным",
+        "ЗаписыватьУстановитьВсем",
+        "ЗаписыватьУстановитьВыделенным",
+        "ОбновитьПризнакПолей",
+        "ПоляПриАктивизацииСтроки",
+        "ПоляПриИзменении"
+      ],
+      "serverEdges": []
+    },
+    "Набор": {
+      "roots": [
+        "КонтекстНабораПриИзменении",
+        "ЗапросПриИзменении",
+        "ИсточникТЧПриИзменении"
+      ],
+      "reachable": [
+        "ЗапросПриИзменении",
+        "ИнвалидироватьПредпросмотр",
+        "ИсточникТЧПриИзменении",
+        "КонтекстНабораПриИзменении",
+        "НастроитьКонтекстНабора",
+        "ПредложитьЦелевуюТЧНаСервере"
+      ],
+      "serverEdges": []
+    }
+  },
+  "protectedDifferences": [],
+  "ui": "NOT RUN"
+}

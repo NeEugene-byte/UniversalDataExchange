@@ -1,0 +1,3 @@
+﻿CONFIG052|Арт_ДругойПриемник052|52.0.0.0
+MODES54|PASS|six-write-modes;actual-product;generate-code;typed-empty;clear;fillEmpty-keeps-filled;skip-no-create;ordinary-item-with-source-predefined-UUID
+END|PASS|modes

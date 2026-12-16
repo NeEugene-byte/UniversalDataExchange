@@ -1,0 +1,1 @@
+The initial packager checked CRC before closing ZIP. The closed archive passed. Final packaging verifies CRC after close. The attempt archive is preserved in evidence/lifecycle052-packaging-attempt01-source.zip. Product EPF unchanged.

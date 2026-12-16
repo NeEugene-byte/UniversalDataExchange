@@ -29,6 +29,15 @@
     Отчет.Вставить("stateRepresentationBytes", ПолучитьДвоичныеДанныеИзСтроки(ЗначениеВСтрокуВнутр(Задание), КодировкаТекста.UTF8).Размер());
     Отчет.Вставить("pending", Поле(Задание.core, "pending", Новый Массив).Количество());
     Отчет.Вставить("references", Поле(Задание.core, "refs", Новый Соответствие).Количество());
+    Отчет.Вставить("updatedAt", XMLСтрока(ТекущаяУниверсальнаяДата()));
+    Отчет.Вставить("incomplete", СтрРазделить("ready,done,failed,stopped", ",").Найти(Задание.core.phase) = Неопределено);
+    Отчет.Вставить("publicationStartedAt", XMLСтрока(Поле(Задание.core, "publicationStartedAt", Дата(1, 1, 1))));
+    АктивноеВремя = 0;
+    Для Каждого Замер Из Метрики Цикл Если СтрРазделить("startTotal,batch,publicationTotal", ",").Найти(Замер.phase) <> Неопределено Тогда АктивноеВремя = АктивноеВремя + Замер.ms; КонецЕсли; КонецЦикла;
+    Отчет.Вставить("activeOperationMs", АктивноеВремя);
+    Отчет.Вставить("mode", Поле(Задание.core, "executionMode", "sync"));
+    Если ЕстьПоле(Задание.core, "preparationFinishedAt") Тогда Отчет.Вставить("preparationElapsedSeconds", Макс(0, Задание.core.preparationFinishedAt - Задание.core.startedAt)); КонецЕсли;
+    Если ЕстьПоле(Задание.core, "publicationFinishedAt") Тогда Отчет.Вставить("publicationElapsedSeconds", Макс(0, Задание.core.publicationFinishedAt - Задание.core.publicationStartedAt)); КонецЕсли;
     Возврат JSONИзЗначения(Отчет);
 КонецФункции
 

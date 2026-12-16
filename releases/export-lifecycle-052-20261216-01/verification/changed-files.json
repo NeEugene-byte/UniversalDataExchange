@@ -1,0 +1,302 @@
+[
+  {
+    "path": "src_next/core-manifest.json",
+    "kind": "derived",
+    "change": "modified",
+    "sha256": "80aa02e5f4222abaec2b0590a8a19918786021113b70b79f05150cfe5037e323",
+    "beforeSha256": "b7ed8a022474b6c594243015da8ff3d6885a0a643b09f89e304c3df1c804599e"
+  },
+  {
+    "path": "src_next/dependency-manifest.json",
+    "kind": "derived",
+    "change": "modified",
+    "sha256": "85e564749f00d58b6fef1d7f3e35825bddbf39a66a91a0751f2401509df88712",
+    "beforeSha256": "a44d6d1a13c05dfdbc89902dea5f6b6af7ab22b47c6bfce65cfa3f5e68728347"
+  },
+  {
+    "path": "src_next/core/ВыгрузкаСправочника.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "ad5732ac1d9232e18e518a0f16fb143aa1bf550a02ae35f9e8d56d004eb2c9c9",
+    "beforeSha256": "67a8c0969dde7426a62475658aba6c749216fb1dbf8010338f400725dbcb9a33"
+  },
+  {
+    "path": "src_next/core/КартаМетаданныхПакета.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "8aaff5dd2a9246a243aca081195db54ca3d70ca6955cd882b4130a07ccd00d92",
+    "beforeSha256": "cf877637918aaae4c2bc06d00054d4591d757da933ba6c6f476ee3f5930d498f"
+  },
+  {
+    "path": "src_next/core/Основа.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "e008d8b0fc3d829d759d1a264e067330f983f3f7749af06fa57bbc09ceb7e5f6",
+    "beforeSha256": "951843d88dd736c6636946439009594c5257639a0dbb2e20b947f3ba417e9a1e"
+  },
+  {
+    "path": "src_next/core/ПланЗаписиСправочников.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "a78edc5d0262a172c81abd517c18c4249854db643d0b649407bc8f766efffd97",
+    "beforeSha256": "0bd04338fd5f4c63029a0bf62bb26c090de44cdf09c6544014823f5cdf5b5eb7"
+  },
+  {
+    "path": "src_next/core/ПорцииАвтовыгрузки.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "697bef3af0ae6bcfb3f6c03322dc905da0f0c08ecd9a1b3dd59b938592d076e3",
+    "beforeSha256": "ffb32b547c5a4d7314c2d04860e29b70afd937e4b58a19597bdd501be978467c"
+  },
+  {
+    "path": "src_next/core/Семантика.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "b18f075791f8ae46241f0c77c495a750151b7015d13996f4103aedaf3431dc30",
+    "beforeSha256": "25236939177f39f65fdf3bd5a2cee7e5b172e57a344e29479c0497b6a55741f9"
+  },
+  {
+    "path": "src_next/core/СхемаЦелиЗапросов.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "ad639407454c065654a0d5226854f635096711c3098b664c01ae2c012541acdd",
+    "beforeSha256": "e1fedf5f107eb90a49c711b39880b61ae3955c0728a533127470e88c11830856"
+  },
+  {
+    "path": "src_next/forms/Проект.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "81571f77c5698bfa0d6a81e6c620dffb1f22e9d006be2e135c4f71906f29067e",
+    "beforeSha256": "ca7e798b970e4876ae78d28dd66a93c7b9cbeca81a70ed36ad1fc97ac6aad0ea"
+  },
+  {
+    "path": "src_next/modules/ЗагрузкаNext.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "6e6b499c0af81664b340f728e0b2ded653f8d3cad102141aa4d0bf2fd8b01ab8",
+    "beforeSha256": "5d1cbd556de1be446adec0e49606465dd5dd5f03f0f22db9923af3d1f637cce0"
+  },
+  {
+    "path": "src_next/modules/ЗамерыПодготовки.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "cc0ec5f69f17c752e57d242b04feaaed83fb6e12ec27f5165498502d6c55e96b",
+    "beforeSha256": "1c063e371fd2a54cdd8167f80523efa1bfbe11ad1bb14e3ba6951c9aed25cffc"
+  },
+  {
+    "path": "src_next/modules/ИсследованиеСхемы.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "a5c0309520473d1746bba25ee8067ffa8b255f1a116a9d31c95f83ac588db63d",
+    "beforeSha256": "e3ffa325d47a4c74385db8a1dfb70174963d13dbd41e42029d3fa13bf0b9e489"
+  },
+  {
+    "path": "src_next/modules/КаналФоновойПодготовки.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "9982494af61bfd7ee5f7ea0d98170d69b338aed8392fc7141a8333d1e7d279b2",
+    "beforeSha256": "c78b91949babefac1481a4b71b8fce6a23273c6accbb6c13c05c6e1f19e5ff86"
+  },
+  {
+    "path": "src_next/modules/КонтрактПеречисленияОбмена.bsl",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "2f40fa718745d47e6dddf40c7c69fc700d8837bcc4da1585c766c43b9fc94e93",
+    "beforeSha256": null
+  },
+  {
+    "path": "src_next/modules/ПодготовкаПроекта.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "41d421df7cfb5e63ee2783bd26c4f01c623855429ffe2a20b760c374de426856",
+    "beforeSha256": "0d8149a446277673d1ee3f330df330ca032bddb1182bba4bc7a13db531b9b501"
+  },
+  {
+    "path": "src_next/modules/ПодключениеКВыгрузке.bsl",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "e49dcb8909c9b9a7934e8d339c64c2089e857fa1629346d6ad697b7fd00295bd",
+    "beforeSha256": null
+  },
+  {
+    "path": "src_next/modules/ПолнаяПроверкаСхемы.bsl",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "302cd55fcea4072f8f3fd99908e20df4208dfdf653a22bbc96d1302d4733fab7",
+    "beforeSha256": null
+  },
+  {
+    "path": "src_next/modules/ПроекцияЗагрузки.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "e17463cb640a567c96f9f54fa35ce827b53e9dcf768ff4f0c774e4addd76da5c",
+    "beforeSha256": "ca92135b81ec6d8d4e2b7142aa0ae6746b5515401241374e97d65acf4b492301"
+  },
+  {
+    "path": "src_next/modules/СерверныеПутиОбмена.bsl",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "5e3745118de2d4874a609683e13e74bef8b230018db6c7ba61c7ab694c68fcb1",
+    "beforeSha256": null
+  },
+  {
+    "path": "src_next/modules/СхемыПроекта.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "a699567ac4064ea4ee3b9a7bf804a81db1459a360e2616c6d36bd5152e972a1f",
+    "beforeSha256": "e55e7c361b50f8892b1030312c1ac43edc2c69dd5ef50605a8f1a53a6d1d2594"
+  },
+  {
+    "path": "src_next/modules/ФазыПубликации.bsl",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "a2255ccd6ce8ddb4b6656e3e6dd2cd87853eca47238ccf79855bcdad012a8834",
+    "beforeSha256": null
+  },
+  {
+    "path": "src_next/modules/ФоноваяЗагрузкаБСП.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "b1806c7ea9856647f0999d30f0b4a3781fd95a75fd2e578aa93883f53aa0d7cf",
+    "beforeSha256": "aa779050d4e17ff1c24ad1441810c97d7a4e5e7fa849946425479deea807514c"
+  },
+  {
+    "path": "src_next/modules/ФоноваяПодготовкаБСП.bsl",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "a9caec8ad5c0e9fe6f51c49db47afbf8067e283f0a967cf608102ac6c087fca3",
+    "beforeSha256": "0ac919531af2b001b0b4f08fe0060d75636db5729170392d1b5a25b69954aa06"
+  },
+  {
+    "path": "src_next/modules/ЦелостностьРедакцииСхемы.bsl",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "d430b78a2be367fc64dfec9200392f957d4a6b56c107a445d57c6def943d0aaf",
+    "beforeSha256": null
+  },
+  {
+    "path": "src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl",
+    "kind": "derived",
+    "change": "modified",
+    "sha256": "462e3f3bf7cadacde6eaf0a8697af4edb32b306c68b570a912a82787926d7655",
+    "beforeSha256": "958b20e93c4ce1da0a51fc14054165a4631e123b212cc08241b68ca2a4304b99"
+  },
+  {
+    "path": "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form.xml",
+    "kind": "derived",
+    "change": "modified",
+    "sha256": "99a0de389f0b45c4a34628d32cc5e442aaf210399ad777f7573c96ee2172a950",
+    "beforeSha256": "9b0a92637ddd34f0b1f57c601ca8366b9ff4681c53b06232765fed6f06526d9a"
+  },
+  {
+    "path": "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl",
+    "kind": "derived",
+    "change": "modified",
+    "sha256": "81571f77c5698bfa0d6a81e6c620dffb1f22e9d006be2e135c4f71906f29067e",
+    "beforeSha256": "ca7e798b970e4876ae78d28dd66a93c7b9cbeca81a70ed36ad1fc97ac6aad0ea"
+  },
+  {
+    "path": "tools/generate_next.py",
+    "kind": "authored",
+    "change": "modified",
+    "sha256": "79c7e00deeb391e8d09010afe6729c66865feb853b38f8b790676a6735fde76d",
+    "beforeSha256": "c4606d6929bf7abdd96345d85bff7eb6a18be1f31aa67a584a3df52388470c53"
+  },
+  {
+    "path": "tools/lifecycle052.ps1",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "8f54676052190425af0822274f35ed7ecf22d43469d5ef660aec5f29ad75ecec",
+    "beforeSha256": null
+  },
+  {
+    "path": "tools/package_lifecycle052.py",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "4078b53a6125bd318c8a853e5ad87c31ca3cd1a0471fd3f7886cb4542896a119",
+    "beforeSha256": null
+  },
+  {
+    "path": "tools/prepare_lifecycle052.py",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "73918f3b015de43697faa6da2f66b3d988303154328c1001526975fc87356a7b",
+    "beforeSha256": null
+  },
+  {
+    "path": "tools/prepare_lifecycle052_cross_target.py",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "467b5110b8101224ba3ee8b13375cee005029b6da24b22ed08f127e32cb5f27d",
+    "beforeSha256": null
+  },
+  {
+    "path": "tests/lifecycle052/Замеры.bsl",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "95bad45613dd6b149d92f4c1d53268fa84bc1a0fa85019071437d58ff4919433",
+    "beforeSha256": null
+  },
+  {
+    "path": "tests/lifecycle052/Проверки.bsl",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "a7d13702ffc359c45aa044a980d709c73271df654405a5da89f5abb422582001",
+    "beforeSha256": null
+  },
+  {
+    "path": "tests/lifecycle052/Цикл.bsl",
+    "kind": "authored",
+    "change": "new",
+    "sha256": "cf10e26a01a6dcae3f770626cd429d1aae22c5d974fe6e1022ef7161dac8d4c2",
+    "beforeSha256": null
+  },
+  {
+    "path": "README.md",
+    "kind": "documentation",
+    "change": "modified",
+    "sha256": "1d736c4dd4b082eb9a8f8d821e09ba0101ce1bd616e1d16e30e5f11e6b3f7816"
+  },
+  {
+    "path": "HANDOFF.md",
+    "kind": "documentation",
+    "change": "modified",
+    "sha256": "b13091ec4d4dd3e139e1811345de432f1f30535d8e966a9f4fe48a1cd451a36f"
+  },
+  {
+    "path": "docs/LIFECYCLE-052-AUDIT.md",
+    "kind": "documentation",
+    "change": "new",
+    "sha256": "e47cb03e85e1c0beb5b86c145a0d097c30a0ca2c808bd006f29afcfef2d3fe04"
+  },
+  {
+    "path": "docs/LIFECYCLE-052-REPORT.md",
+    "kind": "documentation",
+    "change": "new",
+    "sha256": "fabc61b97a83302993e6abc5f8ad32eaef7bc5ba80fc560073a5d4e55c5a7623"
+  },
+  {
+    "path": "docs/LIFECYCLE-052-TEST-MATRIX.md",
+    "kind": "documentation",
+    "change": "new",
+    "sha256": "2bbb530fcc8beea6ad24f5948c477c6b7c50aec3522a22c2360e06d46104d47b"
+  },
+  {
+    "path": "docs/LIFECYCLE-052-USER-CHECK.md",
+    "kind": "documentation",
+    "change": "new",
+    "sha256": "28a2953698d121b267d0f4e03bf1ab9a7b156d0b9f1a09665fd2354d60d39795"
+  },
+  {
+    "path": "docs/UDE_052_export_lifecycle_and_loading_plan.md",
+    "kind": "documentation",
+    "change": "new",
+    "sha256": "e27c40b3f60228658cd5187a0d2e751cd319feb149df77eee95e82fc54500770"
+  },
+  {
+    "path": "docs/LIFECYCLE-052-CHANGES.md",
+    "kind": "documentation",
+    "change": "new",
+    "sha256": "0007aa5d338094fcdbbc6504fda744901b9bb7c63e1aa78dc908eb8e24824f49"
+  }
+]

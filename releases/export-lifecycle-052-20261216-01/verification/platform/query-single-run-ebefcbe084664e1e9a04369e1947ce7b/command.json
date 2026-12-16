@@ -1,0 +1,12 @@
+{
+  "started": "2026-12-16T14:46:44.2517933+07:00",
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "arguments": [
+    "ENTERPRISE",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-final02",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-run-ebefcbe084664e1e9a04369e1947ce7b\\platform.log"
+  ]
+}

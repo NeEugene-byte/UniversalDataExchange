@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": {
+    "binary_epf_without_registration": true,
+    "forced_background_zero_wait": true,
+    "actual_background_before_heavy_init": true,
+    "one_full_worker_result_transfer": true,
+    "snapshot_separate_from_full_state": true,
+    "result_identity_checked": true,
+    "clock_is_client_only": true,
+    "ready_owner_renewed": true,
+    "late_form_mutations_guarded": true,
+    "background_poll_not_sync_core": true,
+    "renewal_and_expiry_serialized": true,
+    "rules_save_shared_reserve": true,
+    "server_project_path_enabled": true,
+    "no_added_global_safety_disable": true,
+    "optional_bsp_fixed_dynamic_module": true
+  },
+  "formsOpened": false,
+  "realBspRuntime": "USER_ACCEPTANCE_PENDING",
+  "objectModuleSha256": "958b20e93c4ce1da0a51fc14054165a4631e123b212cc08241b68ca2a4304b99"
+}

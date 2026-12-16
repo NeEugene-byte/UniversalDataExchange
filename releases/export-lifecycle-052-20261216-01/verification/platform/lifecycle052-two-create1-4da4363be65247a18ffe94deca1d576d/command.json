@@ -1,0 +1,11 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "arguments": [
+    "CREATEINFOBASE",
+    "File=D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-lifecycle052-two1;",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-two-create1-4da4363be65247a18ffe94deca1d576d\\platform.log"
+  ],
+  "started": "2026-12-16T14:28:44.4538818+07:00"
+}

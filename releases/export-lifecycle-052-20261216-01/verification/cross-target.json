@@ -1,0 +1,7 @@
+{
+  "name": "Арт_ДругойПриемник052",
+  "version": "52.0.0.0",
+  "configurationBeforeSha256": "45146fa121eee8470f762ca97dc9713d080a794643ddf1cad5f27d0decc2b32b",
+  "configurationAfterSha256": "6a58a3d376139ed7435d6e9da4fac76ba5e6cb4e4b608dd840621c7b03453c75",
+  "scope": "synthetic receiver only; no application metadata types/fields changed"
+}

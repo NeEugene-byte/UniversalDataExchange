@@ -1,0 +1,9 @@
+﻿Q01|PASS|plain=package;names;types;rows;index;chain;destroy-after-result;subquery;union;comments;literals
+Q02|PASS|empty-result-columns-types;empty-temp;append
+Q03|PASS|zero;two;empty-second;separated-results;syntax;missing-temp;missing-binding;failure-after-result-no-partial
+Q04|PASS|intermediate-only-parameter;local;common;expression;20-independent-runs;same-temp-name;no-leak-after-success-and-failure
+Q05|PASS|required-UUID-and-type-checked-on-empty-result;intermediate-no-UUID
+ZIP|D:/Work/Codex/UniversalDataExchange/evidence/query-project-bc544a0a-573b-4060-b977-594cae833265/Packages/b6b80720-b924-4a8c-977f-e3fa322e861b/Пакет1.exchange.zip
+ZIP|D:/Work/Codex/UniversalDataExchange/evidence/query-project-bc544a0a-573b-4060-b977-594cae833265/Packages/b6b80720-b924-4a8c-977f-e3fa322e861b/Пакет2.exchange.zip
+Q06|PASS|preview-identical;all-rules;single-rule;preparation;publication;native-package-validation;stop-restart;two-results-diagnostic-context
+END|PASS|query-single

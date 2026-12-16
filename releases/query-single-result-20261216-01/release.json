@@ -1,0 +1,14 @@
+{
+  "name": "UDE-Next single query result",
+  "status": "TEST_DELIVERY; USER_ACCEPTANCE_PENDING",
+  "baseCommit": "232cafa3a7746c4e4531fb4a62a51e6886054cfe",
+  "sourceOfTruth": "local workspace",
+  "artifact": "UDE-Next.epf",
+  "sha256": "4bb7cae06d84d04a4e98e5c1459fd963e6ce5561124eff9e0d1333525055f174",
+  "objectModuleSha256": "958b20e93c4ce1da0a51fc14054165a4631e123b212cc08241b68ca2a4304b99",
+  "source": "UDE-Next-source.zip",
+  "sourceSha256": "f0e81853c15df23029e798ed56bfd12a193ac739c7e4efe53785addc97b1e276",
+  "platformTested": "8.3.27.2490 teaching; synthetic file databases",
+  "createdAt": "2026-12-16T14:02:39.328487+07:00",
+  "verification": "verification/summary.json"
+}

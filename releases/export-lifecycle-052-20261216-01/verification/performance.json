@@ -1,0 +1,3629 @@
+{
+  "platform": "1C 8.3.27.2490 teaching; synthetic file bases",
+  "scope": "No OS file cache flush. Schema timings exclude fixture generation/header read. Before full and repeat columns refer to the same full call for large baseline. After1500 full check once, repeat three times. Other full/repeat groups three each. Intermediate modules identified per case; measured schema functions compared with final source separately.",
+  "schema": [
+    {
+      "case": "bench-before10",
+      "raw": [
+        {
+          "version": "before",
+          "objects": 10,
+          "trial": 1,
+          "fullMs": 418,
+          "repeatMs": 422
+        },
+        {
+          "version": "before",
+          "objects": 10,
+          "trial": 2,
+          "fullMs": 414,
+          "repeatMs": 421
+        },
+        {
+          "version": "before",
+          "objects": 10,
+          "trial": 3,
+          "fullMs": 424,
+          "repeatMs": 423
+        }
+      ],
+      "firstRepeatMs": 422,
+      "medianRepeatMs": 422,
+      "medianFullMs": 418,
+      "fullTrials": 3,
+      "profiles": [],
+      "identity": [
+        {
+          "version": "before",
+          "sha256": "e49b080841e5d9147b43c88e1b247d383900e55e42b493e32dcea4f96ce36a54",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        },
+        {
+          "version": "after",
+          "sha256": "6600ad058b506401f8c0974f30d82b5055cbb7ac290e7acee90ac0e177147724",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        }
+      ]
+    },
+    {
+      "case": "bench-after10",
+      "raw": [
+        {
+          "version": "after",
+          "objects": 10,
+          "trial": 1,
+          "fullMs": 902,
+          "repeatMs": 19
+        },
+        {
+          "version": "after",
+          "objects": 10,
+          "trial": 2,
+          "fullMs": 834,
+          "repeatMs": 17
+        },
+        {
+          "version": "after",
+          "objects": 10,
+          "trial": 3,
+          "fullMs": 822,
+          "repeatMs": 17
+        }
+      ],
+      "firstRepeatMs": 19,
+      "medianRepeatMs": 17,
+      "medianFullMs": 834,
+      "fullTrials": 3,
+      "profiles": [],
+      "identity": [
+        {
+          "version": "before",
+          "sha256": "e49b080841e5d9147b43c88e1b247d383900e55e42b493e32dcea4f96ce36a54",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        },
+        {
+          "version": "after",
+          "sha256": "6600ad058b506401f8c0974f30d82b5055cbb7ac290e7acee90ac0e177147724",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        }
+      ]
+    },
+    {
+      "case": "bench-before500",
+      "raw": [
+        {
+          "version": "before",
+          "objects": 500,
+          "trial": 1,
+          "fullMs": 20887,
+          "repeatMs": 20887
+        },
+        {
+          "version": "before",
+          "objects": 500,
+          "trial": 2,
+          "fullMs": 20751,
+          "repeatMs": 20751
+        },
+        {
+          "version": "before",
+          "objects": 500,
+          "trial": 3,
+          "fullMs": 20638,
+          "repeatMs": 20638
+        }
+      ],
+      "firstRepeatMs": 20887,
+      "medianRepeatMs": 20751,
+      "medianFullMs": 20751,
+      "fullTrials": 3,
+      "profiles": [],
+      "identity": [
+        {
+          "version": "before",
+          "sha256": "e49b080841e5d9147b43c88e1b247d383900e55e42b493e32dcea4f96ce36a54",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        },
+        {
+          "version": "after",
+          "sha256": "6600ad058b506401f8c0974f30d82b5055cbb7ac290e7acee90ac0e177147724",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        }
+      ]
+    },
+    {
+      "case": "bench-after500",
+      "raw": [
+        {
+          "version": "after",
+          "objects": 500,
+          "trial": 1,
+          "fullMs": 41082,
+          "repeatMs": 578
+        },
+        {
+          "version": "after",
+          "objects": 500,
+          "trial": 2,
+          "fullMs": 41259,
+          "repeatMs": 593
+        },
+        {
+          "version": "after",
+          "objects": 500,
+          "trial": 3,
+          "fullMs": 41208,
+          "repeatMs": 577
+        }
+      ],
+      "firstRepeatMs": 578,
+      "medianRepeatMs": 578,
+      "medianFullMs": 41208,
+      "fullTrials": 3,
+      "profiles": [],
+      "identity": [
+        {
+          "version": "before",
+          "sha256": "e49b080841e5d9147b43c88e1b247d383900e55e42b493e32dcea4f96ce36a54",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        },
+        {
+          "version": "after",
+          "sha256": "9273319e3001e69bd1bc6288f46dcbdd65e04aafdf3d3cd0b56fd93c2295fbbe",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        }
+      ]
+    },
+    {
+      "case": "bench-before1500",
+      "raw": [
+        {
+          "version": "before",
+          "objects": 1500,
+          "trial": 1,
+          "fullMs": 62079,
+          "repeatMs": 62079
+        },
+        {
+          "version": "before",
+          "objects": 1500,
+          "trial": 2,
+          "fullMs": 61166,
+          "repeatMs": 61166
+        },
+        {
+          "version": "before",
+          "objects": 1500,
+          "trial": 3,
+          "fullMs": 62953,
+          "repeatMs": 62953
+        }
+      ],
+      "firstRepeatMs": 62079,
+      "medianRepeatMs": 62079,
+      "medianFullMs": 62079,
+      "fullTrials": 3,
+      "profiles": [
+        {
+          "formatVersion": 1,
+          "phase": "initializing",
+          "metrics": [
+            {
+              "phase": "schemaIntegrity",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 62079,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "hash",
+              "rule": "",
+              "dataset": "",
+              "calls": 3256,
+              "ms": 34909,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "jsonWrite",
+              "rule": "",
+              "dataset": "",
+              "calls": 425816,
+              "ms": 9852,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "jsonRead",
+              "rule": "",
+              "dataset": "",
+              "calls": 1756,
+              "ms": 23843,
+              "rows": 0,
+              "bytes": 0
+            }
+          ],
+          "objects": 0,
+          "spoolBytes": 0,
+          "stateRepresentationBytes": 1432,
+          "pending": 0,
+          "references": 0
+        },
+        {
+          "formatVersion": 1,
+          "phase": "initializing",
+          "metrics": [
+            {
+              "phase": "schemaIntegrity",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 61166,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "hash",
+              "rule": "",
+              "dataset": "",
+              "calls": 3256,
+              "ms": 34247,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "jsonWrite",
+              "rule": "",
+              "dataset": "",
+              "calls": 425816,
+              "ms": 9592,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "jsonRead",
+              "rule": "",
+              "dataset": "",
+              "calls": 1756,
+              "ms": 23562,
+              "rows": 0,
+              "bytes": 0
+            }
+          ],
+          "objects": 0,
+          "spoolBytes": 0,
+          "stateRepresentationBytes": 1432,
+          "pending": 0,
+          "references": 0
+        },
+        {
+          "formatVersion": 1,
+          "phase": "initializing",
+          "metrics": [
+            {
+              "phase": "schemaIntegrity",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 62953,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "hash",
+              "rule": "",
+              "dataset": "",
+              "calls": 3256,
+              "ms": 35370,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "jsonWrite",
+              "rule": "",
+              "dataset": "",
+              "calls": 425816,
+              "ms": 9886,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "jsonRead",
+              "rule": "",
+              "dataset": "",
+              "calls": 1756,
+              "ms": 24051,
+              "rows": 0,
+              "bytes": 0
+            }
+          ],
+          "objects": 0,
+          "spoolBytes": 0,
+          "stateRepresentationBytes": 1432,
+          "pending": 0,
+          "references": 0
+        }
+      ],
+      "identity": [
+        {
+          "version": "before",
+          "sha256": "e49b080841e5d9147b43c88e1b247d383900e55e42b493e32dcea4f96ce36a54",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        },
+        {
+          "version": "after",
+          "sha256": "1e6e65966c5941ee48880e07a0e685791b92749de70710699b31afd651424e46",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        }
+      ]
+    },
+    {
+      "case": "bench-after1500",
+      "raw": [
+        {
+          "version": "after",
+          "objects": 1500,
+          "trial": 1,
+          "fullMs": 128902,
+          "repeatMs": 1363
+        },
+        {
+          "version": "after",
+          "objects": 1500,
+          "trial": 2,
+          "fullMs": 0,
+          "repeatMs": 1395
+        },
+        {
+          "version": "after",
+          "objects": 1500,
+          "trial": 3,
+          "fullMs": 0,
+          "repeatMs": 1369
+        }
+      ],
+      "firstRepeatMs": 1363,
+      "medianRepeatMs": 1369,
+      "medianFullMs": 128902,
+      "fullTrials": 1,
+      "profiles": [
+        {
+          "formatVersion": 1,
+          "phase": "initializing",
+          "metrics": [
+            {
+              "phase": "schemaIntegrity",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 1363,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "fileSHA256",
+              "rule": "",
+              "dataset": "",
+              "calls": 1756,
+              "ms": 223,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "hash",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 55,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "canonicalization",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 55,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "jsonWrite",
+              "rule": "",
+              "dataset": "",
+              "calls": 1054,
+              "ms": 23,
+              "rows": 0,
+              "bytes": 0
+            }
+          ],
+          "objects": 0,
+          "spoolBytes": 0,
+          "stateRepresentationBytes": 1725,
+          "pending": 0,
+          "references": 0,
+          "updatedAt": "2026-12-16T07:44:19",
+          "incomplete": true,
+          "publicationStartedAt": "0001-01-01T00:00:00",
+          "activeOperationMs": 0,
+          "mode": "sync"
+        },
+        {
+          "formatVersion": 1,
+          "phase": "initializing",
+          "metrics": [
+            {
+              "phase": "schemaIntegrity",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 1395,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "fileSHA256",
+              "rule": "",
+              "dataset": "",
+              "calls": 1756,
+              "ms": 221,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "hash",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 57,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "canonicalization",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 57,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "jsonWrite",
+              "rule": "",
+              "dataset": "",
+              "calls": 1054,
+              "ms": 29,
+              "rows": 0,
+              "bytes": 0
+            }
+          ],
+          "objects": 0,
+          "spoolBytes": 0,
+          "stateRepresentationBytes": 1725,
+          "pending": 0,
+          "references": 0,
+          "updatedAt": "2026-12-16T07:44:20",
+          "incomplete": true,
+          "publicationStartedAt": "0001-01-01T00:00:00",
+          "activeOperationMs": 0,
+          "mode": "sync"
+        },
+        {
+          "formatVersion": 1,
+          "phase": "initializing",
+          "metrics": [
+            {
+              "phase": "schemaIntegrity",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 1368,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "fileSHA256",
+              "rule": "",
+              "dataset": "",
+              "calls": 1756,
+              "ms": 229,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "hash",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 56,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "canonicalization",
+              "rule": "",
+              "dataset": "",
+              "calls": 1,
+              "ms": 56,
+              "rows": 0,
+              "bytes": 0
+            },
+            {
+              "phase": "jsonWrite",
+              "rule": "",
+              "dataset": "",
+              "calls": 1054,
+              "ms": 23,
+              "rows": 0,
+              "bytes": 0
+            }
+          ],
+          "objects": 0,
+          "spoolBytes": 0,
+          "stateRepresentationBytes": 1725,
+          "pending": 0,
+          "references": 0,
+          "updatedAt": "2026-12-16T07:44:22",
+          "incomplete": true,
+          "publicationStartedAt": "0001-01-01T00:00:00",
+          "activeOperationMs": 0,
+          "mode": "sync"
+        }
+      ],
+      "identity": [
+        {
+          "version": "before",
+          "sha256": "e49b080841e5d9147b43c88e1b247d383900e55e42b493e32dcea4f96ce36a54",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        },
+        {
+          "version": "after",
+          "sha256": "c77117c5d764ecba3267bc44bafbadc6626f9e294e1c8ebfa4eba5f8ee96a03f",
+          "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+        }
+      ]
+    }
+  ],
+  "cycle": [
+    {
+      "version": "before",
+      "trial": 1,
+      "preparationMs": 567,
+      "publicationMs": 499,
+      "loadingMs": 199,
+      "zipBytes": 3583,
+      "stateRepresentationBytes": 68771
+    },
+    {
+      "version": "before",
+      "trial": 2,
+      "preparationMs": 538,
+      "publicationMs": 483,
+      "loadingMs": 211,
+      "zipBytes": 3578,
+      "stateRepresentationBytes": 68772
+    },
+    {
+      "version": "before",
+      "trial": 3,
+      "preparationMs": 548,
+      "publicationMs": 475,
+      "loadingMs": 201,
+      "zipBytes": 3579,
+      "stateRepresentationBytes": 68770
+    },
+    {
+      "version": "after",
+      "trial": 1,
+      "preparationMs": 411,
+      "publicationMs": 325,
+      "loadingMs": 198,
+      "zipBytes": 3577,
+      "stateRepresentationBytes": 87474
+    },
+    {
+      "version": "after",
+      "trial": 2,
+      "preparationMs": 393,
+      "publicationMs": 332,
+      "loadingMs": 204,
+      "zipBytes": 3576,
+      "stateRepresentationBytes": 87471
+    },
+    {
+      "version": "after",
+      "trial": 3,
+      "preparationMs": 405,
+      "publicationMs": 317,
+      "loadingMs": 203,
+      "zipBytes": 3577,
+      "stateRepresentationBytes": 87471
+    }
+  ],
+  "processes": [
+    {
+      "path": "evidence/lifecycle052-create-0a535402d5994a8d9b3788c57e66d8d3",
+      "command": {
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional02;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-0a535402d5994a8d9b3788c57e66d8d3\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:30:26.2946982+07:00"
+      },
+      "result": {
+        "finished": "2026-12-16T14:30:26.9058729+07:00",
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 0.5574615,
+        "pid": 11112
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-1888ccf33d024aeeb89e896678aca731",
+      "command": {
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-before500;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-1888ccf33d024aeeb89e896678aca731\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:23:18.8440139+07:00"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 23960,
+        "finished": "2026-12-16T14:23:19.4616053+07:00",
+        "exitCode": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0,
+        "elapsedSeconds": 0.5641972,
+        "memoryMeasured": false
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-30cfca1c60b84f768babf3fe20415dd1",
+      "command": {
+        "started": "2026-12-16T14:29:18.4677139+07:00",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-cycle01;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-30cfca1c60b84f768babf3fe20415dd1\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "exitCode": 0,
+        "memorySamples": 0,
+        "memoryMeasured": false,
+        "pid": 20472,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 0,
+        "elapsedSeconds": 0.5377566,
+        "finished": "2026-12-16T14:29:19.0616999+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-3fabb2734b4b43dbaa71fddf735e54b0",
+      "command": {
+        "started": "2026-12-16T14:23:03.4752631+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-after10;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-3fabb2734b4b43dbaa71fddf735e54b0\\platform.log"
+        ]
+      },
+      "result": {
+        "memorySamples": 0,
+        "pid": 3464,
+        "memoryMeasured": false,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "elapsedSeconds": 0.5369105,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:23:04.0660996+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-4e05ad74eed641a9b3a302a13e862429",
+      "command": {
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-before10;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-4e05ad74eed641a9b3a302a13e862429\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:22:34.5751679+07:00"
+      },
+      "result": {
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "peakWorkingSetBytes": 0,
+        "pid": 9012,
+        "elapsedSeconds": 0.5781876,
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "finished": "2026-12-16T14:22:35.2066556+07:00",
+        "memorySamples": 0
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-589b89b3fcac4f96afa241bc78ffcd10",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional01;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-589b89b3fcac4f96afa241bc78ffcd10\\platform.log"
+        ],
+        "started": "2026-12-16T14:22:17.5697124+07:00"
+      },
+      "result": {
+        "elapsedSeconds": 0.5554701,
+        "finished": "2026-12-16T14:22:18.1845580+07:00",
+        "sampledPeakPrivateBytes": 0,
+        "pid": 12124,
+        "peakWorkingSetBytes": 0,
+        "memorySamples": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "exitCode": 0,
+        "memoryMeasured": false
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-76262ba8c48f4eb9806f428bc0440bc0",
+      "command": {
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial06;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-76262ba8c48f4eb9806f428bc0440bc0\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:16:18.7300480+07:00"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:16:19.3124471+07:00",
+        "peakWorkingSetBytes": 0,
+        "elapsedSeconds": 0.5327568,
+        "pid": 14220,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "exitCode": 0
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-7694d5d35d4d45098c60a29b7e53b0e9",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:31:12.0170343+07:00",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional03;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-7694d5d35d4d45098c60a29b7e53b0e9\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "exitCode": 0,
+        "pid": 10460,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0,
+        "elapsedSeconds": 0.5563498,
+        "sampledPeakPrivateBytes": 0,
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:31:12.6297722+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-76a0618b61794dd3a9d165a66a5d37bc",
+      "command": {
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-after1500;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-76a0618b61794dd3a9d165a66a5d37bc\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:42:03.4168352+07:00"
+      },
+      "result": {
+        "pid": 11332,
+        "elapsedSeconds": 0.5683578,
+        "exitCode": 0,
+        "finished": "2026-12-16T14:42:04.0489542+07:00",
+        "sampledPeakPrivateBytes": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "memoryMeasured": false
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-80411f89cda14b3fb4e743fa67207225",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:15:44.4991642+07:00",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial04;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-80411f89cda14b3fb4e743fa67207225\\platform.log"
+        ]
+      },
+      "result": {
+        "elapsedSeconds": 0.5677691,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:15:45.1275634+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 0,
+        "sampledPeakPrivateBytes": 0,
+        "pid": 8316,
+        "memorySamples": 0
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-8f6170807d474799a936b548c3943eec",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:25:27.7886633+07:00",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-after500;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-8f6170807d474799a936b548c3943eec\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "exitCode": 0,
+        "pid": 7708,
+        "peakWorkingSetBytes": 0,
+        "finished": "2026-12-16T14:25:28.4000207+07:00",
+        "memorySamples": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 0.5540749,
+        "memoryMeasured": false
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-998aa3028afb4a4a997aec62999f5fd5",
+      "command": {
+        "started": "2026-12-16T14:15:14.4541004+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial02;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-998aa3028afb4a4a997aec62999f5fd5\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "exitCode": 0,
+        "pid": 10440,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 0.5765089,
+        "peakWorkingSetBytes": 0,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "finished": "2026-12-16T14:15:15.0881414+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-baabfd950fc64f7fbc31e85bf2169b5e",
+      "command": {
+        "started": "2026-12-16T14:14:57.9278257+07:00",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial01;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-baabfd950fc64f7fbc31e85bf2169b5e\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 0.5733304,
+        "finished": "2026-12-16T14:14:58.5555482+07:00",
+        "peakWorkingSetBytes": 0,
+        "pid": 5624,
+        "exitCode": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "memoryMeasured": false
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-bc0db3499a93427ab3e2b4a54e725346",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional05;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-bc0db3499a93427ab3e2b4a54e725346\\platform.log"
+        ],
+        "started": "2026-12-16T14:52:19.6253833+07:00"
+      },
+      "result": {
+        "elapsedSeconds": 3.3709247,
+        "peakWorkingSetBytes": 0,
+        "exitCode": 0,
+        "finished": "2026-12-16T14:52:23.2927783+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 11028,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-ef07754aee3746d69c505cea094d9641",
+      "command": {
+        "started": "2026-12-16T14:46:49.1540048+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional04;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-ef07754aee3746d69c505cea094d9641\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:46:49.7152493+07:00",
+        "elapsedSeconds": 0.5418032,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 12764
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-f4b9d7e7f6884d1798f4ea684328dea6",
+      "command": {
+        "started": "2026-12-16T14:15:29.8124792+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial03;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-f4b9d7e7f6884d1798f4ea684328dea6\\platform.log"
+        ]
+      },
+      "result": {
+        "pid": 13692,
+        "memorySamples": 0,
+        "finished": "2026-12-16T14:15:30.4073530+07:00",
+        "exitCode": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memoryMeasured": false,
+        "peakWorkingSetBytes": 0,
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 0.5418386
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-faf075353a7b4466844239e585ec6611",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial05;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-faf075353a7b4466844239e585ec6611\\platform.log"
+        ],
+        "started": "2026-12-16T14:16:01.8869826+07:00"
+      },
+      "result": {
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "sampledPeakPrivateBytes": 0,
+        "pid": 26096,
+        "memoryMeasured": false,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "finished": "2026-12-16T14:16:02.4815382+07:00",
+        "elapsedSeconds": 0.5365095
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-create-fd32bdf46df947b58b90c8cb630551f9",
+      "command": {
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-before1500;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-create-fd32bdf46df947b58b90c8cb630551f9\\platform.log"
+        ],
+        "started": "2026-12-16T14:36:54.7954266+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "pid": 7104,
+        "sampledPeakPrivateBytes": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "peakWorkingSetBytes": 0,
+        "memorySamples": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 0.6123968,
+        "finished": "2026-12-16T14:36:55.4608172+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-final-cross-target-8713ea4611bd4044b957d1f906fbb3a4",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-loading-lifecycle052-final02-target",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange\\build\\loading-config-lifecycle052-final02-target",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-final-cross-target-8713ea4611bd4044b957d1f906fbb3a4\\platform.log"
+        ],
+        "started": "2026-12-16T14:48:51.8451371+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:48:53.0350159+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 1.1667836,
+        "peakWorkingSetBytes": 0,
+        "pid": 22020
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-01aa477c91904abe9a4378d3d4ddb1f4",
+      "command": {
+        "started": "2026-12-16T14:29:19.0741161+07:00",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-cycle01",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-cycle01",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-01aa477c91904abe9a4378d3d4ddb1f4\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "exitCode": 0,
+        "memorySamples": 0,
+        "memoryMeasured": false,
+        "pid": 12588,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 0,
+        "elapsedSeconds": 1.2776359,
+        "finished": "2026-12-16T14:29:20.3757692+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-1a508599c6904288a58fec82d0d8e77c",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-before500",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-bench-before500",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-1a508599c6904288a58fec82d0d8e77c\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:23:19.4738840+07:00"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 26536,
+        "finished": "2026-12-16T14:23:20.8042111+07:00",
+        "exitCode": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0,
+        "elapsedSeconds": 1.3048876,
+        "memoryMeasured": false
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-1bc251fb85b544679b7ce59f8769c66f",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-after1500",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-bench-after1500",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-1bc251fb85b544679b7ce59f8769c66f\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:42:04.0608680+07:00"
+      },
+      "result": {
+        "pid": 5784,
+        "elapsedSeconds": 1.3087487,
+        "exitCode": 0,
+        "finished": "2026-12-16T14:42:05.3953164+07:00",
+        "sampledPeakPrivateBytes": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "memoryMeasured": false
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-3f0edf2d7f464b0a9f2448965f0f0179",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial05",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-trial05",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-3f0edf2d7f464b0a9f2448965f0f0179\\platform.log"
+        ],
+        "started": "2026-12-16T14:16:02.4939023+07:00"
+      },
+      "result": {
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "sampledPeakPrivateBytes": 0,
+        "pid": 12592,
+        "memoryMeasured": false,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "finished": "2026-12-16T14:16:03.8011557+07:00",
+        "elapsedSeconds": 1.2831451
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-4936cbbcf33e4ac7a801b76a6c6017b0",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional05",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-functional05",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-4936cbbcf33e4ac7a801b76a6c6017b0\\platform.log"
+        ],
+        "started": "2026-12-16T14:52:23.3065773+07:00"
+      },
+      "result": {
+        "elapsedSeconds": 2.0212108,
+        "peakWorkingSetBytes": 0,
+        "exitCode": 0,
+        "finished": "2026-12-16T14:52:25.3631170+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 22944,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-52f8b7ba76de41de87509afde4d1e28f",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional01",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-functional01",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-52f8b7ba76de41de87509afde4d1e28f\\platform.log"
+        ],
+        "started": "2026-12-16T14:22:18.1987351+07:00"
+      },
+      "result": {
+        "elapsedSeconds": 1.3323478,
+        "finished": "2026-12-16T14:22:19.5564009+07:00",
+        "sampledPeakPrivateBytes": 0,
+        "pid": 26308,
+        "peakWorkingSetBytes": 0,
+        "memorySamples": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "exitCode": 0,
+        "memoryMeasured": false
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-636ccbc043a4406a83983a8609e03fc7",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-before1500",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-bench-before1500",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-636ccbc043a4406a83983a8609e03fc7\\platform.log"
+        ],
+        "started": "2026-12-16T14:36:55.4753625+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "pid": 14504,
+        "sampledPeakPrivateBytes": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "peakWorkingSetBytes": 0,
+        "memorySamples": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 1.3652174,
+        "finished": "2026-12-16T14:36:56.8679423+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-63f7e5cfa86144beb2e1f43b6165cf1b",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial06",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-trial06",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-63f7e5cfa86144beb2e1f43b6165cf1b\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:16:19.3246724+07:00"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:16:20.6073260+07:00",
+        "peakWorkingSetBytes": 0,
+        "elapsedSeconds": 1.2542541,
+        "pid": 20212,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "exitCode": 0
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-6c9298b1ac0f42d687bfb0868d9f2a65",
+      "command": {
+        "started": "2026-12-16T14:15:15.1008760+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial02",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-trial02",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-6c9298b1ac0f42d687bfb0868d9f2a65\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "exitCode": 0,
+        "pid": 9796,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 1.2894507,
+        "peakWorkingSetBytes": 0,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "finished": "2026-12-16T14:15:16.4152641+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-7a3b4d427f634b9b875f4dddb132ae17",
+      "command": {
+        "started": "2026-12-16T14:23:04.0787276+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-after10",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-bench-after10",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-7a3b4d427f634b9b875f4dddb132ae17\\platform.log"
+        ]
+      },
+      "result": {
+        "memorySamples": 0,
+        "pid": 25924,
+        "memoryMeasured": false,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "elapsedSeconds": 1.3019707,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:23:05.4047900+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-7bbc11a6684547bd878ce06997811ce2",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-before10",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-bench-before10",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-7bbc11a6684547bd878ce06997811ce2\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:22:35.2189234+07:00"
+      },
+      "result": {
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "peakWorkingSetBytes": 0,
+        "pid": 5856,
+        "elapsedSeconds": 1.3000609,
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "finished": "2026-12-16T14:22:36.5434246+07:00",
+        "memorySamples": 0
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-91fe2cfbc07c4e81b9c95573024c27a7",
+      "command": {
+        "started": "2026-12-16T14:46:49.7236364+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional04",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-functional04",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-91fe2cfbc07c4e81b9c95573024c27a7\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:46:50.9975719+07:00",
+        "elapsedSeconds": 1.2554188,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 14948
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-a06ab3dac82e4c33a90cc9ab1a5d9002",
+      "command": {
+        "started": "2026-12-16T14:14:58.5678934+07:00",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial01",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-trial01",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-a06ab3dac82e4c33a90cc9ab1a5d9002\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 1.3143364,
+        "finished": "2026-12-16T14:14:59.9070346+07:00",
+        "peakWorkingSetBytes": 0,
+        "pid": 13112,
+        "exitCode": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "memoryMeasured": false
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-bdf806a41a8d4b10a13bc6605211eb31",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional02",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-functional02",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-bdf806a41a8d4b10a13bc6605211eb31\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:30:26.9184530+07:00"
+      },
+      "result": {
+        "finished": "2026-12-16T14:30:28.2466144+07:00",
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 1.303701,
+        "pid": 11872
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-c9e4291c1b15474cb91aff76d98346d9",
+      "command": {
+        "started": "2026-12-16T14:15:30.4198675+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial03",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-trial03",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-c9e4291c1b15474cb91aff76d98346d9\\platform.log"
+        ]
+      },
+      "result": {
+        "pid": 6004,
+        "memorySamples": 0,
+        "finished": "2026-12-16T14:15:31.7413824+07:00",
+        "exitCode": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memoryMeasured": false,
+        "peakWorkingSetBytes": 0,
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 1.2952282
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-ca2a33bd899640b8b7de458ea36b4322",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:25:28.4125896+07:00",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-after500",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-bench-after500",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-ca2a33bd899640b8b7de458ea36b4322\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "exitCode": 0,
+        "pid": 25720,
+        "peakWorkingSetBytes": 0,
+        "finished": "2026-12-16T14:25:29.7564649+07:00",
+        "memorySamples": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 1.3198235,
+        "memoryMeasured": false
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-dc3fa6a3bf004125a3c072e9f68a5e8b",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:31:12.6422082+07:00",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional03",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-functional03",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-dc3fa6a3bf004125a3c072e9f68a5e8b\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "exitCode": 0,
+        "pid": 24488,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0,
+        "elapsedSeconds": 1.3149467,
+        "sampledPeakPrivateBytes": 0,
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:31:13.9815142+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-load-ef632ef18a4548108d15919dfb6e0ca3",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:15:45.1407765+07:00",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial04",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/lifecycle052-trial04",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-load-ef632ef18a4548108d15919dfb6e0ca3\\platform.log"
+        ]
+      },
+      "result": {
+        "elapsedSeconds": 1.2722434,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:15:46.4475555+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 0,
+        "sampledPeakPrivateBytes": 0,
+        "pid": 13092,
+        "memorySamples": 0
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-07314ed57ad54fbdb7e3283cfdf49259",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional02",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-07314ed57ad54fbdb7e3283cfdf49259\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:30:28.2578639+07:00"
+      },
+      "result": {
+        "finished": "2026-12-16T14:30:33.8916636+07:00",
+        "exitCode": 0,
+        "memoryMeasured": true,
+        "sampledPeakPrivateBytes": 123592704,
+        "memorySamples": 5,
+        "peakWorkingSetBytes": 105185280,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 5.6020054,
+        "pid": 7532
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-0cbceea9a6ad45d4a1d873b61ce91230",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-before10",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-0cbceea9a6ad45d4a1d873b61ce91230\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:22:36.5588145+07:00"
+      },
+      "result": {
+        "exitCode": 0,
+        "memoryMeasured": true,
+        "peakWorkingSetBytes": 105279488,
+        "pid": 7160,
+        "elapsedSeconds": 4.1001075,
+        "sampledPeakPrivateBytes": 117637120,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "finished": "2026-12-16T14:22:40.6937329+07:00",
+        "memorySamples": 4
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-0ed2976739504486b0507fc901888006",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional05",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-0ed2976739504486b0507fc901888006\\platform.log"
+        ],
+        "started": "2026-12-16T14:52:25.3762573+07:00"
+      },
+      "result": {
+        "elapsedSeconds": 7.1899741,
+        "peakWorkingSetBytes": 110153728,
+        "exitCode": 0,
+        "finished": "2026-12-16T14:52:32.5878762+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 23332,
+        "memoryMeasured": true,
+        "sampledPeakPrivateBytes": 139669504,
+        "memorySamples": 7
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-1644eb478046448f8159b6e727181799",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:31:13.9947844+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional03",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-1644eb478046448f8159b6e727181799\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "exitCode": 0,
+        "pid": 19732,
+        "memorySamples": 6,
+        "peakWorkingSetBytes": 109608960,
+        "elapsedSeconds": 6.2704077,
+        "sampledPeakPrivateBytes": 138698752,
+        "memoryMeasured": true,
+        "finished": "2026-12-16T14:31:20.2987472+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-590720473bd349c4926a5a9f6b5060c6",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial06",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-590720473bd349c4926a5a9f6b5060c6\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:16:20.6222786+07:00"
+      },
+      "result": {
+        "status": "timeout",
+        "pid": 26516,
+        "finished": "2026-12-16T14:21:21.2327337+07:00",
+        "stopped": true,
+        "elapsedSeconds": 300.5769636
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-69546777910d4bd48bdab3495d7dc329",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional01",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-69546777910d4bd48bdab3495d7dc329\\platform.log"
+        ],
+        "started": "2026-12-16T14:22:19.5696637+07:00"
+      },
+      "result": {
+        "elapsedSeconds": 5.2381,
+        "finished": "2026-12-16T14:22:24.8398508+07:00",
+        "sampledPeakPrivateBytes": 123969536,
+        "pid": 1992,
+        "peakWorkingSetBytes": 105201664,
+        "memorySamples": 5,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "exitCode": 0,
+        "memoryMeasured": true
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-6a7f703b96a74f84a8ebcc70e00f482a",
+      "command": {
+        "started": "2026-12-16T14:29:20.3886977+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-cycle01",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-6a7f703b96a74f84a8ebcc70e00f482a\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 115380224,
+        "exitCode": 0,
+        "memorySamples": 8,
+        "memoryMeasured": true,
+        "pid": 19196,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 105107456,
+        "elapsedSeconds": 9.0557968,
+        "finished": "2026-12-16T14:29:29.4769383+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-7b17e1062c2e4e9c852b1dae2ccedbde",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-before500",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-7b17e1062c2e4e9c852b1dae2ccedbde\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:23:20.8162334+07:00"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 131346432,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 24872,
+        "finished": "2026-12-16T14:24:49.5540014+07:00",
+        "exitCode": 0,
+        "memorySamples": 87,
+        "peakWorkingSetBytes": 105246720,
+        "elapsedSeconds": 88.7064577,
+        "memoryMeasured": true
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-9dd418ef9efc4a15ac2607e31b30c6d7",
+      "command": {
+        "started": "2026-12-16T14:23:05.4180900+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-after10",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-9dd418ef9efc4a15ac2607e31b30c6d7\\platform.log"
+        ]
+      },
+      "result": {
+        "memorySamples": 4,
+        "pid": 3108,
+        "memoryMeasured": true,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "exitCode": 0,
+        "peakWorkingSetBytes": 105287680,
+        "elapsedSeconds": 4.2424209,
+        "sampledPeakPrivateBytes": 117493760,
+        "finished": "2026-12-16T14:23:09.6909903+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-9e5e5b90eb504d159fb5b5548ce4d2a3",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:25:29.7689103+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-after500",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-9e5e5b90eb504d159fb5b5548ce4d2a3\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 137854976,
+        "exitCode": 0,
+        "pid": 17960,
+        "peakWorkingSetBytes": 105328640,
+        "finished": "2026-12-16T14:28:04.0601016+07:00",
+        "memorySamples": 152,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 154.2607557,
+        "memoryMeasured": true
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-a873220f1aae4a299c84b125901970d7",
+      "command": {
+        "started": "2026-12-16T14:46:51.0073626+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-functional04",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-a873220f1aae4a299c84b125901970d7\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": true,
+        "finished": "2026-12-16T14:46:57.4877569+07:00",
+        "elapsedSeconds": 6.4611724,
+        "sampledPeakPrivateBytes": 148520960,
+        "memorySamples": 6,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 109387776,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 18128
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-b2deac1d3e754aa79141852d2b8513f6",
+      "command": {
+        "started": "2026-12-16T14:14:59.9200771+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial01",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-b2deac1d3e754aa79141852d2b8513f6\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 122142720,
+        "elapsedSeconds": 2.7267885,
+        "finished": "2026-12-16T14:15:02.6777988+07:00",
+        "peakWorkingSetBytes": 105254912,
+        "pid": 24036,
+        "exitCode": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 2,
+        "memoryMeasured": true
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-ba43a938bd2241dcbb905dca6249a860",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-before1500",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-ba43a938bd2241dcbb905dca6249a860\\platform.log"
+        ],
+        "started": "2026-12-16T14:36:56.8809559+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "pid": 23556,
+        "sampledPeakPrivateBytes": 143777792,
+        "exitCode": 0,
+        "memoryMeasured": true,
+        "peakWorkingSetBytes": 109674496,
+        "memorySamples": 259,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 262.9950617,
+        "finished": "2026-12-16T14:41:19.9103119+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-bbc3d5f684d14b3ebcef4ff1edc01f44",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:15:46.4593619+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial04",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-bbc3d5f684d14b3ebcef4ff1edc01f44\\platform.log"
+        ]
+      },
+      "result": {
+        "elapsedSeconds": 2.7819843,
+        "exitCode": 0,
+        "memoryMeasured": true,
+        "finished": "2026-12-16T14:15:49.2653054+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 105345024,
+        "sampledPeakPrivateBytes": 123355136,
+        "pid": 9728,
+        "memorySamples": 2
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-bdc73e26de2144e2b01a534fda08468f",
+      "command": {
+        "started": "2026-12-16T14:15:31.7555349+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial03",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-bdc73e26de2144e2b01a534fda08468f\\platform.log"
+        ]
+      },
+      "result": {
+        "pid": 4552,
+        "memorySamples": 1,
+        "finished": "2026-12-16T14:15:33.6245321+07:00",
+        "exitCode": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memoryMeasured": true,
+        "peakWorkingSetBytes": 105136128,
+        "sampledPeakPrivateBytes": 123117568,
+        "elapsedSeconds": 1.8375207
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-c442e9511fd245b892f288bd99427235",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-bench-after1500",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-c442e9511fd245b892f288bd99427235\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:42:05.4091871+07:00"
+      },
+      "result": {
+        "pid": 15788,
+        "elapsedSeconds": 136.8340045,
+        "exitCode": 0,
+        "finished": "2026-12-16T14:44:22.2774583+07:00",
+        "sampledPeakPrivateBytes": 139755520,
+        "peakWorkingSetBytes": 105553920,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 135,
+        "memoryMeasured": true
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-c5d46bd5dce94786afd1178f57e8c89d",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial05",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-c5d46bd5dce94786afd1178f57e8c89d\\platform.log"
+        ],
+        "started": "2026-12-16T14:16:03.8170005+07:00"
+      },
+      "result": {
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "sampledPeakPrivateBytes": 124985344,
+        "pid": 6536,
+        "memoryMeasured": true,
+        "memorySamples": 4,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 105299968,
+        "finished": "2026-12-16T14:16:08.3088046+07:00",
+        "elapsedSeconds": 4.4553334
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-run-cfcb1d5597154623a70e876f50095eb4",
+      "command": {
+        "started": "2026-12-16T14:15:16.4276171+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-lifecycle052-trial02",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-run-cfcb1d5597154623a70e876f50095eb4\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": true,
+        "exitCode": 0,
+        "pid": 19472,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 2.706169,
+        "peakWorkingSetBytes": 105136128,
+        "sampledPeakPrivateBytes": 122523648,
+        "memorySamples": 2,
+        "finished": "2026-12-16T14:15:19.1658861+07:00"
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-two-contender-391f7b028c1c4adbb8335bb2f67e87c6",
+      "command": {
+        "started": "2026-12-16T14:29:07.1482622+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-lifecycle052-two2",
+          "/C",
+          "contender",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-two-contender-391f7b028c1c4adbb8335bb2f67e87c6\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "elapsedSeconds": 1.1118547,
+        "memoryMeasured": false,
+        "memorySamples": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 0,
+        "exitCode": 0,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:29:08.3145834+07:00",
+        "pid": 4520
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-two-create1-4da4363be65247a18ffe94deca1d576d",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-lifecycle052-two1;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-two-create1-4da4363be65247a18ffe94deca1d576d\\platform.log"
+        ],
+        "started": "2026-12-16T14:28:44.4538818+07:00"
+      },
+      "result": {
+        "finished": "2026-12-16T14:28:45.0985619+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "exitCode": 0,
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 0.5806234,
+        "memoryMeasured": false,
+        "pid": 25492,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-two-create2-70ee8a2641504ed698dd49c790272933",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-lifecycle052-two2;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-two-create2-70ee8a2641504ed698dd49c790272933\\platform.log"
+        ],
+        "started": "2026-12-16T14:28:46.5230146+07:00"
+      },
+      "result": {
+        "finished": "2026-12-16T14:28:47.0761259+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "exitCode": 0,
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 0.5294812,
+        "memoryMeasured": false,
+        "pid": 18344,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-two-holder-acf052a7355746758709d7d77c586ad9",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:29:05.9837300+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-lifecycle052-two1",
+          "/C",
+          "holder",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-two-holder-acf052a7355746758709d7d77c586ad9\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "pid": 20964,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0,
+        "finished": "2026-12-16T14:29:08.3105408+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memoryMeasured": false,
+        "exitCode": 0,
+        "elapsedSeconds": 2.2562905
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-two-load1-50d16f2df7ce4fce9e060e38c75bf665",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-lifecycle052-two1",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange\\build\\lifecycle052-concurrency01",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-two-load1-50d16f2df7ce4fce9e060e38c75bf665\\platform.log"
+        ],
+        "started": "2026-12-16T14:28:45.1129508+07:00"
+      },
+      "result": {
+        "finished": "2026-12-16T14:28:46.5091975+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "exitCode": 0,
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 1.3708347,
+        "memoryMeasured": false,
+        "pid": 16696,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/lifecycle052-two-load2-9efef8e64e934a098ce753cffbcc358c",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-lifecycle052-two2",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange\\build\\lifecycle052-concurrency01",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-two-load2-9efef8e64e934a098ce753cffbcc358c\\platform.log"
+        ],
+        "started": "2026-12-16T14:28:47.0846178+07:00"
+      },
+      "result": {
+        "finished": "2026-12-16T14:28:48.3264500+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "exitCode": 0,
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 1.2216379,
+        "memoryMeasured": false,
+        "pid": 16816,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/next-build-864507853b1d43a78f67491064e7e776",
+      "command": {
+        "started": "2026-12-16T14:46:32.5793673+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-stage4",
+          "/LoadExternalDataProcessorOrReportFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange\\src_next\\epf\\Арт_ПроектОбменаДанными.xml",
+          "D:\\Work\\Codex\\UniversalDataExchange\\build\\next\\Арт_ПроектОбменаДанными.epf",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\next-build-864507853b1d43a78f67491064e7e776\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:46:33.7704983+07:00",
+        "elapsedSeconds": 1.1334538,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 21748
+      }
+    },
+    {
+      "path": "evidence/next-test-build-9dd36ebecae0489eac2cd054b224de22",
+      "command": {
+        "started": "2026-12-16T14:46:33.7888116+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-stage4",
+          "/LoadExternalDataProcessorOrReportFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange\\build\\next-tests-src\\Арт_ПроектОбменаДаннымиТесты.xml",
+          "D:\\Work\\Codex\\UniversalDataExchange\\build\\next\\Арт_ПроектОбменаДаннымиТесты.epf",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\next-test-build-9dd36ebecae0489eac2cd054b224de22\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:46:34.9684608+07:00",
+        "elapsedSeconds": 1.1525139,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 25548
+      }
+    },
+    {
+      "path": "evidence/query-single-create-007e147d16c9496e87f141fc398a7e70",
+      "command": {
+        "started": "2026-12-16T14:06:04.7596033+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-baseline02;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-create-007e147d16c9496e87f141fc398a7e70\\platform.log"
+        ]
+      },
+      "result": {
+        "memorySamples": 0,
+        "elapsedSeconds": 0.5264334,
+        "finished": "2026-12-16T14:06:05.3319453+07:00",
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "pid": 21868
+      }
+    },
+    {
+      "path": "evidence/query-single-create-1a34ed07592740beb5eec709d9b3c4b9",
+      "command": {
+        "started": "2026-12-16T14:46:42.4198709+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-final02;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-create-1a34ed07592740beb5eec709d9b3c4b9\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:46:43.0058655+07:00",
+        "elapsedSeconds": 0.5618448,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 708
+      }
+    },
+    {
+      "path": "evidence/query-single-create-8bf7aa6e582c4b9797d2ab2b156b04ee",
+      "command": {
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-baseline;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-create-8bf7aa6e582c4b9797d2ab2b156b04ee\\platform.log"
+        ],
+        "started": "2026-12-16T14:05:44.8172947+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memoryMeasured": false,
+        "elapsedSeconds": 0.6462282,
+        "exitCode": 0,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:05:45.5216763+07:00",
+        "peakWorkingSetBytes": 0,
+        "pid": 21072
+      }
+    },
+    {
+      "path": "evidence/query-single-create-f93af371991f43428f08e1cd65ac167c",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:11:41.5557076+07:00",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-after01;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-create-f93af371991f43428f08e1cd65ac167c\\platform.log"
+        ]
+      },
+      "result": {
+        "elapsedSeconds": 0.5328078,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:11:42.1374835+07:00",
+        "exitCode": 0,
+        "pid": 11708,
+        "peakWorkingSetBytes": 0,
+        "memoryMeasured": false,
+        "memorySamples": 0
+      }
+    },
+    {
+      "path": "evidence/query-single-load-677f9d9d64ce4f3cb57c7f194a6c9786",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:11:42.1504750+07:00",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-after01",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/query-single-lifecycle052-after01",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-load-677f9d9d64ce4f3cb57c7f194a6c9786\\platform.log"
+        ]
+      },
+      "result": {
+        "elapsedSeconds": 1.214867,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:11:43.3918932+07:00",
+        "exitCode": 0,
+        "pid": 15840,
+        "peakWorkingSetBytes": 0,
+        "memoryMeasured": false,
+        "memorySamples": 0
+      }
+    },
+    {
+      "path": "evidence/query-single-load-6a3982a68a3643c4a235195c891dfabc",
+      "command": {
+        "started": "2026-12-16T14:46:43.0132386+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-final02",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/query-single-lifecycle052-final02",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-load-6a3982a68a3643c4a235195c891dfabc\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:46:44.2421621+07:00",
+        "elapsedSeconds": 1.208834,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 20872
+      }
+    },
+    {
+      "path": "evidence/query-single-load-a33ccea0da2846ea99355667c964ec9f",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-baseline",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/query-single-lifecycle052-baseline",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-load-a33ccea0da2846ea99355667c964ec9f\\platform.log"
+        ],
+        "started": "2026-12-16T14:05:45.5374426+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memoryMeasured": false,
+        "elapsedSeconds": 0.6782049,
+        "exitCode": 1,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:05:46.2462598+07:00",
+        "peakWorkingSetBytes": 0,
+        "pid": 15848
+      }
+    },
+    {
+      "path": "evidence/query-single-load-c4c879c75c88498686358dce1fee16be",
+      "command": {
+        "started": "2026-12-16T14:06:05.3449948+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-baseline02",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/query-single-lifecycle052-baseline02",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-load-c4c879c75c88498686358dce1fee16be\\platform.log"
+        ]
+      },
+      "result": {
+        "memorySamples": 0,
+        "elapsedSeconds": 1.2636148,
+        "finished": "2026-12-16T14:06:06.6334249+07:00",
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "pid": 13020
+      }
+    },
+    {
+      "path": "evidence/query-single-run-1259d26e13954324b78005459cba4b63",
+      "command": {
+        "started": "2026-12-16T14:06:06.6497030+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-baseline02",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-run-1259d26e13954324b78005459cba4b63\\platform.log"
+        ]
+      },
+      "result": {
+        "memorySamples": 0,
+        "elapsedSeconds": 5.1516386,
+        "finished": "2026-12-16T14:06:11.8258114+07:00",
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "pid": 7256
+      }
+    },
+    {
+      "path": "evidence/query-single-run-b18d9a4dfec1409594fb4412c415801b",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:11:43.4083425+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-after01",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-run-b18d9a4dfec1409594fb4412c415801b\\platform.log"
+        ]
+      },
+      "result": {
+        "elapsedSeconds": 4.5000203,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:11:47.9436633+07:00",
+        "exitCode": 0,
+        "pid": 6536,
+        "peakWorkingSetBytes": 0,
+        "memoryMeasured": false,
+        "memorySamples": 0
+      }
+    },
+    {
+      "path": "evidence/query-single-run-ebefcbe084664e1e9a04369e1947ce7b",
+      "command": {
+        "started": "2026-12-16T14:46:44.2517933+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-final02",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-run-ebefcbe084664e1e9a04369e1947ce7b\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:46:48.8415837+07:00",
+        "elapsedSeconds": 4.5711927,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 17368
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-create-7dfb81ccc7ff491785eca05d0fd1859a",
+      "command": {
+        "started": "2026-12-16T14:31:43.8401720+07:00",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-final01;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-create-7dfb81ccc7ff491785eca05d0fd1859a\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "finished": "2026-12-16T14:31:44.5906838+07:00",
+        "elapsedSeconds": 0.5821914,
+        "peakWorkingSetBytes": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "pid": 7732,
+        "exitCode": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-create-ccdcffde03cd47c2b96d65a8d06986a3",
+      "command": {
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-01;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-create-ccdcffde03cd47c2b96d65a8d06986a3\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:11:15.6411820+07:00"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "pid": 23484,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:11:16.4763854+07:00",
+        "elapsedSeconds": 0.5374936,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS"
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-create-e5973c2f1d0249589b2afd43c704d0e5",
+      "command": {
+        "started": "2026-12-16T14:45:38.3532904+07:00",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-final02;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-create-e5973c2f1d0249589b2afd43c704d0e5\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "elapsedSeconds": 0.5705049,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 0,
+        "finished": "2026-12-16T14:45:39.0827174+07:00",
+        "pid": 17828,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-create-ec15b1bffcad47389a6c741a58b2d471",
+      "command": {
+        "started": "2026-12-16T14:46:35.2543016+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-final03;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-create-ec15b1bffcad47389a6c741a58b2d471\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:46:36.0126555+07:00",
+        "elapsedSeconds": 0.5939183,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 20416
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-load-40683f83511149539dcdf655c0ae6f4c",
+      "command": {
+        "started": "2026-12-16T14:46:36.0200847+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-final03",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/stage53-compile-config-lifecycle052-final03",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-load-40683f83511149539dcdf655c0ae6f4c\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:46:37.5035117+07:00",
+        "elapsedSeconds": 1.4204234,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 24248
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-load-463b531474df433685067bdafa5dac5d",
+      "command": {
+        "started": "2026-12-16T14:45:39.0909167+07:00",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-final02",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/stage53-compile-config-lifecycle052-final02",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-load-463b531474df433685067bdafa5dac5d\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "elapsedSeconds": 1.3732019,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 0,
+        "finished": "2026-12-16T14:45:40.5223826+07:00",
+        "pid": 11708,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-load-6b7a3e293caa4936bac33d1635ec9185",
+      "command": {
+        "started": "2026-12-16T14:31:44.5989488+07:00",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-final01",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/stage53-compile-config-lifecycle052-final01",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-load-6b7a3e293caa4936bac33d1635ec9185\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "finished": "2026-12-16T14:31:46.0385266+07:00",
+        "elapsedSeconds": 1.3733409,
+        "peakWorkingSetBytes": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "pid": 16204,
+        "exitCode": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-load-7492762f408e4d688e6362be978b27ee",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-01",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/stage53-compile-config-lifecycle052-01",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-load-7492762f408e4d688e6362be978b27ee\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:11:16.4897993+07:00"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "pid": 23944,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:11:18.0382185+07:00",
+        "elapsedSeconds": 1.4580187,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS"
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-modules-2a6ba35916cf41ba88ab09ccb1ee891f",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-01",
+          "/CheckConfig",
+          "-ThinClient",
+          "-Server",
+          "-HandlersExistence",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-modules-2a6ba35916cf41ba88ab09ccb1ee891f\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:11:18.0524997+07:00"
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "pid": 21524,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:11:19.2006361+07:00",
+        "elapsedSeconds": 1.0775175,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS"
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-modules-43bd25c75a514d11bce1d3e8db93166e",
+      "command": {
+        "started": "2026-12-16T14:31:46.0498238+07:00",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-final01",
+          "/CheckConfig",
+          "-ThinClient",
+          "-Server",
+          "-HandlersExistence",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-modules-43bd25c75a514d11bce1d3e8db93166e\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "finished": "2026-12-16T14:31:47.1869257+07:00",
+        "elapsedSeconds": 1.0755536,
+        "peakWorkingSetBytes": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memorySamples": 0,
+        "pid": 1864,
+        "exitCode": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-modules-7c408881f2374df0b1da3ce48cfb717f",
+      "command": {
+        "started": "2026-12-16T14:46:37.5156262+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-final03",
+          "/CheckConfig",
+          "-ThinClient",
+          "-Server",
+          "-HandlersExistence",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-modules-7c408881f2374df0b1da3ce48cfb717f\\platform.log"
+        ]
+      },
+      "result": {
+        "memoryMeasured": false,
+        "finished": "2026-12-16T14:46:38.6469037+07:00",
+        "elapsedSeconds": 1.066044,
+        "sampledPeakPrivateBytes": 0,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "pid": 7144
+      }
+    },
+    {
+      "path": "evidence/stage53-compile-modules-e817206efe33441cb6dd96df7fcf76bf",
+      "command": {
+        "started": "2026-12-16T14:45:40.5356802+07:00",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-lifecycle052-final02",
+          "/CheckConfig",
+          "-ThinClient",
+          "-Server",
+          "-HandlersExistence",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-modules-e817206efe33441cb6dd96df7fcf76bf\\platform.log"
+        ],
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "elapsedSeconds": 1.0486234,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "peakWorkingSetBytes": 0,
+        "finished": "2026-12-16T14:45:41.6461325+07:00",
+        "pid": 16696,
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-checks-1cc9acab98ca403d9961128c951f25a3",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:33:31.1207520+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-target",
+          "/C",
+          "checks",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-checks-1cc9acab98ca403d9961128c951f25a3\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "finished": "2026-12-16T14:34:03.8387026+07:00",
+        "elapsedSeconds": 32.6584136,
+        "memoryMeasured": false,
+        "pid": 19260,
+        "exitCode": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-checks-2b850aaf8aaa48ef8c8442b8b2567aae",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-target",
+          "/C",
+          "checks",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-checks-2b850aaf8aaa48ef8c8442b8b2567aae\\platform.log"
+        ],
+        "started": "2026-12-16T14:49:49.3555834+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:50:22.8594685+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 33.4285176,
+        "peakWorkingSetBytes": 0,
+        "pid": 7456
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-create-source-25fb77aac90842d6931c53e5ca9a4d66",
+      "command": {
+        "started": "2026-12-16T14:32:01.8698572+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-source;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-create-source-25fb77aac90842d6931c53e5ca9a4d66\\platform.log"
+        ]
+      },
+      "result": {
+        "pid": 8860,
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 0.5550723,
+        "finished": "2026-12-16T14:32:02.5352115+07:00",
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memoryMeasured": false,
+        "exitCode": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-create-source-5aff5e5207704dc6b665470955b11b60",
+      "command": {
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-source;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-create-source-5aff5e5207704dc6b665470955b11b60\\platform.log"
+        ],
+        "started": "2026-12-16T14:48:47.3544514+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:48:48.0743728+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 0.5514459,
+        "peakWorkingSetBytes": 0,
+        "pid": 22580
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-create-target-8d2703a86283449a90a84ced9e4de696",
+      "command": {
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-target;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-create-target-8d2703a86283449a90a84ced9e4de696\\platform.log"
+        ],
+        "started": "2026-12-16T14:48:49.7340946+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:48:50.4191749+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 0.5989313,
+        "peakWorkingSetBytes": 0,
+        "pid": 6816
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-create-target-a733a3b865574d9da518c5ec6640f5bf",
+      "command": {
+        "started": "2026-12-16T14:32:04.0905969+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "CREATEINFOBASE",
+          "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-target;",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-create-target-a733a3b865574d9da518c5ec6640f5bf\\platform.log"
+        ]
+      },
+      "result": {
+        "pid": 4956,
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 0.5885804,
+        "finished": "2026-12-16T14:32:04.7715014+07:00",
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memoryMeasured": false,
+        "exitCode": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-model-source-ce01528d47674093b386beb2aaa367e6",
+      "command": {
+        "started": "2026-12-16T14:32:02.5475493+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-source",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/loading-config-lifecycle052-final01-source",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-model-source-ce01528d47674093b386beb2aaa367e6\\platform.log"
+        ]
+      },
+      "result": {
+        "pid": 13792,
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 1.2095702,
+        "finished": "2026-12-16T14:32:03.8650000+07:00",
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memoryMeasured": false,
+        "exitCode": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-model-source-d470ba7e9fb34b17ad429233fec1376b",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-source",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/loading-config-lifecycle052-final02-source",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-model-source-d470ba7e9fb34b17ad429233fec1376b\\platform.log"
+        ],
+        "started": "2026-12-16T14:48:48.0876446+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:48:49.5047094+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 1.2872011,
+        "peakWorkingSetBytes": 0,
+        "pid": 7988
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-model-target-45a9b5bbeb2242e2bd6db182fe82d7cf",
+      "command": {
+        "started": "2026-12-16T14:32:04.7803456+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-target",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/loading-config-lifecycle052-final01-target",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-model-target-45a9b5bbeb2242e2bd6db182fe82d7cf\\platform.log"
+        ]
+      },
+      "result": {
+        "pid": 25168,
+        "sampledPeakPrivateBytes": 0,
+        "elapsedSeconds": 1.159427,
+        "finished": "2026-12-16T14:32:06.0099646+07:00",
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "memoryMeasured": false,
+        "exitCode": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-model-target-f966577628a74bfdbd5645ad486c580d",
+      "command": {
+        "arguments": [
+          "DESIGNER",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-target",
+          "/LoadConfigFromFiles",
+          "D:\\Work\\Codex\\UniversalDataExchange/build/loading-config-lifecycle052-final02-target",
+          "/UpdateDBCfg",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-model-target-f966577628a74bfdbd5645ad486c580d\\platform.log"
+        ],
+        "started": "2026-12-16T14:48:50.4287377+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:48:51.6850083+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 1.1794505,
+        "peakWorkingSetBytes": 0,
+        "pid": 15744
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-modes-6f5b14f1619742019c21df0eb7be3e6b",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:34:03.8612307+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-target",
+          "/C",
+          "modes",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-modes-6f5b14f1619742019c21df0eb7be3e6b\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "finished": "2026-12-16T14:34:09.5470587+07:00",
+        "elapsedSeconds": 5.6213054,
+        "memoryMeasured": false,
+        "pid": 25492,
+        "exitCode": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-modes-dd0a0c5d93bf4526954bed556a3f9659",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-target",
+          "/C",
+          "modes",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-modes-dd0a0c5d93bf4526954bed556a3f9659\\platform.log"
+        ],
+        "started": "2026-12-16T14:50:22.8780205+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:50:28.7609922+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 5.8212218,
+        "peakWorkingSetBytes": 0,
+        "pid": 8212
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-source1-3eeaf8acc9de4bdf9a250de8a9ac2122",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-source",
+          "/C",
+          "source1",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source1-3eeaf8acc9de4bdf9a250de8a9ac2122\\platform.log"
+        ],
+        "started": "2026-12-16T14:48:53.2282176+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:49:10.0287870+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 16.7372433,
+        "peakWorkingSetBytes": 0,
+        "pid": 7588
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-source1-7248decdbbfb4fffb7bb9f7332d3ee73",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:32:35.6351561+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-source",
+          "/C",
+          "source1",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source1-7248decdbbfb4fffb7bb9f7332d3ee73\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "finished": "2026-12-16T14:32:52.3618821+07:00",
+        "elapsedSeconds": 16.6132912,
+        "memoryMeasured": false,
+        "pid": 13176,
+        "exitCode": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-source2-130f360cf445407a80cef25987ac331d",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:33:00.6898791+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-source",
+          "/C",
+          "source2",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source2-130f360cf445407a80cef25987ac331d\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "finished": "2026-12-16T14:33:07.8371280+07:00",
+        "elapsedSeconds": 7.0765748,
+        "memoryMeasured": false,
+        "pid": 16040,
+        "exitCode": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-source2-65a66a92fc4d45ef866e05c925b6e12c",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-source",
+          "/C",
+          "source2",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source2-65a66a92fc4d45ef866e05c925b6e12c\\platform.log"
+        ],
+        "started": "2026-12-16T14:49:18.6105229+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:49:25.9831387+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 7.3119535,
+        "peakWorkingSetBytes": 0,
+        "pid": 24516
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-source3-afe7f4d7eec5416da89656cae67aa746",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-source",
+          "/C",
+          "source3",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source3-afe7f4d7eec5416da89656cae67aa746\\platform.log"
+        ],
+        "started": "2026-12-16T14:49:33.5893575+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:49:40.6267089+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 6.9773254,
+        "peakWorkingSetBytes": 0,
+        "pid": 24508
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-source3-ba2e6a29a13c4c63b705109891dc0a21",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:33:15.6761873+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-source",
+          "/C",
+          "source3",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-source3-ba2e6a29a13c4c63b705109891dc0a21\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "finished": "2026-12-16T14:33:22.8516243+07:00",
+        "elapsedSeconds": 7.1098835,
+        "memoryMeasured": false,
+        "pid": 24860,
+        "exitCode": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-target1-c2f030f2d4c6487bb9b2da2b95d558e4",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:32:52.4803748+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-target",
+          "/C",
+          "target1",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target1-c2f030f2d4c6487bb9b2da2b95d558e4\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "finished": "2026-12-16T14:33:00.6756515+07:00",
+        "elapsedSeconds": 8.0934573,
+        "memoryMeasured": false,
+        "pid": 8256,
+        "exitCode": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-target1-f3143412a5c3447fa1b77a5940221056",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-target",
+          "/C",
+          "target1",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target1-f3143412a5c3447fa1b77a5940221056\\platform.log"
+        ],
+        "started": "2026-12-16T14:49:10.1419351+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:49:18.5965672+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 8.3885963,
+        "peakWorkingSetBytes": 0,
+        "pid": 10676
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-target2-03765d257ba14c37b43dee65cda2bedb",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-target",
+          "/C",
+          "target2",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target2-03765d257ba14c37b43dee65cda2bedb\\platform.log"
+        ],
+        "started": "2026-12-16T14:49:25.9969145+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:49:33.5753596+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 7.5202048,
+        "peakWorkingSetBytes": 0,
+        "pid": 3736
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-target2-5a03736bcd334b0b8d22cd06f3fccd60",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:33:07.8507819+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-target",
+          "/C",
+          "target2",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target2-5a03736bcd334b0b8d22cd06f3fccd60\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "finished": "2026-12-16T14:33:15.6629920+07:00",
+        "elapsedSeconds": 7.7452776,
+        "memoryMeasured": false,
+        "pid": 18520,
+        "exitCode": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-target3-6f49590dfb314ef39c8c0696c00ccda7",
+      "command": {
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+        "started": "2026-12-16T14:33:22.8671442+07:00",
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-target",
+          "/C",
+          "target3",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target3-6f49590dfb314ef39c8c0696c00ccda7\\platform.log"
+        ]
+      },
+      "result": {
+        "sampledPeakPrivateBytes": 0,
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "finished": "2026-12-16T14:33:31.1058177+07:00",
+        "elapsedSeconds": 8.1669,
+        "memoryMeasured": false,
+        "pid": 960,
+        "exitCode": 0,
+        "memorySamples": 0,
+        "peakWorkingSetBytes": 0
+      }
+    },
+    {
+      "path": "evidence/stage53-loading-target3-f2181a79ec2f466b88235a3ea292da16",
+      "command": {
+        "arguments": [
+          "ENTERPRISE",
+          "/F",
+          "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final02-target",
+          "/C",
+          "target3",
+          "/DisableStartupDialogs",
+          "/Out",
+          "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-target3-f2181a79ec2f466b88235a3ea292da16\\platform.log"
+        ],
+        "started": "2026-12-16T14:49:40.6431539+07:00",
+        "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+      },
+      "result": {
+        "memorySamples": 0,
+        "exitCode": 0,
+        "memoryMeasured": false,
+        "sampledPeakPrivateBytes": 0,
+        "finished": "2026-12-16T14:49:49.3375598+07:00",
+        "memoryScope": "launched platform process; 1-second sampling; not server-cluster RSS",
+        "elapsedSeconds": 8.6355669,
+        "peakWorkingSetBytes": 0,
+        "pid": 18564
+      }
+    }
+  ]
+}

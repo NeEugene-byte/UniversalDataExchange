@@ -1,0 +1,12 @@
+[
+  {
+    "version": "before",
+    "sha256": "e49b080841e5d9147b43c88e1b247d383900e55e42b493e32dcea4f96ce36a54",
+    "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+  },
+  {
+    "version": "after",
+    "sha256": "6600ad058b506401f8c0974f30d82b5055cbb7ac290e7acee90ac0e177147724",
+    "scope": "exact generated module text + test entry; native wrapper; no forms or BSP"
+  }
+]

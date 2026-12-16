@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "checks": {
+    "native_has_exact_product_module": true,
+    "structural_analysis": true,
+    "no_text_heuristic": true,
+    "one_execution": true,
+    "fresh_manager_both_closures": true,
+    "parameters_use_entire_text": true,
+    "static_shared": true,
+    "no_duplicate_analysis_in_validation": true,
+    "export_shared_context": true,
+    "no_new_form_or_schema": true,
+    "no_windows_in_entire_native_module": true,
+    "native_pass": true,
+    "two_published_packages": true,
+    "published_payloads_identical": true,
+    "one_object_no_intermediate_rows": true
+  },
+  "productModuleSha256": "958b20e93c4ce1da0a51fc14054165a4631e123b212cc08241b68ca2a4304b99",
+  "productSha256": "4bb7cae06d84d04a4e98e5c1459fd963e6ce5561124eff9e0d1333525055f174",
+  "tests": "native wrapper contains unchanged full product module; existing regressions separately exercise EPF binaries",
+  "notRun": [
+    "managed forms",
+    "real BSP background",
+    "client-server",
+    "parallel sessions",
+    "real ZUP scenario"
+  ]
+}

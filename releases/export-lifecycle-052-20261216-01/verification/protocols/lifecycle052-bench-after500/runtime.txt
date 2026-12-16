@@ -1,0 +1,5 @@
+﻿SCHEMA052|after|500|1|41082|578
+SCHEMA052|after|500|2|41259|593
+SCHEMA052|after|500|3|41208|577
+B02|PASS|unused changed bytes at same size/mtime; unexpected file; 500
+END|PASS|lifecycle052

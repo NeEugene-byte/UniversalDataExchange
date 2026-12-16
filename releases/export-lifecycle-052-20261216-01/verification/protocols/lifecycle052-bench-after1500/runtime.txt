@@ -1,0 +1,188 @@
+﻿SCHEMA052|after|1500|1|128902|1363
+REPORT052|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 1363,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileSHA256",
+"rule": "",
+"dataset": "",
+"calls": 1756,
+"ms": 223,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 55,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "canonicalization",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 55,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 1054,
+"ms": 23,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1725,
+"pending": 0,
+"references": 0,
+"updatedAt": "2026-12-16T07:44:19",
+"incomplete": true,
+"publicationStartedAt": "0001-01-01T00:00:00",
+"activeOperationMs": 0,
+"mode": "sync"
+}
+SCHEMA052|after|1500|2|0|1395
+REPORT052|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 1395,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileSHA256",
+"rule": "",
+"dataset": "",
+"calls": 1756,
+"ms": 221,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 57,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "canonicalization",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 57,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 1054,
+"ms": 29,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1725,
+"pending": 0,
+"references": 0,
+"updatedAt": "2026-12-16T07:44:20",
+"incomplete": true,
+"publicationStartedAt": "0001-01-01T00:00:00",
+"activeOperationMs": 0,
+"mode": "sync"
+}
+SCHEMA052|after|1500|3|0|1369
+REPORT052|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 1368,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileSHA256",
+"rule": "",
+"dataset": "",
+"calls": 1756,
+"ms": 229,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 56,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "canonicalization",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 56,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 1054,
+"ms": 23,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1725,
+"pending": 0,
+"references": 0,
+"updatedAt": "2026-12-16T07:44:22",
+"incomplete": true,
+"publicationStartedAt": "0001-01-01T00:00:00",
+"activeOperationMs": 0,
+"mode": "sync"
+}
+CANON052|PASS|exact baseline/current canonical strings equal
+END|PASS|lifecycle052

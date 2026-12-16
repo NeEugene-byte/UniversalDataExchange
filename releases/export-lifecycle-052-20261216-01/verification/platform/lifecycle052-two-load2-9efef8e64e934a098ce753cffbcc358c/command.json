@@ -1,0 +1,15 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-lifecycle052-two2",
+    "/LoadConfigFromFiles",
+    "D:\\Work\\Codex\\UniversalDataExchange\\build\\lifecycle052-concurrency01",
+    "/UpdateDBCfg",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-two-load2-9efef8e64e934a098ce753cffbcc358c\\platform.log"
+  ],
+  "started": "2026-12-16T14:28:47.0846178+07:00"
+}

@@ -1,0 +1,17 @@
+{
+  "preserved:tests/query_single/ПробаAPI.bsl": true,
+  "preserved:tests/query_single/Проверки.bsl": true,
+  "preserved:src_next/core/ПараметрыЗапросов.bsl": true,
+  "preserved:src_next/core/ВыгрузкаЗапросами.bsl": true,
+  "preserved:src_next/modules/СтатическийКонтрактНабора.bsl": true,
+  "previous_query_EPF_unchanged": true,
+  "publication_no_static_rule_replay": true,
+  "schema_fast_entry": true,
+  "enum_common_builder": true,
+  "publication_worker_is_background_only": true,
+  "no_global_security_disable": true,
+  "no_duplicate_definitions": true,
+  "functional_has_exact_final_module_text": true,
+  "query_has_exact_final_module_text": true,
+  "all_final_BSL_compiled_unchanged": true
+}

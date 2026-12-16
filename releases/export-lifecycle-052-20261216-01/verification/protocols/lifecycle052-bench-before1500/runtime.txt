@@ -1,0 +1,146 @@
+﻿SCHEMA052|before|1500|1|62079|62079
+REPORT052|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 62079,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 3256,
+"ms": 34909,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 425816,
+"ms": 9852,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 1756,
+"ms": 23843,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1432,
+"pending": 0,
+"references": 0
+}
+SCHEMA052|before|1500|2|61166|61166
+REPORT052|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 61166,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 3256,
+"ms": 34247,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 425816,
+"ms": 9592,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 1756,
+"ms": 23562,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1432,
+"pending": 0,
+"references": 0
+}
+SCHEMA052|before|1500|3|62953|62953
+REPORT052|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 62953,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 3256,
+"ms": 35370,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 425816,
+"ms": 9886,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 1756,
+"ms": 24051,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1432,
+"pending": 0,
+"references": 0
+}
+CANON052|PASS|exact baseline/current canonical strings equal
+END|PASS|lifecycle052

@@ -1,0 +1,14 @@
+{
+  "started": "2026-12-16T14:29:07.1482622+07:00",
+  "arguments": [
+    "ENTERPRISE",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-lifecycle052-two2",
+    "/C",
+    "contender",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\lifecycle052-two-contender-391f7b028c1c4adbb8335bb2f67e87c6\\platform.log"
+  ],
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe"
+}

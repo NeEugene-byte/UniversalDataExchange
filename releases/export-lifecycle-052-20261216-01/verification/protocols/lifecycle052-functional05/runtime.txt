@@ -1,0 +1,607 @@
+﻿REPRO_ENUM|PASS|baseline rejects Enum
+A01|PASS|common enum contract; missing value diagnostic
+B01|PASS|duplicate names; fractions; overflow; broken JSON
+B03|PASS|JSON depth; project traversal
+C04|PASS|wrong token and missing lock are real errors; valid/invalid/foreign snapshot contract
+C01|PASS|real file handle contention in one process; stop durable; heartbeat recovers; NOT two sessions
+C03|PASS|simulated 121-second expiry; live execution lock prevents reclaim; released executor reclaimed; stale runner denied
+D01|PASS|stale path rejected; stop before commit; corrupt spool rejected; no published output
+D02|PASS|real native background worker; prepared state file; atomic ZIP; durable done result; NOT BSP adapter
+D03|PASS|occupied output name rejected; late cancel after background commit leaves ZIP unchanged
+EXPORT052|{
+"formatVersion": 1,
+"phase": "done",
+"metrics": [
+{
+"phase": "hash",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "",
+"calls": 3,
+"ms": 13,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "context",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 69,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "publicationFinalize",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 39,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "canonicalization",
+"rule": "",
+"dataset": "",
+"calls": 23,
+"ms": 52,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonNumberLexical",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "",
+"calls": 2,
+"ms": 7,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "partWrite",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 1,
+"ms": 7,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "initialization",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 143,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "",
+"calls": 189,
+"ms": 2,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "queryRows",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header",
+"calls": 1,
+"ms": 37,
+"rows": 1,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 44,
+"ms": 163,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "canonicalization",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "",
+"calls": 3,
+"ms": 12,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "contextIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 2,
+"ms": 195,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "manifestWrite",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 69,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 899,
+"ms": 25,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "staticRule",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "",
+"calls": 1,
+"ms": 27,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "backgroundSnapshot",
+"rule": "",
+"dataset": "",
+"calls": 8,
+"ms": 191,
+"rows": 7,
+"bytes": 0
+},
+{
+"phase": "archiveWrite",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 3,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonNumberLexical",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 94,
+"ms": 206,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "queryExecute",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header",
+"calls": 1,
+"ms": 1,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonNumberLexical",
+"rule": "",
+"dataset": "",
+"calls": 44,
+"ms": 116,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 67,
+"ms": 319,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "staticValidation",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 154,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileSHA256",
+"rule": "",
+"dataset": "",
+"calls": 32,
+"ms": 5,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonParse",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "",
+"calls": 2,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "canonicalization",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Наименование",
+"calls": 2,
+"ms": 1,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Наименование",
+"calls": 2,
+"ms": 3,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonNumberLexical",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header",
+"calls": 1,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header",
+"calls": 6,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "startTotal",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 493,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonStructureLexical",
+"rule": "",
+"dataset": "",
+"calls": 44,
+"ms": 42,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonParse",
+"rule": "",
+"dataset": "",
+"calls": 44,
+"ms": 4,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonStructureLexical",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header",
+"calls": 1,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonParse",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header",
+"calls": 1,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "publicationValidation",
+"rule": "",
+"dataset": "",
+"calls": 2,
+"ms": 497,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonParse",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 94,
+"ms": 7,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 94,
+"ms": 296,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 4345,
+"ms": 143,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Наименование",
+"calls": 10,
+"ms": 1,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "staticDataset",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header",
+"calls": 1,
+"ms": 2,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "spoolIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 37,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fieldContract",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header",
+"calls": 2,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "canonicalization",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header",
+"calls": 1,
+"ms": 1,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileSHA256",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 107,
+"ms": 29,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 6,
+"ms": 8,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonNumberLexical",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Наименование",
+"calls": 2,
+"ms": 1,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "",
+"calls": 2,
+"ms": 11,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "spoolWrite",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 1,
+"ms": 1,
+"rows": 1,
+"bytes": 631
+},
+{
+"phase": "canonicalization",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 69,
+"ms": 315,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "schemaIntegrity",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 3,
+"ms": 104,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 21,
+"ms": 52,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "archiveValidation",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 256,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "batch",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 3,
+"ms": 83,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 52,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "",
+"dataset": "",
+"calls": 15,
+"ms": 5,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 70,
+"ms": 31,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header",
+"calls": 1,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "savedRevision",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 64,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "publicationTotal",
+"rule": "",
+"dataset": "",
+"calls": 3,
+"ms": 1250,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonStructureLexical",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "",
+"calls": 2,
+"ms": 4,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "objectXML",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "",
+"calls": 1,
+"ms": 3,
+"rows": 1,
+"bytes": 650
+},
+{
+"phase": "jsonStructureLexical",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Наименование",
+"calls": 2,
+"ms": 2,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonStructureLexical",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Вариант",
+"calls": 94,
+"ms": 77,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "",
+"calls": 1,
+"ms": 24,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonParse",
+"rule": "77664b7d-7f59-43e5-bd7a-be7ab46b0097",
+"dataset": "header.Наименование",
+"calls": 2,
+"ms": 0,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 1,
+"spoolBytes": 759,
+"stateRepresentationBytes": 149305,
+"pending": 0,
+"references": 0,
+"updatedAt": "2026-12-16T07:52:30",
+"incomplete": false,
+"publicationStartedAt": "2026-12-16T14:52:29",
+"activeOperationMs": 1826,
+"mode": "BSP",
+"preparationElapsedSeconds": 1,
+"publicationElapsedSeconds": 1
+}
+A02|PASS|Catalog matchOnly + Enum; plan; manual mapping; mapping write; repeated package; target unchanged
+CANON052|PASS|exact baseline/current canonical strings equal
+END|PASS|lifecycle052

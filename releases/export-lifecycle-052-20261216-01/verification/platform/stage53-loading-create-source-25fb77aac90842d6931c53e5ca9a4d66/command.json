@@ -1,0 +1,11 @@
+{
+  "started": "2026-12-16T14:32:01.8698572+07:00",
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "arguments": [
+    "CREATEINFOBASE",
+    "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-loading-lifecycle052-final01-source;",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-loading-create-source-25fb77aac90842d6931c53e5ca9a4d66\\platform.log"
+  ]
+}

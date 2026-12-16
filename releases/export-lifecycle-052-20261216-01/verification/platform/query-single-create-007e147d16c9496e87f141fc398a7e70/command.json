@@ -1,0 +1,11 @@
+{
+  "started": "2026-12-16T14:06:04.7596033+07:00",
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "arguments": [
+    "CREATEINFOBASE",
+    "File=D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-query-single-lifecycle052-baseline02;",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\query-single-create-007e147d16c9496e87f141fc398a7e70\\platform.log"
+  ]
+}

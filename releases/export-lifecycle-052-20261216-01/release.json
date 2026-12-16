@@ -1,0 +1,14 @@
+{
+  "name": "UDE-Next export lifecycle",
+  "delivery": 52,
+  "status": "PRELIMINARY; USER_ACCEPTANCE_PENDING",
+  "baseCommit": "232cafa3a7746c4e4531fb4a62a51e6886054cfe",
+  "sourceOfTruth": "current local workspace; previous query changes preserved",
+  "artifact": "UDE-Next.epf",
+  "sha256": "e3815fce1653b5b9724f4f78aa522b9dc14440fd488e96aeb90ecd14e3153392",
+  "objectModuleSha256": "462e3f3bf7cadacde6eaf0a8697af4edb32b306c68b570a912a82787926d7655",
+  "source": "UDE-Next-source.zip",
+  "sourceSha256": "81b924886bb36f987c01712eb787176a98af99263e68134b6a74ffa05cbb4848",
+  "createdAt": "2026-12-16T14:56:45.989070+07:00",
+  "verification": "verification/summary.json"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "artifactSha256": "e3815fce1653b5b9724f4f78aa522b9dc14440fd488e96aeb90ecd14e3153392",
+  "sourceArchiveSha256": "81b924886bb36f987c01712eb787176a98af99263e68134b6a74ffa05cbb4848",
+  "sourceFiles": 591,
+  "changedFiles": 44,
+  "checks": [
+    "EPF digest",
+    "closed source ZIP CRC",
+    "all archived file digests",
+    "all workspace/source-archive files identical",
+    "changed-file digest inventory",
+    "source gates",
+    "binary identity"
+  ],
+  "limitations": [
+    "does not replace BSP/UI/customer acceptance"
+  ]
+}

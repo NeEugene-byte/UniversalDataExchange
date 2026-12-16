@@ -1,0 +1,3 @@
+﻿C02|PASS|two native platform sessions, separate synthetic bases, shared channel: contender
+CANON052|PASS|exact baseline/current canonical strings equal
+END|PASS|lifecycle052

@@ -1,0 +1,10 @@
+{
+  "excluded": [
+    "Test=40",
+    "A05",
+    "managed forms"
+  ],
+  "formsOpened": false,
+  "finished": "2026-12-16T14:01:40.2955430+07:00",
+  "status": "PASS"
+}
