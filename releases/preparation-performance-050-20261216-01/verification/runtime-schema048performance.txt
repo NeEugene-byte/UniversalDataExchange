@@ -1,0 +1,7 @@
+﻿CONFIG|Арт_ДругойПриемник050|50.0.0.0
+TARGET_SCHEMA|PASS|{
+"name": "Арт_ДругойПриемник050",
+"version": "50.0.0.0",
+"platform": "8.3.27.2490"
+}
+END|PASS|schema048performance

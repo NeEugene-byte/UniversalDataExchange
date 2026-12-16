@@ -1,0 +1,745 @@
+﻿SCHEMA050|before|10|1|36|146|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 146,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 42,
+"ms": 105,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 2256,
+"ms": 55,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 37,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 31,
+"ms": 44,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "",
+"dataset": "",
+"calls": 31,
+"ms": 11,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 2000,
+"pending": 0,
+"references": 0
+}
+SCHEMA050|before|10|2|37|148|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 148,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 42,
+"ms": 100,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 2256,
+"ms": 54,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 38,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 31,
+"ms": 43,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "",
+"dataset": "",
+"calls": 31,
+"ms": 16,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 2000,
+"pending": 0,
+"references": 0
+}
+SCHEMA050|before|10|3|38|144|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 144,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 42,
+"ms": 100,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 2256,
+"ms": 51,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 38,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 31,
+"ms": 49,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "",
+"dataset": "",
+"calls": 31,
+"ms": 10,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 2000,
+"pending": 0,
+"references": 0
+}
+UNUSED_TAMPER050|PASS|before|10
+SCHEMA050|before|500|1|1006|7731|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 7731,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 1464,
+"ms": 4859,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 97316,
+"ms": 2239,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 1007,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 963,
+"ms": 2288,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "",
+"dataset": "",
+"calls": 963,
+"ms": 357,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 2014,
+"pending": 0,
+"references": 0
+}
+SCHEMA050|before|500|2|899|7516|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 7516,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 1464,
+"ms": 4653,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 97316,
+"ms": 2202,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 900,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 963,
+"ms": 2227,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "",
+"dataset": "",
+"calls": 963,
+"ms": 346,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 2013,
+"pending": 0,
+"references": 0
+}
+SCHEMA050|before|500|3|905|7785|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 7785,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 1464,
+"ms": 4853,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 97316,
+"ms": 2290,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 906,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 963,
+"ms": 2262,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "fileRead",
+"rule": "",
+"dataset": "",
+"calls": 963,
+"ms": 332,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 2013,
+"pending": 0,
+"references": 0
+}
+UNUSED_TAMPER050|PASS|before|500
+SCHEMA050|after|10|1|17|137|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 137,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 18,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 22,
+"ms": 50,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 34,
+"ms": 79,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 689,
+"ms": 20,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1713,
+"pending": 0,
+"references": 0
+}
+SCHEMA050|after|10|2|20|146|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 146,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 21,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 22,
+"ms": 55,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 34,
+"ms": 82,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 689,
+"ms": 28,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1713,
+"pending": 0,
+"references": 0
+}
+SCHEMA050|after|10|3|12|159|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 159,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 12,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 22,
+"ms": 55,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 34,
+"ms": 89,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 689,
+"ms": 26,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1713,
+"pending": 0,
+"references": 0
+}
+UNUSED_TAMPER050|PASS|after|10
+SCHEMA050|after|500|1|14|5889|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 5889,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 14,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 733,
+"ms": 2057,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 1235,
+"ms": 2832,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 26655,
+"ms": 749,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1724,
+"pending": 0,
+"references": 0
+}
+SCHEMA050|after|500|2|17|5801|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 5801,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 18,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 733,
+"ms": 2051,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 1235,
+"ms": 2773,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 26655,
+"ms": 668,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1724,
+"pending": 0,
+"references": 0
+}
+SCHEMA050|after|500|3|17|5876|ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b
+REPORT050|{
+"formatVersion": 1,
+"phase": "initializing",
+"metrics": [
+{
+"phase": "schemaIntegrity",
+"rule": "",
+"dataset": "",
+"calls": 1,
+"ms": 5876,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "targetMetadata",
+"rule": "",
+"dataset": "",
+"calls": 11,
+"ms": 17,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonRead",
+"rule": "",
+"dataset": "",
+"calls": 733,
+"ms": 2061,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "hash",
+"rule": "",
+"dataset": "",
+"calls": 1235,
+"ms": 2850,
+"rows": 0,
+"bytes": 0
+},
+{
+"phase": "jsonWrite",
+"rule": "",
+"dataset": "",
+"calls": 26655,
+"ms": 698,
+"rows": 0,
+"bytes": 0
+}
+],
+"objects": 0,
+"spoolBytes": 0,
+"stateRepresentationBytes": 1724,
+"pending": 0,
+"references": 0
+}
+UNUSED_TAMPER050|PASS|after|500
+SNAPSHOT050|PASS|empty diagnostics; wrong run/phase/revision/version/diagnostics denied; no fabricated core
+CANONICAL050|PASS|5000 objects; strings/escapes/numbers/null; byte equality
+END|PASS|schema050

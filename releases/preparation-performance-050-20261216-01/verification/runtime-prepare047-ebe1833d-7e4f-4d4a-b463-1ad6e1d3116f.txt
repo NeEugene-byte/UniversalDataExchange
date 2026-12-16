@@ -1,0 +1,8 @@
+﻿PREPARE|PASS|same-package,equivalent-action,saved-revision,changed-context
+MEASURE|objects=1|sets=0|rows=0|baselinePrepareMs=334|currentPrepareMs=339
+PHASES|{
+"reading": 266,
+"matching": 25,
+"planning": 21
+}
+END|PASS|prepare047

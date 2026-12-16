@@ -1,0 +1,16 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "started": "2026-12-16T12:52:58.7056369+07:00",
+  "arguments": [
+    "DESIGNER",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange/experiments/lab-stage53-compile-performance050-clocks",
+    "/CheckConfig",
+    "-ThinClient",
+    "-Server",
+    "-HandlersExistence",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\stage53-compile-modules-86a265794b9449708bea39caee6703ef\\platform.log"
+  ]
+}

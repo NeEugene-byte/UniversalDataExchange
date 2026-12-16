@@ -1,0 +1,10 @@
+{
+  "mode": "stop047",
+  "productSha256": "86c044c7043d264867d7552b084d8cff19d28a58289d6e09c3130ebfb32b7fb9",
+  "driverSha256": "a3382a390b5bfb5eef81feb3cd1c95f00d4e55c03a28cbb7da606427128643b8",
+  "formsOpened": false,
+  "started": "2026-12-16T12:53:33.7452882+07:00",
+  "protocol": "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\loading047\\runtime-stop047-8587a6ff-ce68-4c6c-9ae0-e599d5fa33ee.txt",
+  "passed": true,
+  "finished": "2026-12-16T12:53:42.9863626+07:00"
+}

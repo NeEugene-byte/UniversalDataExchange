@@ -1,0 +1,87 @@
+{
+  "status": "PRELIMINARY; user acceptance pending; acceptance matrix not fully confirmed",
+  "productSha256": "86c044c7043d264867d7552b084d8cff19d28a58289d6e09c3130ebfb32b7fb9",
+  "exactEpf": {
+    "build": "PASS",
+    "preparation045": "PASS",
+    "loading047": [
+      "projection047",
+      "prepare047",
+      "stop047"
+    ],
+    "roundtrip": "PASS"
+  },
+  "nativeEquivalentCore": {
+    "compilation": "PASS: thin client/server/handlers",
+    "schemaBench": "PASS: 10/500 objects; 3 runs",
+    "canonicalEquality": "PASS: 5000 objects",
+    "snapshotContract": "PASS: empty diagnostics and malformed top-level fields"
+  },
+  "preObservationEpf": {
+    "loadingFull": "PASS",
+    "crossConfiguration048": "PASS: different configuration name/release, missing field rejected",
+    "equivalence": "equivalence-after-observation.json"
+  },
+  "notRun": [
+    "real BSP background execution",
+    "automated window tests (forbidden)",
+    "user databases (forbidden)",
+    "real preparation performance and acceptance",
+    "full monitor failure/reconnect/terminal matrix",
+    "separate before/after process memory comparison",
+    "actual temporary-storage bytes",
+    "measured stop latency during initialization",
+    "all remaining acceptance matrix entries not explicitly PASS"
+  ],
+  "openPerformance": [
+    "schemaIntegrity <=3s not reached"
+  ],
+  "performance": [
+    {
+      "objects": 10,
+      "version": "before",
+      "targetMedianMs": 37,
+      "integrityMedianMs": 146,
+      "calls": {
+        "jsonWrite": 2256,
+        "jsonRead": 31,
+        "hash": 42
+      }
+    },
+    {
+      "objects": 10,
+      "version": "after",
+      "targetMedianMs": 17,
+      "integrityMedianMs": 146,
+      "calls": {
+        "jsonWrite": 689,
+        "jsonRead": 22,
+        "hash": 34
+      }
+    },
+    {
+      "objects": 500,
+      "version": "before",
+      "targetMedianMs": 905,
+      "integrityMedianMs": 7731,
+      "calls": {
+        "jsonWrite": 97316,
+        "jsonRead": 963,
+        "hash": 1464
+      }
+    },
+    {
+      "objects": 500,
+      "version": "after",
+      "targetMedianMs": 17,
+      "integrityMedianMs": 5876,
+      "calls": {
+        "jsonWrite": 26655,
+        "jsonRead": 733,
+        "hash": 1235
+      }
+    }
+  ],
+  "previousDeliveries": "preserved",
+  "gitMutations": "none"
+}

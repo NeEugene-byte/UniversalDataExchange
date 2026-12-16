@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "entryPoints": [
+    "прогнать049"
+  ],
+  "reachableFunctions": [
+    "запроситьнавигациюполей",
+    "прежнийобработчик",
+    "проверитьнавигацию049",
+    "прогнать049",
+    "требование049",
+    "шагиприсменестраницы"
+  ],
+  "violations": [],
+  "sources": [
+    "build\\next-tests-src\\Арт_ПроектОбменаДаннымиТесты\\Ext\\ObjectModule.bsl",
+    "evidence\\navigation049\\routes-source.bsl"
+  ],
+  "limitation": "Static conservative name-based call graph; paired with native BeforeStart runtime drivers and no form entry points. Does not claim UI acceptance."
+}

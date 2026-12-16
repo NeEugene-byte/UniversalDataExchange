@@ -1,0 +1,12 @@
+[
+  {
+    "version": "before",
+    "sha256": "47584d62836e845358ac8ae5cdb136069698aacc5854b91d58c143a067960a26",
+    "adaptation": "Unchanged generated object module + test-only method; native metadata wrapper; no forms"
+  },
+  {
+    "version": "after",
+    "sha256": "bc0947eeea8ba1a7d32a0590bc5cbfb3613c70b53f945f7fea29bae9bbf01ce8",
+    "adaptation": "Unchanged generated object module + test-only method; native metadata wrapper; no forms"
+  }
+]

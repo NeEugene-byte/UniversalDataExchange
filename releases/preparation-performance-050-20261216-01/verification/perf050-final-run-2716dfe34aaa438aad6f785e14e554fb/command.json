@@ -1,0 +1,12 @@
+{
+  "platform": "C:\\Program Files (x86)\\1cv8t\\8.3.27.2490\\bin\\1cv8t.exe",
+  "arguments": [
+    "ENTERPRISE",
+    "/F",
+    "D:\\Work\\Codex\\UniversalDataExchange\\experiments\\lab-performance050",
+    "/DisableStartupDialogs",
+    "/Out",
+    "D:\\Work\\Codex\\UniversalDataExchange\\evidence\\perf050-final-run-2716dfe34aaa438aad6f785e14e554fb\\platform.log"
+  ],
+  "started": "2026-12-16T12:45:53.7465399+07:00"
+}

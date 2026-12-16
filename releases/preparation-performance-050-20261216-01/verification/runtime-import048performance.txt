@@ -1,0 +1,8 @@
+﻿CONFIG|Конфигурация|
+IMPORT_PREPARE|PASS|{
+"name": "Арт_ДругойПриемник050",
+"version": "50.0.0.0",
+"platform": "8.3.27.2490"
+}
+MISSING_FIELD|PASS
+END|PASS|import048performance

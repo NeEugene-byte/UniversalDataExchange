@@ -1,0 +1,23 @@
+{
+  "front": "050",
+  "basedOn": "current local workspace including navigation049; no checkout",
+  "product": "UDE-Next.epf",
+  "sha256": "86c044c7043d264867d7552b084d8cff19d28a58289d6e09c3130ebfb32b7fb9",
+  "status": "PRELIMINARY; user acceptance pending; acceptance matrix not fully confirmed",
+  "report": "PERFORMANCE-050-REPORT.md",
+  "verification": "verification/summary.json",
+  "filesChanged": [
+    "src_next/core-manifest.json",
+    "src_next/dependency-manifest.json",
+    "src_next/core/Семантика.bsl",
+    "src_next/forms/Проект.bsl",
+    "src_next/modules/ИсполнениеПодготовки.bsl",
+    "src_next/modules/КаналФоновойПодготовки.bsl",
+    "src_next/modules/КонтекстМетаданныхРедактора.bsl",
+    "src_next/modules/ПодготовкаПроекта.bsl",
+    "src_next/modules/СхемыПроекта.bsl",
+    "src_next/modules/ФоноваяПодготовкаБСП.bsl",
+    "src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl",
+    "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl"
+  ]
+}

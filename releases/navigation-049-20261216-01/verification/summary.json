@@ -1,0 +1,19 @@
+{
+  "status": "BUILD_COMPILATION_AND_NON_WINDOW_MODEL_PASS; WINDOW_ACCEPTANCE_PENDING",
+  "baseHead": "5a93bcf8dfde49c050c5aaac4a67614ae163a13c",
+  "productSha256": "9bf9287fb9bc7db0869e493e72ece6775a1f427c1a57f0867483a9eaf6f4700e",
+  "changedExistingProductFiles": [
+    "src_next/forms/МастерПравила.bsl",
+    "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form/Module.bsl"
+  ],
+  "unchangedExistingProductFiles": 1984,
+  "authoredChange": "One added parameter: Элемент before ТекущаяСтраница",
+  "previous047048Preserved": true,
+  "objectModuleUnchanged": true,
+  "compilation": "PASS: thin client, server, handlers",
+  "nativeModel": "PASS: six pages, repeat, dirty return, old argument binding",
+  "actualWindowEventDispatch": "NOT RUN",
+  "actualDialog": "NOT RUN",
+  "realZup": "NOT RUN",
+  "realBsp": "NOT RUN"
+}

@@ -1,0 +1,14 @@
+[
+  "src_next/core-manifest.json",
+  "src_next/dependency-manifest.json",
+  "src_next/core/Семантика.bsl",
+  "src_next/forms/Проект.bsl",
+  "src_next/modules/ИсполнениеПодготовки.bsl",
+  "src_next/modules/КаналФоновойПодготовки.bsl",
+  "src_next/modules/КонтекстМетаданныхРедактора.bsl",
+  "src_next/modules/ПодготовкаПроекта.bsl",
+  "src_next/modules/СхемыПроекта.bsl",
+  "src_next/modules/ФоноваяПодготовкаБСП.bsl",
+  "src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl",
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl"
+]

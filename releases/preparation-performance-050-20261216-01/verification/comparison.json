@@ -1,0 +1,147 @@
+{
+  "raw": [
+    {
+      "version": "before",
+      "objects": 10,
+      "run": 1,
+      "targetMs": 36,
+      "integrityMs": 146,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    },
+    {
+      "version": "before",
+      "objects": 10,
+      "run": 2,
+      "targetMs": 37,
+      "integrityMs": 148,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    },
+    {
+      "version": "before",
+      "objects": 10,
+      "run": 3,
+      "targetMs": 38,
+      "integrityMs": 144,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    },
+    {
+      "version": "before",
+      "objects": 500,
+      "run": 1,
+      "targetMs": 1006,
+      "integrityMs": 7731,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    },
+    {
+      "version": "before",
+      "objects": 500,
+      "run": 2,
+      "targetMs": 899,
+      "integrityMs": 7516,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    },
+    {
+      "version": "before",
+      "objects": 500,
+      "run": 3,
+      "targetMs": 905,
+      "integrityMs": 7785,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    },
+    {
+      "version": "after",
+      "objects": 10,
+      "run": 1,
+      "targetMs": 17,
+      "integrityMs": 137,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    },
+    {
+      "version": "after",
+      "objects": 10,
+      "run": 2,
+      "targetMs": 20,
+      "integrityMs": 146,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    },
+    {
+      "version": "after",
+      "objects": 10,
+      "run": 3,
+      "targetMs": 12,
+      "integrityMs": 159,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    },
+    {
+      "version": "after",
+      "objects": 500,
+      "run": 1,
+      "targetMs": 14,
+      "integrityMs": 5889,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    },
+    {
+      "version": "after",
+      "objects": 500,
+      "run": 2,
+      "targetMs": 17,
+      "integrityMs": 5801,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    },
+    {
+      "version": "after",
+      "objects": 500,
+      "run": 3,
+      "targetMs": 17,
+      "integrityMs": 5876,
+      "contractHash": "ae8b389b03dddf141f443623bfad1f6edaa9399a99b73d1bd78534f0aa0d062b"
+    }
+  ],
+  "summary": [
+    {
+      "objects": 10,
+      "version": "before",
+      "targetMedianMs": 37,
+      "integrityMedianMs": 146,
+      "calls": {
+        "jsonWrite": 2256,
+        "jsonRead": 31,
+        "hash": 42
+      }
+    },
+    {
+      "objects": 10,
+      "version": "after",
+      "targetMedianMs": 17,
+      "integrityMedianMs": 146,
+      "calls": {
+        "jsonWrite": 689,
+        "jsonRead": 22,
+        "hash": 34
+      }
+    },
+    {
+      "objects": 500,
+      "version": "before",
+      "targetMedianMs": 905,
+      "integrityMedianMs": 7731,
+      "calls": {
+        "jsonWrite": 97316,
+        "jsonRead": 963,
+        "hash": 1464
+      }
+    },
+    {
+      "objects": 500,
+      "version": "after",
+      "targetMedianMs": 17,
+      "integrityMedianMs": 5876,
+      "calls": {
+        "jsonWrite": 26655,
+        "jsonRead": 733,
+        "hash": 1235
+      }
+    }
+  ],
+  "scope": "Native no-form exact generated module plus test-only method; separate BSP session NOT RUN; first run and repetitions use fresh parsed metadata context; filesystem cache not flushed"
+}

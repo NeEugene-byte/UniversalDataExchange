@@ -1,0 +1,2 @@
+﻿IMPORT54|PASS|version=3;keys;manual-organization;create;map;document;replace-tablepart;preserve-excluded;independent-upsert;unrelated-preserved
+END|PASS|target3

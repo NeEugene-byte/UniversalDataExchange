@@ -1,0 +1,2 @@
+﻿STOP|PASS|request-during-transaction,one-committed-unit,map,receipts,resume,pre-cancel,reconnect,reject-sync-worker
+END|PASS|stop047

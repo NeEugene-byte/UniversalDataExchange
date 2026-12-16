@@ -1,0 +1,7 @@
+{
+  "authorSha256": "7d8d78de7cf2eb3358688b97c36fdd08be658874c27f6676ef44f74310105179",
+  "extractedHandler": "Процедура ШагиПриСменеСтраницы(Элемент, ТекущаяСтраница)\n    Если ТекущийШагМастера = ТекущаяСтраница.Имя Тогда Возврат; КонецЕсли;\n    НоваяСтраница = ТекущаяСтраница.Имя;\n    Если ПоляИзменены Тогда Элементы.Шаги.ТекущаяСтраница = Элементы[ТекущийШагМастера]; КонецЕсли;\n    ЗапроситьНавигациюПолей(Новый Структура(\"page,dataset\", НоваяСтраница, \"\"));\nКонецПроцедуры",
+  "contextAdaptation": "Removed client directive; form elements replaced with structures; navigation request replaced with a recording stub",
+  "formsCreated": false,
+  "actualPlatformEventDispatch": "NOT RUN"
+}

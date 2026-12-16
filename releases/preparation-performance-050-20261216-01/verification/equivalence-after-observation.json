@@ -1,0 +1,11 @@
+{
+  "finalModuleSha256": "7830cd286dc5ea67c4c772e7cfcebd965358f0b6004662781de4edfa95cf2793",
+  "measuredModuleSha256": "bc0947eeea8ba1a7d32a0590bc5cbfb3613c70b53f945f7fea29bae9bbf01ce8",
+  "changedFunctionsAfterMeasurements": [
+    "ЗаписатьСнимокФоновойПодготовки",
+    "ПроверитьПравилаПроекта",
+    "КонтрольПрогрессаМетаданных"
+  ],
+  "reason": "Only observation clocks/counters were added. Schema benchmark has no preparationProbe so its early return remains identical. Canonicalization, fragment reading, full integrity and address lookup bodies unchanged. Full loading and 048 tested on pre-clock EPF; final preparation045, loading047 prepare/stop and compilation repeated.",
+  "pairedTestedEpfSha256": "d6c33990ad6679e1101d83125a0205111baa18b33135e139e0b2c10bff0c6c93"
+}

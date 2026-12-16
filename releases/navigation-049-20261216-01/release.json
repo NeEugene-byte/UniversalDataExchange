@@ -1,0 +1,34 @@
+{
+  "name": "UDE-Next navigation 049",
+  "baseHead": "5a93bcf8dfde49c050c5aaac4a67614ae163a13c",
+  "binary": {
+    "path": "UDE-Next.epf",
+    "sha256": "9bf9287fb9bc7db0869e493e72ece6775a1f427c1a57f0867483a9eaf6f4700e"
+  },
+  "verification": "verification/summary.json",
+  "userAcceptance": "PENDING",
+  "commitPerformed": false,
+  "pushPerformed": false,
+  "filesSha256": {
+    "REPORT-AND-USER-CHECK.md": "bd7d939c9eddfb87ef05594ff634e9983eb94071af6af431df306d9c6631a5e3",
+    "UDE-Next-source.zip": "13c8b5801fe5bc150f3d06e7910119a06f76ba37ea7ed5c7f67ab8e08fe41f7e",
+    "UDE-Next.epf": "9bf9287fb9bc7db0869e493e72ece6775a1f427c1a57f0867483a9eaf6f4700e",
+    "verification/base-head.txt": "d37e0314caff4b969d1f769a60cf933762b2328251cf7cf38c56ae84c61fbe16",
+    "verification/baseline.json": "80518c5fbc63389c017ea1cb97891d2af88b93999f78c7bc1b2b47f147a10839",
+    "verification/master-before.bsl": "ed2db3d9c1a4db92ce18fd84b36400ca2db9d5dd785668d85497727e6c11be87",
+    "verification/model-source.json": "ea3a169e466d61991f9d5c449811cf291b66f1619ebdfbfbee8db64eb3fa0cf5",
+    "verification/platform-pages.txt": "f77bc30baf685c9b9d5c5b60831915d59ecee9026a05e09ab39af12ea8e483a3",
+    "verification/routes-source.bsl": "3ea46206ceb154afea5a05a9783b4cb6b0b55b168feb2225d464da84d02ff965",
+    "verification/routes.json": "f91618d97a945c6f63ace71728ab006069ce2e7b59ab7aac733e27ad27d1bc92",
+    "verification/runtime.txt": "6510e7e67025041d0acbe1f6d0f76859b363f192bb7536b36315cf3e1d90ba48",
+    "verification/source-sha256.json": "ad35dc29ff923edcb8155e4b682df16e8f1240b179781e64fdf72d6e42336147",
+    "verification/summary.json": "c91c9fc9f016eca92b34a6f030943a4d392dc202947b1f206d8a47676332c899",
+    "verification/compilation/command.json": "7c71251ef6a7aae9c29427599568a7c46823b3558d8e65c8d36d85476f7fdff3",
+    "verification/compilation/platform.log": "db2fafff0ffb270936356597f1d2bed48d5f0383744e0832be3af4e824567dc8",
+    "verification/compilation/process.json": "5d44cbfa6d5639d3875593e11f602310a5bce473e46063a53fadda7fda367f96",
+    "verification/compilation/result.json": "05160d1399eb038536b7cc812f362c051421d5878c9223e0dbd56f9b698a6c7c",
+    "verification/compilation/source-sha256.csv": "e9fb1644d6ffaf3e563edd6ab8965dc1dd32f83c075d875ad8444e4e6565897b",
+    "verification/compilation/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification/compilation/stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

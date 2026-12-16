@@ -1,0 +1,27 @@
+﻿VALUEBENCH045|baseline|2907
+VALUEBENCH045|current|1600
+CONTRACT045|PASS|15 valid; 7 invalid; baseline=current
+MIXED045|PASS|auto+query; empty auto map; matchOnly children retained
+LIFECYCLE045|PASS|stop; publication denied; previous diagnostics retained after exception
+EQUIVALENCE045|baseline|C:\Users\jason\AppData\Local\Temp\ude-query-11952de5-949e-4335-a6b2-4a8fd613638d|[
+{
+"name": "Data/part-000001.xml",
+"size": 31233,
+"records": 22,
+"sha256": "7dd145ba4df63f6c539a60af099caa44f5a5c3ab797cf717b812536143f8dc27"
+}
+]
+EQUIVALENCE045|current|D:/Work/Codex/UniversalDataExchange/evidence/preparation045/regress-3733bdce-0abd-4e2d-9158-f1e81466ef5f/Preparations/run-ec41ab5b-866c-44a3-a610-c657d478b33c/work|[
+{
+"name": "Data/part-000001.xml",
+"size": 31233,
+"records": 22,
+"sha256": "7dd145ba4df63f6c539a60af099caa44f5a5c3ab797cf717b812536143f8dc27"
+}
+]
+EQUIVALENCE045|PASS|exact XML hashes; refs; identities; schema; composition; auto+query+registerSet
+DATASETS045|PASS|tablePart/registerSet exclusion; required root denied; readd; rules retained
+DIAGNOSTICS045|PASS|all errors; rule/path/phase; early unsaved
+BACKGROUND045|REJECTED|Арт_ПроектОбменаДанными.НачатьПодготовкуПроекта|{ОбщийМодуль.Арт_ПрограммныеПроверки.Модуль(714)}: Ошибка при вызове метода контекста (Выполнить): Метод задания не найден:  Арт_ПроектОбменаДанными:НачатьПодготовкуПроекта
+BACKGROUND045|REJECTED|ВнешняяОбработка.Арт_ПроектОбменаДанными.НачатьПодготовкуПроекта|{ОбщийМодуль.Арт_ПрограммныеПроверки.Модуль(714)}: Ошибка при вызове метода контекста (Выполнить): Метод задания не найден:  ВнешняяОбработка:Арт_ПроектОбменаДанными.НачатьПодготовкуПроекта
+END|PASS|regress045
