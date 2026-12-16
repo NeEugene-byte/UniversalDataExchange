@@ -41,7 +41,8 @@ class Form:
         return self.counter
 
     def field(self, name, label, kind='string', readonly=False, multiline=False):
-        self.attributes.append(f'<Attribute name="{name}" id="{self.id()}"><Type><v8:Type>xs:{kind}</v8:Type></Type></Attribute>')
+        qualifiers = '<v8:NumberQualifiers><v8:Digits>20</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Any</v8:AllowedSign></v8:NumberQualifiers>' if kind == 'decimal' else ''
+        self.attributes.append(f'<Attribute name="{name}" id="{self.id()}"><Type><v8:Type>xs:{kind}</v8:Type>{qualifiers}</Type></Attribute>')
         tag = 'CheckBoxField' if kind == 'boolean' else 'InputField'
         return f'<{tag} name="{name}" id="{self.id()}"><DataPath>{name}</DataPath>{title(label)}' + ('<ReadOnly>true</ReadOnly>' if readonly else '') + ('<MultiLine>true</MultiLine><Height>8</Height>' if multiline else '') + f'</{tag}>'
 
@@ -166,7 +167,7 @@ def generate():
             elif form_name == 'Арт_Форма':
                 for stored in ['ТекущийПриемник', 'БазаПравилJSON', 'РабочиеПравилаJSON', 'ЗагруженныйНабор', 'АдресЗадания', 'ФазаПодготовки', 'АдресФоновогоЗапуска', 'ИдентификаторФоновогоЗапуска', 'ВерсияСнимкаФона', 'АдресДвоичныхДанныхEPF', 'НачалоЧасовПодготовки',  'ВыбраннаяКарта','КлючДиагностики','ПравилаДиагностикиJSON','СнимокДиагностикиJSON','ФактическаяДиагностикаJSON','ПроверенныеПравилаJSON','СхемаКонтекстаJSON','ИмяПроектаСеанса','ТекущийКлючКонтекста','АдресИндексаМетаданных','КлючИндексаМетаданных','АдресИсточникаМетаданных']:
                     if stored != 'ИдентификаторФоновогоЗапуска':
-                        form.field(stored, stored)
+                        form.field(stored, stored, kind='decimal' if stored == 'НачалоЧасовПодготовки' else 'string')
                 form.field('ЗакрытиеРазрешено','ЗакрытиеРазрешено',kind='boolean')
                 form.field('ЗавершениеПоЗапросу','ЗавершениеПоЗапросу',kind='boolean')
                 project = form.field('Режим', 'Режим работы') + form.button('ВыбратьКаталог', 'Выбрать рабочую папку')

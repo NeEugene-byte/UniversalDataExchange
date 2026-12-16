@@ -1,0 +1,49 @@
+# Изменённые и новые файлы 053
+
+- `HANDOFF.md`
+- `README.md`
+- `docs/UDE_053_UUID_matching_and_background_timer_plan.md`
+- `docs/UUID-TIMER-053-AUDIT.md`
+- `docs/UUID-TIMER-053-REPORT.md`
+- `docs/UUID-TIMER-053-TEST-MATRIX.md`
+- `docs/UUID-TIMER-053-USER-CHECK.md`
+- `releases/uuid-timer-053-20261216-01/README.md`
+- `releases/uuid-timer-053-20261216-01/UDE-Next.epf`
+- `releases/uuid-timer-053-20261216-01/UDE_053_UUID_matching_and_background_timer_plan.md`
+- `releases/uuid-timer-053-20261216-01/UUID-TIMER-053-AUDIT.md`
+- `releases/uuid-timer-053-20261216-01/UUID-TIMER-053-REPORT.md`
+- `releases/uuid-timer-053-20261216-01/UUID-TIMER-053-TEST-MATRIX.md`
+- `releases/uuid-timer-053-20261216-01/UUID-TIMER-053-USER-CHECK.md`
+- `releases/uuid-timer-053-20261216-01/verification/native-runtime.txt`
+- `releases/uuid-timer-053-20261216-01/verification/regression-summary.json`
+- `releases/uuid-timer-053-20261216-01/verification/static.json`
+- `releases/uuid-timer-053-20261216-01/verification/transfer-identity.json`
+- `releases/uuid-timer-053-20261216-01/verification/transfer-source.txt`
+- `releases/uuid-timer-053-20261216-01/verification/transfer-target.txt`
+- `src_next/core-manifest.json`
+- `src_next/core/ПакетноеСопоставление.bsl`
+- `src_next/core/СопоставлениеСправочника.bsl`
+- `src_next/dependency-manifest.json`
+- `src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl`
+- `src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form.xml`
+- `src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl`
+- `src_next/forms/Проект.bsl`
+- `src_next/modules/ВремяОперацийПодготовки.bsl`
+- `src_next/modules/ЗамерыПодготовки.bsl`
+- `src_next/modules/КаналФоновойПодготовки.bsl`
+- `src_next/modules/ПодготовкаПроекта.bsl`
+- `src_next/modules/ФоноваяЗагрузкаБСП.bsl`
+- `src_next/modules/ФоноваяПодготовкаБСП.bsl`
+- `tests/uuid_timer053/Перенос.bsl`
+- `tests/uuid_timer053/Проверки.bsl`
+- `tools/generate_next.py`
+- `tools/implement_uuid_timer053.py`
+- `tools/package_uuid_timer053.py`
+- `tools/prepare_uuid_timer053.py`
+- `tools/prepare_uuid_timer053_transfer.py`
+- `tools/regress_uuid_timer053.ps1`
+- `tools/uuid_timer053.ps1`
+- `tools/uuid_timer053_transfer.ps1`
+- `tools/verify_uuid_timer053.py`
+
+Производные src_next/epf и манифесты обновлены штатным генератором. В build/evidence находятся отдельные результаты проверок; исторические поставки не изменялись.

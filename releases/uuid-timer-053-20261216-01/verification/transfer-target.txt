@@ -1,0 +1,4 @@
+﻿E2E053-PLAN|PASS|36 create; organization savedMapping/skip; prior map intact; existing ZIP reused
+E2E053-MODES|PASS|all six plan write modes
+E2E053-WRITE|PASS|36 UUID/name/group/parent/owner verified; repeat no creates; organization unchanged; same ZIP
+END|PASS|transfer053-target

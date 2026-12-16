@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "checks": {
+    "src_next/core/ПланЗаписиСправочников.bsl": true,
+    "src_next/modules/ЗагрузкаNext.bsl": true,
+    "timer_no_string_number_conversion": true,
+    "all_timer_assignments_numeric": true,
+    "timer_stops_before_terminal_update": true,
+    "timer_decimal_20_0": true,
+    "generated_form_is_authored": true,
+    "utc_job_dates_ПодготовкаПроекта": true,
+    "utc_job_dates_ФоноваяПодготовкаБСП": true,
+    "utc_job_dates_КаналФоновойПодготовки": true,
+    "explicit_uuid_evidence_ПакетноеСопоставление": true,
+    "explicit_uuid_evidence_СопоставлениеСправочника": true,
+    "live_batch_route": true,
+    "historical_catalog_route_excluded": true,
+    "existing_guards_unchanged": true,
+    "deterministic_generation": true,
+    "transfer_matches_final_epf": true,
+    "transfer_source_pass": true,
+    "transfer_target_pass": true,
+    "transfer_uses_segmented3_integrity": true,
+    "native_matches_final_core": true
+  },
+  "unchangedGuards": {
+    "СнимокОбъектаЗагрузки": true,
+    "ВыполнитьПланЗагрузки": true,
+    "РазрешитьЗначениеПакета": true,
+    "КомпонентыПланаЗагрузки": true,
+    "ИмяПредопределенногоИсточника": true,
+    "ЗаписатьОбъектИНаборыNext": true,
+    "ПроверитьКоллизииЦелейСоответствий": true,
+    "ОписаниеРезультатаАктуально": true
+  },
+  "productSha256": "7b69370fc032e2da889bf8db5e88b6e00b4e96924a1a2b71c7b8caf7ed6d2738",
+  "coreSha256": "21593e6bed441e2c8b2e6ee3f6608fd73ad78a4a95452b88416a8874c1a8e382",
+  "timerAssignments": [
+    "ТекущаяУниверсальнаяДатаВМиллисекундах()",
+    "ТекущаяУниверсальнаяДатаВМиллисекундах()",
+    "0",
+    "ТекущаяУниверсальнаяДатаВМиллисекундах()",
+    "ТекущаяУниверсальнаяДатаВМиллисекундах() - Секунд * 1000"
+  ],
+  "formsOpened": false,
+  "realBSP": "NOT RUN",
+  "realZUP": "NOT RUN"
+}

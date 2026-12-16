@@ -268,9 +268,10 @@
     {
       "path": "src_next/core/ПакетноеСопоставление.bsl",
       "status": "adapted",
-      "sha256": "50e3140177408bed7eeac0be5c8b3b6048c87539c78d23e2089f6f4b0bf7264f",
+      "sha256": "0525db29b05282a1a700699e1b7ccdf5e77dc2f2b0e55bb8cd9c9aeece9ba3b4",
       "functions": [
         "новаястрокапакетногосопоставления",
+        "предопределеннаястрокапакета",
         "принятьцельпакета",
         "прочитатьцелиначальногосопоставления",
         "подготовитьключистрокипакета",
@@ -380,7 +381,7 @@
     {
       "path": "src_next/core/СопоставлениеСправочника.bsl",
       "status": "adapted",
-      "sha256": "4a2078ef910358234e39283f0901076d7e3bf6153495a2e8bf6d198005b2c701",
+      "sha256": "d9b29e77070440a6e7796d8f1c886907ccb39427ea19a4e6e41bce1e7868e449",
       "functions": [
         "точноравныпереносимыезначения",
         "ключссылкисопоставления",
@@ -448,6 +449,15 @@
       ]
     },
     {
+      "path": "src_next/modules/ВремяОперацийПодготовки.bsl",
+      "status": "new",
+      "sha256": "d646ce7a646bc4f9fb9eaf52cd5ec0a152ce1cd16f266a4ddfbae2a20a426822",
+      "functions": [
+        "зафиксироватьокончаниеоперацииподготовки",
+        "секундыоперацииподготовки"
+      ]
+    },
+    {
       "path": "src_next/modules/ВыборПравилаСсылки.bsl",
       "status": "new",
       "sha256": "22a37c33768a117f0fdadfcd3bdf4ce5be3c91c00f3b96a0361b26aaaf76a32f",
@@ -512,7 +522,7 @@
     {
       "path": "src_next/modules/ЗамерыПодготовки.bsl",
       "status": "new",
-      "sha256": "cc0ec5f69f17c752e57d242b04feaaed83fb6e12ec27f5165498502d6c55e96b",
+      "sha256": "97359a25809bee041ce7dee0b6893ada7fd5ca7b4136358221145b3ad1a38b0e",
       "functions": [
         "учестьзамерподготовки",
         "подключитьтехническиезамеры",
@@ -602,7 +612,7 @@
     {
       "path": "src_next/modules/КаналФоновойПодготовки.bsl",
       "status": "new",
-      "sha256": "9982494af61bfd7ee5f7ea0d98170d69b338aed8392fc7141a8333d1e7d279b2",
+      "sha256": "b45c047c7e6bc28f6edac2f5fb26a28af72ab0e2b5806f36a1a5a012cec9e7ef",
       "functions": [
         "создатьканалфоновойподготовки",
         "путьканалафона",
@@ -804,7 +814,7 @@
     {
       "path": "src_next/modules/ПодготовкаПроекта.bsl",
       "status": "new",
-      "sha256": "41d421df7cfb5e63ee2783bd26c4f01c623855429ffe2a20b760c374de426856",
+      "sha256": "faa332d7470521f1ead5920ce8161bc22503d5eaab645dc20a3964ece6f1a713",
       "functions": [
         "проверитьправилапроекта",
         "добавитьдиагностикуправил",
@@ -1015,7 +1025,7 @@
     {
       "path": "src_next/modules/ФоноваяЗагрузкаБСП.bsl",
       "status": "new",
-      "sha256": "b1806c7ea9856647f0999d30f0b4a3781fd95a75fd2e578aa93883f53aa0d7cf",
+      "sha256": "adc39fa6fb47f905837079fb44d1a660bd0dbcd5f5de48a52a607d6b9d7865fd",
       "functions": [
         "каталогзапусказагрузки",
         "состояниезапусказагрузки",
@@ -1037,7 +1047,7 @@
     {
       "path": "src_next/modules/ФоноваяПодготовкаБСП.bsl",
       "status": "new",
-      "sha256": "a9caec8ad5c0e9fe6f51c49db47afbf8067e283f0a967cf608102ac6c087fca3",
+      "sha256": "ecec4ad4a77454b09a3e74b56b68108804bac5b8f9902468be893c03408474e6",
       "functions": [
         "доступностьфоновойподготовкибсп",
         "модульфонабсп",

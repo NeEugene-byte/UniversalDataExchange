@@ -1,0 +1,427 @@
+{
+  "status": "PASS_WITH_NOT_RUN",
+  "userAcceptance": "pending",
+  "platform": "8.3.27.2490 educational",
+  "productSha256": "7b69370fc032e2da889bf8db5e88b6e00b4e96924a1a2b71c7b8caf7ed6d2738",
+  "static": {
+    "passed": true,
+    "checks": {
+      "src_next/core/ПланЗаписиСправочников.bsl": true,
+      "src_next/modules/ЗагрузкаNext.bsl": true,
+      "timer_no_string_number_conversion": true,
+      "all_timer_assignments_numeric": true,
+      "timer_stops_before_terminal_update": true,
+      "timer_decimal_20_0": true,
+      "generated_form_is_authored": true,
+      "utc_job_dates_ПодготовкаПроекта": true,
+      "utc_job_dates_ФоноваяПодготовкаБСП": true,
+      "utc_job_dates_КаналФоновойПодготовки": true,
+      "explicit_uuid_evidence_ПакетноеСопоставление": true,
+      "explicit_uuid_evidence_СопоставлениеСправочника": true,
+      "live_batch_route": true,
+      "historical_catalog_route_excluded": true,
+      "existing_guards_unchanged": true,
+      "deterministic_generation": true,
+      "transfer_matches_final_epf": true,
+      "transfer_source_pass": true,
+      "transfer_target_pass": true,
+      "transfer_uses_segmented3_integrity": true,
+      "native_matches_final_core": true
+    },
+    "unchangedGuards": {
+      "СнимокОбъектаЗагрузки": true,
+      "ВыполнитьПланЗагрузки": true,
+      "РазрешитьЗначениеПакета": true,
+      "КомпонентыПланаЗагрузки": true,
+      "ИмяПредопределенногоИсточника": true,
+      "ЗаписатьОбъектИНаборыNext": true,
+      "ПроверитьКоллизииЦелейСоответствий": true,
+      "ОписаниеРезультатаАктуально": true
+    },
+    "productSha256": "7b69370fc032e2da889bf8db5e88b6e00b4e96924a1a2b71c7b8caf7ed6d2738",
+    "coreSha256": "21593e6bed441e2c8b2e6ee3f6608fd73ad78a4a95452b88416a8874c1a8e382",
+    "timerAssignments": [
+      "ТекущаяУниверсальнаяДатаВМиллисекундах()",
+      "ТекущаяУниверсальнаяДатаВМиллисекундах()",
+      "0",
+      "ТекущаяУниверсальнаяДатаВМиллисекундах()",
+      "ТекущаяУниверсальнаяДатаВМиллисекундах() - Секунд * 1000"
+    ],
+    "formsOpened": false,
+    "realBSP": "NOT RUN",
+    "realZUP": "NOT RUN"
+  },
+  "regressions": {
+    "productSha256": "7b69370fc032e2da889bf8db5e88b6e00b4e96924a1a2b71c7b8caf7ed6d2738",
+    "formsOpened": false,
+    "started": "2026-12-16T16:38:11.6696478+07:00",
+    "checks": [
+      {
+        "name": "native",
+        "started": "2026-12-16T16:38:11.6724104+07:00",
+        "status": "PASS",
+        "finished": "2026-12-16T16:38:15.2611617+07:00"
+      },
+      {
+        "name": "compile",
+        "started": "2026-12-16T16:38:15.2650551+07:00",
+        "status": "PASS",
+        "finished": "2026-12-16T16:38:18.7521139+07:00"
+      },
+      {
+        "name": "roundtrip",
+        "started": "2026-12-16T16:38:18.7534376+07:00",
+        "status": "PASS",
+        "finished": "2026-12-16T16:38:22.3543714+07:00"
+      },
+      {
+        "name": "query-single",
+        "started": "2026-12-16T16:38:22.3554582+07:00",
+        "status": "PASS",
+        "finished": "2026-12-16T16:38:29.0040397+07:00"
+      },
+      {
+        "name": "lifecycle052",
+        "started": "2026-12-16T16:38:29.0051577+07:00",
+        "status": "PASS",
+        "finished": "2026-12-16T16:38:37.8509460+07:00"
+      },
+      {
+        "name": "historical-non-window",
+        "started": "2026-12-16T16:38:37.8521966+07:00",
+        "status": "PASS",
+        "finished": "2026-12-16T16:50:55.0466454+07:00"
+      }
+    ],
+    "finished": "2026-12-16T16:50:55.0476719+07:00"
+  },
+  "extraNative": "evidence/uuid-timer053-finalcheck02/runtime.txt",
+  "transfer": "evidence/uuid-timer053-transfer-final02",
+  "matrix": [
+    {
+      "id": "T01",
+      "scenario": "Запуск подготовки через БСП",
+      "laboratory": "NOT RUN",
+      "realZUP": "NOT RUN",
+      "evidence": "Требует отдельной ручной проверки; статический аудит не считается исполнением"
+    },
+    {
+      "id": "T02",
+      "scenario": "Получение промежуточного снимка",
+      "laboratory": "NOT RUN",
+      "realZUP": "NOT RUN",
+      "evidence": "Требует отдельной ручной проверки; статический аудит не считается исполнением"
+    },
+    {
+      "id": "T03",
+      "scenario": "Завершение подготовки",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "TIME053: фиксация ready в ядре; событие формы не запускалось"
+    },
+    {
+      "id": "T04",
+      "scenario": "Запуск публикации",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "TIME053: отдельное начало публикации"
+    },
+    {
+      "id": "T05",
+      "scenario": "Завершение публикации",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "TIME053: ненулевая фиксированная итоговая длительность"
+    },
+    {
+      "id": "T06",
+      "scenario": "Остановка операции",
+      "laboratory": "NOT RUN",
+      "realZUP": "NOT RUN",
+      "evidence": "Требует отдельной ручной проверки; статический аудит не считается исполнением"
+    },
+    {
+      "id": "T07",
+      "scenario": "Ошибка фонового задания",
+      "laboratory": "NOT RUN",
+      "realZUP": "NOT RUN",
+      "evidence": "Требует отдельной ручной проверки; статический аудит не считается исполнением"
+    },
+    {
+      "id": "T08",
+      "scenario": "Повторный запуск",
+      "laboratory": "NOT RUN",
+      "realZUP": "NOT RUN",
+      "evidence": "Требует отдельной ручной проверки; статический аудит не считается исполнением"
+    },
+    {
+      "id": "T09",
+      "scenario": "Повторное подключение",
+      "laboratory": "NOT RUN",
+      "realZUP": "NOT RUN",
+      "evidence": "Требует отдельной ручной проверки; статический аудит не считается исполнением"
+    },
+    {
+      "id": "T10",
+      "scenario": "Синхронный режим",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "E2E053: синхронные подготовка/публикация/план/запись окончательной EPF"
+    },
+    {
+      "id": "T11",
+      "scenario": "Подготовка плана загрузки",
+      "laboratory": "NOT RUN",
+      "realZUP": "NOT RUN",
+      "evidence": "Требует отдельной ручной проверки; статический аудит не считается исполнением"
+    },
+    {
+      "id": "T12",
+      "scenario": "Запись по плану",
+      "laboratory": "NOT RUN",
+      "realZUP": "NOT RUN",
+      "evidence": "Требует отдельной ручной проверки; статический аудит не считается исполнением"
+    },
+    {
+      "id": "T13",
+      "scenario": "Различные региональные настройки",
+      "laboratory": "NOT RUN",
+      "realZUP": "NOT RUN",
+      "evidence": "Требует отдельной ручной проверки; статический аудит не считается исполнением"
+    },
+    {
+      "id": "T14",
+      "scenario": "Технические замеры",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "TIME053: реально сформированный технический отчёт с UTC Z"
+    },
+    {
+      "id": "M01",
+      "scenario": "Только UUID, объект отсутствует, createOrUpdate",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M02",
+      "scenario": "Только UUID, объект отсутствует, createOnly",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M03",
+      "scenario": "Только UUID, объект существует",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M04",
+      "scenario": "Только UUID, объект отсутствует, matchOnly",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M05",
+      "scenario": "Только UUID, объект отсутствует, updateOnly",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M06",
+      "scenario": "Только UUID, объект отсутствует, fillEmpty",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M07",
+      "scenario": "Только UUID, режим skip",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M08",
+      "scenario": "Дополнительные ключи заданы, но пусты",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M09",
+      "scenario": "Дополнительный ключ достаточен, совпадений нет",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M10",
+      "scenario": "Один кандидат по дополнительному ключу",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M11",
+      "scenario": "Несколько кандидатов",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M12",
+      "scenario": "Конфликт UUID и дополнительного ключа",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M13",
+      "scenario": "Действительное сохранённое соответствие",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M14",
+      "scenario": "Некорректное сохранённое соответствие",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M15",
+      "scenario": "Некорректный UUID",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M16",
+      "scenario": "Ошибка поиска UUID",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M17",
+      "scenario": "Сохранение UUID источника",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053 / E2E053: целевой синтетический сценарий"
+    },
+    {
+      "id": "M18",
+      "scenario": "Генерация нового UUID",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "Текущая регрессия регистратора PRODUCT32: новый UUID и постоянная связь; не заказческая база"
+    },
+    {
+      "id": "M19",
+      "scenario": "Повторная загрузка",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "E2E053-WRITE: тот же ZIP, повторный план без создания"
+    },
+    {
+      "id": "M20",
+      "scenario": "Коллизия UUID перед записью",
+      "laboratory": "NOT RUN",
+      "realZUP": "NOT RUN",
+      "evidence": "Требует отдельной ручной проверки; статический аудит не считается исполнением"
+    },
+    {
+      "id": "M21",
+      "scenario": "Иерархический справочник",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "E2E053: группа и элементы, резервирование ссылок и порядок записи"
+    },
+    {
+      "id": "M22",
+      "scenario": "Подчинённый иерархический справочник",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "E2E053-WRITE: подчинённый иерархический справочник, родители и владелец"
+    },
+    {
+      "id": "M23",
+      "scenario": "Владелец сопоставлен предыдущим пакетом",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "E2E053-PLAN: карта организации из предыдущего отдельного пакета"
+    },
+    {
+      "id": "M24",
+      "scenario": "Предопределённый объект",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053-G: отсутствующее предопределение не получает разрешения на создание; прежний контракт именования не расширен"
+    },
+    {
+      "id": "M25",
+      "scenario": "Несовместимый признак группы",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053-E: несовместимый признак группы блокирует UUID"
+    },
+    {
+      "id": "M26",
+      "scenario": "Поиск по ссылочному дополнительному ключу",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053-F: неразрешённый ссылочный ключ остаётся waiting"
+    },
+    {
+      "id": "M27",
+      "scenario": "Ручное соответствие",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053-B / E2E053: ручная цель и сохранение карты"
+    },
+    {
+      "id": "M28",
+      "scenario": "Повторное открытие сохранённого плана",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "CHECKS54 текущей регрессии: сохранённый/изменённый/устаревший план"
+    },
+    {
+      "id": "M29",
+      "scenario": "Ошибка записи и повторное выполнение",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "CHECKS54: rollback/retry/after-commit recovery/no duplicates, лабораторное моделирование"
+    },
+    {
+      "id": "M30",
+      "scenario": "Обычный неиерархический справочник",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053: неиерархический справочник"
+    },
+    {
+      "id": "M31",
+      "scenario": "Ссылочные документы",
+      "laboratory": "PASS",
+      "realZUP": "NOT RUN",
+      "evidence": "MATCH053-D: UUID-only документа; текущая регрессия регистраторов — запись"
+    }
+  ],
+  "notRun": [
+    "real BSP",
+    "managed forms runtime",
+    "real ZUP",
+    "client-server",
+    "regional sessions",
+    "customer ZIP 13172 bytes",
+    "A05",
+    "Test=40"
+  ]
+}
