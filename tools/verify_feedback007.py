@@ -56,7 +56,7 @@ checks['manifest_matches_canonical'] = all(sha(ROOT / row['path']) == row['sha25
 master = source('src_next/forms/МастерПравила.bsl')
 activation = next(m[0] for m in pattern.finditer(master) if m[1] == 'ПоляПриАктивизацииСтроки')
 checks['001_activation_guard_preserved'] = activation.index('КонтекстСтрокиПолей = Новый Структура') < activation.index('Попытка ОбновитьВариантыПравилСсылкиНаСервере')
-checks['P12_preserved'] = 'load.set.compound.clear' in source('src_next/modules/ЗагрузкаNext.bsl')
+checks['P12_numeric_resource_guard'] = 'load.set.resource.type' in source('src_next/modules/ЗагрузкаNext.bsl')
 checks['A06_A14_preserved'] = 'load.ambiguous' in source('src_next/core/ИсполнениеЗагрузки.bsl') and 'ПроверитьСохраненныйПланЗагрузки(План)' in source('src_next/modules/ЗагрузкаNext.bsl')
 result = dict(passed=all(checks.values()), baseline=BASE, checks=checks, protectedFiles=len(protected), protectedDifferences=[p for p,v in protected.items() if not v], missingElements=missing_elements, missingHandlers=missing_handlers, productSha256=sha(ROOT/'build/next/Арт_ПроектОбменаДанными.epf'), uiStatus='NOT RUN')
 OUT.mkdir(parents=True,exist_ok=True)

@@ -1,0 +1,322 @@
+{
+  "HANDOFF.md": {
+    "sha256": "e4388ce3bf2a1e716f135bf7b5497dc6ce5cfdc6877b77e1a6fca0a1d8cc7415",
+    "bytes": 106651
+  },
+  "README.md": {
+    "sha256": "b1ddb78853f601a6b32d9e580615996c94895981a630a28b43cd3698d976fd32",
+    "bytes": 52943
+  },
+  "docs/NEXT-FORMAT-V2.md": {
+    "sha256": "014a9e2cc17a6e08ee12e7efe355b659c1eba4c6b2a39dc9530e7891024270b0",
+    "bytes": 27388
+  },
+  "docs/ROADMAP.md": {
+    "sha256": "b7228661c7f9c2af96ccbfa2be9925485733e42ea5cb8a3047090b9a0f43f1c3",
+    "bytes": 22297
+  },
+  "docs/SPECIFICATION.md": {
+    "sha256": "827094c80699e642e03a90eba0bf6ac2880ec0ee5322284f182dd7ca4e9b14fc",
+    "bytes": 38817
+  },
+  "docs/STAGES7-9-055-ARCHITECTURE.md": {
+    "sha256": "09773c6b1302f80ba2daaf255da2f4ce9288913c0c57e7217e1ffe3947dc223e",
+    "bytes": 13441
+  },
+  "docs/STAGES7-9-055-AUDIT.md": {
+    "sha256": "d9a66f4e617466f927d66d2aa47d79e443d92d91c0c1d6a543532177dc3eaac7",
+    "bytes": 7247
+  },
+  "docs/STAGES7-9-055-CHECKPOINTS.md": {
+    "sha256": "4a72c2037213c0628c2c47022fde1fbac2e92af3caf417bc76e2b4abab8d6570",
+    "bytes": 7514
+  },
+  "docs/STAGES7-9-055-EXPERIMENTS.md": {
+    "sha256": "ab22249760e488c4a227b6f9611862dd0737106ebd0583d9daa6106bdedb589c",
+    "bytes": 14316
+  },
+  "docs/STAGES7-9-055-REPORT.md": {
+    "sha256": "f446c3b48df4262527f276f7c6586e751fb455b13690863e6a70556e86a2fbd1",
+    "bytes": 25504
+  },
+  "docs/STAGES7-9-055-USER-CHECK.md": {
+    "sha256": "093a2998549efccaefa81e4715dc5e8b68527635145d2fd87c72cc32af15fcc1",
+    "bytes": 16405
+  },
+  "docs/UDE_055_autonomous_stages_7_9_plan.md": {
+    "sha256": "d06b1c34e70c723b76763c2adc382cc82fc4d37301e4278a573eae6d0aa62fda",
+    "bytes": 62045
+  },
+  "src_next/core-manifest.json": {
+    "sha256": "8762e4ad221ab7513fa0a000af9b5180933bb02f4ee38d4eaf411b1a9f2cca7f",
+    "bytes": 63306
+  },
+  "src_next/core/ВыгрузкаЗапросами.bsl": {
+    "sha256": "96cfca46d9bbb5706cbbd2fc0cacdb562d114e761a3f2164b97b91b1a1b447a8",
+    "bytes": 34115
+  },
+  "src_next/core/ЖурналЗагрузки.bsl": {
+    "sha256": "ac3cb0cc038768affe6d28c4f42be75e3eee6b6539c4695f3ea3513a4ad3c242",
+    "bytes": 20565
+  },
+  "src_next/core/ИсполнениеЗагрузки.bsl": {
+    "sha256": "ea1c7b13b720ba8a95612bf21db49ea9e710473e37c4904f1e3e10d13b84ede5",
+    "bytes": 51278
+  },
+  "src_next/core/КартаМетаданныхПакета.bsl": {
+    "sha256": "21c173220fae13a79fa9ddd7b3a9201905e3f6aaf49edf69c4d6938e6e16d7fb",
+    "bytes": 21676
+  },
+  "src_next/core/Кодек.bsl": {
+    "sha256": "0cb33dbe1a73cb56ac7c22f019a17cb4067afceb4b343d12520acc6c51fe6975",
+    "bytes": 27254
+  },
+  "src_next/core/МетаданныеВыгрузки.bsl": {
+    "sha256": "8495fb9368de5e9586ea6e06d4e0a1559d30034c904794184e76c1a107aa4da2",
+    "bytes": 16849
+  },
+  "src_next/core/НаборыПровайдеров.bsl": {
+    "sha256": "118a66df0e39bc4ad15d0a7a1e7ce54c5b891e05161e3ec52195a13a1fd50d93",
+    "bytes": 26873
+  },
+  "src_next/core/ПланЗаписиСправочников.bsl": {
+    "sha256": "11f66ac2ab5d86551fcf246bbd4d965dc6cd4f4f2b7e9bf12d0504f1e02d82db",
+    "bytes": 34925
+  },
+  "src_next/core/ПорцииАвтовыгрузки.bsl": {
+    "sha256": "e30cea599b46b4924244a6f7a4f5b01e9889b7fb8b9f11dfa4a8c3622ec34180",
+    "bytes": 36094
+  },
+  "src_next/core/Семантика.bsl": {
+    "sha256": "241d91159e9badcf3716b4256d7696b83955129f95b0e2592419c0e305e9beb6",
+    "bytes": 14895
+  },
+  "src_next/core/СхемаЦелиЗапросов.bsl": {
+    "sha256": "4068f93aeaed8506c5a0beb5a3af984d08daf294b4409fcd8181e89ffc8afadc",
+    "bytes": 15332
+  },
+  "src_next/dependency-manifest.json": {
+    "sha256": "a0d6e5e8a959e88039907e7bbc12ba72594164ede0869e632176b12ede33334c",
+    "bytes": 256883
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl": {
+    "sha256": "4099e12d60c9e1633a42732891ce0a23f6c2191c301df0ba084aac761e66a606",
+    "bytes": 1271779
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form/Module.bsl": {
+    "sha256": "4154bb5635920913f11536909fcca860533a4739d4d826543bb389762ad69b91",
+    "bytes": 87856
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Набор/Ext/Form/Module.bsl": {
+    "sha256": "51a857d6ed141d9d0efaa7f8886a47f5ad25b75fb7936876cc92ca329396de41",
+    "bytes": 37684
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form.xml": {
+    "sha256": "6a19414a5635c1503c89cba68f4958b3cd6e66265ac3795c51b2c278cf9d1bbb",
+    "bytes": 65698
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl": {
+    "sha256": "aa2c1bb13ab1a9aa2741583baa1614451ad4e8049fe5485d1e5445ae8e8c64bc",
+    "bytes": 161320
+  },
+  "src_next/forms/МастерПравила.bsl": {
+    "sha256": "4154bb5635920913f11536909fcca860533a4739d4d826543bb389762ad69b91",
+    "bytes": 87856
+  },
+  "src_next/forms/Набор.bsl": {
+    "sha256": "51a857d6ed141d9d0efaa7f8886a47f5ad25b75fb7936876cc92ca329396de41",
+    "bytes": 37684
+  },
+  "src_next/forms/Проект.bsl": {
+    "sha256": "aa2c1bb13ab1a9aa2741583baa1614451ad4e8049fe5485d1e5445ae8e8c64bc",
+    "bytes": 161320
+  },
+  "src_next/modules/АвтоматическиеРегистрыБухгалтерии.bsl": {
+    "sha256": "1a25ca23929facea203d862c8a664d4180eb502dfe628932bb01d89106ed153e",
+    "bytes": 6396
+  },
+  "src_next/modules/АвтоматическиеТабличныеЧасти.bsl": {
+    "sha256": "b4d8e6a91ccf4b18f1d2094fdd243682a3cc66a682b0bb19937d74cb543ccf11",
+    "bytes": 17462
+  },
+  "src_next/modules/ДинамическиеТипыХарактеристик.bsl": {
+    "sha256": "422629a75c35480696057ac9c2c7d5d3b98e2b06460ff8702bf6dd4a37f8bf4c",
+    "bytes": 5474
+  },
+  "src_next/modules/ЗагрузкаNext.bsl": {
+    "sha256": "8211eb5422fcdedbcc36c1de9b35779ee0572ed375874369dca30a1916779f5d",
+    "bytes": 60855
+  },
+  "src_next/modules/КонтекстНаборовРедактора.bsl": {
+    "sha256": "a73fcd513f1dfadfdf91a6f99874223a04f2a85edd1ad729f27de7963968b23c",
+    "bytes": 9627
+  },
+  "src_next/modules/МастерПравила.bsl": {
+    "sha256": "9aaf43f6c3685b49218f40775362bbf18e883c3f797efe73555e006a8b1ce44d",
+    "bytes": 34708
+  },
+  "src_next/modules/НезависимыеЗаписиNext.bsl": {
+    "sha256": "6b96ff5b3fa90d029753076fbe215402be4d934921c03a12e7406c72248c9492",
+    "bytes": 18451
+  },
+  "src_next/modules/ПодготовкаПроекта.bsl": {
+    "sha256": "813565ecc55d9a15c14005fc3af154056752e2b9b92c1da134f27c2d2294bcd2",
+    "bytes": 40130
+  },
+  "src_next/modules/ПоляНаборовПроекта.bsl": {
+    "sha256": "c2a0553117c51ea1708e522b5e649e1dd51275fad7ff979a3b6086a73506e713",
+    "bytes": 36798
+  },
+  "src_next/modules/РегистрыБухгалтерииОбмена.bsl": {
+    "sha256": "efbd62ba82f64b926b248d77e809a87bffb895a84520ed363b75878089e4620a",
+    "bytes": 30500
+  },
+  "src_next/modules/СовместимостьСчетовОбмена.bsl": {
+    "sha256": "8979ff62d86f2aa8555fff2bf5a5395d4b17e00c01ba8327b276b223c76258ab",
+    "bytes": 19826
+  },
+  "src_next/modules/СтатическийКонтрактНабора.bsl": {
+    "sha256": "72bcb7c4d44de09f42677a86ab186b0d62a95b3e54cb06243a89fc18908573b0",
+    "bytes": 2417
+  },
+  "src_next/modules/СтруктураСчетаОбмена.bsl": {
+    "sha256": "021765b110a9563eb8d38e0b1d77d97f51564645d771202c56e9b50fc0ef4dfa",
+    "bytes": 5467
+  },
+  "src_next/modules/СтруктураУчетаMatchOnly.bsl": {
+    "sha256": "f589b81750ccb1e69204102647ea3701d40065f0f4b3a6f594c0760446eb1799",
+    "bytes": 6443
+  },
+  "src_next/modules/СхемыПроекта.bsl": {
+    "sha256": "a9080497a6e2cf464d6255002e86db2dd55ef3f2cf338d57c70d8d71e7b83213",
+    "bytes": 33134
+  },
+  "src_next/modules/ЦельНабора.bsl": {
+    "sha256": "c7a3200abc9f9f740ab7a27c54841f7eae988bd089139d5748691014a6173651",
+    "bytes": 4991
+  },
+  "src_next/schemas/contracts.schema.json": {
+    "sha256": "b7727b1aff09739766aa64dbaa2bc5a1137fc5fdce15d4856ea675dffe08a492",
+    "bytes": 55125
+  },
+  "src_next/schemas/data.schema.json": {
+    "sha256": "b052710eabffbf502a51a7c79766614bfb46a4967353b29f920962ae4b730517",
+    "bytes": 55113
+  },
+  "src_next/schemas/manifest.schema.json": {
+    "sha256": "768bf9d88d5ebf302ef8094db2077e8e566074d9523e830a6bdb056bf03563c6",
+    "bytes": 55117
+  },
+  "src_next/schemas/mappings.schema.json": {
+    "sha256": "edcb98621e1c62b97189e2f0d5336f2b1c08ae90605af384e62fded5cc7b357c",
+    "bytes": 55117
+  },
+  "src_next/schemas/metadata.schema.json": {
+    "sha256": "8592ffab140436cf7f20cccf0a67e8058451b2979b8e234032e54cfad24a7d63",
+    "bytes": 55117
+  },
+  "src_next/schemas/profile.schema.json": {
+    "sha256": "461ca09fb48998788c702c7000baa55d13c50e2a90696550c43858cbc78e2588",
+    "bytes": 55116
+  },
+  "src_next/schemas/references.schema.json": {
+    "sha256": "783c34ed1549f91b5eb01be741a23ebbcbc41e23111e2eb1aefac0c336e621a4",
+    "bytes": 55119
+  },
+  "src_next/schemas/rules.schema.json": {
+    "sha256": "08379256833d3addacccbdfe9e19f29fe31f2fc37d29d1b678e5b797ad95f098",
+    "bytes": 55114
+  },
+  "src_next/schemas/value.schema.json": {
+    "sha256": "7c9cdf97d694407f67d15866e7c47720f84f74a456054a346dea56e1d96822cf",
+    "bytes": 55114
+  },
+  "tests/feedback/МетаданныеИРедактор027.bsl": {
+    "sha256": "ac4087b646c5ee5ce9e705f9878024e2ca5a76b684816bdfd938d05e9130ded7",
+    "bytes": 23006
+  },
+  "tests/feedback/ПроверкиНазначений.bsl": {
+    "sha256": "fb20c0809c5e573d1c269b6657bc8f5643d277fe2c68c39497506307d77b7c38",
+    "bytes": 49941
+  },
+  "tests/registrar/ПродуктовыеПроверки67.bsl": {
+    "sha256": "69183856d4f180b373c988572d5893c7d66951888e0669bca32686b7621705a0",
+    "bytes": 51880
+  },
+  "tests/stages055/Обмен.bsl": {
+    "sha256": "c9248a65655a57f84fedd92bb00b69de4ba89c8bde15270bab905325f31284f1",
+    "bytes": 55420
+  },
+  "tests/stages055/Проверки.bsl": {
+    "sha256": "1670978bd2b39682b3d71a047f93e6cef5bb9e2b422bddf50c3e852b873d27f8",
+    "bytes": 39747
+  },
+  "tools/exchange055.ps1": {
+    "sha256": "1490b967fb40b83e549c9213568b252f4c5ca34e46810ecaca34f9910889e2aa",
+    "bytes": 1723
+  },
+  "tools/generate_next.py": {
+    "sha256": "57acd874227d7c7c0cdacb29968a84013bb798e847ca421f6eb4361d2ead46b3",
+    "bytes": 49841
+  },
+  "tools/generate_next_contracts.py": {
+    "sha256": "825c61e80406ce60926bf99834b2cbd8e815a396ec698deaa63093656cae5820",
+    "bytes": 7333
+  },
+  "tools/generate_registrar_lab.py": {
+    "sha256": "b692c465157a765d9da2c1909b8b954895884f87b2b4e5e92155502a1e48561e",
+    "bytes": 6222
+  },
+  "tools/implement_stages055_routes.py": {
+    "sha256": "90d26eda12d76369af3a4dd7da05088e627cc4eca3a33c952fdae20ce6a3c47e",
+    "bytes": 2440
+  },
+  "tools/inspect_help055.py": {
+    "sha256": "bafce9c7b6efaaf1d8cd5e0727da9e3d326c865d02cb375ff386b16f5aab1b2e",
+    "bytes": 982
+  },
+  "tools/package_stages055.py": {
+    "sha256": "ba72302f034501b352d1e9dce22e77607b78d5d62137b4fa94868344adc45118",
+    "bytes": 22112
+  },
+  "tools/prepare_exchange055.py": {
+    "sha256": "f5da344f9d97224e590ac51a1d108042692655fb1cd105480dd650f13aee4b25",
+    "bytes": 1845
+  },
+  "tools/prepare_feedback027.py": {
+    "sha256": "35093efcdfb3ab61eacc4bd175a9ec38ae5ea94d1e420870ea7e9f3830bd474b",
+    "bytes": 2698
+  },
+  "tools/prepare_stages055.py": {
+    "sha256": "70b6db1c9131d64ef15884fba62584fb30e2b9b3bf5594d61b9d2f8ce9c9f268",
+    "bytes": 11187
+  },
+  "tools/refine_stages055_registers.py": {
+    "sha256": "09ab33194e3ce0964dc445663021482d5dc3784feb7d4a23c53a0c1477b2bdb5",
+    "bytes": 2941
+  },
+  "tools/regress_feedback040.ps1": {
+    "sha256": "dedf5bc6fef348dc4ae3611c66c1affd4b3496a9577254d212e55538d0d3a3b2",
+    "bytes": 3095
+  },
+  "tools/resume_baseline055.ps1": {
+    "sha256": "7c1ab552b04e3bafe8837b8e7144aac7656dfc7e57b23d305021a5ee55678bf6",
+    "bytes": 2271
+  },
+  "tools/stages055.ps1": {
+    "sha256": "26126d30366cfbb5f4f3e533524e1304528d69e0ce7bd77e314336889c4ceff3",
+    "bytes": 1310
+  },
+  "tools/verify_feedback007.py": {
+    "sha256": "572c7602124946d2ca23188573af52f5f7e6b2e1261e707ae9bf54b048cb1b9b",
+    "bytes": 5387
+  },
+  "tools/verify_feedback027.py": {
+    "sha256": "45bcbad4f4139ff88aa5b76b8032ed6964a42acdb713bd3b740b4b88ed7b9fc7",
+    "bytes": 6844
+  },
+  "tools/verify_stages055.py": {
+    "sha256": "0db940e280a24d0b5b122a88dab349ba5de6073714d34f927ccac89cecda6754",
+    "bytes": 2480
+  }
+}

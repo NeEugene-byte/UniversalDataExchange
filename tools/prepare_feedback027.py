@@ -14,6 +14,8 @@ bulk=re.search(r'(?ms)^Процедура ВыполнитьМассовоеДе
 # Exact client body, adapted only from form bindings to server ValueTable arguments.
 bulk=bulk.replace('Процедура ВыполнитьМассовоеДействие(Флаг, ЗначениеФлага, ТолькоВыделенные)', 'Процедура КлиентскийАлгоритм027(Таблица, Флаг, ЗначениеФлага, ТолькоВыделенные, Индексы)')
 bulk=bulk.replace('Для Каждого Данные Из Поля Цикл','Для Каждого Данные Из Таблица Цикл').replace('Элементы.Поля.ВыделенныеСтроки.Найти(Данные.ПолучитьИдентификатор())','Индексы.Найти(Таблица.Индекс(Данные))').replace('    Модифицированность = Истина;','')
+# 054 added a form dirty/refresh callback. This non-window test covers field values only.
+bulk=bulk.replace('    Если Изменено Тогда Модифицированность = Истина; ПоляПриИзменении(Неопределено); КонецЕсли;', '    // Form dirty/refresh callback intentionally excluded from ValueTable-only test.')
 source+='\n'+bulk
 write(ROOT/f'evidence/stage6-7-registrar-{case}/bulk-adaptation027.bsl',bulk)
 source=source.replace('@EVIDENCE@',(ROOT/f'evidence/stage6-7-registrar-{case}').as_posix()).replace('@PRODUCT@',(ROOT/'build/next/Арт_ПроектОбменаДанными.epf').as_posix()).replace('@BASELINE027@',(ROOT/'releases/user-feedback-007-026-20261215-01/UDE-Next.epf').as_posix())

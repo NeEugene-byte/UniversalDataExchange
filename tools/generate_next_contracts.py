@@ -13,6 +13,19 @@ def generate():
     schema['$defs']['rules']['properties']['revision']['minimum'] = 0
     schema['$defs']['manifest']['properties']['rulesRevision']['minimum'] = 0
     definitions = schema['$defs']
+    definitions['fieldDescription']['properties']['typeLink'] = {'type':'object', 'properties': {
+        'path': {'type':'string'}, 'item': {'type':'integer', 'minimum':0, 'maximum':2147483647}},
+        'required':['path','item'], 'additionalProperties':False}
+    definitions['mappingEntry']['properties']['accountingApproval'] = {'type': 'string', 'pattern': '^([0-9a-f]{64})?$'}
+    definitions['typeName']['pattern'] = definitions['typeName']['pattern'].replace('SystemEnum\\.ВидДвиженияНакопления', 'SystemEnum\\.(ВидДвиженияНакопления|ВидСчета|ВидДвиженияБухгалтерии)')
+    definitions['value']['oneOf'].append({'type': 'object', 'properties': {
+        'kind': {'const': 'SystemEnum'}, 'type': {'const': 'SystemEnum.ВидДвиженияБухгалтерии'},
+        'name': {'enum': ['debit', 'credit']}},
+        'required': ['kind', 'type', 'name'], 'additionalProperties': False})
+    definitions['value']['oneOf'].append({'type': 'object', 'properties': {
+        'kind': {'const': 'SystemEnum'}, 'type': {'const': 'SystemEnum.ВидСчета'},
+        'name': {'enum': ['active', 'passive', 'activePassive']}},
+        'required': ['kind', 'type', 'name'], 'additionalProperties': False})
     definitions['parameterType'] = copy.deepcopy(definitions['typeDescription'])
     definitions['parameterType']['properties']['types']['minItems'] = 1
     definitions['parameterType']['properties']['types']['maxItems'] = 1

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "epfSha256": "186d6c947c61e7e250a082a47ceca6e31d7a7adc47f0b7718a104f8e198af920",
+  "coreSha256": "4bb43ca117c17a2a05a0a0104a901760d31b00021dc52d10d3a85331b077c121",
+  "authorCoreSha256": "6ee795ddc5b388d68329860d00d329dd98d9ab88ed69aa6295d9271953188c89",
+  "initialChecksumEntries": 20,
+  "zipArchivesChecked": 3,
+  "sourceFilesMatchedToArchiveAndWorkspace": 640,
+  "authorFilesChecked": 93,
+  "planTestIDsCovered": 27,
+  "matrixRows": 45,
+  "matrixStatuses": {
+    "PASS": 26,
+    "FAIL": 0,
+    "BLOCKED": 5,
+    "NOT RUN": 14
+  },
+  "previousTrackedReleasesUnchanged": true,
+  "noTrackedDeletions": true,
+  "head": "0d951ec5e20607b9c9e8f93978f208d6972f7334"
+}

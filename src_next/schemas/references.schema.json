@@ -5,7 +5,7 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 250,
-      "pattern": "^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|SystemEnum\\.ВидДвиженияНакопления|Справочник\\.[^.]+|Документ\\.[^.]+|ПланВидовХарактеристик\\.[^.]+|ПланВидовРасчета\\.[^.]+|ПланСчетов\\.[^.]+|Перечисление\\.[^.]+)$"
+      "pattern": "^(String|Number|Boolean|Date|Undefined|Null|UUID|Binary|Type|TypeDescription|SystemEnum\\.(ВидДвиженияНакопления|ВидСчета|ВидДвиженияБухгалтерии)|Справочник\\.[^.]+|Документ\\.[^.]+|ПланВидовХарактеристик\\.[^.]+|ПланВидовРасчета\\.[^.]+|ПланСчетов\\.[^.]+|Перечисление\\.[^.]+)$"
     },
     "typeDescription": {
       "type": "object",
@@ -410,6 +410,53 @@
           "required": [
             "kind",
             "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "SystemEnum"
+            },
+            "type": {
+              "const": "SystemEnum.ВидДвиженияБухгалтерии"
+            },
+            "name": {
+              "enum": [
+                "debit",
+                "credit"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "type",
+            "name"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "SystemEnum"
+            },
+            "type": {
+              "const": "SystemEnum.ВидСчета"
+            },
+            "name": {
+              "enum": [
+                "active",
+                "passive",
+                "activePassive"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "type",
+            "name"
           ],
           "additionalProperties": false
         }
@@ -1261,6 +1308,10 @@
         "lastPackageId": {
           "type": "string",
           "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "accountingApproval": {
+          "type": "string",
+          "pattern": "^([0-9a-f]{64})?$"
         }
       },
       "required": [
@@ -1325,6 +1376,24 @@
         },
         "required": {
           "type": "boolean"
+        },
+        "typeLink": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string"
+            },
+            "item": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2147483647
+            }
+          },
+          "required": [
+            "path",
+            "item"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [

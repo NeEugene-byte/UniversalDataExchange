@@ -1,0 +1,80 @@
+ M HANDOFF.md
+ M README.md
+ M docs/NEXT-FORMAT-V2.md
+ M docs/ROADMAP.md
+ M docs/SPECIFICATION.md
+ M src_next/core-manifest.json
+ M src_next/core/ВыгрузкаЗапросами.bsl
+ M src_next/core/ЖурналЗагрузки.bsl
+ M src_next/core/ИсполнениеЗагрузки.bsl
+ M src_next/core/КартаМетаданныхПакета.bsl
+ M src_next/core/Кодек.bsl
+ M src_next/core/МетаданныеВыгрузки.bsl
+ M src_next/core/НаборыПровайдеров.bsl
+ M src_next/core/ПланЗаписиСправочников.bsl
+ M src_next/core/ПорцииАвтовыгрузки.bsl
+ M src_next/core/Семантика.bsl
+ M src_next/core/СхемаЦелиЗапросов.bsl
+ M src_next/dependency-manifest.json
+ M src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Набор/Ext/Form/Module.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_Форма/Ext/Form/Module.bsl
+ M src_next/forms/МастерПравила.bsl
+ M src_next/forms/Набор.bsl
+ M src_next/forms/Проект.bsl
+ M src_next/modules/АвтоматическиеТабличныеЧасти.bsl
+ M src_next/modules/ЗагрузкаNext.bsl
+ M src_next/modules/КонтекстНаборовРедактора.bsl
+ M src_next/modules/МастерПравила.bsl
+ M src_next/modules/НезависимыеЗаписиNext.bsl
+ M src_next/modules/ПодготовкаПроекта.bsl
+ M src_next/modules/ПоляНаборовПроекта.bsl
+ M src_next/modules/СтатическийКонтрактНабора.bsl
+ M src_next/modules/СхемыПроекта.bsl
+ M src_next/modules/ЦельНабора.bsl
+ M src_next/schemas/contracts.schema.json
+ M src_next/schemas/data.schema.json
+ M src_next/schemas/manifest.schema.json
+ M src_next/schemas/mappings.schema.json
+ M src_next/schemas/metadata.schema.json
+ M src_next/schemas/profile.schema.json
+ M src_next/schemas/references.schema.json
+ M src_next/schemas/rules.schema.json
+ M src_next/schemas/value.schema.json
+ M tests/feedback/МетаданныеИРедактор027.bsl
+ M tests/feedback/ПроверкиНазначений.bsl
+ M tests/registrar/ПродуктовыеПроверки67.bsl
+ M tools/generate_next.py
+ M tools/generate_next_contracts.py
+ M tools/generate_registrar_lab.py
+ M tools/prepare_feedback027.py
+ M tools/regress_feedback040.ps1
+ M tools/verify_feedback007.py
+ M tools/verify_feedback027.py
+?? docs/STAGES7-9-055-ARCHITECTURE.md
+?? docs/STAGES7-9-055-AUDIT.md
+?? docs/STAGES7-9-055-CHECKPOINTS.md
+?? docs/STAGES7-9-055-EXPERIMENTS.md
+?? docs/STAGES7-9-055-REPORT.md
+?? docs/STAGES7-9-055-USER-CHECK.md
+?? docs/UDE_055_autonomous_stages_7_9_plan.md
+?? releases/stages7-9-055-20261217-01/
+?? src_next/modules/АвтоматическиеРегистрыБухгалтерии.bsl
+?? src_next/modules/ДинамическиеТипыХарактеристик.bsl
+?? src_next/modules/РегистрыБухгалтерииОбмена.bsl
+?? src_next/modules/СовместимостьСчетовОбмена.bsl
+?? src_next/modules/СтруктураСчетаОбмена.bsl
+?? src_next/modules/СтруктураУчетаMatchOnly.bsl
+?? tests/stages055/
+?? tools/exchange055.ps1
+?? tools/implement_stages055_routes.py
+?? tools/inspect_help055.py
+?? tools/package_stages055.py
+?? tools/prepare_exchange055.py
+?? tools/prepare_stages055.py
+?? tools/refine_stages055_registers.py
+?? tools/resume_baseline055.ps1
+?? tools/stages055.ps1
+?? tools/verify_stages055.py

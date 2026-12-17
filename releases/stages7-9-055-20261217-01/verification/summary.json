@@ -1,0 +1,390 @@
+{
+  "delivery": "055",
+  "head": "0d951ec5e20607b9c9e8f93978f208d6972f7334",
+  "workspace": "modified; no commit/checkout/reset/pull/push; no deletion",
+  "platform": "8.3.27.2490 educational, own file databases",
+  "productSha256": "186d6c947c61e7e250a082a47ceca6e31d7a7adc47f0b7718a104f8e198af920",
+  "coreSha256": "4bb43ca117c17a2a05a0a0104a901760d31b00021dc52d10d3a85331b077c121",
+  "authorCoreSha256": "6ee795ddc5b388d68329860d00d329dd98d9ab88ed69aa6295d9271953188c89",
+  "baselineProductSha256": "7b7c8abc292bc4ccbdeea4781d88238e80267a3ec4d1b56ef694d69a1c352a6a",
+  "regression": {
+    "productSha256": "186d6c947c61e7e250a082a47ceca6e31d7a7adc47f0b7718a104f8e198af920",
+    "formsOpened": false,
+    "started": "2026-12-17T00:14:53.3874792+07:00",
+    "checks": [
+      {
+        "name": "native054",
+        "started": "2026-12-17T00:14:53.3896192+07:00",
+        "status": "PASS",
+        "finished": "2026-12-17T00:15:10.5724529+07:00"
+      },
+      {
+        "name": "uuid-timer",
+        "started": "2026-12-17T00:15:10.5760114+07:00",
+        "status": "PASS",
+        "finished": "2026-12-17T00:15:14.1248274+07:00"
+      },
+      {
+        "name": "compile",
+        "started": "2026-12-17T00:15:14.1257513+07:00",
+        "status": "PASS",
+        "finished": "2026-12-17T00:15:17.6014002+07:00"
+      },
+      {
+        "name": "roundtrip",
+        "started": "2026-12-17T00:15:17.6025325+07:00",
+        "status": "PASS",
+        "finished": "2026-12-17T00:15:21.2525454+07:00"
+      },
+      {
+        "name": "query-single",
+        "started": "2026-12-17T00:15:21.2535966+07:00",
+        "status": "PASS",
+        "finished": "2026-12-17T00:15:27.7201226+07:00"
+      },
+      {
+        "name": "lifecycle052",
+        "started": "2026-12-17T00:15:27.7208080+07:00",
+        "status": "PASS",
+        "finished": "2026-12-17T00:15:36.5675492+07:00"
+      },
+      {
+        "name": "historical-non-window",
+        "started": "2026-12-17T00:15:36.5684850+07:00",
+        "status": "PASS",
+        "finished": "2026-12-17T00:28:01.7565147+07:00"
+      }
+    ],
+    "finished": "2026-12-17T00:28:01.7572512+07:00"
+  },
+  "paired": {
+    "case": "finalflags06",
+    "sha256": "186d6c947c61e7e250a082a47ceca6e31d7a7adc47f0b7718a104f8e198af920",
+    "modes": {
+      "init": "PASS",
+      "source": "PASS",
+      "load": "PASS",
+      "sourceauto": "PASS",
+      "loadauto": "PASS",
+      "recovery": "PASS",
+      "loss": "PASS",
+      "negative": "PASS",
+      "sourcequery": "PASS",
+      "loadquery": "PASS",
+      "sourcevirtual": "PASS",
+      "loadvirtual": "PASS",
+      "sourceextra": "PASS",
+      "extra": "PASS",
+      "sourceextraempty": "PASS",
+      "extraempty": "PASS",
+      "badempty": "PASS",
+      "sourcemissing": "PASS",
+      "missing": "PASS",
+      "sourceexcluded": "PASS",
+      "excluded": "PASS",
+      "sourceempty": "PASS",
+      "empty": "PASS"
+    }
+  },
+  "native": {
+    "case": "finalnativeflags04",
+    "scope": "exact normalized generated core",
+    "sha256": "4bb43ca117c17a2a05a0a0104a901760d31b00021dc52d10d3a85331b077c121",
+    "status": "PASS"
+  },
+  "static": {
+    "passed": true,
+    "checks": {
+      "deterministicGeneration": true,
+      "exportedFormAPIs": true,
+      "canonicalAlgorithmUnchanged": true,
+      "noTrackedDeletion": true
+    },
+    "missingFormAPIs": [],
+    "head": "0d951ec5e20607b9c9e8f93978f208d6972f7334",
+    "productSha256": "186d6c947c61e7e250a082a47ceca6e31d7a7adc47f0b7718a104f8e198af920",
+    "coreSha256": "4bb43ca117c17a2a05a0a0104a901760d31b00021dc52d10d3a85331b077c121",
+    "generatedFileCount": 41,
+    "formsOpened": false
+  },
+  "matrix": [
+    {
+      "id": "R7-01",
+      "status": "PASS",
+      "scope": "Полный месячный ключ, create/upsert, пустой вход, сохранение соседей; неполный ключ, неверный период и флаг загрузки запрещены",
+      "evidence": "evidence/stages055-finalnativeflags04/runtime.txt; evidence/improvement054-regress-ude055-final05/historical-non-window.log"
+    },
+    {
+      "id": "R7-02",
+      "status": "PASS",
+      "scope": "Две разные исходные ссылки разрешены в одну целевую: коллизия полного ключа блокируется до записи; месячный дубль также запрещён",
+      "evidence": "evidence/improvement054-regress-ude055-final05/historical-non-window.log; evidence/stages055-finalnativeflags04/runtime.txt"
+    },
+    {
+      "id": "R7-03",
+      "status": "PASS",
+      "scope": "РН/РС замена/очистка/исключение и сохранность соседей, свежие группы Core/References",
+      "evidence": "evidence/improvement054-regress-ude055-final05/historical-non-window.log"
+    },
+    {
+      "id": "R7-04",
+      "status": "PASS",
+      "scope": "Составное измерение с числовыми ресурсами: actual EPF №27/28/29/35 и native разделяющие опыты",
+      "evidence": "evidence/improvement054-regress-ude055-final05/historical-non-window.log; evidence/ude055-rn-test*.log; docs/STAGES7-9-055-EXPERIMENTS.md"
+    },
+    {
+      "id": "R7-04/unsafe",
+      "status": "BLOCKED",
+      "scope": "Нечисловые ресурсы РН; guard до записи подтверждён actual metadata, фатальная native причина сохранена",
+      "evidence": "evidence/stages055-compound-guard-refresource05/runtime.txt"
+    },
+    {
+      "id": "C8-01",
+      "status": "PASS",
+      "scope": "auto/query ПВХ, разные UUID, существующая карта; версии ПВХ не меняются",
+      "evidence": "evidence/exchange055-finalflags06/runtime-loadquery.txt; evidence/exchange055-finalflags06/runtime-load.txt"
+    },
+    {
+      "id": "C8-02",
+      "status": "PASS",
+      "scope": "Реальная локальная СвязьПоТипу, строгий тип и длина, несовместимость, перенос действительного значения",
+      "evidence": "evidence/stages055-finalnativeflags04/runtime.txt; evidence/exchange055-finalflags06/runtime-load.txt; evidence/exchange055-finalflags06/runtime-negative.txt"
+    },
+    {
+      "id": "C8-02/complex",
+      "status": "BLOCKED",
+      "scope": "Сложные пути СвязьПоТипу; нет доказанного универсального разрешения",
+      "evidence": "src_next/modules/ДинамическиеТипыХарактеристик.bsl"
+    },
+    {
+      "id": "C8-02/all-containers",
+      "status": "NOT RUN",
+      "scope": "Отдельная полная матрица динамических значений/ссылок во всех ТЧ и независимых РС",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    },
+    {
+      "id": "C8-03",
+      "status": "PASS",
+      "scope": "Запрещённые режимы и forged action — native; сервер/UI API компиляция; ноль записей структуры",
+      "evidence": "evidence/stages055-finalnativeflags04/runtime.txt; evidence/improvement054-regress-ude055-final05/compile.log"
+    },
+    {
+      "id": "C8-03/window",
+      "status": "NOT RUN",
+      "scope": "Фактические оконные команды",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    },
+    {
+      "id": "A9-01",
+      "status": "PASS",
+      "scope": "auto/query matchOnly счетов, разные UUID, версии неизменны; запреты режимов",
+      "evidence": "evidence/exchange055-finalflags06/runtime-loadquery.txt; evidence/stages055-finalnativeflags04/runtime.txt"
+    },
+    {
+      "id": "A9-01/predefined",
+      "status": "NOT RUN",
+      "scope": "Отдельный сквозной предопределённый счёт; общий механизм предопределённых регрессируется",
+      "evidence": "evidence/improvement054-regress-ude055-final05/native054.log"
+    },
+    {
+      "id": "A9-02",
+      "status": "PASS",
+      "scope": "Неиспользуемый 99 не мешает; необходимый 99 отсутствует — весь план отклонён, счётчики записи неизменны",
+      "evidence": "evidence/exchange055-finalflags06/runtime-missing.txt"
+    },
+    {
+      "id": "A9-03",
+      "status": "PASS",
+      "scope": "Обратные позиции видов, две стороны и одиночный режим, значения по виду",
+      "evidence": "evidence/exchange055-finalflags06/runtime-load.txt; evidence/exchange055-finalflags06/runtime-loadauto.txt"
+    },
+    {
+      "id": "A9-04",
+      "status": "PASS",
+      "scope": "Потеря скалярной аналитики только после подтверждения; отмена и повторная ревизия",
+      "evidence": "evidence/exchange055-finalflags06/runtime-loss.txt"
+    },
+    {
+      "id": "A9-04/reference-loss",
+      "status": "BLOCKED",
+      "scope": "Автоматическое отсечение зависимостей удаляемого ссылочного значения не реализовано",
+      "evidence": "src_next/modules/РегистрыБухгалтерииОбмена.bsl; docs/STAGES7-9-055-ARCHITECTURE.md"
+    },
+    {
+      "id": "A9-05",
+      "status": "PASS",
+      "scope": "Дополнительный вид: явное значение/допустимая пустота; составная неоднозначная пустота блокируется",
+      "evidence": "evidence/exchange055-finalflags06/runtime-extra.txt; evidence/exchange055-finalflags06/runtime-extraempty.txt; evidence/exchange055-finalflags06/runtime-badempty.txt"
+    },
+    {
+      "id": "A9-06",
+      "status": "PASS",
+      "scope": "Подтверждение/отмена/без лишней ревизии; старый сохранённый план после отмены отклонён; новое различие требует согласия; fingerprint пары/квалификаторов",
+      "evidence": "evidence/exchange055-finalflags06/runtime-loss.txt; evidence/exchange055-finalflags06/runtime-badempty.txt; evidence/stages055-finalnativeflags04/runtime.txt"
+    },
+    {
+      "id": "A9-06/window-pair-change",
+      "status": "NOT RUN",
+      "scope": "Ручная смена пары в окне и повторное открытие формы",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    },
+    {
+      "id": "A9-07",
+      "status": "PASS",
+      "scope": "Несовместимые квалификаторы блокируют при matched identity; native вид счёта/забалансовость блокируются",
+      "evidence": "evidence/exchange055-finalflags06/runtime-negative.txt; evidence/stages055-finalnativeflags04/runtime.txt"
+    },
+    {
+      "id": "A9-08",
+      "status": "PASS",
+      "scope": "Одинаковые признаки: точный перенос количества, валютной суммы и валюты в обоих режимах/query/auto",
+      "evidence": "evidence/exchange055-finalflags06/runtime-load.txt; evidence/exchange055-finalflags06/runtime-loadauto.txt"
+    },
+    {
+      "id": "A9-08/structural-change",
+      "status": "BLOCKED",
+      "scope": "Различия количественных/валютных/неизвестных признаков без доказанного безопасного преобразования",
+      "evidence": "src_next/modules/СовместимостьСчетовОбмена.bsl"
+    },
+    {
+      "id": "B9-01",
+      "status": "PASS",
+      "scope": "Корреспондирующий РБ, Дт/Кт и независимые аналитики, фактическое перечитывание",
+      "evidence": "evidence/exchange055-finalflags06/runtime-load.txt; evidence/exchange055-finalflags06/runtime-loadauto.txt"
+    },
+    {
+      "id": "B9-02",
+      "status": "PASS",
+      "scope": "Некорреспондирующий РБ, счёт/вид движения/аналитики, фактическое перечитывание",
+      "evidence": "evidence/exchange055-finalflags06/runtime-load.txt; evidence/exchange055-finalflags06/runtime-loadauto.txt"
+    },
+    {
+      "id": "B9-01/02-all-value-types",
+      "status": "NOT RUN",
+      "scope": "Отдельная полная сквозная матрица типов значений субконто, включая ссылочные значения аналитик; основные paired-аналитики строковые, валюта проверена как отдельная ссылка",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    },
+    {
+      "id": "B9-03",
+      "status": "NOT RUN",
+      "scope": "Отдельный runtime-пакет с несовпадающей корреспонденцией; отказ реализован статически/при подготовке",
+      "evidence": "src_next/modules/РегистрыБухгалтерииОбмена.bsl; src_next/modules/АвтоматическиеРегистрыБухгалтерии.bsl"
+    },
+    {
+      "id": "B9-04",
+      "status": "PASS",
+      "scope": "Полная замена, пустая очистка, исключение, соседний регистратор и ТЧ сохранены",
+      "evidence": "evidence/exchange055-finalflags06/runtime-excluded.txt; evidence/exchange055-finalflags06/runtime-empty.txt; evidence/exchange055-finalflags06/runtime-load.txt"
+    },
+    {
+      "id": "B9-04/concurrent-conflict",
+      "status": "NOT RUN",
+      "scope": "Специальный конкурентный конфликт РБ; общий контракт конфликтов проверяется исторической регрессией",
+      "evidence": "evidence/improvement054-regress-ude055-final05/historical-non-window.log"
+    },
+    {
+      "id": "B9-05",
+      "status": "PASS",
+      "scope": "Реальный и виртуальный matchOnly-регистраторы (разные документы), движения записаны, документ не изменён",
+      "evidence": "evidence/exchange055-finalflags06/runtime-loadvirtual.txt; evidence/exchange055-finalflags06/runtime-load.txt"
+    },
+    {
+      "id": "B9-06",
+      "status": "PASS",
+      "scope": "during/beforeCommit/afterCommit: rollback/resume, нативные счётчики BeforeWrite, нет повторной записи",
+      "evidence": "evidence/exchange055-finalflags06/runtime-recovery.txt"
+    },
+    {
+      "id": "B9-06/manual-stop",
+      "status": "NOT RUN",
+      "scope": "Отдельная пользовательская остановка новой бухгалтерской загрузки",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    },
+    {
+      "id": "B9-07",
+      "status": "PASS",
+      "scope": "Временная таблица + одна выборка, параметры, явная дополнительная аналитика, разные стороны",
+      "evidence": "evidence/exchange055-finalflags06/runtime-source.txt; evidence/exchange055-finalflags06/runtime-extra.txt"
+    },
+    {
+      "id": "REG-01",
+      "status": "PASS",
+      "scope": "Все семь разрешённых групп текущей EPF",
+      "evidence": "evidence/improvement054-regress-ude055-final05/summary.json"
+    },
+    {
+      "id": "REG-02",
+      "status": "PASS",
+      "scope": "Пакет/hash/карта/план/журнал и отрицательные входы",
+      "evidence": "evidence/improvement054-regress-ude055-final05/historical-non-window.log"
+    },
+    {
+      "id": "REG-03",
+      "status": "PASS",
+      "scope": "UUID, Enum, предопределённые, прежние ручные решения без окон",
+      "evidence": "evidence/improvement054-regress-ude055-final05/uuid-timer.log; evidence/improvement054-regress-ude055-final05/native054.log"
+    },
+    {
+      "id": "REG-04",
+      "status": "PASS",
+      "scope": "Фоновая схема, время/метрики, повтор 36 единиц",
+      "evidence": "evidence/improvement054-regress-ude055-final05/native054.log; evidence/improvement054-regress-ude055-final05/uuid-timer.log"
+    },
+    {
+      "id": "REG-05",
+      "status": "PASS",
+      "scope": "Генерация/compile/roundtrip",
+      "evidence": "evidence/improvement054-regress-ude055-final05/compile.log; evidence/improvement054-regress-ude055-final05/roundtrip.log; evidence/stages055-static.json"
+    },
+    {
+      "id": "A05",
+      "status": "BLOCKED",
+      "scope": "Историческая двухсеансовая гонка, не запускалась",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    },
+    {
+      "id": "ACCEPT-BP",
+      "status": "NOT RUN",
+      "scope": "Реальная БП и штатные бухгалтерские итоги",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    },
+    {
+      "id": "ACCEPT-ZUP",
+      "status": "NOT RUN",
+      "scope": "Реальная ЗУП и прикладной расчёт",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    },
+    {
+      "id": "ACCEPT-BSP",
+      "status": "NOT RUN",
+      "scope": "Установленная БСП и реальное фоновое задание",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    },
+    {
+      "id": "ACCEPT-CLIENT-SERVER",
+      "status": "NOT RUN",
+      "scope": "Клиент-серверная база",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    },
+    {
+      "id": "ACCEPT-WINDOW",
+      "status": "NOT RUN",
+      "scope": "Управляемые формы/ручное сопоставление/команды подтверждения",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    },
+    {
+      "id": "ACCEPT-MULTI",
+      "status": "NOT RUN",
+      "scope": "Многосеансовая пользовательская среда",
+      "evidence": "docs/STAGES7-9-055-USER-CHECK.md"
+    }
+  ],
+  "formsOpened": false,
+  "fullV1Complete": false,
+  "userAcceptance": "NOT RUN",
+  "previousFailures": "Preserved in protocols.zip; see experiments report",
+  "deliveryIntegrity": {
+    "status": "PASS",
+    "protocol": "verification/delivery-integrity.json"
+  }
+}

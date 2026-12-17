@@ -16,10 +16,14 @@ def reference_fields(destination):
         text = text.replace('<Name>Значение</Name>', '<Name>Значение</Name><FillChecking>ShowError</FillChecking>')
         fields = ''
         for field_kind, field_name in [('Dimension', 'Аналитика67'), ('Resource', 'РесурсСсылка67'), ('Attribute', 'РеквизитСсылка67')]:
+            # 055: RN resources accumulate numbers. The former reference resource
+            # caused SDBL on replacement; preserve the historical field alias as
+            # an attribute in fresh RN labs. RS retains an actual reference resource.
+            metadata_kind = 'Attribute' if folder == 'AccumulationRegisters' and field_kind == 'Resource' else field_kind
             types = '<v8:Type>cfg:CatalogRef.Арт_ЛицаЭтап4</v8:Type>'
             if field_kind == 'Dimension':
                 types += '<v8:Type>cfg:CatalogRef.Арт_ОрганизацииЭтап4</v8:Type>'
-            fields += f'<{field_kind} uuid="{uid(name+field_name)}"><Properties><Name>{field_name}</Name><Type>{types}</Type></Properties></{field_kind}>'
+            fields += f'<{metadata_kind} uuid="{uid(name+field_name)}"><Properties><Name>{field_name}</Name><Type>{types}</Type></Properties></{metadata_kind}>'
         ending = f'</ChildObjects></{kind}>'
         write(path, text.replace(ending, fields + ending))
 

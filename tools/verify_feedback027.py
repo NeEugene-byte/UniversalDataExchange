@@ -64,7 +64,7 @@ checks['effective_name_all_preview_paths']=all('ЭффективноеИмяНа
 checks['recorders_use_reverse_index']='РегистрыДокументаСхемы' in read('src_next/modules/КонтекстНаборовРедактора.bsl')
 checks['no_selection_contract_reads']='КонтрактОбъектаПроекта' not in forms.get('ВыборОбъекта',{}).get('ПриСозданииНаСервере','') and 'КонтрактОбъектаПроекта(Документ, Имя)' not in read('src_next/modules/МастерПравила.bsl').split('Функция КонтрактОбъектаПроекта')[0]
 checks['full_gate_preserved']='ПроверитьФрагментыСхемыПроекта(Документ)' in read('src_next/modules/ПодготовкаПроекта.bsl')
-checks['P12_preserved']='load.set.compound.clear' in read('src_next/modules/ЗагрузкаNext.bsl')
+checks['P12_numeric_resource_guard']='load.set.resource.type' in read('src_next/modules/ЗагрузкаNext.bsl')
 checks['no_private_cache_in_rules_schema']=not any(n in read('src_next/schemas/rules.schema.json') for n in ['МожноЗаписывать','compactIndex','sessionIndex'])
 manifest=json.loads(read('src_next/core-manifest.json'))
 checks['generated_manifest_current']=all(hashlib.sha256((ROOT/r['path']).read_bytes()).hexdigest()==r['sha256'] for r in manifest['modules'])
