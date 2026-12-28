@@ -1,4 +1,44 @@
-﻿# Фронт 6 / 7.1 / 7.2 и matchOnly — 15.12.2026
+﻿# Фоновый мониторинг БСП
+
+Сценарии T01–T25 находятся в [отчёте мониторинга](BSP-MONITORING-REPORT.md). В синтетической базе подменяемый адаптер проверяет бюджет, ошибки, пустые ответы, гонку итогового файла и ошибочные идентификаторы. Нативный прогон исполняет все пять операций с настоящими фоновыми заданиями платформы и устойчивым завершением. Проверка доставки уведомлений именно установленной подсистемой БСП и управляемых форм проводится отдельно на копии ЗУП.
+
+```powershell
+./tools/next.ps1 -Action Build
+./tools/stage53_compile.ps1 -Case bsp-check-01
+./tools/bsp_monitoring.ps1 -Case baseline-local-01
+./tools/bsp_monitoring.ps1 -Case native-local-01
+./tools/lifecycle052.ps1 -Case bsp-local-01
+./tools/improvement054.ps1 -Case bsp-local-01
+./tools/query_single_result.ps1 -Case bsp-local-01
+./tools/next.ps1 -Action Roundtrip
+```
+
+Выберите уникальный ID лаборатории на каждый повтор. Префикс `baseline-` использует модуль объекта базового коммита, а `native-` запускает дополнительные нативные задачи после проверки двойника. Проверяйте содержимое журнала компиляции. Выход платформы с кодом 0 сам по себе не подтверждает компиляцию. Оконная приёмка выполняется по [сценарию для ЗУП](BSP-MONITORING-USER-CHECK.md).
+
+---
+
+# Производительность мастера правил
+
+Для текущей поставки используется матрица T01–T20 согласованного плана. Автономный маршрут сравнивает счётчики и хеши проекций в собственной файловой базе 1С. Отдельно проверяются атомарное применение, устаревшие описания и право доступа к временному контексту. Штатная компиляция проверяет формы без их открытия. Результаты замеров управляемых форм и полной серии на ЗУП заносятся отдельно после ручной приёмки.
+
+```powershell
+./tools/next.ps1 -Action Build
+./tools/stage53_compile.ps1 -Case wizard-compile-01
+./tools/wizard_performance.ps1 -Case baseline-local-01
+./tools/wizard_performance.ps1 -Case after-local-01
+python tools/verify_wizard_performance.py evidence/wizard-performance-baseline-local-01/profile.jsonl evidence/wizard-performance-after-local-01/profile.jsonl
+./tools/query_single_result.ps1 -Case wizard-query-01
+./tools/completion056.ps1 -Case ude056-newnativeflags-predef-wizardlocal
+./tools/next.ps1 -Action Roundtrip
+```
+
+Используйте новые идентификаторы лабораторий для каждого прогона. Для исходного алгоритма нужен базовый коммит `8bd9f0dfa3b62b293920caf2ed5164876c1df60e` в локальной истории Git. Префикс `baseline-` включает исходную реализацию двух измеряемых функций из этого коммита с добавленными счётчиками. Серии выполняются последовательно.
+
+[Матрица, результаты и ограничения](WIZARD-PERFORMANCE-REPORT.md) · [Ручная приёмка](WIZARD-PERFORMANCE-USER-CHECK.md)
+
+---
+
+# Фронт 6 / 7.1 / 7.2 и matchOnly — 15.12.2026
 
 Согласованный контракт реализуется по [плану](UDE-Next-Stage6-7.1-7.2-Implementation-Plan.md). Текущий результат и доказательства: [отчёт](STAGE6-7-REGISTRAR-REPORT.md), [аудит](STAGE6-7-REGISTRAR-AUDIT.md), [приёмка](STAGE6-7-REGISTRAR-USER-CHECK.md). Есть подтверждённый блокер платформы при очистке РН с составным измерением; полный фронт не закрыт. Пользовательская приёмка 5.4 и текущего фронта pending.
 
