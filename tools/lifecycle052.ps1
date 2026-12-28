@@ -1,5 +1,5 @@
 param([ValidatePattern('^[a-z0-9-]+$')][string]$Case='acceptance',
-    [ValidateSet('Functional','Before','After','Cycle','FastProfile')][string]$Mode='Functional',
+    [ValidateSet('Functional','Before','After','Cycle','FastProfile','ParallelRules')][string]$Mode='Functional',
     [ValidateSet('10','500','1500')][string]$Volume='10',
     [string]$Fixture='',
     [string]$Python='C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe')

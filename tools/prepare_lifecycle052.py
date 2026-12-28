@@ -88,6 +88,7 @@ p=config/'Configuration.xml'
 write(p,p.read_text(encoding='utf-8-sig').replace('<ChildObjects>','<ChildObjects>'+''.join(f'<DataProcessor>{n}</DataProcessor>' for n in names)+'<CommonModule>Арт_Цикл052</CommonModule>',1))
 write(config/'CommonModules/Арт_Цикл052.xml',document(f'<CommonModule uuid="{uid("driver052")}"><Properties><Name>Арт_Цикл052</Name><Global>false</Global><ClientManagedApplication>false</ClientManagedApplication><Server>true</Server><ExternalConnection>false</ExternalConnection><ClientOrdinaryApplication>false</ClientOrdinaryApplication><ServerCall>true</ServerCall><Privileged>false</Privileged><ReturnValuesReuse>DontUse</ReturnValuesReuse></Properties></CommonModule>'))
 calls = 'До.Воспроизвести052(Журнал); После.Проверить052(Журнал);' if mode=='Functional' else ('До.Замер052(Журнал, "before");' if mode=='Before' else 'После.Замер052(Журнал, "after");')
+if mode=='ParallelRules': calls = 'После.ПроверитьПараллельныеНаборы052(Журнал);'
 if mode=='Cycle': calls = 'До.ЗамерЦикла052(Журнал, "before"); После.ЗамерЦикла052(Журнал, "after");'
 if mode=='Concurrency':
     (out/'shared').mkdir()
@@ -114,6 +115,10 @@ write(config/'CommonModules/Арт_Цикл052/Ext/Module.bsl',f'''Процед�
 driver=config/'CommonModules/Арт_Цикл052/Ext/Module.bsl'
 write(driver,driver.read_text(encoding='utf-8-sig')+'''\nПроцедура РабочийФон(Параметры, АдресРезультата) Экспорт
     Обработки.Арт_Цикл052after.Создать().ВыполнитьФоновуюПодготовкуСостава(Параметры, АдресРезультата);
+КонецПроцедуры
+
+Процедура ПараллельнаяПодготовка(Контекст) Экспорт
+    Обработки.Арт_Цикл052after.Создать().ПараллельныйИсполнитель052(Контекст);
 КонецПроцедуры
 ''')
 write(config/'Ext/ManagedApplicationModule.bsl','Процедура ПередНачаломРаботыСистемы(Отказ)\n Арт_Цикл052.Прогнать(ПараметрЗапуска); Отказ = Истина;\nКонецПроцедуры')

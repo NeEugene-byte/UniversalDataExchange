@@ -16,6 +16,8 @@ generated = ''.join(f'<xr:GeneratedType name="DataProcessor{kind}.{name}" catego
 write(config / f'DataProcessors/{name}.xml', document(f'<DataProcessor uuid="{uid(name)}"><InternalInfo>{generated}</InternalInfo><Properties><Name>{name}</Name></Properties><ChildObjects/></DataProcessor>'))
 source = (ROOT / f'src_next/epf/{NAME}/Ext/ObjectModule.bsl').read_text(encoding='utf-8-sig') if case != 'probe' else ''
 test = (ROOT / ('tests/query_single/ПробаAPI.bsl' if case == 'probe' else 'tests/query_single/Проверки.bsl')).read_text(encoding='utf-8-sig')
+if case != 'probe':
+    test += '\n' + (ROOT / 'tests/query_single/ПрототипВременныхТаблиц.bsl').read_text(encoding='utf-8-sig')
 write(config / f'DataProcessors/{name}/Ext/ObjectModule.bsl', source + '\n' + test)
 write(config / 'CommonModules/Арт_ПроверкиЗапросов.xml', document(f'<CommonModule uuid="{uid(name+"driver")}"><Properties><Name>Арт_ПроверкиЗапросов</Name><Global>false</Global><ClientManagedApplication>false</ClientManagedApplication><Server>true</Server><ExternalConnection>false</ExternalConnection><ClientOrdinaryApplication>false</ClientOrdinaryApplication><ServerCall>true</ServerCall><Privileged>false</Privileged><ReturnValuesReuse>DontUse</ReturnValuesReuse></Properties></CommonModule>'))
 write(config / 'CommonModules/Арт_ПроверкиЗапросов/Ext/Module.bsl', f'''Процедура Прогнать() Экспорт
