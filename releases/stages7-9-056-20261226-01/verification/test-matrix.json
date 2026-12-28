@@ -1,0 +1,498 @@
+[
+  {
+    "id": "R7-01",
+    "status": "PASS",
+    "scope": "Месячный полный ключ, upsert, пустой вход, сохранение соседей, неверный период/неполный ключ запрещены",
+    "evidence": [
+      "evidence/stages055-ude056-oldnativeflags-final01/runtime.txt",
+      "evidence/improvement054-regress-ude056-final01/historical-non-window.log"
+    ],
+    "level": "generated core",
+    "productSha256": null,
+    "coreSha256": "d32839fd969ee04f5b6d0f5cb5226fa49a331e66bf76a890cee7a1456c4f7d38"
+  },
+  {
+    "id": "R7-02",
+    "status": "PASS",
+    "scope": "Коллизия полного целевого ключа после разрешения разных ссылок блокируется",
+    "evidence": [
+      "evidence/stages055-ude056-oldnativeflags-final01/runtime.txt",
+      "evidence/improvement054-regress-ude056-final01/historical-non-window.log"
+    ],
+    "level": "generated core",
+    "productSha256": null,
+    "coreSha256": "d32839fd969ee04f5b6d0f5cb5226fa49a331e66bf76a890cee7a1456c4f7d38"
+  },
+  {
+    "id": "R7-03",
+    "status": "PASS",
+    "scope": "РН/РС: полная замена, очистка, исключение, сохранность соседей",
+    "evidence": [
+      "evidence/improvement054-regress-ude056-final01/historical-non-window.log"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "R7-04",
+    "status": "PASS",
+    "scope": "Составное измерение с числовыми ресурсами: свежий регресс реальной EPF",
+    "evidence": [
+      "evidence/improvement054-regress-ude056-final01/historical-non-window.log"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "R7-04/non-numeric-resource",
+    "status": "BLOCKED",
+    "scope": "Сохранённая согласованная защита нечисловых ресурсов; ранний guard доказан, опасная native запись не вызывается",
+    "evidence": [
+      "evidence/stages055-ude056-compound-guard-refresource-final01/runtime.txt"
+    ],
+    "level": "generated core",
+    "productSha256": null,
+    "coreSha256": "d32839fd969ee04f5b6d0f5cb5226fa49a331e66bf76a890cee7a1456c4f7d38"
+  },
+  {
+    "id": "C8-01",
+    "status": "PASS",
+    "scope": "ПВХ auto/query matchOnly и карта с разными UUID, ноль записей структуры",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-load.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-loadquery.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "C8-02",
+    "status": "PASS",
+    "scope": "Динамические строковые/ссылочные значения шапки, ТЧ local/header, независимого РС и счёта; типы/квалификаторы проверяются",
+    "evidence": [
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-dynamic.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-dynamicref.txt",
+      "evidence/stages055-ude056-newnativeflags-predef-final01/runtime.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "C8-02/invalid-path",
+    "status": "BLOCKED",
+    "scope": "Произвольные недоказанные пути/неразрешённая характеристика не интерпретируются по предположению",
+    "evidence": [
+      "evidence/stages055-ude056-oldnativeflags-final01/runtime.txt",
+      "evidence/stages055-ude056-newnativeflags-predef-final01/runtime.txt"
+    ],
+    "level": "generated core",
+    "productSha256": null,
+    "coreSha256": "d32839fd969ee04f5b6d0f5cb5226fa49a331e66bf76a890cee7a1456c4f7d38"
+  },
+  {
+    "id": "C8-03",
+    "status": "PASS",
+    "scope": "Запрещённые режимы и forged action ПВХ/счетов отвергаются сервером и исполнителем",
+    "evidence": [
+      "evidence/stages055-ude056-oldnativeflags-final01/runtime.txt",
+      "evidence/improvement054-regress-ude056-final01/compile.log"
+    ],
+    "level": "generated core",
+    "productSha256": null,
+    "coreSha256": "d32839fd969ee04f5b6d0f5cb5226fa49a331e66bf76a890cee7a1456c4f7d38"
+  },
+  {
+    "id": "A9-01",
+    "status": "PASS",
+    "scope": "Счета auto/query, нативный предопределённый по имени, разные UUID, ссылка назначена без записи счетов",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-loadquery.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/plan-load.json",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-predefined.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "A9-02",
+    "status": "PASS",
+    "scope": "Неиспользуемый 99 не мешает, необходимый несопоставленный счёт блокирует",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-load.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-missing.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "A9-03",
+    "status": "PASS",
+    "scope": "Перестановка видов: обе стороны и оба режима, по виду, точные значения",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-load.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "A9-04",
+    "status": "PASS",
+    "scope": "Подтверждённая потеря простого/ссылочного вида; исключительная ссылка не создаётся, общая остаётся",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-loss.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-refloss.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-refshared.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "A9-04/transitive",
+    "status": "PASS",
+    "scope": "Транзитивные/явные/общие зависимости, заблокированный корень и alias ключа: DTO-граф в точном ядре",
+    "evidence": [
+      "evidence/stages055-ude056-newnativeflags-predef-final01/runtime.txt"
+    ],
+    "level": "generated core",
+    "productSha256": null,
+    "coreSha256": "d32839fd969ee04f5b6d0f5cb5226fa49a331e66bf76a890cee7a1456c4f7d38"
+  },
+  {
+    "id": "A9-05",
+    "status": "PASS",
+    "scope": "Дополнительная аналитика: явно готовое значение/допустимая пустота; несовместимая пустота запрещена",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-extra.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-extraempty.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-badempty.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "A9-06",
+    "status": "PASS",
+    "scope": "Смена пары/dirty, новая пара не наследует согласие, сервисы подтверждения/отмены, повторное открытие, старый план запрещён",
+    "evidence": [
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-refpair.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-loss.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "A9-06/stale-structure",
+    "status": "PASS",
+    "scope": "Нативный признак целевого счёта изменён после планирования: старый план отвергнут до записи; после восстановления фикстуры свежий план проходит",
+    "evidence": [
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-inactive.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "A9-07",
+    "status": "PASS",
+    "scope": "Вид счёта/забалансовость/несовместимые типы и квалификаторы блокируют",
+    "evidence": [
+      "evidence/stages055-ude056-oldnativeflags-final01/runtime.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-negative.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "A9-08",
+    "status": "PASS",
+    "scope": "Явные роли quantity/currency; потеря/общая ссылка/дополнительные готовые значения, обе стороны и оба режима, без расчётов",
+    "evidence": [
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-flagsloss.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-flagsshared.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-flagsadd.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "A9-08/unknown",
+    "status": "BLOCKED",
+    "scope": "Неизвестный существенный признак или неподтверждённая метаданными роль: отказ; guard проверен",
+    "evidence": [
+      "evidence/stages055-ude056-newnativeflags-predef-final01/runtime.txt"
+    ],
+    "level": "generated core",
+    "productSha256": null,
+    "coreSha256": "d32839fd969ee04f5b6d0f5cb5226fa49a331e66bf76a890cee7a1456c4f7d38"
+  },
+  {
+    "id": "B9-01",
+    "status": "PASS",
+    "scope": "РБ с корреспонденцией: auto/query, Дт/Кт, строки, точные показатели",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-load.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-loadauto.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "B9-02",
+    "status": "PASS",
+    "scope": "РБ без корреспонденции: отдельный writer/перечитывание, счёт, вид движения",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-load.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-loadauto.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "B9-01/02-inactive",
+    "status": "PASS",
+    "scope": "Auto физических строк целиком неактивного набора обоих РБ, суммы и число строк сохранены; активные наборы проверены отдельно",
+    "evidence": [
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-inactive.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-loadauto.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "B9-01/02-types",
+    "status": "PASS",
+    "scope": "Строка, число, булево false, дата, ссылка, перечисление, typed empty; оба режима/стороны, разные UUID, повтор",
+    "evidence": [
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-typenumber.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-typeboolean.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-typedate.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-typeref.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-typeenum.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-typeemptyref.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-load.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "B9-03",
+    "status": "PASS",
+    "scope": "Несовпадающий Analytics.mode, дублирующий вид, отсутствующий СчетДт: валидные хеши, отказ до записи",
+    "evidence": [
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-negative.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "B9-04",
+    "status": "PASS",
+    "scope": "Полная замена, пустая очистка, исключение, соседний регистратор/ТЧ сохранены",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-empty.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-excluded.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-load.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "B9-04/conflict",
+    "status": "PASS",
+    "scope": "Движения изменены после планирования: отказ, ноль дополнительных записей, чужое изменение сохранено; последовательно",
+    "evidence": [
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-conflict.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "B9-05",
+    "status": "PASS",
+    "scope": "Реальный/виртуальный matchOnly-регистраторы, документ не изменён",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-loadvirtual.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-load.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "B9-06",
+    "status": "PASS",
+    "scope": "before/during/afterCommit: rollback/resume; остановка до единицы, возобновление и повтор, нативные счётчики записей",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-recovery.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-target-stop.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "B9-07",
+    "status": "PASS",
+    "scope": "Одна выборка, временная таблица, параметры, явная аналитика и нужная сторона",
+    "evidence": [
+      "evidence/exchange055-ude056-finalflags-final01/runtime-source.txt",
+      "evidence/exchange055-ude056-finalflags-final01/runtime-extra.txt",
+      "evidence/exchange056-ude056-finalflags-predef01/runtime-source-flagsadd.txt"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "REG-01",
+    "status": "PASS",
+    "scope": "Семь свежих разрешённых групп",
+    "evidence": [
+      "evidence/improvement054-regress-ude056-final01/summary.json"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "REG-02",
+    "status": "PASS",
+    "scope": "Пакеты/hash/карты/планы/журнал и отрицательные входы",
+    "evidence": [
+      "evidence/improvement054-regress-ude056-final01/historical-non-window.log"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "REG-03",
+    "status": "PASS",
+    "scope": "UUID, Enum, предопределённые, ручные решения",
+    "evidence": [
+      "evidence/improvement054-regress-ude056-final01/uuid-timer.log"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "REG-04",
+    "status": "PASS",
+    "scope": "Фоновая схема, время/метрики, повтор 36 единиц; синтетический адаптер",
+    "evidence": [
+      "evidence/improvement054-regress-ude056-final01/native054.log"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "REG-05",
+    "status": "PASS",
+    "scope": "Детерминированная генерация, compile и roundtrip",
+    "evidence": [
+      "evidence/improvement054-regress-ude056-final01/roundtrip.log"
+    ],
+    "level": "actual EPF",
+    "productSha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+    "coreSha256": null
+  },
+  {
+    "id": "A05",
+    "status": "BLOCKED",
+    "scope": "Обычная платформа без лицензии, учебная запрещает второе подключение. Настоящая двухсеансовая гонка не проводилась",
+    "evidence": [
+      "evidence/ude056-session01.log",
+      "evidence/session056-available01/summary.json"
+    ],
+    "level": "environment",
+    "productSha256": null,
+    "coreSha256": null
+  },
+  {
+    "id": "ACCEPT-BP",
+    "status": "NOT RUN",
+    "scope": "Реальная БП и штатные бухгалтерские итоги",
+    "evidence": [
+      "docs/COMPLETION-056-USER-CHECK.md"
+    ],
+    "level": "manual/environment",
+    "productSha256": null,
+    "coreSha256": null
+  },
+  {
+    "id": "ACCEPT-ZUP",
+    "status": "NOT RUN",
+    "scope": "Реальная ЗУП и прикладной расчёт",
+    "evidence": [
+      "docs/COMPLETION-056-USER-CHECK.md"
+    ],
+    "level": "manual/environment",
+    "productSha256": null,
+    "coreSha256": null
+  },
+  {
+    "id": "ACCEPT-BSP",
+    "status": "NOT RUN",
+    "scope": "Установленная БСП и настоящее фоновое задание",
+    "evidence": [
+      "docs/COMPLETION-056-USER-CHECK.md"
+    ],
+    "level": "manual/environment",
+    "productSha256": null,
+    "coreSha256": null
+  },
+  {
+    "id": "ACCEPT-CLIENT-SERVER",
+    "status": "NOT RUN",
+    "scope": "Клиент-сервер",
+    "evidence": [
+      "docs/COMPLETION-056-USER-CHECK.md"
+    ],
+    "level": "manual/environment",
+    "productSha256": null,
+    "coreSha256": null
+  },
+  {
+    "id": "ACCEPT-WINDOW",
+    "status": "NOT RUN",
+    "scope": "Окна, выбор, шаги мастера, команды и визуальная остановка",
+    "evidence": [
+      "docs/COMPLETION-056-USER-CHECK.md"
+    ],
+    "level": "manual/environment",
+    "productSha256": null,
+    "coreSha256": null
+  },
+  {
+    "id": "ACCEPT-MULTI",
+    "status": "NOT RUN",
+    "scope": "Настоящий многосеансовый конфликт",
+    "evidence": [
+      "docs/COMPLETION-056-USER-CHECK.md"
+    ],
+    "level": "manual/environment",
+    "productSha256": null,
+    "coreSha256": null
+  }
+]

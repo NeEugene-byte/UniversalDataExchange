@@ -1,0 +1,55 @@
+ M AGENTS.md
+ M HANDOFF.md
+ M README.md
+ M docs/NEXT-FORMAT-V2.md
+ M docs/ROADMAP.md
+ M docs/SPECIFICATION.md
+ M src_next/core-manifest.json
+ M src_next/core/ПланЗаписиСправочников.bsl
+ M src_next/core/Семантика.bsl
+ M src_next/core/СхемаАвтовыгрузки.bsl
+ M src_next/dependency-manifest.json
+ M src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form.xml
+ M src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form/Module.bsl
+ M src_next/forms/МастерПравила.bsl
+ M src_next/modules/ДинамическиеТипыХарактеристик.bsl
+ M src_next/modules/ЗагрузкаNext.bsl
+ M src_next/modules/МастерПравила.bsl
+ M src_next/modules/РегистрыБухгалтерииОбмена.bsl
+ M src_next/modules/СовместимостьСчетовОбмена.bsl
+ M src_next/modules/СтруктураСчетаОбмена.bsl
+ M src_next/schemas/contracts.schema.json
+ M src_next/schemas/data.schema.json
+ M src_next/schemas/manifest.schema.json
+ M src_next/schemas/mappings.schema.json
+ M src_next/schemas/metadata.schema.json
+ M src_next/schemas/profile.schema.json
+ M src_next/schemas/references.schema.json
+ M src_next/schemas/rules.schema.json
+ M src_next/schemas/value.schema.json
+ M tools/generate_next.py
+ M tools/generate_next_contracts.py
+?? docs/COMPLETION-056-ARCHITECTURE.md
+?? docs/COMPLETION-056-CHECKPOINTS.md
+?? docs/COMPLETION-056-EXPERIMENTS.md
+?? docs/COMPLETION-056-PLAN.md
+?? docs/COMPLETION-056-REPORT.md
+?? docs/COMPLETION-056-USER-CHECK.md
+?? releases/stages7-9-056-20261226-01/
+?? src_next/modules/ЗависимостиПослеБухгалтерскихПотерь.bsl
+?? src_next/modules/ПризнакиБухгалтерскогоУчетаОбмена.bsl
+?? tests/completion056/
+?? tools/completion056.ps1
+?? tools/exchange056.ps1
+?? tools/final_completion056.ps1
+?? tools/inspect_help056.py
+?? tools/negative_exchange056.py
+?? tools/package_completion056.py
+?? tools/prepare_completion056.py
+?? tools/prepare_exchange056.py
+?? tools/prepare_session056.py
+?? tools/session056.ps1
+?? tools/update_completion056_docs.py
+?? tools/verify_completion056.py
+?? tools/verify_delivery056.py

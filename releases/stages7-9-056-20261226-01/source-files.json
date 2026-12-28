@@ -1,0 +1,222 @@
+{
+  "AGENTS.md": {
+    "sha256": "1c588528bdf5245a4dddcc48cc9a2b46e44fa64e3241b84bd1f6921078b5a09a",
+    "bytes": 40738
+  },
+  "HANDOFF.md": {
+    "sha256": "4fb312c4529c7b0e6af55758a2a6ddf84462adba925b82e1ec0dfecef53592d1",
+    "bytes": 108199
+  },
+  "README.md": {
+    "sha256": "ee6f16c97d9c25d978f940a7bf2b979210d920932a1042d0856d92da68a29f54",
+    "bytes": 54585
+  },
+  "docs/COMPLETION-056-ARCHITECTURE.md": {
+    "sha256": "b35d0e9f2ae48e67336fdfe75933fe616878dc314a30f7e6ef28fad9b940cff7",
+    "bytes": 8137
+  },
+  "docs/COMPLETION-056-CHECKPOINTS.md": {
+    "sha256": "b9b7da97d3a6e8b6f232d74451eb7fab9c0caca7bf048ded44f2da68898881cc",
+    "bytes": 8477
+  },
+  "docs/COMPLETION-056-EXPERIMENTS.md": {
+    "sha256": "400ef7a72009b6007a153b62c0ec764df3caf77c0dc788818258f838d266154f",
+    "bytes": 10144
+  },
+  "docs/COMPLETION-056-PLAN.md": {
+    "sha256": "02261e6da60f191f997482e6a71fb5782c98e22c9455629a3c374d7ab7099835",
+    "bytes": 3823
+  },
+  "docs/COMPLETION-056-REPORT.md": {
+    "sha256": "7b752828fffa60525f17a0cb4f7d616669e793d406a37f9483bfaea159ae7f71",
+    "bytes": 20936
+  },
+  "docs/COMPLETION-056-USER-CHECK.md": {
+    "sha256": "03db46a9a22490d67d33707a2726c43cd5a674d7cd48f08d9d16f13c2de92732",
+    "bytes": 17155
+  },
+  "docs/NEXT-FORMAT-V2.md": {
+    "sha256": "d40ab5bf878933edbabe2bf52dbb589d645bbd22501341b8a3ac46d1105aacf4",
+    "bytes": 29438
+  },
+  "docs/ROADMAP.md": {
+    "sha256": "2010d81a2d201da68b71ee6661d4381fae1d45c61f0d97353d443b3c43b75375",
+    "bytes": 23973
+  },
+  "docs/SPECIFICATION.md": {
+    "sha256": "3f8b1f4806c6b6f0a42572e8d886d6d95865001eec955f714d73ba7d7e56ed0b",
+    "bytes": 40622
+  },
+  "src_next/core-manifest.json": {
+    "sha256": "8192a9c298aa34016231aa9f7d605fba4a29aaecf6fca1a50ce5fe222deb1886",
+    "bytes": 64683
+  },
+  "src_next/core/ПланЗаписиСправочников.bsl": {
+    "sha256": "30f19125ab7065ec96a3a29f6e50cd31605b5471c01351bf5fe975601f14a944",
+    "bytes": 35145
+  },
+  "src_next/core/Семантика.bsl": {
+    "sha256": "e9b92554390746477ced6b9156816fdaedb01fb59ea4002a36ce11ab9046d1ef",
+    "bytes": 15320
+  },
+  "src_next/core/СхемаАвтовыгрузки.bsl": {
+    "sha256": "2c1c19f35a3cc93e6f0c2691a16342080fc5f0cf579c21a8aa633a4114fbea13",
+    "bytes": 11035
+  },
+  "src_next/dependency-manifest.json": {
+    "sha256": "3d0af65448774a6503703a5d3cdd15337518e441e94eee908e41191292360b93",
+    "bytes": 261898
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Ext/ObjectModule.bsl": {
+    "sha256": "c2dfc39e3347f025c6832a4677d18901603516651aaccf1d423a155ae88e28ed",
+    "bytes": 1300740
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form.xml": {
+    "sha256": "9c9da9c3f1e638191e8781c061d1c40097d4670d124811da236bb25928a7fc4c",
+    "bytes": 35497
+  },
+  "src_next/epf/Арт_ПроектОбменаДанными/Forms/Арт_МастерПравила/Ext/Form/Module.bsl": {
+    "sha256": "0a906f4e56df70a8c90d1337e807fdf500b2e1d8819a227382e64c0cecd50da9",
+    "bytes": 89376
+  },
+  "src_next/forms/МастерПравила.bsl": {
+    "sha256": "0a906f4e56df70a8c90d1337e807fdf500b2e1d8819a227382e64c0cecd50da9",
+    "bytes": 89376
+  },
+  "src_next/modules/ДинамическиеТипыХарактеристик.bsl": {
+    "sha256": "44eb43a55fa185cc535a3a06da55ab41f7b93441128d9e656e01c37fca59ce9e",
+    "bytes": 10012
+  },
+  "src_next/modules/ЗависимостиПослеБухгалтерскихПотерь.bsl": {
+    "sha256": "1507376cc7f5100eaefb6b226b8ab9f6c5c658f14f18b22988f6b8a597c49bc2",
+    "bytes": 7128
+  },
+  "src_next/modules/ЗагрузкаNext.bsl": {
+    "sha256": "f95e402c03c4e03b1848139b99467d99bd683eaa7e67063f8e8d25857c05b4d5",
+    "bytes": 61173
+  },
+  "src_next/modules/МастерПравила.bsl": {
+    "sha256": "26c0d29959ec36254498379b4f9ea2a779b0459856f0bb118245b907656aebe1",
+    "bytes": 34858
+  },
+  "src_next/modules/ПризнакиБухгалтерскогоУчетаОбмена.bsl": {
+    "sha256": "8275cc194b90ab24007e7dfc9df4b1f6f5d21777fc7d0c22d98fe33ad78d5a54",
+    "bytes": 14213
+  },
+  "src_next/modules/РегистрыБухгалтерииОбмена.bsl": {
+    "sha256": "f67a9ffc58318d530e1c7c4b3bd227d880d91617757274f23afc4ae58f5f1ff4",
+    "bytes": 31256
+  },
+  "src_next/modules/СовместимостьСчетовОбмена.bsl": {
+    "sha256": "137fbf5fbb347b49d56fade85b37b9a2f2a53522894fb87f448ab8a5607a29ac",
+    "bytes": 20181
+  },
+  "src_next/modules/СтруктураСчетаОбмена.bsl": {
+    "sha256": "edeafde30a2ba3cc9c8c078ab502b3ea4a76ee89e6429369c01bc85cf4976be4",
+    "bytes": 5771
+  },
+  "src_next/schemas/contracts.schema.json": {
+    "sha256": "881bca35ac51ab3ae81e4d863c980d104c86d9377ff55bc1cffc623958e36b80",
+    "bytes": 55341
+  },
+  "src_next/schemas/data.schema.json": {
+    "sha256": "7615b1302e1c60719f966bea30138856ef5079175bc9bcbd8ea1326395ffe93a",
+    "bytes": 55329
+  },
+  "src_next/schemas/manifest.schema.json": {
+    "sha256": "d646a15b8d922e7e195dae321fac5ef4fbe23016f64d0751ffe7609626b188ca",
+    "bytes": 55333
+  },
+  "src_next/schemas/mappings.schema.json": {
+    "sha256": "d0b7a0d3d26fb2c59b6fadd7edd1ff0140f1b336b2faf0d7df2f650520067381",
+    "bytes": 55333
+  },
+  "src_next/schemas/metadata.schema.json": {
+    "sha256": "373384df72e1bf1fa20708de5bf834cdce1fa805810c67d44e61d12d8fb2ed39",
+    "bytes": 55333
+  },
+  "src_next/schemas/profile.schema.json": {
+    "sha256": "fc4f28d784f2080d002cf25c265646c2b1e9febddea5a0031c0e6a94325a03f7",
+    "bytes": 55332
+  },
+  "src_next/schemas/references.schema.json": {
+    "sha256": "939c2b38aa63ef3ec12821fc834394f569f589b3c0e837a2012721fec95d1096",
+    "bytes": 55335
+  },
+  "src_next/schemas/rules.schema.json": {
+    "sha256": "d954e40e1245230d724c4e22c83ed6b5f75c2154009318748c60913852a396e0",
+    "bytes": 55330
+  },
+  "src_next/schemas/value.schema.json": {
+    "sha256": "b68a013e4e06cb112d7dfa209d5d7e7d842a245244c7d8467360129ee2dcf0a8",
+    "bytes": 55330
+  },
+  "tests/completion056/Обмен.bsl": {
+    "sha256": "3f70bef38eaedb7c0db885a5644a11bf4cdc09a837d480105ae988b5ae55bb76",
+    "bytes": 51984
+  },
+  "tests/completion056/Эксперименты.bsl": {
+    "sha256": "44443e6c91fe31bfce18248a9b733d509d61c5652c33074f9827b42f9e8e3c5c",
+    "bytes": 27845
+  },
+  "tools/completion056.ps1": {
+    "sha256": "11a28e100f66f2e66e6767a13d9c18542debb798957bc640a9b13f153b6a1438",
+    "bytes": 1502
+  },
+  "tools/exchange056.ps1": {
+    "sha256": "9d471c3274ccb357e5f0aa6828a32418b396f6b023d9eaa9fbfdb7d4fc042f80",
+    "bytes": 2994
+  },
+  "tools/final_completion056.ps1": {
+    "sha256": "ad0064d21c7a4f0428714b9f2917c32c121b165d5e8301f23cdc4114a0f3c526",
+    "bytes": 2217
+  },
+  "tools/generate_next.py": {
+    "sha256": "4882e2ad9596dc4a1ff5dfe84b2eaa1251a23a4b5908b095cad850156818b329",
+    "bytes": 50145
+  },
+  "tools/generate_next_contracts.py": {
+    "sha256": "e8c0bdba024295ee733ab926958122e34fee408a385b1631ce61a172bdabb3c1",
+    "bytes": 7460
+  },
+  "tools/inspect_help056.py": {
+    "sha256": "4f9e068039646615053ec0086d4a7721cd806829808b3917fb399756b75bf840",
+    "bytes": 925
+  },
+  "tools/negative_exchange056.py": {
+    "sha256": "e5ab84504db7467a78b3076cc254275cc7c3a9575891afc3b4abf8ebbc114b23",
+    "bytes": 1904
+  },
+  "tools/package_completion056.py": {
+    "sha256": "616ed4b5148a03ee8405ca477bc314a343955d382dab8002cd44a2a186ae1c85",
+    "bytes": 26858
+  },
+  "tools/prepare_completion056.py": {
+    "sha256": "ecb86edf4fd086f846eca7cd2e21e498d6604f077f6fe7f9e1dcd37d3fb43c8e",
+    "bytes": 4357
+  },
+  "tools/prepare_exchange056.py": {
+    "sha256": "6f8edc656f3e0e90b16b5ea1a26c3d395896e369386525c9376fb1da2867dba4",
+    "bytes": 3498
+  },
+  "tools/prepare_session056.py": {
+    "sha256": "04d1afb2fd2d1d9e8041c3d8600ac16541e6bf957b4f191ba604a3597329f708",
+    "bytes": 1209
+  },
+  "tools/session056.ps1": {
+    "sha256": "1b8f3e2442dae81dd754145f69772aedd00bacc186e1b3a88a7930c6d3a9bdb3",
+    "bytes": 2535
+  },
+  "tools/update_completion056_docs.py": {
+    "sha256": "e4ce16c41aa58a4b0ef774553f78f965d8a52cc2d362ffbe78224331eef5c215",
+    "bytes": 11021
+  },
+  "tools/verify_completion056.py": {
+    "sha256": "7e1c6a842e7c2bde25a41038d407a6d4170c41e08239edd3a2caad2f1befdcea",
+    "bytes": 2276
+  },
+  "tools/verify_delivery056.py": {
+    "sha256": "c8db2d6283116afa7eb47a94228c62d01338e7439c5f44862b2ae7f5ed90cc41",
+    "bytes": 2939
+  }
+}

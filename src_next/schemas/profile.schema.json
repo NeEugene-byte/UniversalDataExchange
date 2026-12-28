@@ -1096,6 +1096,15 @@
         },
         "useExchangeLoading": {
           "type": "boolean"
+        },
+        "accountingFlagRoles": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "quantity",
+              "currency"
+            ]
+          }
         }
       },
       "required": [

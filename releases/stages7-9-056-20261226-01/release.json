@@ -1,0 +1,12 @@
+{
+  "delivery": "056",
+  "created": "2026-12-26T16:35:23.381945+07:00",
+  "head": "9285a9beb64132ed8499051033a423b6f65bd5c7",
+  "epf": "UDE-Next.epf",
+  "sha256": "d1397629539349f6cce9c7dde45893c53ad07fae556b1e1f6a05933453dbd6bb",
+  "coreSha256": "d32839fd969ee04f5b6d0f5cb5226fa49a331e66bf76a890cee7a1456c4f7d38",
+  "authorCoreSha256": "237a972b9236815f196a4d8b23e6b8c5b5fbb21b30dc275039547f6373acdb89",
+  "verification": "verification/summary.json",
+  "fullV1Complete": false,
+  "userAcceptance": "NOT RUN"
+}

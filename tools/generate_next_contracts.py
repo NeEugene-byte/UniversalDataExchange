@@ -48,6 +48,7 @@ def generate():
         if prop in rule['required']:
             rule['required'].remove(prop)
     rule['properties']['useExchangeLoading'] = {'type': 'boolean'}
+    rule['properties']['accountingFlagRoles'] = {'type': 'object', 'additionalProperties': {'enum': ['quantity', 'currency']}}
     rule['properties']['selection']['enum'] = ['explicit', 'fullDependency']
     rule['properties']['identity']['oneOf'][2]['properties'].pop('columns')
     rule['properties']['identity']['oneOf'][2]['required'].remove('columns')
