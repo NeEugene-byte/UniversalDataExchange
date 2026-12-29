@@ -6,6 +6,7 @@ import sys
 import uuid
 import xml.etree.ElementTree as ET
 import zipfile
+from decimal import Decimal
 from pathlib import Path
 from verify_next_evidence import diff
 
@@ -16,6 +17,18 @@ SCHEMA = json.loads((ROOT / 'src_next/schemas/contracts.schema.json').read_text(
 def require(condition, message):
     if not condition:
         raise ValueError(message)
+
+
+def parse_control_integer(token):
+    value = Decimal(token)
+    require(value.is_finite() and 0 <= value <= 2147483647 and value == value.to_integral_value(),
+            f'invalid JSON control integer: {token}')
+    return int(value)
+
+
+def read_contract_json(payload):
+    return json.loads(payload, parse_int=parse_control_integer, parse_float=parse_control_integer,
+                      parse_constant=parse_control_integer)
 
 
 def validate(value, schema, path='$'):
@@ -70,7 +83,7 @@ def verify_package(path):
         require(manifest.attrib['formatVersion'] == '2', 'manifest version')
         files = manifest.findall('Files/File')
         require({f.attrib['name'] for f in files} == set(names) - {'Manifest.xml'}, 'manifest inventory')
-        rules = json.loads(archive.read('Rules.json'))
+        rules = read_contract_json(archive.read('Rules.json'))
         validate(rules, SCHEMA['$defs']['rules'])
         require(str(rules['revision']) == manifest.attrib['rulesRevision'] and rules['rulesId'] == manifest.attrib['rulesId'], 'rules snapshot')
         require(rules['sourceParticipantId'] == manifest.attrib['sourceParticipantId'] and rules['targetParticipantId'] == manifest.attrib['targetParticipantId'], 'direction')
@@ -96,7 +109,7 @@ def verify_package(path):
             require(len(content) == int(entry.attrib['size']), 'size: ' + name)
             require(hashlib.sha256(content).hexdigest() == entry.attrib['sha256'], 'SHA256: ' + name)
             if name in ('Metadata.xml', 'References.xml'):
-                data = json.loads(ET.fromstring(content).findtext('Definition'))
+                data = read_contract_json(ET.fromstring(content).findtext('Definition'))
                 validate(data, SCHEMA['$defs']['metadata' if name == 'Metadata.xml' else 'references'])
             if not name.startswith('Data/'):
                 continue

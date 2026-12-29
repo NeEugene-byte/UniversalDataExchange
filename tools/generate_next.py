@@ -87,7 +87,8 @@ def assemble_core(testing=False):
     encoded = json.dumps(schema, ensure_ascii=False, separators=(',', ':')).replace('"', '""')
     embedded = 'Перем ПоследнийОтчетЗагрузки;\nПерем АктивныеЗамерыПодготовки;\nПерем КэшСхемыКонтрактов;\nПерем КэшМетаданныхРедактора;\nПерем КэшПравилРедактора;\nФункция ВстроеннаяСхемаКонтрактов()\nЕсли КэшСхемыКонтрактов = Неопределено Тогда\nКэшСхемыКонтрактов = ЗначениеИзJSON("' + encoded + '");\nКонецЕсли;\nВозврат КэшСхемыКонтрактов;\nКонецФункции\n'
     overrides = {p.name: p for p in (ROOT / 'src_next/core').glob('*.bsl')}
-    modules = [overrides.get(p.name, p) for p in sorted((ROOT / 'src/modules').glob('*.bsl'))]
+    modules = [overrides.pop(p.name, p) for p in sorted((ROOT / 'src/modules').glob('*.bsl'))]
+    modules.extend(sorted(overrides.values()))
     additions = sorted((ROOT / 'src_next/modules').glob('*.bsl'))
     records = []
     for path in modules + additions:
@@ -185,7 +186,7 @@ def generate():
                 form.field('АдресКонтекстаСхемы','Контекст схемы')
                 form.field('ФазаСхемы','Фаза схемы')
                 rules = form.field('ИмяНабора', 'Имя набора правил') + form.editable_table('Наборы', [('Рабочий','Рабочий набор','boolean',False),('Имя','Набор','string',False),('Редакция','Редакция','string',False)])
-                rules += form.horizontal('КомандыНабора',form.button('НовыйНабор', 'Создать пустой набор') + form.button('ОткрытьНабор', 'Открыть выбранный набор') + form.button('СохранитьНабор', 'Сохранить новую редакцию'))
+                rules += form.horizontal('КомандыНабора',form.button('НовыйНабор', 'Создать пустой набор') + form.button('ОткрытьНабор', 'Открыть выбранный набор') + form.button('СохранитьНабор', 'Сохранить новую редакцию') + form.button('ПроверитьИсториюНабора', 'Проверить историю набора'))
                 rules += form.button('ИмпортНабор','Импортировать набор')
                 rules += form.button('ОбщиеПараметры','Настроить общие параметры набора')
                 rules += form.field('РасширенныйРежим','Показать расширенный редактор JSON',kind='boolean')
